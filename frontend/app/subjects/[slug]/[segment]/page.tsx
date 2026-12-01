@@ -42,7 +42,7 @@ export default async function SubjectSegmentPage({ params, searchParams }: Props
 
   if (spec) {
     // CMS blocks for this specialization (rows of subject_sections that have a specialization)
-    const specSections = await getSpecializationSections(subject.slug, spec.slug);
+    const specSections = await getSpecializationSections(subject.slug, spec.slug, place?.slug);
     return (
       <SpecializationView
         sections={specSections}
@@ -56,7 +56,7 @@ export default async function SubjectSegmentPage({ params, searchParams }: Props
   }
 
   // CMS blocks for this subject + level (rows of subject_sections that have a study level)
-  const sections = await getLevelSections(subject.slug, level!.slug);
+  const sections = await getLevelSections(subject.slug, level!.slug, place?.slug);
 
   return (
     <LevelPageView

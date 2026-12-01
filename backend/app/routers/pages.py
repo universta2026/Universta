@@ -23,6 +23,8 @@ def get_page_content(page_key: str, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Page not found")
 
     sections: dict[str, dict] = {}
+    ids: dict[str, dict[str, str]] = {}
     for row in rows:
         sections.setdefault(row.section_key, {})[row.content_key] = row.content_value
-    return schemas.PageContentOut(page_key=page_key, sections=sections)
+        ids.setdefault(row.section_key, {})[row.content_key] = str(row.id)
+    return schemas.PageContentOut(page_key=page_key, sections=sections, ids=ids)

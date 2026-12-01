@@ -132,6 +132,8 @@ class LevelPageSections(ORMModel):
 class PageContentOut(BaseModel):
     page_key: str
     sections: dict[str, dict[str, Any]]
+    # {section_key: {content_key: page_content row id}}: lets the Directus Visual Editor open the right row.
+    ids: dict[str, dict[str, str]] = {}
 
 
 # ---------- Enquiries ----------

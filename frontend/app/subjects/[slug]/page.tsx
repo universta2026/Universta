@@ -15,7 +15,8 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
 export default async function SubjectDetailPage({ params, searchParams }: Props) {
   const { slug } = await params;
   // ?from=<country-slug> is set by links on a country page; the text then says "in <country>" instead of "abroad".
-  const [subject, from] = await Promise.all([getSubject(slug), getPlace(searchParams)]);
+  const from = await getPlace(searchParams);
+  const subject = await getSubject(slug, from?.slug); // the country's own blocks replace the generic ones
   if (!subject) notFound();
   return <SubjectView subject={subject} from={from} />;
 }

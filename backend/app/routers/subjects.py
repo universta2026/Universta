@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 
 from app.db.database import get_db
 from app.models.models import (
+    Country,
     Specialization,
     StudyLevel,
     Subject,
@@ -26,6 +27,32 @@ def get_published_subject(db: Session, slug: str) -> Subject:
     if subject is None:
         raise HTTPException(status_code=404, detail="Subject not found")
     return subject
+
+
+def country_filter(db: Session, country: str | None):
+    """WHERE clause for subject_sections: generic rows (no country) plus the rows of ?country=<slug>.
+
+    Returns (clause, country_id). An unknown or unpublished slug behaves like no country.
+    """
+    if country:
+        country_id = db.scalar(
+            select(Country.id).where(Country.slug == country, Country.status == PUBLISHED)
+        )
+        if country_id is not None:
+            return (SubjectSection.country_id == country_id) | SubjectSection.country_id.is_(None), country_id
+    return SubjectSection.country_id.is_(None), None
+
+
+def prefer_country(rows, country_id):
+    """Per block type: if the country has rows for it, show only those; otherwise the generic rows.
+
+    So a country can replace "about" or the university list, and every block type it does
+    not cover keeps its generic content.
+    """
+    if country_id is None:
+        return list(rows)
+    specific = {r.section for r in rows if r.country_id == country_id}
+    return [r for r in rows if (r.country_id == country_id) == (r.section in specific)]
 
 
 def owner_blocks(owner) -> dict[str, schemas.SectionItem | None]:
@@ -54,12 +81,14 @@ def owner_blocks(owner) -> dict[str, schemas.SectionItem | None]:
     }
 
 
-def build_page_sections(rows, owner=None) -> schemas.LevelPageSections:
+def build_page_sections(rows, owner=None, country_id=None) -> schemas.LevelPageSections:
     """Group published subject_sections rows into the blocks of a page.
 
     `owner` (Subject / SubjectStudyLevel row) supplies about / why / advertisement / cta
     from its own columns. Without it (specialization pages) they come from the rows.
     """
+    country_blocks = {r.section for r in rows if country_id is not None and r.country_id == country_id}
+    rows = prefer_country(rows, country_id)
     by_section: dict[str, list[schemas.SectionItem]] = {}
     for row in rows:
         by_section.setdefault(row.section, []).append(
@@ -74,6 +103,8 @@ def build_page_sections(rows, owner=None) -> schemas.LevelPageSections:
         name: first(name)
         for name in ("about", "why", "advertisement", "cta")
     }
+    for name in country_blocks & {"about", "why", "advertisement", "cta"}:  # country row replaces the owner's block
+        blocks[name] = first(name)
     return schemas.LevelPageSections(
         about=blocks["about"],
         why=blocks["why"],
@@ -121,7 +152,7 @@ def list_subjects(db: Session = Depends(get_db)):
 
 
 @router.get("/subjects/{slug}", response_model=schemas.SubjectDetail)
-def get_subject(slug: str, db: Session = Depends(get_db)):
+def get_subject(slug: str, country: str | None = None, db: Session = Depends(get_db)):
     subject = get_published_subject(db, slug)
 
     specializations = db.scalars(
@@ -143,6 +174,7 @@ def get_subject(slug: str, db: Session = Depends(get_db)):
         .order_by(StudyLevel.display_order, StudyLevel.name)
     ).all()
 
+    where_country, country_id = country_filter(db, country)
     # Extra content blocks (why / industry / company / course / destination / university)
     section_rows = db.scalars(
         select(SubjectSection)
@@ -152,9 +184,12 @@ def get_subject(slug: str, db: Session = Depends(get_db)):
             SubjectSection.study_level_id.is_(None),
             SubjectSection.specialization_id.is_(None),
             SubjectSection.status == PUBLISHED,
+            where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
     ).all()
+    country_blocks = {r.section for r in section_rows if country_id is not None and r.country_id == country_id}
+    section_rows = prefer_country(section_rows, country_id)
 
     by_section: dict[str, list[schemas.SectionItem]] = {}
     for row in section_rows:
@@ -162,6 +197,8 @@ def get_subject(slug: str, db: Session = Depends(get_db)):
             schemas.SectionItem.model_validate(row)
         )
     blocks = owner_blocks(subject)
+    for name in country_blocks & {"about", "why", "advertisement", "cta"}:  # country row replaces the subject's block
+        blocks[name] = by_section[name][0]
 
     return schemas.SubjectDetail(
         **schemas.SubjectOut.model_validate(subject).model_dump(),
@@ -185,13 +222,16 @@ def get_subject(slug: str, db: Session = Depends(get_db)):
     "/subjects/{slug}/levels/{level_slug}",
     response_model=schemas.LevelPageSections,
 )
-def get_subject_level_sections(slug: str, level_slug: str, db: Session = Depends(get_db)):
+def get_subject_level_sections(
+    slug: str, level_slug: str, country: str | None = None, db: Session = Depends(get_db)
+):
     """Extra content blocks of one Subject + Study Level page.
 
     A level with no row in study_levels (the frontend adds MBA / PGDM itself)
     simply has no blocks: it returns an empty page, not a 404.
     """
     subject = get_published_subject(db, slug)
+    where_country, country_id = country_filter(db, country)
     level = db.scalar(select(StudyLevel).where(StudyLevel.slug == level_slug))
     if level is None:
         return schemas.LevelPageSections()
@@ -209,10 +249,11 @@ def get_subject_level_sections(slug: str, level_slug: str, db: Session = Depends
             SubjectSection.study_level_id == level.id,
             SubjectSection.specialization_id.is_(None),
             SubjectSection.status == PUBLISHED,
+            where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
     ).all()
-    return build_page_sections(rows, owner=link)
+    return build_page_sections(rows, owner=link, country_id=country_id)
 
 
 @router.get(
@@ -220,7 +261,7 @@ def get_subject_level_sections(slug: str, level_slug: str, db: Session = Depends
     response_model=schemas.LevelPageSections,
 )
 def get_specialization_level_sections(
-    slug: str, spec_slug: str, level_slug: str, db: Session = Depends(get_db)
+    slug: str, spec_slug: str, level_slug: str, country: str | None = None, db: Session = Depends(get_db)
 ):
     """Extra content blocks of one Specialization + Study Level page
     (/subjects/engineering/civil-engineering/bachelors)."""
@@ -234,6 +275,7 @@ def get_specialization_level_sections(
     )
     if spec is None:
         raise HTTPException(status_code=404, detail="Specialization not found")
+    where_country, country_id = country_filter(db, country)
     level = db.scalar(select(StudyLevel).where(StudyLevel.slug == level_slug))
     if level is None:  # MBA / PGDM are added by the frontend: no blocks for them
         return schemas.LevelPageSections()
@@ -245,17 +287,20 @@ def get_specialization_level_sections(
             SubjectSection.specialization_id == spec.id,
             SubjectSection.study_level_id == level.id,
             SubjectSection.status == PUBLISHED,
+            where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
     ).all()
-    return build_page_sections(rows)
+    return build_page_sections(rows, country_id=country_id)
 
 
 @router.get(
     "/subjects/{slug}/specializations/{spec_slug}/sections",
     response_model=schemas.LevelPageSections,
 )
-def get_specialization_sections(slug: str, spec_slug: str, db: Session = Depends(get_db)):
+def get_specialization_sections(
+    slug: str, spec_slug: str, country: str | None = None, db: Session = Depends(get_db)
+):
     """Extra content blocks of one Specialization page (same shape as a level page)."""
     subject = get_published_subject(db, slug)
     spec = db.scalar(
@@ -267,6 +312,7 @@ def get_specialization_sections(slug: str, spec_slug: str, db: Session = Depends
     )
     if spec is None:
         raise HTTPException(status_code=404, detail="Specialization not found")
+    where_country, country_id = country_filter(db, country)
 
     rows = db.scalars(
         select(SubjectSection)
@@ -275,10 +321,11 @@ def get_specialization_sections(slug: str, spec_slug: str, db: Session = Depends
             SubjectSection.specialization_id == spec.id,
             SubjectSection.study_level_id.is_(None),
             SubjectSection.status == PUBLISHED,
+            where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
     ).all()
-    return build_page_sections(rows)
+    return build_page_sections(rows, country_id=country_id)
 
 
 @router.get(

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import CostsTable from "@/components/CostsTable";
 import RichText from "@/components/RichText";
+import { itemEdit } from "@/lib/visual-editing";
 import type { SectionItem } from "@/lib/api";
 
 // One block. A single item with text is shown as plain text (visa rules, eligibility...);
@@ -16,7 +17,7 @@ export default function CountryItems({ items, sponsored, from, asTable }: { item
   if (items.length === 1 && items[0].body && asTable) return <CostsTable html={items[0].body} />;
   if (items.length === 1 && items[0].body) {
     return (
-      <div className="rich-panel">
+      <div className="rich-panel" {...itemEdit("country_sections", items[0].id, ["title", "subtitle", "body", "url"])}>
         <RichText html={items[0].body} />
       </div>
     );
@@ -24,7 +25,7 @@ export default function CountryItems({ items, sponsored, from, asTable }: { item
   return (
     <div className="grid g-3">
       {items.map((it, i) => (
-        <div className={`card info-card${it.url ? " is-link" : ""}`} key={it.id}>
+        <div className={`card info-card${it.url ? " is-link" : ""}`} key={it.id} {...itemEdit("country_sections", it.id, ["title", "subtitle", "body", "url"])}>
           <span className="info-no">{String(i + 1).padStart(2, "0")}</span>
           {it.is_sponsored && <span className="tag tag-cloud">{sponsored}</span>}
           <h3 className="card-title">

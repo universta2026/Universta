@@ -3,6 +3,7 @@ import { Inter, Montserrat } from "next/font/google";
 import SiteFooter from "@/components/SiteFooter";
 import ScrollReveal from "@/components/ScrollReveal";
 import SiteHeader from "@/components/SiteHeader";
+import VisualEditingInit from "@/components/VisualEditingInit";
 import "./globals.css";
 
 // Brand Kit v1.0: Montserrat for headlines, Inter for body and UI.
@@ -22,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <SiteFooter />
         <ScrollReveal />
+        <VisualEditingInit />
       </body>
     </html>
   );

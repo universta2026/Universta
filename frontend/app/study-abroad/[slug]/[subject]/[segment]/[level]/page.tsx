@@ -30,7 +30,7 @@ export default async function CountrySpecializationLevelPage({ params }: Props) 
   if (!d) notFound();
   const { subject, place, spec, level: lvl, levels } = d;
   const subjectNames = (await getSubjects().catch(() => [])).map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) }));
-  const sections = await getSpecializationLevelSections(subject.slug, spec.slug, lvl.slug);
+  const sections = await getSpecializationLevelSections(subject.slug, spec.slug, lvl.slug, place.slug);
 
   return (
     <LevelPageView

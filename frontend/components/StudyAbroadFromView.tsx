@@ -100,11 +100,11 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
   let own: LevelPageSections = {};
   if (focus) {
     own = focus.spec && focus.level
-      ? await getSpecializationLevelSections(focus.subject.slug, focus.spec.slug, focus.level.slug)
+      ? await getSpecializationLevelSections(focus.subject.slug, focus.spec.slug, focus.level.slug, country.slug)
       : focus.spec
-        ? await getSpecializationSections(focus.subject.slug, focus.spec.slug)
+        ? await getSpecializationSections(focus.subject.slug, focus.spec.slug, country.slug)
         : focus.level
-          ? await getLevelSections(focus.subject.slug, focus.level.slug)
+          ? await getLevelSections(focus.subject.slug, focus.level.slug, country.slug)
           : { courses: focus.subject.courses, universities: focus.subject.universities };
   }
   const label = focus ? focusName(focus) : "";

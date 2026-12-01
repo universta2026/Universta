@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { ArrowRight, Award, BookOpen, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap } from "lucide-react";
 import RichText from "@/components/RichText";
+import { itemEdit } from "@/lib/visual-editing";
 import { plainText } from "@/lib/plain-text";
 import type { LevelPageSections, Specialization, StudyLevel, SubjectDetail } from "@/lib/api";
 import type { LeadContext } from "./LeadForm";
@@ -62,7 +63,7 @@ export default function SpecializationView({
       title: about?.title ?? "Overview",
       children: (
         <>
-          <div className="body-copy">
+          <div className="body-copy" {...(about ? itemEdit("subject_sections", about.id, ["title", "subtitle", "body"]) : {})}>
             {about ? (
               <RichText html={about.body} />
             ) : (
@@ -80,7 +81,7 @@ export default function SpecializationView({
         </>
       ),
     },
-    ...(why ? [{ id: "why", title: why.title, children: <div className="rich-panel"><RichText html={why.body} /></div> }] : []),
+    ...(why ? [{ id: "why", title: why.title, children: <div className="rich-panel" {...itemEdit("subject_sections", why.id, ["title", "subtitle", "body"])}><RichText html={why.body} /></div> }] : []),
     ...(industries.length > 0 ? [{ id: "industries", title: `Popular industries for ${spec.name}`, children: <SectionCards items={industries} /> }] : []),
     ...(companies.length > 0 ? [{ id: "companies", title: `Popular companies for ${spec.name}`, children: <SectionCards items={companies} /> }] : []),
     ...(levels.length > 0
