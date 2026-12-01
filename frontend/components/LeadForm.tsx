@@ -13,6 +13,8 @@ export type LeadContext = {
   subject?: string; // the subject page the visitor is on
   specialization?: string; // the specialization page the visitor is on
   level?: string; // the study level page the visitor is on
+  levels?: string[]; // study level names from the database (falls back to FORM_LEVELS)
+  destinations?: string[]; // country names from the database (falls back to LEAD_DESTINATIONS)
 };
 
 // "Get free advice" form with 6 fields. DESIGN ONLY for now: it is not connected to the backend yet
@@ -33,7 +35,8 @@ export default function LeadForm({ context, cta = "Get free advice" }: { context
   const subjectDefault = spec ?? context?.subject ?? "";
 
   const level = context?.level;
-  const levelOptions = [...FORM_LEVELS];
+  const levelOptions = [...(context?.levels?.length ? context.levels : FORM_LEVELS)];
+  const destinationOptions = context?.destinations?.length ? context.destinations : LEAD_DESTINATIONS;
   let levelDefault = "";
   if (level) {
     const lv = level.toLowerCase();
@@ -92,7 +95,7 @@ export default function LeadForm({ context, cta = "Get free advice" }: { context
         <select id={`${uid}-dest`} className="select" defaultValue="">
           <option value="">Select destination</option>
           <option>Not sure yet</option>
-          {LEAD_DESTINATIONS.map((c) => (
+          {destinationOptions.map((c) => (
             <option key={c}>{c}</option>
           ))}
         </select>

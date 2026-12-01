@@ -176,6 +176,17 @@ export async function getSpecializationLevelSections(
   }
 }
 
+// Study levels straight from the study_levels table (ordered). Never throws: [] if the API is down.
+export async function getStudyLevels(): Promise<StudyLevel[]> {
+  try {
+    const res = await get("/study-levels");
+    if (!res.ok) return [];
+    return await res.json();
+  } catch {
+    return [];
+  }
+}
+
 // ---------- Countries (home country + destinations on the international-student pages) ----------
 
 export type Country = {

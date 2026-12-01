@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, Award, FileCheck, Globe, Layers, MessageCircle, Plane, ShieldCheck } from "lucide-react";
 import ContinentCards from "@/components/ContinentCards";
 import HomeCountryPicker from "@/components/HomeCountryPicker";
+import { FlagName } from "@/components/Flag";
 import SaveButton from "@/components/SaveButton";
 import SubNav from "@/components/SubNav";
 import SubjectIcon from "@/components/SubjectIcon";
@@ -78,14 +79,14 @@ export default async function InternationalCountryView({ slug, country, spec: sp
         lead={t("country", "intro", "Everything open to a student from {country}: where you can study {focus}, and which other fields you can apply for.")}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "subject-intl", title: `${focus} - international students`, detail: `From ${home.name}`, subject: { slug: subject.slug, name: subject.name } }} />
             <a className="btn btn-dark" href="#advice">
               Talk to an expert
             </a>
           </>
         }
         facts={[
-          { icon: ShieldCheck, label: "Home country", value: home.name },
+          { icon: ShieldCheck, label: "Home country", value: <FlagName name={home.name} code={home.country_code} /> },
           { icon: Globe, label: "Destinations", value: `${destinations.length} countries` },
           { icon: Layers, label: "Continents", value: `${continents.length}` },
           { icon: Award, label: "Fields", value: `${subjects.length} subjects` },
@@ -107,7 +108,7 @@ export default async function InternationalCountryView({ slug, country, spec: sp
               subject={subject.slug}
               placeholder={text(content, "landing", "search_placeholder", "Search your home country to study {focus} abroad")}
               focus={focus}
-              countries={countries.map((c) => ({ name: c.name, slug: c.slug }))}
+              countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
               current={home.slug}
               spec={spec?.slug}
               level={level?.slug}

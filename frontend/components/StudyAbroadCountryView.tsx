@@ -3,8 +3,9 @@ import Link from "next/link";
 import { ArrowRight, Award, FileCheck, Globe, GraduationCap, Landmark, MessageCircle, Plane } from "lucide-react";
 import { CountryTile } from "@/components/PlaceTile";
 import { AdSlot, BandSection, CtaStrip } from "@/components/CountryBlocks";
+import CountryItems from "@/components/CountryItems";
 import Ph from "@/components/Ph";
-import PopularCountries from "@/components/PopularCountries";
+import HomeCountryPicker from "@/components/HomeCountryPicker";
 import RichText from "@/components/RichText";
 import SaveButton from "@/components/SaveButton";
 import SubNav from "@/components/SubNav";
@@ -32,51 +33,6 @@ const BLOCKS: { id: keyof CountrySections; title: string; nav: string }[] = [
   { id: "eligibility", title: "Eligibility criteria to study in {country}", nav: "Eligibility" },
 ];
 
-// One block. A single item with text is shown as plain text (visa rules, eligibility...);
-// several items, or items without text, are shown as cards (universities, courses, scholarships...).
-function Items({ items, sponsored, from }: { items: SectionItem[]; sponsored: string; from: string }) {
-  // Internal links (subject and specialization pages) carry ?from=<country> so the target page can say "in <country>".
-  const withFrom = (url: string) => (url.includes("?") ? url : `${url}?from=${encodeURIComponent(from)}`);
-  if (items.length === 1 && items[0].body) {
-    return (
-      <div className="rich-panel">
-        <RichText html={items[0].body} />
-      </div>
-    );
-  }
-  return (
-    <div className="grid g-3">
-      {items.map((it, i) => (
-        <div className={`card info-card${it.url ? " is-link" : ""}`} key={it.id}>
-          <span className="info-no">{String(i + 1).padStart(2, "0")}</span>
-          {it.is_sponsored && <span className="tag tag-cloud">{sponsored}</span>}
-          <h3 className="card-title">
-            {it.url ? (
-              it.url.startsWith("http") ? (
-                <a className="stretched" href={it.url} target="_blank" rel="noopener noreferrer sponsored" style={{ color: "inherit" }}>
-                  {it.title}
-                </a>
-              ) : (
-                <Link className="stretched" href={withFrom(it.url)} style={{ color: "inherit" }}>
-                  {it.title}
-                </Link>
-              )
-            ) : (
-              it.title
-            )}
-          </h3>
-          {it.subtitle && <p className="caption">{it.subtitle}</p>}
-          {it.body && (
-            <div className="mt-4">
-              <RichText html={it.body} />
-            </div>
-          )}
-        </div>
-      ))}
-    </div>
-  );
-}
-
 // /study-abroad/germany
 // Everything shown comes from the API: the country row (name, code, description), its country_sections
 // rows, and page_content rows (page_key "study-abroad" for defaults, "study-abroad:germany" for this country).
@@ -101,14 +57,13 @@ export default function StudyAbroadCountryView({
   const lead = t("hero", "intro", "") || plainText(country.description);
   const blocks = BLOCKS.filter((b) => (sections[b.id]?.length ?? 0) > 0);
 
-  const nearby = (continent?.countries ?? []).filter((c) => c.slug !== country.slug);
   const faq = [1, 2, 3, 4, 5, 6]
     .map((n) => ({ q: t("faq", `q${n}`, ""), a: t("faq", `a${n}`, "") }))
     .filter((f) => f.q && f.a);
 
   const nav = [
     ...blocks.map((b) => ({ id: b.id, label: t("nav", b.id, b.nav) })),
-    ...(nearby.length > 0 ? [{ id: "nearby", label: t("nav", "nearby", "Nearby countries") }] : []),
+    ...(countries.length > 1 ? [{ id: "home", label: t("nav", "home", "From your country") }] : []),
     ...(faq.length > 0 ? [{ id: "faq", label: t("nav", "faq", "FAQ") }] : []),
   ];
 
@@ -118,19 +73,28 @@ export default function StudyAbroadCountryView({
       key: b.id,
       node: (
         <BandSection id={b.id} title={t(b.id, "title", b.title)} intro={t(b.id, "intro", "")}>
-          <Items items={sections[b.id] ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} />
+          <CountryItems items={sections[b.id] ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
         </BandSection>
       ),
     })),
-    ...(nearby.length > 0 && continent
+    ...(countries.length > 1
       ? [
           {
-            key: "nearby",
+            key: "home",
             node: (
-              <BandSection id="nearby" title={t("nearby", "title", "More countries in {continent}")} intro={t("nearby", "intro", "")}>
-                <PopularCountries countries={nearby.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: `/study-abroad/${c.slug}` }))} />
-                <Link className="link-arrow mt-6" href={`/study-abroad/${continentSlug(continent.name)}`}>
-                  {t("nearby", "link", "View all in {continent}")}
+              <BandSection
+                id="home"
+                title={t("home", "title", "Requirements for students from your country")}
+                intro={t("home", "intro", "Choose your home country to see what you need to study in {country}.")}
+              >
+                <HomeCountryPicker
+                  destination={country.slug}
+                  placeholder={t("home", "placeholder", "Search your home country")}
+                  focus={country.name}
+                  countries={countries.filter((c) => c.slug !== country.slug).map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
+                />
+                <Link className="btn-flow mt-6" href={`/study-abroad/${country.slug}/international-students`}>
+                  {t("home", "link", "See all countries")}
                   <ArrowRight className="ico" aria-hidden />
                 </Link>
               </BandSection>
@@ -178,10 +142,10 @@ export default function StudyAbroadCountryView({
   return (
     <main>
       <DetailHero
+        destination={country.name}
         crumbs={[
           { label: t("crumbs", "home", "Home"), href: "/" },
           { label: t("crumbs", "study_abroad", "Study abroad"), href: "/study-abroad" },
-          ...(continent ? [{ label: continent.name, href: `/study-abroad/${continentSlug(continent.name)}` }] : []),
           { label: country.name },
         ]}
         tile={<CountryTile code={country.country_code} />}
@@ -189,7 +153,7 @@ export default function StudyAbroadCountryView({
         lead={lead || undefined}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "country", title: `Study in ${country.name}`, country: { slug: country.slug, name: country.name, code: country.country_code } }} />
             <a className="btn btn-dark" href="#advice">
               {t("hero", "cta", "Talk to an expert")}
             </a>

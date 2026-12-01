@@ -2,10 +2,14 @@
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, Check, ChevronDown, ChevronRight, Info, Landmark, Globe, Wallet, type LucideIcon } from "lucide-react";
+import { FlagName } from "./Flag";
+import { getCountries, getStudyLevels } from "@/lib/api";
+import { codeForName } from "@/lib/flags";
 import LeadBanner from "./LeadBanner";
 import LeadForm, { type LeadContext } from "./LeadForm";
 import Ph from "./Ph";
-import { NAV, navHref, TABLE_COUNTRIES } from "./site-config";
+import HeroQuiz from "./HeroQuiz";
+import { NAV, navHref, TABLE_COUNTRIES, upcomingIntakes } from "./site-config";
 
 export { Ph };
 
@@ -68,50 +72,67 @@ export function Section({ id, title, intro, children }: { id: string; title: str
 
 export type Fact = { icon: LucideIcon; label: string; value: ReactNode };
 
-export function DetailHero({
+// The hero. Pages that pass a facts row get the "Talk to an expert" form on the right (HeroQuiz, 3 questions);
+// the facts row always stays full width underneath. `aside` replaces the form, `destination` pre-selects its country.
+// (The old Save / Talk-to-an-expert buttons are gone: the form replaces them, so `actions` is no longer shown.)
+export async function DetailHero({
   crumbs,
   tile,
   title,
   lead,
-  actions,
   facts,
+  aside,
+  destination,
 }: {
   crumbs: { label: string; href?: string }[];
   tile?: ReactNode;
   title: ReactNode;
   lead?: string | null;
-  actions?: ReactNode;
+  actions?: ReactNode; // ignored, kept so existing pages still compile
   facts?: Fact[];
+  aside?: ReactNode;
+  destination?: string; // country name to pre-select in the form
 }) {
+  let form = aside;
+  if (!form && facts) {
+    const countries = await getCountries().catch(() => []);
+    form = (
+      <HeroQuiz
+        destination={destination}
+        destinations={countries.map((c) => ({ name: c.name, code: c.country_code, popular: c.is_popular }))}
+        intakes={upcomingIntakes()}
+      />
+    );
+  }
   return (
     <section className="detail-hero">
       <div className="shell">
-        <Crumbs items={crumbs} />
-        <div className="head">
-          {tile}
-          <div className="head-main">
-            <h1 className="t-h1 mt-0">{title}</h1>
-            {lead && <p className="lead">{lead}</p>}
+        <div className={form ? "hero-split" : undefined}>
+          <div className="hero-left">
+            <Crumbs items={crumbs} />
+            <div className="head">
+              {tile}
+              <div className="head-main">
+                <h1 className="t-h1 mt-0">{title}</h1>
+                {lead && <p className="lead">{lead}</p>}
+              </div>
+            </div>
           </div>
-          {actions && (
-            <div className="actions" style={{ marginTop: 8 }}>
-              {actions}
+          {form && <div className="hero-aside">{form}</div>}
+          {facts && (
+            <div className="facts">
+              {facts.map((f) => (
+                <div className="fact" key={f.label}>
+                  <div className="k">
+                    <f.icon className="ico" aria-hidden />
+                    {f.label}
+                  </div>
+                  <div className="v">{f.value}</div>
+                </div>
+              ))}
             </div>
           )}
         </div>
-        {facts && (
-          <div className="facts">
-            {facts.map((f) => (
-              <div className="fact" key={f.label}>
-                <div className="k">
-                  <f.icon className="ico" aria-hidden />
-                  {f.label}
-                </div>
-                <div className="v">{f.value}</div>
-              </div>
-            ))}
-          </div>
-        )}
       </div>
     </section>
   );
@@ -196,7 +217,7 @@ export function Faq({ items }: { items: { q: string; a: ReactNode }[] }) {
   return (
     <div className="faq">
       {items.map((it, i) => (
-        <details key={it.q} open={i === 0}>
+        <details key={it.q} name="faq" open={i === 0}>
           <summary>
             {it.q}
             <ChevronDown className="ico" aria-hidden />
@@ -249,7 +270,7 @@ export function StatCards() {
 export function CostTable({ lastCol }: { lastCol: "post-study" | "duration"; duration?: string }) {
   const head = ["Country", "Tuition / year", "Living / year", lastCol === "post-study" ? "Post-study work" : "Typical duration"];
   const rows = TABLE_COUNTRIES.map((c) => [
-    <strong key="c">{c}</strong>,
+    <strong key="c"><FlagName name={c} code={codeForName(c)} /></strong>,
     <Ph key="f">FEE</Ph>,
     <Ph key="l">COST</Ph>,
     <Ph key="x">{lastCol === "post-study" ? "YEARS" : "DURATION"}</Ph>,
@@ -314,7 +335,19 @@ export function NextStepsBand({ title = "Your next step", items }: { title?: str
   );
 }
 
-export function CtaBand({ title, text, lead }: { title: ReactNode; text: string; lead?: LeadContext }) {
+// Adds the study levels and countries from the database to the lead form, so its dropdowns are never hardcoded.
+async function withLeadOptions(lead?: LeadContext): Promise<LeadContext> {
+  const [levels, countries] = await Promise.all([getStudyLevels(), getCountries()]);
+  return {
+    subjects: [],
+    ...lead,
+    levels: levels.map((l) => l.name),
+    destinations: countries.map((c) => c.name),
+  };
+}
+
+export async function CtaBand({ title, text, lead: leadIn }: { title: ReactNode; text: string; lead?: LeadContext }) {
+  const lead = await withLeadOptions(leadIn);
   return (
     <section className="section bg-ink" id="advice">
       <div className="shell cta-band">
@@ -339,11 +372,12 @@ export function CtaBand({ title, text, lead }: { title: ReactNode; text: string;
 }
 
 // Call-to-action banner just above the footer; its button opens the enquiry form as a pop-up.
-export function LeadBand({ about, lead }: { about: string; lead?: LeadContext }) {
-  return <LeadBanner about={about} lead={lead} />;
+export async function LeadBand({ about, lead }: { about: string; lead?: LeadContext }) {
+  return <LeadBanner about={about} lead={await withLeadOptions(lead)} />;
 }
 
-export function AsideLead({ about, lead }: { about: string; lead?: LeadContext }) {
+export async function AsideLead({ about, lead: leadIn }: { about: string; lead?: LeadContext }) {
+  const lead = await withLeadOptions(leadIn);
   return (
     <div className="aside-cta" id="advice">
       <h3 className="t-h3 mt-2">Talk to an expert about {about} abroad</h3>

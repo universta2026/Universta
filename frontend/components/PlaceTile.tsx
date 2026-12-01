@@ -1,4 +1,4 @@
-import { Globe } from "lucide-react";
+import { ArrowRight, Globe } from "lucide-react";
 import { Flag } from "./ContinentCards";
 
 // Big icon tile in the header of the study-abroad pages.
@@ -42,6 +42,17 @@ export function WorldTile() {
       <span role="img" aria-label="World">
         {"\u{1F310}"}
       </span>
+    </span>
+  );
+}
+
+// Home country flag -> destination flag, for the "Study in X from Y" page header.
+export function PairTile({ from, to }: { from?: string | null; to?: string | null }) {
+  return (
+    <span className="hero-tile hero-tile-flag" style={{ width: "auto", padding: "0 16px", gap: 10, display: "inline-flex", alignItems: "center" }}>
+      <Flag code={from} w={40} h={29} />
+      <ArrowRight className="ico" aria-hidden style={{ width: 20, height: 20 }} />
+      <Flag code={to} w={40} h={29} />
     </span>
   );
 }

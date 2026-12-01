@@ -3,12 +3,15 @@
 import { useId, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
+import { Flag } from "./Flag";
 import { HOME_STORAGE_KEY, fill, internationalHref } from "@/lib/eligibility";
 
 // "Search your home country to study {focus} abroad". Type to filter the countries, pick one to open that
 // country's page for this subject. The choice is remembered in this browser (so subject pages can say "from India").
 export default function HomeCountryPicker({
   subject,
+  destination,
+  scoped,
   countries,
   current,
   spec,
@@ -18,8 +21,10 @@ export default function HomeCountryPicker({
 }: {
   placeholder: string; // template, e.g. "Search your home country to study {focus} abroad"
   focus: string; // subject or specialization name shown in the placeholder
-  subject: string;
-  countries: { name: string; slug: string }[];
+  subject?: string; // subject pages: choosing a country opens /subjects/<subject>/international-student/<home>
+  destination?: string; // country pages: choosing a country opens /study-abroad/<destination>/international-students/<home>
+  scoped?: boolean; // with subject + destination: open /study-abroad/<destination>/<subject>[/<spec>][/<level>]/international-students/<home>
+  countries: { name: string; slug: string; code?: string | null }[];
   current?: string;
   spec?: string;
   level?: string;
@@ -48,7 +53,13 @@ export default function HomeCountryPicker({
     }
     setOpen(false);
     setQuery("");
-    router.push(internationalHref({ subject, from: c.slug, spec, level }));
+    router.push(
+      destination && scoped
+        ? internationalHref({ subject: subject ?? "", from: c.slug, spec, level, destination })
+        : destination
+        ? `/study-abroad/${destination}/international-students/${c.slug}`
+        : internationalHref({ subject: subject ?? "", from: c.slug, spec, level }),
+    );
   }
 
   function onKeyDown(e: React.KeyboardEvent) {
@@ -145,7 +156,10 @@ export default function HomeCountryPicker({
                   background: i === active ? "var(--cloud)" : undefined,
                 }}
               >
-                {c.name}
+                <span style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
+                  <Flag code={c.code} />
+                  {c.name}
+                </span>
               </li>
             ))
           )}

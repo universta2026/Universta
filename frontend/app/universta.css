@@ -2383,8 +2383,8 @@
   .card.is-link {
     isolation: isolate;
     overflow: hidden;
-    transition: transform .3s var(--hover-ease), box-shadow .3s var(--hover-ease),
-      border-color .3s var(--hover-ease), color .3s var(--hover-ease);
+    transition: transform .12s var(--hover-ease), box-shadow .12s var(--hover-ease),
+      border-color .12s var(--hover-ease), color .12s var(--hover-ease);
   }
 
   a.card::before,
@@ -2396,7 +2396,7 @@
     background: linear-gradient(100deg, var(--blue) 0%, var(--blue-600) 100%);
     transform: scaleX(0);
     transform-origin: left center;
-    transition: transform .45s var(--hover-ease);
+    transition: transform .12s var(--hover-ease);
   }
 
   a.card:hover,
@@ -2422,7 +2422,7 @@
   .card.is-link:hover *,
   .card.is-link:focus-visible * {
     color: var(--white);
-    transition: color .3s var(--hover-ease) .08s;
+    transition: color .1s var(--hover-ease);
   }
 
   a.card:hover .muted,
@@ -2451,8 +2451,8 @@
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    transition: background .25s var(--hover-ease), border-color .25s var(--hover-ease),
-      color .25s var(--hover-ease), transform .25s var(--hover-ease), box-shadow .25s var(--hover-ease);
+    transition: background .12s var(--hover-ease), border-color .12s var(--hover-ease),
+      color .12s var(--hover-ease), transform .12s var(--hover-ease), box-shadow .12s var(--hover-ease);
   }
 
   .btn:hover {
@@ -2479,7 +2479,7 @@
     background: var(--blue);
     transform: scaleX(0);
     transform-origin: left center;
-    transition: transform .4s var(--hover-ease);
+    transition: transform .12s var(--hover-ease);
   }
 
   .btn-outline:hover,
@@ -2504,8 +2504,8 @@
   /* ---- Chips & tag links ---- */
   .chip,
   .tag-link {
-    transition: background .25s var(--hover-ease), color .25s var(--hover-ease),
-      border-color .25s var(--hover-ease), transform .25s var(--hover-ease), box-shadow .25s var(--hover-ease);
+    transition: background .12s var(--hover-ease), color .12s var(--hover-ease),
+      border-color .12s var(--hover-ease), transform .12s var(--hover-ease), box-shadow .12s var(--hover-ease);
   }
 
   .chip:not(.is-on):hover {
@@ -2531,7 +2531,7 @@
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: 0 2px;
-    transition: background-size .35s var(--hover-ease), color .25s var(--hover-ease), background-color .25s var(--hover-ease);
+    transition: background-size .12s var(--hover-ease), color .12s var(--hover-ease), background-color .12s var(--hover-ease);
   }
 
   .nav > a:hover,
@@ -2548,12 +2548,12 @@
 
   .menu a,
   .subnav a {
-    transition: background .25s var(--hover-ease), color .25s var(--hover-ease), padding .25s var(--hover-ease);
+    transition: background .12s var(--hover-ease), color .12s var(--hover-ease), padding .12s var(--hover-ease);
   }
 
   /* ---- Table rows ---- */
   .tbl tbody tr {
-    transition: box-shadow .25s var(--hover-ease);
+    transition: box-shadow .12s var(--hover-ease);
   }
 
   .tbl tbody tr:hover {
@@ -2625,7 +2625,7 @@
   border-radius: var(--r-card);
   background: var(--white);
   overflow: hidden;
-  transition: border-color .3s ease, box-shadow .3s ease, background-color .3s ease;
+  transition: border-color .12s ease, box-shadow .12s ease, background-color .12s ease;
 }
 
 .faq details:last-child {
@@ -2662,7 +2662,7 @@
   padding: 20px 22px;
   font: 600 17px/26px var(--font-body);
   color: var(--ink);
-  transition: color .25s ease;
+  transition: color .12s ease;
 }
 
 /* Number badge: 01, 02, 03 ... */
@@ -2677,7 +2677,7 @@
   background: var(--blue-50);
   color: var(--blue);
   font: 700 14px/1 var(--font-head);
-  transition: background-color .3s ease, color .3s ease;
+  transition: background-color .12s ease, color .12s ease;
 }
 
 .faq details[open] summary::before {
@@ -2695,7 +2695,7 @@
   border-radius: 50%;
   background: var(--blue-50);
   color: var(--blue);
-  transition: transform .35s cubic-bezier(.22, .61, .36, 1), background-color .3s ease, color .3s ease;
+  transition: transform .12s cubic-bezier(.22, .61, .36, 1), background-color .12s ease, color .12s ease;
 }
 
 .faq details[open] summary .ico {
@@ -3491,4 +3491,662 @@ a.info-card:hover .info-no,
     height: 46px;
     border-radius: 14px;
   }
+}
+
+
+/* =========================================================
+   Simple hover: plain colour change, no sweep / lift animation.
+   Overrides the fill animations above; delete this block to bring them back.
+   ========================================================= */
+a.card::before,
+.card.is-link::before,
+.btn-outline::before,
+.btn-ghost::before,
+.btn-white::before {
+  display: none;
+}
+
+a.card,
+.card.is-link,
+.btn,
+a.card .ico,
+.card.is-link .ico {
+  transition: none;
+}
+
+a.card:hover,
+a.card:focus-visible,
+.card.is-link:hover,
+.card.is-link:focus-visible,
+.btn:hover {
+  transform: none;
+}
+
+a.card:hover .ico,
+.card.is-link:hover .ico {
+  transform: none;
+}
+
+a.card:hover,
+a.card:focus-visible,
+.card.is-link:hover,
+.card.is-link:focus-visible,
+.band a.card:hover,
+.band a.card:focus-visible,
+.band .card.is-link:hover,
+.band .card.is-link:focus-visible,
+.band:nth-child(even) a.card:hover,
+.band:nth-child(even) a.card:focus-visible,
+.band:nth-child(even) .card.is-link:hover,
+.band:nth-child(even) .card.is-link:focus-visible {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.btn-outline:hover,
+.btn-ghost:hover,
+.btn-white:hover {
+  background: var(--blue);
+}
+
+.cta-banner .btn-white:hover,
+.cta-strip .btn-white:hover {
+  background: var(--ink);
+}
+
+
+/* =========================================================
+   Static (non-clickable) boxes: blue border + soft glow on hover.
+   Clickable cards keep their own blue fill hover above.
+   ========================================================= */
+.card:not(a):not(.is-link),
+.rich-panel,
+.ad-slot,
+.note {
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.card:not(a):not(.is-link):hover,
+.rich-panel:hover,
+.ad-slot:hover,
+.note:hover {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(3, 62, 255, .10), 0 10px 28px rgba(3, 62, 255, .16);
+}
+
+/* the panel keeps its thick left bar */
+.rich-panel:hover {
+  border-left-color: var(--blue);
+}
+
+
+/* "View all" link at the bottom right of a section, under its cards */
+.band-foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.band-viewall {
+  color: var(--blue);
+  white-space: nowrap;
+}
+
+.band-viewall:hover {
+  color: var(--blue-600);
+  text-decoration: underline;
+}
+
+/* ---------- Hero quiz (compact 5-question lead form, right side of the detail hero) ---------- */
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  grid-template-rows: auto auto;
+  column-gap: 48px;
+  row-gap: 24px;
+  align-items: start;
+}
+
+/* Left column: crumbs, then tile + title/lead. The form sits top-right, level with the crumbs, and the
+   facts row runs full width underneath both (it is not narrowed by the form). */
+.hero-split .hero-left {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.hero-split .head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px 24px;
+  align-items: start;
+}
+
+.hero-split .facts {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin-top: 0;
+}
+
+.hero-aside {
+  grid-column: 2;
+  grid-row: 1;
+  margin-top: 0;
+}
+
+.hero-quiz {
+  height: 372px;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  padding: 20px 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
+}
+
+.hq-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+}
+
+.hq-title {
+  font: 700 15px/24px var(--font-head);
+  color: var(--ink);
+}
+
+.hq-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--cloud);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.hq-back:hover {
+  color: var(--blue);
+}
+
+.hq-back .ico {
+  width: 14px;
+  height: 14px;
+}
+
+.hq-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.hq-bar span {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--line);
+  transition: background .2s ease;
+}
+
+.hq-bar span.is-on {
+  background: var(--blue);
+}
+
+.hq-step {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  animation: hq-in .2s ease;
+}
+
+@keyframes hq-in {
+  from { opacity: 0; transform: translateX(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.hq-q {
+  font: 700 18px/26px var(--font-head);
+  color: var(--ink);
+}
+
+.hq-sub {
+  margin-top: 4px;
+  font: 400 14px/22px var(--font-body);
+  color: var(--slate-500);
+}
+
+.hq-opts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.hq-opt {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  font: 500 14px/20px var(--font-body);
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: border-color .12s ease, background .12s ease;
+}
+
+.hq-opt:hover {
+  border-color: var(--blue);
+  background: var(--cloud);
+}
+
+.hq-opt.is-on {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.hq-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  margin-top: 12px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--slate-500);
+}
+
+.hq-search:focus-within {
+  border-color: var(--blue);
+}
+
+.hq-search .ico {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.hq-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  font: 400 14px/20px var(--font-body);
+  color: var(--ink);
+}
+
+.hq-list {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: start;
+  gap: 4px 8px;
+  margin-top: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.hq-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font: 500 14px/20px var(--font-body);
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.hq-row:hover {
+  background: var(--cloud);
+}
+
+.hq-row.is-on {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.hq-label {
+  grid-column: 1 / -1;
+  padding: 6px 8px 2px;
+  font: 600 12px/18px var(--font-body);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--slate-500);
+}
+
+.hq-empty {
+  grid-column: 1 / -1;
+  padding: 8px;
+  font: 400 14px/20px var(--font-body);
+  color: var(--slate-500);
+}
+
+/* Subject dropdown opens over the empty space under the button instead of pushing the box taller. */
+.hero-quiz .subject-picker {
+  position: relative;
+}
+
+.hero-quiz .subject-picker-panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+}
+
+.hero-quiz .subject-picker-list {
+  max-height: 190px;
+}
+
+.hq-fields {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.hq-step .btn-block {
+  margin-top: auto;
+}
+
+.hq-list + .btn-block {
+  margin-top: 12px;
+}
+
+.hq-step .btn-block:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.hq-step > .input {
+  margin-bottom: 16px;
+}
+
+.hq-done {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.hq-tick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px;
+  border-radius: 99px;
+  background: #E7F4EF;
+  color: var(--success);
+}
+
+@media (max-width: 1024px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-split .hero-left,
+  .hero-split .hero-aside,
+  .hero-split .facts {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .hero-quiz {
+    height: auto;
+    min-height: 396px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hq-step { animation: none; }
+}
+
+/* ---------- University cards ---------- */
+.uni-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+}
+
+.uni-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.uni-logo {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-btn);
+  background: var(--blue-50);
+  color: var(--blue-700);
+  font: 700 18px/1 var(--font-head);
+  overflow: hidden;
+}
+
+.uni-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--white);
+  padding: 6px;
+}
+
+.uni-id {
+  flex: 1;
+  min-width: 0;
+}
+
+.uni-id .card-title {
+  margin: 0;
+}
+
+.uni-country {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font: 500 14px/20px var(--font-body);
+  color: var(--slate-600);
+}
+
+.uni-view {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 600 14px/20px var(--font-body);
+  color: var(--blue);
+  white-space: nowrap;
+}
+
+.uni-view:hover {
+  color: var(--blue-700);
+  text-decoration: underline;
+}
+
+.uni-view .ico {
+  width: 16px;
+  height: 16px;
+}
+
+.uni-campus {
+  display: flex;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--r-btn);
+  background: var(--cloud);
+  font: 400 14px/22px var(--font-body);
+  color: var(--ink);
+}
+
+.uni-campus .ico {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  color: var(--blue);
+}
+
+.uni-k {
+  display: block;
+  font: 600 12px/18px var(--font-body);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--slate-500);
+}
+
+.uni-campus p + p {
+  margin-top: 8px;
+}
+
+.uni-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.uni-rank {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.uni-rank .ico,
+.uni-foot .btn .ico {
+  width: 15px;
+  height: 15px;
+}
+
+@media (max-width: 560px) {
+  .uni-top {
+    flex-wrap: wrap;
+  }
+
+  .uni-view {
+    width: 100%;
+    margin-left: 70px;
+  }
+}
+
+
+/* ---------- "View all" buttons: compact outlined button, blue water rises and flows on hover ---------- */
+.btn-flow {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 16px;
+  border: 1.5px solid var(--blue);
+  border-radius: var(--r-btn);
+  background: var(--white);
+  color: var(--blue);
+  font: 600 14px/1 var(--font-body);
+  white-space: nowrap;
+  transition: color .3s ease, box-shadow .3s ease;
+}
+
+.btn-flow .ico {
+  width: 16px;
+  height: 16px;
+  transition: transform .2s ease;
+}
+
+/* Two wave layers: the front one is solid blue, the back one lighter and moving the other way. */
+.btn-flow::before,
+.btn-flow::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: calc(100% + 10px);
+  background-repeat: repeat-x, no-repeat;
+  background-position: 0 0, 0 9px;
+  background-size: 40px 10px, 100% 100%;
+  transform: translateY(105%);
+  transition: transform .55s cubic-bezier(.22, .8, .3, 1);
+  animation: btn-flow-wave 1.4s linear infinite;
+}
+
+.btn-flow::before {
+  z-index: -1;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5 V10 H0Z' fill='%230233D6'/%3E%3C/svg%3E"),
+    linear-gradient(var(--blue-600), var(--blue-600));
+}
+
+.btn-flow::after {
+  z-index: -2;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q10 10 20 5 T40 5 V10 H0Z' fill='%234A72FF'/%3E%3C/svg%3E"),
+    linear-gradient(var(--blue-400), var(--blue-400));
+  animation-direction: reverse;
+  animation-duration: 2s;
+  transition-delay: .06s;
+}
+
+.btn-flow:hover,
+.btn-flow:focus-visible {
+  color: var(--white);
+  box-shadow: var(--shadow-blue);
+}
+
+.btn-flow:hover::before,
+.btn-flow:focus-visible::before,
+.btn-flow:hover::after,
+.btn-flow:focus-visible::after {
+  transform: translateY(-4px);
+}
+
+.btn-flow:hover .ico,
+.btn-flow:focus-visible .ico {
+  transform: translateX(3px);
+}
+
+@keyframes btn-flow-wave {
+  to { background-position: 40px 0, 0 9px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-flow::before,
+  .btn-flow::after { animation: none; transition: none; }
 }

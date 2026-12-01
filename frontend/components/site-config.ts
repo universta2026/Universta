@@ -89,7 +89,21 @@ export const LEVEL_GUIDE = [
 export const LEAD_LEVELS = ["Foundation", "Diploma & certificate", "Undergraduate", "Postgraduate", "MBA", "PGDM", "PhD / Doctorate"];
 export const LEVEL_OPTIONS = ["Any level", ...LEAD_LEVELS];
 // Study levels offered in the lead form; names match the study_levels rows so the page's level pre-selects exactly.
-export const FORM_LEVELS = ["Foundation", "Pathway", "Diploma", "Bachelor's", "Master's", "PhD"];
+export const FORM_LEVELS = ["Foundation", "Pathway", "Diploma", "Bachelor's", "Master's", "MBA", "PGDM", "PhD"];
+// Hero form: "highest education completed / pursuing" options.
+export const EDUCATION_OPTIONS = ["Class 12 / High school", "Diploma", "Bachelor's degree", "Master's degree", "PhD / Doctorate", "Other"];
+// Hero form: the next intakes (January, May, September), counted from today. Computed on the server.
+export function upcomingIntakes(count = 5, from = new Date()): string[] {
+  const months = [0, 4, 8]; // Jan, May, Sep
+  const names = ["January", "May", "September"];
+  const out: string[] = [];
+  for (let y = from.getFullYear(); out.length < count; y++) {
+    months.forEach((m, i) => {
+      if (out.length < count && (y > from.getFullYear() || m > from.getMonth())) out.push(`${names[i]} ${y}`);
+    });
+  }
+  return out;
+}
 export const LEAD_DESTINATIONS = ["Australia", "Canada", "France", "Germany", "Ireland", "Japan", "Netherlands", "New Zealand", "United Kingdom", "United States"];
 // Country rows in the "Where to study" / "Costs" tables (fees are placeholders until the data exists).
 export const TABLE_COUNTRIES = ["United Kingdom", "United States", "Canada", "Australia", "Germany", "Ireland"];

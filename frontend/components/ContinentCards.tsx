@@ -4,6 +4,9 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Globe } from "lucide-react";
 import { fill } from "@/lib/eligibility";
+import { Flag } from "./Flag";
+
+export { Flag };
 
 export type ContinentCard = {
   name: string;
@@ -21,26 +24,6 @@ export const ROW_STYLE: React.CSSProperties = {
   padding: "12px 16px",
   color: "inherit",
 };
-
-// Flag SVGs live in public/flags/svg/<2-letter code>.svg. Hidden when the country has no code.
-export function Flag({ code, w = 28, h = 20 }: { code?: string | null; w?: number; h?: number }) {
-  const c = code?.trim().toLowerCase();
-  if (!c || c.length !== 2) return null;
-  return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={`/flags/svg/${c}.svg`}
-      alt=""
-      width={w}
-      height={h}
-      loading="lazy"
-      style={{ width: w, height: h, objectFit: "cover", borderRadius: w > 28 ? 6 : 3, flexShrink: 0, boxShadow: "0 0 0 1px rgba(0,0,0,.12)" }}
-      onError={(e) => {
-        e.currentTarget.style.display = "none";
-      }}
-    />
-  );
-}
 
 export function CountryRow({ name, code, arrow }: { name: string; code?: string | null; arrow?: boolean }) {
   return (
@@ -136,7 +119,7 @@ export default function ContinentCards({
             ))}
           </ul>
           {active.href && (
-            <Link className="link-arrow mt-6" href={active.href}>
+            <Link className="btn-flow mt-6" href={active.href}>
               {fill(active.linkLabel ?? "View all in {continent}", { continent: active.name })}
               <ArrowRight className="ico" aria-hidden />
             </Link>

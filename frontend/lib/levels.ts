@@ -35,9 +35,9 @@ function displayName(name: string): string {
   return name;
 }
 
-// MBA and PGDM are added to every subject. If the API already returns a level with the same
+// MBA is added to every subject. If the API already returns a level with the same
 // slug (or the same kind), the API version is used and nothing is duplicated.
-// Wording/durations here are placeholders: edit them in Directus later by adding real rows.
+// PGDM now comes from the database. Wording/durations here are placeholders: edit them in Directus later by adding real rows.
 const EXTRA_LEVELS: StudyLevel[] = [
   {
     id: "extra-mba",
@@ -45,13 +45,6 @@ const EXTRA_LEVELS: StudyLevel[] = [
     slug: "mba",
     description: "A business-focused postgraduate degree, often for people with some work experience.",
     duration: "1–2 years",
-  },
-  {
-    id: "extra-pgdm",
-    name: "PGDM",
-    slug: "pgdm",
-    description: "A postgraduate diploma in management - an industry-focused alternative to an MBA.",
-    duration: "2 years",
   },
 ];
 

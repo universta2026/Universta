@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Search } from "lucide-react";
 import type { Subject } from "@/lib/api";
 import { plainText } from "@/lib/plain-text";
+import { subjectHref, type Place } from "@/lib/place";
 import SubjectIcon from "./SubjectIcon";
 import { Crumbs, SecHead, withHighlight } from "./ui";
 import { LEVEL_OPTIONS } from "./site-config";
@@ -28,10 +29,12 @@ export default function SubjectsExplorer({
   subjects,
   copy,
   quickLinks,
+  place,
 }: {
   subjects: Subject[];
   copy: SubjectsCopy;
   quickLinks: QuickLink[];
+  place?: Place | null; // set on /study-abroad/<country>/subjects: links stay inside that country
 }) {
   const [query, setQuery] = useState("");
 
@@ -56,7 +59,13 @@ export default function SubjectsExplorer({
       {/* Hero */}
       <section className="page-hero">
         <div className="shell">
-          <Crumbs items={[{ label: "Home", href: "/" }, { label: "Subjects" }]} />
+          <Crumbs
+            items={[
+              { label: "Home", href: "/" },
+              ...(place?.scoped ? [{ label: place.name, href: `/study-abroad/${place.slug}` }] : []),
+              { label: "Subjects" },
+            ]}
+          />
           <h1 className="t-h1 mt-6">{withHighlight(copy.title)}</h1>
           <p className="lead">{copy.intro}</p>
 
@@ -88,7 +97,7 @@ export default function SubjectsExplorer({
             <div className="quick-links">
               <span>Popular:</span>
               {quickLinks.map((q) => (
-                <Link key={q.slug} href={`/subjects/${q.subjectSlug}/${q.slug}`}>
+                <Link key={q.slug} href={subjectHref(`${q.subjectSlug}/${q.slug}`, place)}>
                   {q.name}
                 </Link>
               ))}
@@ -117,7 +126,7 @@ export default function SubjectsExplorer({
                       <SubjectIcon name={s.icon_key} slug={s.slug} />
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <h3 className="card-title">
-                          <Link className="stretched" href={`/subjects/${s.slug}`} style={{ color: "inherit" }}>
+                          <Link className="stretched" href={subjectHref(s.slug, place)} style={{ color: "inherit" }}>
                             {s.name}
                           </Link>
                         </h3>
@@ -125,7 +134,7 @@ export default function SubjectsExplorer({
                         {shown.length > 0 && (
                           <div className="tags mt-4 above">
                             {shown.map((sp) => (
-                              <Link key={sp.id} className="tag tag-link" href={`/subjects/${s.slug}/${sp.slug}`}>
+                              <Link key={sp.id} className="tag tag-link" href={subjectHref(`${s.slug}/${sp.slug}`, place)}>
                                 {sp.name}
                               </Link>
                             ))}

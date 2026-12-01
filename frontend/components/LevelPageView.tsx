@@ -6,15 +6,16 @@ import Link from "next/link";
 import RichText from "@/components/RichText";
 import { plainText } from "@/lib/plain-text";
 import type { LevelPageSections, Specialization, StudyLevel } from "@/lib/api";
+import SectionBands, { type BandItem } from "./SectionBands";
 import { AdBlock, CtaBlock, SectionCards } from "./SubjectBlocks";
 import { inlineLevel, levelKindOf, type LevelKind } from "@/lib/levels";
 import type { LeadContext } from "./LeadForm";
-import { withFrom, type Place } from "@/lib/place";
+import { subjectHref, type Place } from "@/lib/place";
 import HomeCountryBlock from "./HomeCountryBlock";
 import SaveButton from "./SaveButton";
 import SubjectIcon from "./SubjectIcon";
 import SubNav from "./SubNav";
-import { LeadBand, CostTable, DetailHero, DetailLayout, Faq, hrefFor, Note, NextStepsBand, Ph, Section, Ticks } from "./ui";
+import { LeadBand, CostTable, DetailHero, Faq, hrefFor, Note, NextStepsBand, Ph, Ticks } from "./ui";
 
 const entryLabel: Record<LevelKind, ReactNode> = {
   foundation: "School",
@@ -114,9 +115,155 @@ export default function LevelPageView({
   const hasSpecs = !!subjectSlug && specializations.length > 0;
   const hasProgrammes = courses.length > 0 || universities.length > 0;
 
+  const items: BandItem[] = [
+    {
+      id: "overview",
+      title: `About study ${level.name} in ${fieldName}`,
+      children: (
+        <div className="body-copy">
+          {about ? (
+            <RichText html={about.body} />
+          ) : (
+            <>
+              <p>
+                {level.name} study in {fieldName}
+                {duration ? ` usually takes ${duration}.` : "."} {plainText(level.description)}
+              </p>
+              <p className="muted">
+                Below are programmes listed on Universta, what you need to apply, what it costs in each country and the
+                scholarships open to {lvl} students.
+              </p>
+            </>
+          )}
+        </div>
+      ),
+    },
+    ...(hasSpecs
+      ? [
+          {
+            id: "specializations",
+            title: `${level.name} specializations`,
+            intro: `Pick a specialization to see ${lvl} options for it.`,
+            children: (
+              <div className="grid g-3">
+                {specializations.map((sp, i) => (
+                  <Link className="card info-card is-link" href={subjectHref(`${subjectSlug}/${sp.slug}/${level.slug}`, place)} key={sp.id}>
+                    <span className="info-no">{String(i + 1).padStart(2, "0")}</span>
+                    <div className="row between">
+                      <h3 className="card-title">{sp.name}</h3>
+                      <ArrowRight className="ico" aria-hidden />
+                    </div>
+                    {sp.description && <p className="muted small mt-2">{plainText(sp.description)}</p>}
+                  </Link>
+                ))}
+              </div>
+            ),
+          },
+        ]
+      : []),
+    ...(why ? [{ id: "why", title: `Why study ${level.name} in ${fieldName}`, children: <div className="rich-panel"><RichText html={why.body} /></div> }] : []),
+    ...(industries.length > 0 ? [{ id: "industries", title: `Popular industries for ${lvl} in ${fieldName}`, children: <SectionCards items={industries} /> }] : []),
+    ...(companies.length > 0 ? [{ id: "companies", title: `Popular companies for ${lvl} in ${fieldName}`, children: <SectionCards items={companies} /> }] : []),
+    ...(courses.length > 0 ? [{ id: "courses", title: `Recommended ${lvl} courses in ${fieldName}`, children: <SectionCards items={courses} linkLabel="View course" /> }] : []),
+    ...(destinations.length > 0 ? [{ id: "destinations", title: `Recommended destinations to study ${lvl} ${fieldName}`, children: <SectionCards items={destinations} linkLabel="Learn more" flags /> }] : []),
+    ...(universities.length > 0 ? [{ id: "universities", title: `Recommended universities for ${lvl} in ${fieldName}`, children: <SectionCards items={universities} linkLabel="Visit university" /> }] : []),
+    ...(!hasProgrammes
+      ? [
+          {
+            id: "programmes",
+            title: `${level.name} programmes`,
+            intro: "Programmes listed on Universta appear here. Fees are per year unless stated.",
+            children: (
+              <>
+                <Note>No programmes listed yet for this field.</Note>
+                <div className="mt-6">
+                  <a className="btn-flow" href={hrefFor("courses")}>
+                    See all {fieldName} programmes
+                  </a>
+                </div>
+              </>
+            ),
+          },
+        ]
+      : []),
+    {
+      id: "requirements",
+      title: "Entry requirements",
+      intro: "Typical requirements. Every university sets its own - always check the course page.",
+      children: (
+        <>
+          <Ticks items={requirements(kind)} />
+          <div className="mt-6">
+            <Note>
+              Explaining jargon: an <strong>SOP</strong> (statement of purpose) is a short essay on why you want this course.
+              Your SOP is your story, not a CV.
+            </Note>
+          </div>
+        </>
+      ),
+      extra: (ad || cta) && (
+        <>
+          {ad && <AdBlock item={ad} />}
+          {cta && <CtaBlock item={cta} />}
+        </>
+      ),
+    },
+    {
+      id: "costs",
+      title: "Costs by country",
+      intro: `Yearly tuition and living costs for ${lvl} study in ${fieldName}.`,
+      children: (
+        <>
+          <CostTable lastCol="duration" />
+          {subjectSlug && <HomeCountryBlock variant="banner" field={fieldName} subject={subjectSlug} spec={specSlug} level={level.slug} destination={place?.scoped ? place.slug : undefined} />}
+        </>
+      ),
+    },
+    { id: "scholarships", title: `Scholarships for ${lvl} students`, children: <Note>Scholarships for this level will appear here.</Note> },
+    {
+      id: "careers",
+      title: "Where it can take you",
+      children: (
+        <div className="tags">
+          {[1, 2, 3, 4].map((n) => (
+            <span key={n} className="tag tag-cloud" style={{ height: 34, fontSize: 14 }}>
+              <Briefcase className="ico ico-sm" aria-hidden />
+              <Ph>ROLE</Ph>
+            </span>
+          ))}
+        </div>
+      ),
+    },
+    {
+      id: "faq",
+      title: "Frequently asked questions",
+      children: (
+        <Faq
+          items={[
+            {
+              q: `How long does ${lvl} study in ${fieldName} take?`,
+              a: duration
+                ? `Usually ${duration}. Length can differ by country - in the UK many postgraduate degrees take one year; in the US and Canada they often take two.`
+                : "Length differs by country and university - check each programme page.",
+            },
+            {
+              q: "When should I apply?",
+              a: "Applications for the September intake usually open 9–12 months ahead. Start with a shortlist of five universities.",
+            },
+            {
+              q: "Can I get a scholarship?",
+              a: `Yes - government, university and private scholarships exist for ${lvl} students. Many close 6–12 months before the course starts.`,
+            },
+          ]}
+        />
+      ),
+    },
+  ];
+
   return (
     <main>
       <DetailHero
+        destination={place?.name}
         crumbs={crumbs}
         tile={<SubjectIcon name={iconKey} slug={subjectSlug} size="lg" />}
         title={
@@ -127,7 +274,7 @@ export default function LevelPageView({
         lead={`Compare ${level.name} programmes in ${fieldName} ${place ? `in ${place.name}` : "across countries"} - entry requirements, costs, intakes and scholarships in one place.`}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "level", title: `${level.name} in ${fieldName}`, subject: subjectSlug ? { slug: subjectSlug, name: fieldName } : undefined, country: place ?? undefined }} />
             <a className="btn btn-dark" href="#advice">
               Talk to an expert
             </a>
@@ -175,155 +322,8 @@ export default function LevelPageView({
           { id: "faq", label: "FAQ", show: true },
         ].filter((t) => t.show)}
       />
-      <DetailLayout
-        main={
-          <>
-            <Section id="overview" title={`About study ${level.name} in ${fieldName}`}>
-              <div className="body-copy">
-                {about ? (
-                  <RichText html={about.body} />
-                ) : (
-                  <>
-                    <p>
-                      {level.name} study in {fieldName}
-                      {duration ? ` usually takes ${duration}.` : "."} {plainText(level.description)}
-                    </p>
-                    <p className="muted">
-                      Below are programmes listed on Universta, what you need to apply, what it costs in each country and the
-                      scholarships open to {lvl} students.
-                    </p>
-                  </>
-                )}
-              </div>
-            </Section>
+      <SectionBands items={items} about={fieldName} />
 
-            {hasSpecs && (
-              <Section id="specializations" title={`${level.name} specializations`} intro={`Pick a specialization to see ${lvl} options for it.`}>
-                <div className="grid g-3">
-                  {specializations.map((sp) => (
-                    <Link className="card" href={withFrom(`/subjects/${subjectSlug}/${sp.slug}/${level.slug}`, place?.slug)} key={sp.id}>
-                      <div className="row between">
-                        <h3 className="card-title">
-                          {sp.name}
-                        </h3>
-                        <ArrowRight className="ico" aria-hidden />
-                      </div>
-                      {sp.description && <p className="muted small mt-2">{plainText(sp.description)}</p>}
-                    </Link>
-                  ))}
-                </div>
-              </Section>
-            )}
-
-            {why && (
-              <Section id="why" title={`Why study ${level.name} in ${fieldName}`}>
-                <div className="body-copy">
-                  <RichText html={why.body} />
-                </div>
-              </Section>
-            )}
-
-            {industries.length > 0 && (
-              <Section id="industries" title={`Popular industries for ${lvl} in ${fieldName}`}>
-                <SectionCards items={industries} />
-              </Section>
-            )}
-
-            {companies.length > 0 && (
-              <Section id="companies" title={`Popular companies for ${lvl} in ${fieldName}`}>
-                <SectionCards items={companies} />
-              </Section>
-            )}
-
-            {ad && <AdBlock item={ad} />}
-            {cta && <CtaBlock item={cta} />}
-
-            {courses.length > 0 && (
-              <Section id="courses" title={`Recommended ${lvl} courses in ${fieldName}`}>
-                <SectionCards items={courses} linkLabel="View course" />
-              </Section>
-            )}
-
-            {destinations.length > 0 && (
-              <Section id="destinations" title={`Recommended destinations to study ${lvl} ${fieldName}`}>
-                <SectionCards items={destinations} linkLabel="Learn more" />
-              </Section>
-            )}
-
-            {universities.length > 0 && (
-              <Section id="universities" title={`Recommended universities for ${lvl} in ${fieldName}`}>
-                <SectionCards items={universities} linkLabel="Visit university" />
-              </Section>
-            )}
-
-            {!hasProgrammes && (
-              <Section id="programmes" title={`${level.name} programmes`} intro="Programmes listed on Universta appear here. Fees are per year unless stated.">
-                <Note>No programmes listed yet for this field.</Note>
-                <div className="mt-6">
-                  <a className="btn btn-outline" href={hrefFor("courses")}>
-                    See all {fieldName} programmes
-                  </a>
-                </div>
-              </Section>
-            )}
-
-            <Section id="requirements" title="Entry requirements" intro="Typical requirements. Every university sets its own - always check the course page.">
-              <Ticks items={requirements(kind)} />
-              <div className="mt-6">
-                <Note>
-                  Explaining jargon: an <strong>SOP</strong> (statement of purpose) is a short essay on why you want this course.
-                  Your SOP is your story, not a CV.
-                </Note>
-              </div>
-            </Section>
-
-            <Section id="costs" title="Costs by country" intro={`Yearly tuition and living costs for ${lvl} study in ${fieldName}.`}>
-              <CostTable lastCol="duration" />
-            </Section>
-
-            <Section id="scholarships" title={`Scholarships for ${lvl} students`}>
-              <Note>Scholarships for this level will appear here.</Note>
-            </Section>
-
-            <Section id="careers" title="Where it can take you">
-              <div className="tags">
-                {[1, 2, 3, 4].map((n) => (
-                  <span key={n} className="tag tag-cloud" style={{ height: 34, fontSize: 14 }}>
-                    <Briefcase className="ico ico-sm" aria-hidden />
-                    <Ph>ROLE</Ph>
-                  </span>
-                ))}
-              </div>
-            </Section>
-
-            <Section id="faq" title="Frequently asked questions">
-              <Faq
-                items={[
-                  {
-                    q: `How long does ${lvl} study in ${fieldName} take?`,
-                    a: duration
-                      ? `Usually ${duration}. Length can differ by country - in the UK many postgraduate degrees take one year; in the US and Canada they often take two.`
-                      : "Length differs by country and university - check each programme page.",
-                  },
-                  {
-                    q: "When should I apply?",
-                    a: "Applications for the September intake usually open 9–12 months ahead. Start with a shortlist of five universities.",
-                  },
-                  {
-                    q: "Can I get a scholarship?",
-                    a: `Yes - government, university and private scholarships exist for ${lvl} students. Many close 6–12 months before the course starts.`,
-                  },
-                ]}
-              />
-            </Section>
-          </>
-        }
-        aside={
-          <>
-            {subjectSlug && <HomeCountryBlock variant="banner" field={fieldName} subject={subjectSlug} spec={specSlug} level={level.slug} />}
-          </>
-        }
-      />
       <NextStepsBand
         items={[
           { icon: Landmark, title: "Compare universities", desc: "Fees, rankings, intakes", key: "universities" },

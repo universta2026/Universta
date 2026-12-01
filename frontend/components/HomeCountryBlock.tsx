@@ -8,6 +8,7 @@ export default async function HomeCountryBlock({
   subject,
   spec,
   level,
+  destination,
   variant,
 }: {
   variant?: "card" | "banner";
@@ -15,6 +16,7 @@ export default async function HomeCountryBlock({
   subject: string;
   spec?: string;
   level?: string;
+  destination?: string; // country slug on /study-abroad/<country>/... pages
 }) {
   const [content, countries] = await Promise.all([getPageContent("international-student"), getCountries()]);
   if (countries.length === 0) return null; // nothing to choose from yet
@@ -35,7 +37,8 @@ export default async function HomeCountryBlock({
       subject={subject}
       spec={spec}
       level={level}
-      countries={countries.map((c) => ({ name: c.name, slug: c.slug }))}
+      destination={destination}
+      countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
     />
   );
 }
