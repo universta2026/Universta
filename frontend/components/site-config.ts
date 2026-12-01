@@ -87,6 +87,9 @@ export const LEVEL_GUIDE = [
 
 // Study levels offered in the lead forms and the hero search select.
 export const LEAD_LEVELS = ["Foundation", "Diploma & certificate", "Undergraduate", "Postgraduate", "MBA", "PGDM", "PhD / Doctorate"];
+// The site's main audience: shown first in "Popular countries" on the international-student pages.
+export const HOME_COUNTRY_SLUG = "india";
+
 export const LEVEL_OPTIONS = ["Any level", ...LEAD_LEVELS];
 // Study levels offered in the lead form; names match the study_levels rows so the page's level pre-selects exactly.
 export const FORM_LEVELS = ["Foundation", "Pathway", "Diploma", "Bachelor's", "Master's", "MBA", "PGDM", "PhD"];

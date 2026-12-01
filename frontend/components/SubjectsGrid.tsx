@@ -1,0 +1,92 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { Search } from "lucide-react";
+import type { Subject } from "@/lib/api";
+import { plainText } from "@/lib/plain-text";
+import { subjectHref, type Place } from "@/lib/place";
+import SubjectIcon from "./SubjectIcon";
+
+// Search box + the subject cards, for use inside a section band (the page hero and headings come from the shared layout).
+// Search matches the subject name, description or a specialization name, same as the /subjects page.
+export default function SubjectsGrid({
+  subjects,
+  place,
+  searchPlaceholder,
+  emptyMessage,
+}: {
+  subjects: Subject[];
+  place?: Place | null;
+  searchPlaceholder: string;
+  emptyMessage: string;
+}) {
+  const [query, setQuery] = useState("");
+
+  const visible = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return subjects;
+    return subjects.filter(
+      (s) =>
+        s.name.toLowerCase().includes(q) ||
+        plainText(s.description).toLowerCase().includes(q) ||
+        s.specializations.some((sp) => sp.name.toLowerCase().includes(q)),
+    );
+  }, [subjects, query]);
+
+  return (
+    <>
+      <form className="searchbar mb-6" role="search" onSubmit={(e) => e.preventDefault()}>
+        <div className="input-icon">
+          <Search className="ico" aria-hidden />
+          <input
+            className="input"
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={searchPlaceholder}
+            aria-label="Search"
+          />
+        </div>
+      </form>
+
+      {visible.length === 0 ? (
+        <div className="empty" style={{ display: "block" }}>
+          {emptyMessage}
+        </div>
+      ) : (
+        <div className="grid g-2">
+          {visible.map((s) => {
+            const shown = s.specializations.slice(0, 6);
+            const rest = s.specializations.length - shown.length;
+            return (
+              <div className="card" key={s.id}>
+                <div className="row" style={{ alignItems: "flex-start", gap: 16 }}>
+                  <SubjectIcon name={s.icon_key} slug={s.slug} />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <h3 className="card-title">
+                      <Link className="stretched" href={subjectHref(s.slug, place)} style={{ color: "inherit" }}>
+                        {s.name}
+                      </Link>
+                    </h3>
+                    {s.description && <p className="muted small mt-2">{plainText(s.description)}</p>}
+                    {shown.length > 0 && (
+                      <div className="tags mt-4 above">
+                        {shown.map((sp) => (
+                          <Link key={sp.id} className="tag tag-link" href={subjectHref(`${s.slug}/${sp.slug}`, place)}>
+                            {sp.name}
+                          </Link>
+                        ))}
+                        {rest > 0 && <span className="tag tag-cloud">+{rest} more</span>}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </>
+  );
+}

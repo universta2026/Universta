@@ -7,11 +7,11 @@ import { CountryTile } from "@/components/PlaceTile";
 import PopularCountries from "@/components/PopularCountries";
 import SaveButton from "@/components/SaveButton";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
-import SubNav from "@/components/SubNav";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import { getCountries, getStudyAbroadContent, getStudyLevels, getSubjects, text } from "@/lib/api";
 import { fill, internationalHref } from "@/lib/eligibility";
 import SubjectIcon from "@/components/SubjectIcon";
+import { HOME_COUNTRY_SLUG } from "@/components/site-config";
 import { focusName, resolveFocus, type Focus } from "@/components/StudyAbroadFromView";
 
 // Also used with a `focus` for the subject-specific versions:
@@ -56,7 +56,8 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
     focus ? internationalHref({ subject: focus.subject.slug, spec: focus.spec?.slug, level: focus.level?.slug, from: home, destination: country.slug }) : `${base}/international-students/${home}`;
 
   const homes = countries.filter((c) => c.slug !== country.slug);
-  const popular = homes.filter((c) => c.is_popular).map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: pairHref(c.slug) }));
+  // The home country (India) is always the first popular country, then the others flagged popular in the backend.
+  const popular = [...homes.filter((c) => c.slug === HOME_COUNTRY_SLUG), ...homes.filter((c) => c.is_popular && c.slug !== HOME_COUNTRY_SLUG)].map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: pairHref(c.slug) }));
   const faq = [
     {
       q: t("q1", "Can international students study in {country}?"),
@@ -105,7 +106,7 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
             focus={label || country.name}
             countries={homes.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
           />
-          {/* Hidden until at least one country is flagged popular in the backend. */}
+          {/* Hidden only when there is no home country and none flagged popular. */}
           {popular.length > 0 && (
             <div className="mt-8">
               <h3 className="t-h3 mb-4">{t("popular_title", "Popular countries")}</h3>
@@ -116,12 +117,6 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
       ),
     },
     { id: "faq", title: t("faq_title", "Studying in {country} as an international student"), children: <Faq items={faq} /> },
-  ];
-
-  const nav = [
-    { id: "overview", label: t("nav_overview", "Overview") },
-    { id: "home", label: t("nav_pick", "Pick your country") },
-    { id: "faq", label: text(content, "nav", "faq", "FAQ") },
   ];
 
   return (
@@ -166,7 +161,6 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
           },
         ]}
       />
-      <SubNav items={nav} />
       <SectionBands items={items} about={country.name} />
 
       <NextStepsBand
