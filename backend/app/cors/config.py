@@ -9,6 +9,15 @@ class Settings(BaseSettings):
     # Websites allowed to call this API from a browser.
     cors_origins: list[str] = ["http://localhost:3000"]
 
+    # Extra allowed websites, comma separated, from the ALLOWED_ORIGINS environment variable, e.g.
+    # ALLOWED_ORIGINS=https://my-project.vercel.app,https://www.example.com
+    allowed_origins: str = ""
+
+    @property
+    def all_origins(self) -> list[str]:
+        extra = [o.strip().rstrip("/") for o in self.allowed_origins.split(",") if o.strip()]
+        return list(dict.fromkeys([*self.cors_origins, "http://127.0.0.1:3000", *extra]))
+
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 
