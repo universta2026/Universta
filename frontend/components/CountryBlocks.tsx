@@ -1,8 +1,14 @@
 import type { ReactNode } from "react";
+import Link from "next/link";
+import { NAV, navHref } from "./site-config";
 import {
   ArrowRight,
   Award,
   BookOpen,
+  Briefcase,
+  Building2,
+  Layers,
+  Users,
   CalendarDays,
   CircleHelp,
   ClipboardList,
@@ -34,8 +40,39 @@ const ICONS: Record<string, LucideIcon> = {
   costs: Wallet,
   eligibility: ShieldCheck,
   nearby: Globe,
+  home: Globe,
+  countries: Globe,
   faq: CircleHelp,
+  overview: BookOpen,
+  specializations: Layers,
+  "study-levels": GraduationCap,
+  levels: GraduationCap,
+  industries: Building2,
+  companies: Users,
+  destinations: Globe,
+  learn: BookOpen,
+  careers: Briefcase,
+  requirements: ClipboardList,
+  programmes: Landmark,
 };
+
+// Sections that list "top ..." items get a blue "View all" link at the bottom right of the section.
+// Value = the NAV key of the page that lists everything (see site-config.ts; pages not live yet link to "#").
+const VIEW_ALL: Record<string, string> = {
+  subjects: "subjects",
+  courses: "courses",
+  universities: "universities",
+  scholarships: "scholarships",
+  exams: "exams",
+  visa: "student-visa",
+  destinations: "study-abroad",
+};
+
+function viewAllHref(id: string): string | null {
+  const key = VIEW_ALL[id];
+  const item = key ? NAV.find((n) => n.key === key) : undefined;
+  return item ? navHref(item) : null;
+}
 
 export function sectionIcon(id: string): LucideIcon {
   return ICONS[id] ?? Sparkles;
@@ -54,6 +91,7 @@ export function BandSection({
   children: ReactNode;
 }) {
   const Icon = sectionIcon(id);
+  const all = viewAllHref(id);
   return (
     <section id={id} data-section className="band-section">
       <div className="band-head">
@@ -66,6 +104,14 @@ export function BandSection({
         </div>
       </div>
       <div className="band-body">{children}</div>
+      {all && (
+        <div className="band-foot">
+          <Link className="btn-flow band-viewall" href={all}>
+            View all
+            <ArrowRight className="ico" aria-hidden />
+          </Link>
+        </div>
+      )}
     </section>
   );
 }

@@ -36,7 +36,7 @@ export default async function StudyAbroadIndexPage() {
         lead={text(content, "index", "intro", "Choose a continent or a country to see what it offers international students.")}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "index", title: "Study abroad" }} />
             <a className="btn btn-dark" href="#advice">
               {text(content, "hero", "cta", "Talk to an expert")}
             </a>

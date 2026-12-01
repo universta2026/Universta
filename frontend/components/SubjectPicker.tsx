@@ -12,11 +12,13 @@ export default function SubjectPicker({
   groups,
   defaultValue = "",
   name = "subject",
+  onChange,
 }: {
   id: string;
   groups: SubjectGroup[];
   defaultValue?: string;
   name?: string;
+  onChange?: (value: string) => void; // called when the visitor picks a subject or specialization
 }) {
   const [value, setValue] = useState(defaultValue);
   const [open, setOpen] = useState(false);
@@ -60,6 +62,7 @@ export default function SubjectPicker({
   const pick = (v: string) => {
     setValue(v);
     setOpen(false);
+    onChange?.(v);
   };
 
   return (

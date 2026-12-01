@@ -5,7 +5,13 @@ export const HOME_STORAGE_KEY = "universta.home-country";
 
 /** subject[/spec][/level]/international-student[/country], e.g.
  *  /subjects/engineering/civil-engineering/bachelors/international-student/india */
-export function internationalHref(p: { subject: string; from?: string; spec?: string; level?: string }) {
+export function internationalHref(p: { subject: string; from?: string; spec?: string; level?: string; destination?: string }) {
+  // With a destination country the page is country-specific:
+  //   /study-abroad/<destination>/<subject>[/<spec>][/<level>]/international-students[/<home>]
+  if (p.destination) {
+    const scoped = [p.destination, p.subject, p.spec, p.level].filter(Boolean).join("/");
+    return `/study-abroad/${scoped}/international-students${p.from ? `/${p.from}` : ""}`;
+  }
   // Without a country the visitor still has to pick one, on the matching "pick your country" page.
   // The specialization / level stays in the URL so it is not lost after the country is chosen.
   const path = [p.subject, p.spec, p.level].filter(Boolean).join("/");

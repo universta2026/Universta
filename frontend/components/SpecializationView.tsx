@@ -5,25 +5,24 @@ import RichText from "@/components/RichText";
 import { plainText } from "@/lib/plain-text";
 import type { LevelPageSections, Specialization, StudyLevel, SubjectDetail } from "@/lib/api";
 import type { LeadContext } from "./LeadForm";
+import SectionBands, { type BandItem } from "./SectionBands";
 import { AdBlock, CtaBlock, SectionCards } from "./SubjectBlocks";
 import HomeCountryBlock from "./HomeCountryBlock";
 import SaveButton from "./SaveButton";
 import SubNav from "./SubNav";
 import SubjectIcon from "./SubjectIcon";
-import { withFrom, type Place } from "@/lib/place";
+import { subjectHref, type Place } from "@/lib/place";
 import {
   LeadBand,
   CareersTable,
   CostTable,
   DetailHero,
-  DetailLayout,
   Faq,
   fieldFaq,
   hrefFor,
   Note,
   NextStepsBand,
   Ph,
-  Section,
   StatCards,
 } from "./ui";
 
@@ -57,13 +56,136 @@ export default function SpecializationView({
     plainText(spec.description) ||
     `A focused path within ${subject.name}. See what you’ll study, where to study it and the careers it leads to.`;
 
+  const items: BandItem[] = [
+    {
+      id: "overview",
+      title: about?.title ?? "Overview",
+      children: (
+        <>
+          <div className="body-copy">
+            {about ? (
+              <RichText html={about.body} />
+            ) : (
+              <>
+                <p>{intro}</p>
+                <p className="muted">
+                  Studying {spec.name} {where} gives you access to specialist teaching, industry links and a global network.
+                  Below you’ll find the levels you can study, the universities that offer it, what it costs in each country,
+                  and where it can take your career.
+                </p>
+              </>
+            )}
+          </div>
+          <StatCards />
+        </>
+      ),
+    },
+    ...(why ? [{ id: "why", title: why.title, children: <div className="rich-panel"><RichText html={why.body} /></div> }] : []),
+    ...(industries.length > 0 ? [{ id: "industries", title: `Popular industries for ${spec.name}`, children: <SectionCards items={industries} /> }] : []),
+    ...(companies.length > 0 ? [{ id: "companies", title: `Popular companies for ${spec.name}`, children: <SectionCards items={companies} /> }] : []),
+    ...(levels.length > 0
+      ? [
+          {
+            id: "levels",
+            title: "Study levels",
+            intro: "Choose a level to see entry requirements, programmes and costs.",
+            children: (
+              <div className="grid g-4">
+                {levels.map((lvl) => (
+                  <Link className="card" href={subjectHref(`${subject.slug}/${spec.slug}/${lvl.slug}`, place)} key={lvl.id}>
+                    {lvl.duration && <span className="tag">{lvl.duration}</span>}
+                    <h3 className="card-title mt-4">
+                      {lvl.name} in {spec.name}
+                    </h3>
+                    {lvl.description && <p className="muted small mt-2">{plainText(lvl.description)}</p>}
+                    <span className="link-arrow mt-4">
+                      See {lvl.name} options
+                      <ArrowRight className="ico" aria-hidden />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            ),
+          },
+        ]
+      : []),
+    ...(courses.length > 0 ? [{ id: "courses", title: `Recommended courses in ${spec.name}`, children: <SectionCards items={courses} linkLabel="View course" /> }] : []),
+    {
+      id: "destinations",
+      title: `Recommended destinations to study ${spec.name}`,
+      intro: "Costs are typical yearly ranges. Check each university for exact fees.",
+      children: (
+        <>
+          {destinations.length > 0 && (
+            <div style={{ marginBottom: 24 }}>
+              <SectionCards items={destinations} linkLabel="Learn more" flags />
+            </div>
+          )}
+          <CostTable lastCol="post-study" />
+          <HomeCountryBlock variant="banner" field={spec.name} subject={subject.slug} spec={spec.slug} destination={place?.scoped ? place.slug : undefined} />
+        </>
+      ),
+      extra: (ad || cta) && (
+        <>
+          {ad && <AdBlock item={ad} />}
+          {cta && <CtaBlock item={cta} />}
+        </>
+      ),
+    },
+    {
+      id: "universities",
+      title: `Recommended universities for ${spec.name}`,
+      intro: "A sample of programmes listed on Universta. Use filters on the courses page to see them all.",
+      children: (
+        <>
+          {universities.length > 0 ? (
+            <SectionCards items={universities} linkLabel="Visit university" />
+          ) : (
+            <Note>No programmes listed yet for this field.</Note>
+          )}
+          <div className="mt-6">
+            <a className="btn btn-outline" href={hrefFor("universities")}>
+              Browse all universities
+            </a>
+          </div>
+        </>
+      ),
+    },
+    {
+      id: "learn",
+      title: "What you’ll study",
+      intro: "Typical modules. Exact content varies by university - check each course page.",
+      children: (
+        <div className="grid g-4">
+          {[1, 2, 3, 4].map((n) => (
+            <div className="card card-flat row" style={{ padding: "16px 20px" }} key={n}>
+              <span className="tag tag-blue">0{n}</span>
+              <span style={{ fontWeight: 600 }}>
+                <Ph>MODULE</Ph>
+              </span>
+            </div>
+          ))}
+        </div>
+      ),
+    },
+    {
+      id: "careers",
+      title: "Careers and salaries",
+      intro: "Roles graduates commonly move into. Salaries vary a lot by country and experience.",
+      children: <CareersTable />,
+    },
+    { id: "faq", title: "Frequently asked questions", children: <Faq items={fieldFaq(spec.name)} /> },
+  ];
+
   return (
     <main>
       <DetailHero
+        destination={place?.name}
         crumbs={[
           { label: "Home", href: "/" },
-          { label: "Subjects", href: "/subjects" },
-          { label: subject.name, href: `/subjects/${subject.slug}` },
+          ...(place?.scoped ? [{ label: place.name, href: `/study-abroad/${place.slug}` }] : []),
+          { label: "Subjects", href: subjectHref("", place) },
+          { label: subject.name, href: subjectHref(subject.slug, place) },
           { label: spec.name },
         ]}
         tile={<SubjectIcon name={subject.icon_key} slug={subject.slug} size="lg" />}
@@ -75,7 +197,7 @@ export default function SpecializationView({
         lead={intro}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "specialization", title: spec.name, detail: subject.name, subject: { slug: subject.slug, name: subject.name }, country: place ?? undefined }} />
             <a className="btn btn-dark" href="#advice">
               Talk to an expert
             </a>
@@ -83,7 +205,7 @@ export default function SpecializationView({
         }
         facts={[
           { icon: Layers, label: "Levels", value: levels.length > 0 ? `${levels.length} levels` : <Ph>N</Ph> },
-          { icon: BookOpen, label: "Subject", value: <Link className="fact-link" href={withFrom(`/subjects/${subject.slug}`, place?.slug)}>{subject.name}</Link> },
+          { icon: BookOpen, label: "Subject", value: <Link className="fact-link" href={subjectHref(`${subject.slug}`, place)}>{subject.name}</Link> },
           { icon: Landmark, label: "Universities", value: <Ph>NUMBER</Ph> },
           { icon: GraduationCap, label: "Courses", value: <Ph>NUMBER</Ph> },
         ]}
@@ -104,142 +226,7 @@ export default function SpecializationView({
         ].filter((t) => t.show)}
       />
 
-      <DetailLayout
-        main={
-          <>
-            <Section id="overview" title={about?.title ?? "Overview"}>
-              <div className="body-copy">
-                {about ? (
-                  <RichText html={about.body} />
-                ) : (
-                  <>
-                    <p>{intro}</p>
-                    <p className="muted">
-                      Studying {spec.name} {where} gives you access to specialist teaching, industry links and a global network.
-                      Below you’ll find the levels you can study, the universities that offer it, what it costs in each country,
-                      and where it can take your career.
-                    </p>
-                  </>
-                )}
-              </div>
-              <StatCards />
-            </Section>
-
-            {why && (
-              <Section id="why" title={why.title}>
-                <div className="body-copy">
-                  <RichText html={why.body} />
-                </div>
-              </Section>
-            )}
-
-            {industries.length > 0 && (
-              <Section id="industries" title={`Popular industries for ${spec.name}`}>
-                <SectionCards items={industries} />
-              </Section>
-            )}
-
-            {companies.length > 0 && (
-              <Section id="companies" title={`Popular companies for ${spec.name}`}>
-                <SectionCards items={companies} />
-              </Section>
-            )}
-
-            {levels.length > 0 && (
-              <Section id="levels" title="Study levels" intro="Choose a level to see entry requirements, programmes and costs.">
-                <div className="grid g-4">
-                  {levels.map((lvl) => (
-                    <Link className="card" href={withFrom(`/subjects/${subject.slug}/${spec.slug}/${lvl.slug}`, place?.slug)} key={lvl.id}>
-                      {lvl.duration && <span className="tag">{lvl.duration}</span>}
-                      <h3 className="card-title mt-4">
-                        {lvl.name} in {spec.name}
-                      </h3>
-                      {lvl.description && <p className="muted small mt-2">{plainText(lvl.description)}</p>}
-                      <span className="link-arrow mt-4">
-                        See {lvl.name} options
-                        <ArrowRight className="ico" aria-hidden />
-                      </span>
-                    </Link>
-                  ))}
-                </div>
-              </Section>
-            )}
-
-            {ad && <AdBlock item={ad} />}
-            {cta && <CtaBlock item={cta} />}
-
-            {courses.length > 0 && (
-              <Section id="courses" title={`Recommended courses in ${spec.name}`}>
-                <SectionCards items={courses} linkLabel="View course" />
-              </Section>
-            )}
-
-            <Section
-              id="destinations"
-              title={`Recommended destinations to study ${spec.name}`}
-              intro="Costs are typical yearly ranges. Check each university for exact fees."
-            >
-              {destinations.length > 0 && (
-                <div style={{ marginBottom: 24 }}>
-                  <SectionCards items={destinations} linkLabel="Learn more" />
-                </div>
-              )}
-              <CostTable lastCol="post-study" />
-            </Section>
-
-            <Section
-              id="universities"
-              title={`Recommended universities for ${spec.name}`}
-              intro="A sample of programmes listed on Universta. Use filters on the courses page to see them all."
-            >
-              {universities.length > 0 ? (
-                <SectionCards items={universities} linkLabel="Visit university" />
-              ) : (
-                <Note>No programmes listed yet for this field.</Note>
-              )}
-              <div className="mt-6">
-                <a className="btn btn-outline" href={hrefFor("universities")}>
-                  Browse all universities
-                </a>
-              </div>
-            </Section>
-
-            <Section
-              id="learn"
-              title="What you’ll study"
-              intro="Typical modules. Exact content varies by university - check each course page."
-            >
-              <div className="grid g-3">
-                {[1, 2, 3, 4].map((n) => (
-                  <div className="card card-flat row" style={{ padding: "16px 20px" }} key={n}>
-                    <span className="tag tag-blue">0{n}</span>
-                    <span style={{ fontWeight: 600 }}>
-                      <Ph>MODULE</Ph>
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </Section>
-
-            <Section
-              id="careers"
-              title="Careers and salaries"
-              intro="Roles graduates commonly move into. Salaries vary a lot by country and experience."
-            >
-              <CareersTable />
-            </Section>
-
-            <Section id="faq" title="Frequently asked questions">
-              <Faq items={fieldFaq(spec.name)} />
-            </Section>
-          </>
-        }
-        aside={
-          <>
-            <HomeCountryBlock variant="banner" field={spec.name} subject={subject.slug} spec={spec.slug} />
-          </>
-        }
-      />
+      <SectionBands items={items} about={spec.name} />
 
       <NextStepsBand
         items={[

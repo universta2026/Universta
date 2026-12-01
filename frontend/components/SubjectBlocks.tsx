@@ -4,15 +4,17 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import RichText from "@/components/RichText";
 import type { SectionItem } from "@/lib/api";
+import { FlagName } from "./Flag";
+import { codeForName } from "@/lib/flags";
 import { safeHref } from "@/lib/url";
 
-function SectionCard({ item, linkLabel }: { item: SectionItem; linkLabel: string }) {
+function SectionCard({ item, linkLabel, flags }: { item: SectionItem; linkLabel: string; flags?: boolean }) {
   const href = safeHref(item.url);
 
   return (
     <div className="card">
       <div className="row between">
-        <h3 className="card-title">{item.title}</h3>
+        <h3 className="card-title">{flags ? <FlagName name={item.title} code={codeForName(item.title)} w={28} h={20} /> : item.title}</h3>
         {item.is_sponsored && <span className="tag tag-amber">Sponsored</span>}
       </div>
       {item.subtitle && <p className="muted small mt-2">{item.subtitle}</p>}
@@ -59,11 +61,11 @@ function CardLink({ href, label, sponsored }: { href: string; label: string; spo
   );
 }
 
-export function SectionCards({ items, linkLabel = "Visit website" }: { items: SectionItem[]; linkLabel?: string }) {
+export function SectionCards({ items, linkLabel = "Visit website", flags = false }: { items: SectionItem[]; linkLabel?: string; flags?: boolean }) {
   return (
     <div className="grid g-3">
       {items.map((item) => (
-        <SectionCard key={item.id} item={item} linkLabel={linkLabel} />
+        <SectionCard key={item.id} item={item} linkLabel={linkLabel} flags={flags} />
       ))}
     </div>
   );

@@ -131,7 +131,7 @@ export default async function InternationalLandingView(props: InternationalLandi
         lead={copy.intro}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "subject-intl", title: `${spec?.name ?? subject.name} - international students`, subject: { slug: subject.slug, name: subject.name } }} />
             <a className="btn btn-dark" href="#advice">
               Talk to an expert
             </a>
@@ -153,7 +153,7 @@ export default async function InternationalLandingView(props: InternationalLandi
               level={level?.slug}
               placeholder={copy.placeholder}
               focus={focusLabel}
-              countries={countries.map((c) => ({ name: c.name, slug: c.slug }))}
+              countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
             />
             {/* The whole section is hidden until at least one country is flagged popular in the backend. */}
             {popular.length > 0 && (

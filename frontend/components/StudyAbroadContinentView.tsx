@@ -48,7 +48,7 @@ export default function StudyAbroadContinentView({
         lead={t("hero", "intro", "") || undefined}
         actions={
           <>
-            <SaveButton />
+            <SaveButton item={{ kind: "continent", title: `Study in ${continent.name}` }} />
             <a className="btn btn-dark" href="#advice">
               {t("hero", "cta", "Talk to an expert")}
             </a>
