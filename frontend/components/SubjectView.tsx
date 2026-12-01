@@ -1,6 +1,8 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, ChevronRight, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap, Award } from "lucide-react";
+import { ArrowRight, BookOpen, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap, Award } from "lucide-react";
+import CountryItems from "@/components/CountryItems";
 import HomeCountryBlock from "@/components/HomeCountryBlock";
+import SpecializationGrid from "@/components/SpecializationGrid";
 import SaveButton from "@/components/SaveButton";
 import SubNav from "@/components/SubNav";
 import SubjectIcon from "@/components/SubjectIcon";
@@ -23,7 +25,7 @@ import {
   Ph,
   StatCards,
 } from "@/components/ui";
-import { getPageContent, getSubjects, text, type SubjectDetail } from "@/lib/api";
+import { getCountrySections, getPageContent, getSubjects, text, type CountrySections, type SubjectDetail } from "@/lib/api";
 import { subjectHref, type Place } from "@/lib/place";
 import { getLevels } from "@/lib/levels";
 
@@ -35,10 +37,13 @@ const shortName = (name: string) => name.replace(" & IT", "").replace(" & Manage
 // `from` is the country (if any); the text then says "in <country>" instead of "abroad".
 export default async function SubjectView({ subject, from }: { subject: SubjectDetail; from: Place | null }) {
   const where = from ? `in ${from.name}` : "abroad";
-  const [content, allSubjects] = await Promise.all([
+  const scoped = !!from?.scoped; // /study-abroad/<country>/<subject>: no study levels, but the country's scholarships
+  const [content, allSubjects, countrySections] = await Promise.all([
     getPageContent("subject-detail"), // editable headings, rows in Directus: page_key = "subject-detail"
     getSubjects().catch(() => []), // only used for the "Other subjects" links
+    scoped && from ? getCountrySections(from.slug) : Promise.resolve<Partial<CountrySections>>({}),
   ]);
+  const scholarships = countrySections.scholarships ?? [];
 
   const short = shortName(subject.name);
   const copy = {
@@ -89,7 +94,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
 
   const levels = getLevels(subject.study_levels); // Undergraduate / Postgraduate naming + MBA and PGDM
   const hasSpecs = subject.specializations.length > 0;
-  const hasLevels = levels.length > 0;
+  const hasLevels = levels.length > 0 && !scoped;
   const about = subject.about?.body ? subject.about : null;
   const why = subject.why?.body ? subject.why : null;
   const ad = subject.advertisement ?? null;
@@ -110,6 +115,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
     { id: "study-levels", label: copy.levelsTitle, show: hasLevels },
     { id: "courses", label: "Courses", show: courses.length > 0 },
     { id: "universities", label: "Universities", show: true },
+    { id: "scholarships", label: "Scholarships", show: scoped },
     { id: "destinations", label: "Where to study", show: true },
     { id: "careers", label: "Careers", show: true },
     { id: "faq", label: "FAQ", show: true },
@@ -146,18 +152,14 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
             title: copy.specsTitle,
             intro: copy.specsIntro,
             children: (
-              <div className="grid g-3">
-                {subject.specializations.map((sp, i) => (
-                  <Link className="card info-card is-link" href={subjectHref(`${subject.slug}/${sp.slug}`, from)} key={sp.id}>
-                    <span className="info-no">{String(i + 1).padStart(2, "0")}</span>
-                    <div className="row between">
-                      <h3 className="card-title">{sp.name}</h3>
-                      <ChevronRight className="ico" aria-hidden />
-                    </div>
-                    {sp.description && <p className="muted small mt-2">{plainText(sp.description)}</p>}
-                  </Link>
-                ))}
-              </div>
+              <SpecializationGrid
+                items={subject.specializations.map((sp) => ({
+                  id: sp.id,
+                  name: sp.name,
+                  description: sp.description ? plainText(sp.description) : undefined,
+                  href: subjectHref(`${subject.slug}/${sp.slug}`, from),
+                }))}
+              />
             ),
           },
         ]
@@ -229,6 +231,21 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
         </>
       ),
     },
+    ...(scoped && from
+      ? [
+          {
+            id: "scholarships",
+            title: text(content, "scholarships", "title", `${short} scholarships in ${from.name}`),
+            intro: text(content, "scholarships", "intro", "Funding open to international students."),
+            children:
+              scholarships.length > 0 ? (
+                <CountryItems items={scholarships} sponsored="Sponsored" from={from.slug} />
+              ) : (
+                <Note>No scholarships listed yet for {from.name}. Talk to an expert and we will find the latest options for you.</Note>
+              ),
+          },
+        ]
+      : []),
     {
       id: "destinations",
       title: copy.destTitle,
@@ -285,7 +302,9 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
           </>
         }
         facts={[
-          { icon: Layers, label: "Levels", value: `${levels.length} levels` },
+          scoped
+            ? { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> }
+            : { icon: Layers, label: "Levels", value: `${levels.length} levels` },
           { icon: BookOpen, label: "Specializations", value: subject.specializations.length },
           { icon: Landmark, label: "Universities", value: <Ph>NUMBER</Ph> },
           { icon: GraduationCap, label: "Courses", value: <Ph>NUMBER</Ph> },

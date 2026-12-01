@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Award, FileCheck, Globe, GraduationCap, Landmark, MessageCircle, Plane, ShieldCheck } from "lucide-react";
+import { ArrowRight, Award, FileCheck, GraduationCap, Landmark, MessageCircle, Plane, ShieldCheck } from "lucide-react";
+import Ph from "@/components/Ph";
 import CountryItems from "@/components/CountryItems";
 import { FlagName } from "@/components/Flag";
-import HomeCountryPicker from "@/components/HomeCountryPicker";
 import { PairTile } from "@/components/PlaceTile";
 import SaveButton from "@/components/SaveButton";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
@@ -33,11 +33,12 @@ import { fill } from "@/lib/eligibility";
 const BLOCKS: { id: keyof CountrySections; title: string; subjectTitle?: string; nav: string }[] = [
   { id: "eligibility", title: "Eligibility criteria for students from {home}", nav: "Eligibility" },
   { id: "universities", title: "Top universities in {country}", subjectTitle: "Top universities for {focus} in {country}", nav: "Universities" },
+  { id: "courses", title: "Top courses in {country}", subjectTitle: "Top {focus} courses in {country}", nav: "Courses" },
   { id: "exams", title: "Exams you need for {country}", nav: "Exams" },
   { id: "applications", title: "Application requirements for {country}", nav: "Application" },
   { id: "visa", title: "{country} student visa for students from {home}", nav: "Visa" },
   { id: "costs", title: "Cost of studying in {country}", nav: "Cost" },
-  { id: "scholarships", title: "Scholarships in {country} for students from {home}", nav: "Scholarships" },
+  { id: "scholarships", title: "Scholarships in {country} for students from {home}", subjectTitle: "{focus} scholarships in {country} for students from {home}", nav: "Scholarships" },
   { id: "intakes", title: "Intakes in {country}", nav: "Intakes" },
 ];
 
@@ -116,8 +117,10 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
 
   // On a subject page the universities block shows the subject's universities when it has any, otherwise the country's.
   const unis: SectionItem[] = (own.universities?.length ?? 0) > 0 ? own.universities! : sections.universities ?? [];
-  const blocks = BLOCKS.filter((b) => (b.id === "universities" ? unis.length : sections[b.id]?.length ?? 0) > 0);
-  const courses = own.courses ?? [];
+  // Every section is always shown (page and tab bar); one with no rows yet says so instead of disappearing.
+  const blocks = BLOCKS;
+  const itemsFor = (id: keyof CountrySections): SectionItem[] =>
+    id === "universities" ? unis : id === "courses" ? ((own.courses?.length ?? 0) > 0 ? own.courses! : sections.courses ?? []) : sections[id] ?? [];
   const faq = [
     {
       q: t("q1", "Do I need a visa to study in {country} from {home}?"),
@@ -152,51 +155,30 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
         </>
       ),
     },
-    ...blocks.map((b) => ({
-      id: b.id as string,
-      title: t(focus ? `${b.id}_subject_title` : `${b.id}_title`, focus ? b.subjectTitle ?? b.title : b.title),
-      intro: t(`${b.id}_intro`, "") || undefined,
-      children: b.id === "universities" ? (
-        <UniversityCards items={unis.map(toUniversity)} country={country.name} countryCode={country.country_code} />
-      ) : (
-        <CountryItems
-          items={sections[b.id] ?? []}
-          sponsored={text(content, "labels", "sponsored", "Sponsored")}
-          from={country.slug}
-          asTable={b.id === "costs"}
-        />
-      ),
-    })),
-    ...(courses.length > 0
-      ? [{
-          id: "courses",
-          title: t("courses_title", "Top {focus} courses in {country}"),
-          intro: t("courses_intro", "") || undefined,
-          children: <CountryItems items={courses} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} />,
-        }]
-      : []),
+    ...blocks.map((b) => {
+      const list = itemsFor(b.id);
+      return {
+        id: b.id as string,
+        title: t(focus ? `${b.id}_subject_title` : `${b.id}_title`, focus ? b.subjectTitle ?? b.title : b.title),
+        intro: t(`${b.id}_intro`, "") || undefined,
+        children:
+          list.length === 0 ? (
+            <Note>{t("empty", "Nothing listed here yet for {country}. Talk to an expert and we will find the latest details for you.")}</Note>
+          ) : b.id === "universities" ? (
+            <UniversityCards items={list.map(toUniversity)} country={country.name} countryCode={country.country_code} />
+          ) : (
+            <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
+          ),
+      };
+    }),
     { id: "faq", title: t("faq_title", "Studying in {country} from {home}"), children: <Faq items={faq} /> },
-    {
-      id: "home",
-      title: t("change_title", "Studying from a different country?"),
-      intro: t("change_intro", "Choose your home country to see the requirements for studying in {country}."),
-      children: (
-        <HomeCountryPicker
-          destination={country.slug}
-          {...(focus ? { scoped: true, subject: focus.subject.slug, spec: focus.spec?.slug, level: focus.level?.slug } : {})}
-          current={home.slug}
-          placeholder={t("change_placeholder", "Search your home country")}
-          focus={label || country.name}
-          countries={countries.filter((c) => c.slug !== country.slug).map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
-        />
-      ),
-    },
   ];
+
+  const count = (id: keyof CountrySections) => (itemsFor(id).length > 0 ? String(itemsFor(id).length) : <Ph>NUMBER</Ph>);
 
   const nav = [
     { id: "overview", label: t("nav_overview", "Overview") },
     ...blocks.map((b) => ({ id: b.id as string, label: text(content, "nav", b.id, b.nav) })),
-    ...(courses.length > 0 ? [{ id: "courses", label: text(content, "nav", "courses", "Courses") }] : []),
     { id: "faq", label: text(content, "nav", "faq", "FAQ") },
   ];
 
@@ -233,28 +215,22 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
           </>
         }
         facts={[
-          { icon: ShieldCheck, label: t("home_label", "Home country"), value: <FlagName name={home.name} code={home.country_code} /> },
           {
-            icon: Globe,
-            label: t("destination_label", "Studying in"),
+            icon: ShieldCheck,
+            label: t("route_label", "Student want to study from"),
             value: (
-              <Link className="fact-link" href={`/study-abroad/${country.slug}`}>
-                <FlagName name={country.name} code={country.country_code} />
-              </Link>
+              <span className="row" style={{ gap: 8, flexWrap: "wrap" }}>
+                <FlagName name={home.name} code={home.country_code} />
+                <ArrowRight className="ico" aria-hidden />
+                <Link className="fact-link" href={`/study-abroad/${country.slug}`}>
+                  <FlagName name={country.name} code={country.country_code} />
+                </Link>
+              </span>
             ),
           },
-          {
-            icon: Landmark,
-            label: t("continent_label", "Continent"),
-            value: continent ? (
-              <Link className="fact-link" href={`/study-abroad/${continentSlug(continent.name)}`}>
-                {continent.name}
-              </Link>
-            ) : (
-              "-"
-            ),
-          },
-          { icon: GraduationCap, label: t("sections_label", "Sections"), value: String(blocks.length + 1) },
+          { icon: Landmark, label: t("universities_label", "Universities"), value: count("universities") },
+          { icon: GraduationCap, label: t("courses_label", "Courses"), value: count("courses") },
+          { icon: Award, label: t("scholarships_label", "Scholarships"), value: count("scholarships") },
         ]}
       />
       <SubNav items={nav} />
