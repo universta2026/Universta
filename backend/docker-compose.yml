@@ -23,6 +23,12 @@ services:
       DB_PASSWORD: abroad_pw
       ADMIN_EMAIL: admin@example.com
       ADMIN_PASSWORD: 123456789
+      # Visual Editor: lets Directus show the Next.js site in an iframe and talk to it.
+      # Set both to the real site URL in production (comma-separate several origins).
+      CONTENT_SECURITY_POLICY_DIRECTIVES__FRAME_SRC: "http://localhost:3000"
+      CORS_ENABLED: "true"
+      CORS_ORIGIN: "http://localhost:3000"
+      CACHE_AUTO_PURGE: "true"
 
 volumes:
   pgdata:

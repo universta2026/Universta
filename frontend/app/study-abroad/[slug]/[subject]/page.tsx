@@ -15,7 +15,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CountrySubjectPage({ params }: Props) {
   const { slug, subject } = await params;
-  const [s, place] = await Promise.all([getSubject(subject), getScopedPlace(slug)]);
+  // ?country= makes the API swap in this country's own about / why / universities for the subject
+  const [s, place] = await Promise.all([getSubject(subject, slug), getScopedPlace(slug)]);
   if (!s || !place) notFound();
   return <SubjectView subject={s} from={place} />;
 }

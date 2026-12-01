@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { ArrowRight, Briefcase, Calendar, Clock, FileCheck, GraduationCap, Landmark, Plane, Presentation, Wallet } from "lucide-react";
 import Link from "next/link";
 import RichText from "@/components/RichText";
+import { itemEdit } from "@/lib/visual-editing";
 import { plainText } from "@/lib/plain-text";
 import type { LevelPageSections, Specialization, StudyLevel } from "@/lib/api";
 import SectionBands, { type BandItem } from "./SectionBands";
@@ -120,7 +121,7 @@ export default function LevelPageView({
       id: "overview",
       title: `About study ${level.name} in ${fieldName}`,
       children: (
-        <div className="body-copy">
+        <div className="body-copy" {...(about ? itemEdit("subject_sections", about.id, ["title", "subtitle", "body"]) : {})}>
           {about ? (
             <RichText html={about.body} />
           ) : (
@@ -161,7 +162,7 @@ export default function LevelPageView({
           },
         ]
       : []),
-    ...(why ? [{ id: "why", title: `Why study ${level.name} in ${fieldName}`, children: <div className="rich-panel"><RichText html={why.body} /></div> }] : []),
+    ...(why ? [{ id: "why", title: `Why study ${level.name} in ${fieldName}`, children: <div className="rich-panel" {...itemEdit("subject_sections", why.id, ["title", "subtitle", "body"])}><RichText html={why.body} /></div> }] : []),
     ...(industries.length > 0 ? [{ id: "industries", title: `Popular industries for ${lvl} in ${fieldName}`, children: <SectionCards items={industries} /> }] : []),
     ...(companies.length > 0 ? [{ id: "companies", title: `Popular companies for ${lvl} in ${fieldName}`, children: <SectionCards items={companies} /> }] : []),
     ...(courses.length > 0 ? [{ id: "courses", title: `Recommended ${lvl} courses in ${fieldName}`, children: <SectionCards items={courses} linkLabel="View course" /> }] : []),

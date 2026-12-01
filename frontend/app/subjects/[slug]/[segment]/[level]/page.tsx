@@ -32,7 +32,7 @@ export default async function SpecializationLevelPage({ params, searchParams }: 
   const { subject, spec, level: lvl, levels } = data;
   const subjectNames = (await getSubjects().catch(() => [])).map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })); // for the form dropdown
 
-  const sections = await getSpecializationLevelSections(subject.slug, spec.slug, lvl.slug);
+  const sections = await getSpecializationLevelSections(subject.slug, spec.slug, lvl.slug, place?.slug);
 
   return (
     <LevelPageView

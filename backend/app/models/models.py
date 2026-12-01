@@ -456,6 +456,13 @@ class SubjectSection(Base):
         ForeignKey("specializations.id", ondelete="CASCADE"),
         nullable=True,
     )
+    # Empty = generic content for every visitor. Set = shown instead of the generic block
+    # of the same type when the visitor comes from that country's page (?country=<slug>).
+    country_id: Mapped[Optional[uuid.UUID]] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("countries.id", ondelete="CASCADE"),
+        nullable=True,
+    )
     # about | why | industry | company | advertisement | cta | course | destination | university
     section: Mapped[str] = mapped_column(String(30), nullable=False)
 

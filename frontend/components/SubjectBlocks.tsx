@@ -1,6 +1,7 @@
 // Cards for the extra content of the Subject Detail page (rows of subject_sections).
 // Uses the existing design system classes only (.card, .tag, .grid, .link-arrow ...).
 import Link from "next/link";
+import { itemEdit } from "@/lib/visual-editing";
 import { ArrowRight } from "lucide-react";
 import RichText from "@/components/RichText";
 import type { SectionItem } from "@/lib/api";
@@ -12,7 +13,7 @@ function SectionCard({ item, linkLabel, flags }: { item: SectionItem; linkLabel:
   const href = safeHref(item.url);
 
   return (
-    <div className="card">
+    <div className="card" {...itemEdit("subject_sections", item.id, ["title", "subtitle", "body", "url"])}>
       <div className="row between">
         <h3 className="card-title">{flags ? <FlagName name={item.title} code={codeForName(item.title)} w={28} h={20} /> : item.title}</h3>
         {item.is_sponsored && <span className="tag tag-amber">Sponsored</span>}

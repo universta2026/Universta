@@ -37,7 +37,7 @@ export default async function CountrySegmentPage({ params }: Props) {
   const subjectNames = (await getSubjects().catch(() => [])).map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) }));
 
   if (spec) {
-    const sections = await getSpecializationSections(subject.slug, spec.slug);
+    const sections = await getSpecializationSections(subject.slug, spec.slug, place.slug);
     return (
       <SpecializationView
         sections={sections}
@@ -50,7 +50,7 @@ export default async function CountrySegmentPage({ params }: Props) {
     );
   }
 
-  const sections = await getLevelSections(subject.slug, level!.slug);
+  const sections = await getLevelSections(subject.slug, level!.slug, place.slug);
   return (
     <LevelPageView
       sections={sections}

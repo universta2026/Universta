@@ -72,7 +72,7 @@ export default function StudyAbroadCountryView({
     ...blocks.map((b) => ({
       key: b.id,
       node: (
-        <BandSection id={b.id} title={t(b.id, "title", b.title)} intro={t(b.id, "intro", "")}>
+        <BandSection id={b.id} title={t(b.id, "title", b.title)} intro={t(b.id, "intro", "")} from={country.slug}>
           <CountryItems items={sections[b.id] ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
         </BandSection>
       ),

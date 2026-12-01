@@ -38,7 +38,12 @@ export async function getPageContent(pageKey: string): Promise<PageSections> {
   if (res.status === 404) return {}; // no rows yet: the page falls back to default text
   if (!res.ok) throw new Error(`GET /pages/${pageKey} failed with status ${res.status}`);
   const data = await res.json();
-  return data.sections as PageSections;
+  const sections = data.sections as PageSections;
+  // Row ids for the Directus Visual Editor, flat: { "section.key": id } under the reserved section "__ids".
+  const ids: Record<string, string> = {};
+  for (const [section, keys] of Object.entries((data.ids ?? {}) as Record<string, Record<string, string>>))
+    for (const [key, id] of Object.entries(keys)) ids[`${section}.${key}`] = id;
+  return { ...sections, __ids: ids };
 }
 
 // Text of the /study-abroad pages. Shared defaults live in page_key = "study-abroad"; a country or a
@@ -120,8 +125,11 @@ export type SpecializationDetail = Specialization & {
 };
 
 // Returns null when the API says 404 (unknown or unpublished), so the page can show "not found".
-export async function getSubject(slug: string): Promise<SubjectDetail | null> {
-  const res = await get(`/subjects/${encodeURIComponent(slug)}`);
+// `country` (a country slug) swaps in that country's own blocks (subject_sections.country_id) where they exist.
+const countryQuery = (country?: string | null) => (country ? `?country=${encodeURIComponent(country)}` : "");
+
+export async function getSubject(slug: string, country?: string | null): Promise<SubjectDetail | null> {
+  const res = await get(`/subjects/${encodeURIComponent(slug)}${countryQuery(country)}`);
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GET /subjects/${slug} failed with status ${res.status}`);
   return res.json();
@@ -135,9 +143,9 @@ export async function getSpecialization(slug: string): Promise<SpecializationDet
 }
 
 // Never throws: if the API is down or older, the level page still shows its default content.
-export async function getLevelSections(subjectSlug: string, levelSlug: string): Promise<LevelPageSections> {
+export async function getLevelSections(subjectSlug: string, levelSlug: string, country?: string | null): Promise<LevelPageSections> {
   try {
-    const res = await get(`/subjects/${encodeURIComponent(subjectSlug)}/levels/${encodeURIComponent(levelSlug)}`);
+    const res = await get(`/subjects/${encodeURIComponent(subjectSlug)}/levels/${encodeURIComponent(levelSlug)}${countryQuery(country)}`);
     if (!res.ok) return {};
     return await res.json();
   } catch {
@@ -146,10 +154,10 @@ export async function getLevelSections(subjectSlug: string, levelSlug: string): 
 }
 
 // Extra content of one Specialization page (/subjects/engineering/civil-engineering). Never throws.
-export async function getSpecializationSections(subjectSlug: string, specSlug: string): Promise<LevelPageSections> {
+export async function getSpecializationSections(subjectSlug: string, specSlug: string, country?: string | null): Promise<LevelPageSections> {
   try {
     const res = await get(
-      `/subjects/${encodeURIComponent(subjectSlug)}/specializations/${encodeURIComponent(specSlug)}/sections`,
+      `/subjects/${encodeURIComponent(subjectSlug)}/specializations/${encodeURIComponent(specSlug)}/sections${countryQuery(country)}`,
     );
     if (!res.ok) return {};
     return await res.json();
@@ -164,10 +172,11 @@ export async function getSpecializationLevelSections(
   subjectSlug: string,
   specSlug: string,
   levelSlug: string,
+  country?: string | null,
 ): Promise<LevelPageSections> {
   try {
     const res = await get(
-      `/subjects/${encodeURIComponent(subjectSlug)}/specializations/${encodeURIComponent(specSlug)}/levels/${encodeURIComponent(levelSlug)}/sections`,
+      `/subjects/${encodeURIComponent(subjectSlug)}/specializations/${encodeURIComponent(specSlug)}/levels/${encodeURIComponent(levelSlug)}/sections${countryQuery(country)}`,
     );
     if (!res.ok) return {};
     return await res.json();
