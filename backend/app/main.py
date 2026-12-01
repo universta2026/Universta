@@ -16,7 +16,7 @@ app = FastAPI(title="Universta API")
 # Lets the Next.js website (and the browser) call this API.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=settings.cors_origins,
+    allow_origins=settings.all_origins,
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )

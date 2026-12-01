@@ -1,5 +1,10 @@
 // All calls to FastAPI live here. Pages and components never use fetch directly.
+// The one place the backend address is read. Set API_URL (e.g. https://<host>/api) in .env.local and in Vercel;
+// see frontend/.env.example. It is only used on the server (pages and API helpers run server-side), so it needs no NEXT_PUBLIC_ prefix.
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000/api";
+
+// ngrok shows a browser warning page to unknown clients; this header makes it pass the request straight through.
+const HEADERS: Record<string, string> = API_URL.includes("ngrok") ? { "ngrok-skip-browser-warning": "true" } : {};
 
 export type Specialization = {
   id: string;
@@ -24,7 +29,7 @@ export type PageSections = Record<string, Record<string, unknown>>;
 async function get(path: string) {
   // revalidate: 30 -> changes published in Directus appear within ~30 seconds
   // timeout: if the API (or its tunnel) hangs, give up after 8s instead of leaving the page loading forever
-  return fetch(`${API_URL}${path}`, { next: { revalidate: 30 }, signal: AbortSignal.timeout(8000) });
+  return fetch(`${API_URL}${path}`, { headers: HEADERS, next: { revalidate: 30 }, signal: AbortSignal.timeout(8000) });
 }
 
 export async function getSubjects(): Promise<Subject[]> {
