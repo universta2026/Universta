@@ -37,7 +37,7 @@ const shortName = (name: string) => name.replace(" & IT", "").replace(" & Manage
 // `from` is the country (if any); the text then says "in <country>" instead of "abroad".
 export default async function SubjectView({ subject, from }: { subject: SubjectDetail; from: Place | null }) {
   const where = from ? `in ${from.name}` : "abroad";
-  const scoped = !!from?.scoped; // /study-abroad/<country>/<subject>: no study levels, but the country's scholarships
+  const scoped = !!from?.scoped; // /study-abroad/<country>/<subject>: the country's scholarships, and no "where to study" comparison
   const [content, allSubjects, countrySections] = await Promise.all([
     getPageContent("subject-detail"), // editable headings, rows in Directus: page_key = "subject-detail"
     getSubjects().catch(() => []), // only used for the "Other subjects" links
@@ -94,7 +94,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
 
   const levels = getLevels(subject.study_levels); // Undergraduate / Postgraduate naming + MBA and PGDM
   const hasSpecs = subject.specializations.length > 0;
-  const hasLevels = levels.length > 0 && !scoped;
+  const hasLevels = levels.length > 0; // also inside a country: the level pages then show that country's own content
   const about = subject.about?.body ? subject.about : null;
   const why = subject.why?.body ? subject.why : null;
   const ad = subject.advertisement ?? null;
@@ -135,7 +135,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
                 <p>{plainText(subject.description) || `Explore studying ${subject.name} ${where}.`}</p>
                 <p className="muted">
                   Studying {short} {where} gives you access to specialist teaching, industry links and a global network. Below
-                  you’ll find the {scoped ? "specializations you can study, the universities that offer them, the scholarships available" : "levels you can study, the universities that offer it, what it costs in each country"}, and where
+                  you’ll find the {scoped ? "specializations and study levels you can choose, the universities that offer them, the scholarships available" : "levels you can study, the universities that offer it, what it costs in each country"}, and where
                   it can take your career.
                 </p>
               </>
