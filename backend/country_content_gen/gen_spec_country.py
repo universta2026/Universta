@@ -7,8 +7,11 @@ import gen_country_subjects as g
 slug = sys.argv[1]
 c = g.C[slug] if slug in g.C else None
 if c is None:
-    import batch2, batch3  # noqa  (these also write their own files; harmless)
-    c = {**batch2.C, **batch3.C}[slug]
+    import importlib, glob  # batchN modules (importing one also rewrites its subject seed; harmless)
+    allc = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "batch*.py"))):
+        allc.update(importlib.import_module(os.path.basename(f)[:-3]).C)
+    c = allc[slug]
 cname = c["name"]
 
 sql = """select json_agg(t) from (
