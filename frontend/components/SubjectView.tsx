@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap, Award } from "lucide-react";
+import { ArrowRight, BookOpen, Plane, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap, Award } from "lucide-react";
 import CountryItems from "@/components/CountryItems";
 import HomeCountryBlock from "@/components/HomeCountryBlock";
 import SpecializationGrid from "@/components/SpecializationGrid";
-import SaveButton from "@/components/SaveButton";
 import SubNav from "@/components/SubNav";
 import SubjectIcon from "@/components/SubjectIcon";
 import RichText from "@/components/RichText";
@@ -117,7 +116,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
     { id: "courses", label: "Courses", show: courses.length > 0 },
     { id: "universities", label: "Universities", show: true },
     { id: "scholarships", label: "Scholarships", show: scoped },
-    { id: "destinations", label: "Where to study", show: true },
+    { id: "destinations", label: "Where to study", show: !scoped },
     { id: "careers", label: "Careers", show: true },
     { id: "faq", label: "FAQ", show: true },
   ].filter((t) => t.show);
@@ -136,13 +135,13 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
                 <p>{plainText(subject.description) || `Explore studying ${subject.name} ${where}.`}</p>
                 <p className="muted">
                   Studying {short} {where} gives you access to specialist teaching, industry links and a global network. Below
-                  you’ll find the levels you can study, the universities that offer it, what it costs in each country, and where
+                  you’ll find the {scoped ? "specializations you can study, the universities that offer them, the scholarships available" : "levels you can study, the universities that offer it, what it costs in each country"}, and where
                   it can take your career.
                 </p>
               </>
             )}
           </div>
-          <StatCards />
+          <StatCards inCountry={scoped} />
         </>
       ),
     },
@@ -238,16 +237,21 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
             id: "scholarships",
             title: text(content, "scholarships", "title", `${short} scholarships in ${from.name}`),
             intro: text(content, "scholarships", "intro", "Funding open to international students."),
-            children:
-              scholarships.length > 0 ? (
-                <CountryItems items={scholarships} sponsored="Sponsored" from={from.slug} />
-              ) : (
-                <Note>No scholarships listed yet for {from.name}. Talk to an expert and we will find the latest options for you.</Note>
-              ),
+            children: (
+              <>
+                {scholarships.length > 0 ? (
+                  <CountryItems items={scholarships} sponsored="Sponsored" from={from.slug} />
+                ) : (
+                  <Note>No scholarships listed yet for {from.name}. Talk to an expert and we will find the latest options for you.</Note>
+                )}
+                <HomeCountryBlock variant="banner" field={short} subject={subject.slug} destination={from.slug} />
+              </>
+            ),
           },
         ]
       : []),
-    {
+    // Inside one country the "where to study" comparison is meaningless: the visitor has already chosen.
+    ...(scoped ? [] : [{
       id: "destinations",
       title: copy.destTitle,
       intro: copy.destIntro,
@@ -269,10 +273,10 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
             </div>
           )}
           <CostTable lastCol="post-study" />
-          <HomeCountryBlock variant="banner" field={short} subject={subject.slug} destination={from?.scoped ? from.slug : undefined} />
+          <HomeCountryBlock variant="banner" field={short} subject={subject.slug} />
         </>
       ),
-    },
+    }]),
     { id: "careers", title: copy.careersTitle, intro: copy.careersIntro, children: <CareersTable /> },
     { id: "faq", title: copy.faqTitle, children: <Faq items={fieldFaq(short)} /> },
   ];
@@ -290,18 +294,10 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
         tile={<SubjectIcon name={subject.icon_key} slug={subject.slug} size="lg" />}
         title={
           <>
-            Study <span className="hl">{subject.name}</span> {where}
+            Study <span className="hl">{subject.name}</span> {from ? <>in <span className="hl">{from.name}</span></> : where}
           </>
         }
         lead={plainText(subject.description) || undefined}
-        actions={
-          <>
-            <SaveButton item={{ kind: "subject", title: subject.name, subject: { slug: subject.slug, name: subject.name }, country: from ?? undefined }} />
-            <a className="btn btn-dark" href="#advice">
-              Talk to an expert
-            </a>
-          </>
-        }
         facts={[
           scoped
             ? { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> }
@@ -319,7 +315,9 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
         items={[
           { icon: Award, title: "Scholarships", desc: `Funding for ${short} students`, key: "scholarships" },
           { icon: FileCheck, title: "Pick your test", desc: "IELTS, TOEFL, PTE, GRE", key: "exams" },
-          { icon: Globe, title: "Compare countries", desc: "Costs, intakes, work rights", key: "study-abroad" },
+          scoped
+            ? { icon: Plane, title: "Student visa", desc: "Step-by-step guides", key: "student-visa" }
+            : { icon: Globe, title: "Compare countries", desc: "Costs, intakes, work rights", key: "study-abroad" },
           { icon: MessageCircle, title: "Find a consultant", desc: "Verified, reviewed advisers", key: "consultants" },
         ]}
       />

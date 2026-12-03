@@ -31,9 +31,6 @@ export default async function CountrySubjectsPage({ params }: Props) {
   const t = (section: string, key: string, fallback: string) => fill(text(content, section, key, fallback), v);
 
   const specCount = subjects.reduce((n, s) => n + s.specializations.length, 0);
-  const featured = subjects.flatMap((s) =>
-    s.specializations.filter((sp) => sp.is_featured).map((sp) => ({ ...sp, subjectName: s.name, subjectSlug: s.slug })),
-  );
 
   const items: BandItem[] = [
     {
@@ -51,36 +48,10 @@ export default async function CountrySubjectsPage({ params }: Props) {
         />
       ),
     },
-    ...(featured.length > 0
-      ? [
-          {
-            id: "popular",
-            title: t("popular", "title", "What students are exploring"),
-            intro: t("popular", "intro", "") || undefined,
-            children: (
-              <div className="grid g-4">
-                {featured.slice(0, 8).map((f) => (
-                  <Link className="card" href={subjectHref(`${f.subjectSlug}/${f.slug}`, place)} key={f.id}>
-                    <span className="caption">{f.subjectName}</span>
-                    <h3 className="card-title mt-2">{f.name}</h3>
-                    <div className="card-meta mt-4">
-                      <span>
-                        <Landmark className="ico" aria-hidden />
-                        <Ph>N</Ph> universities
-                      </span>
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            ),
-          },
-        ]
-      : []),
   ];
 
   const nav = [
     { id: "all-subjects", label: t("nav", "all", "All subjects") },
-    ...(featured.length > 0 ? [{ id: "popular", label: t("nav", "popular", "Popular") }] : []),
   ];
 
   return (

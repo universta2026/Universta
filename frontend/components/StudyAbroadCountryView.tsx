@@ -7,7 +7,6 @@ import CountryItems from "@/components/CountryItems";
 import Ph from "@/components/Ph";
 import HomeCountryPicker from "@/components/HomeCountryPicker";
 import RichText from "@/components/RichText";
-import SaveButton from "@/components/SaveButton";
 import SubNav from "@/components/SubNav";
 import { Band, LeadBand, DetailHero, Faq, NextStepsBand, withHighlight } from "@/components/ui";
 import type { Country, CountrySections, PageSections, SectionItem, Subject } from "@/lib/api";
@@ -107,7 +106,7 @@ export default function StudyAbroadCountryView({
           {
             key: "faq",
             node: (
-              <BandSection id="faq" title={t("faq", "title", "Studying in {country}")}>
+              <BandSection id="faq" title={t("faq", "title", "Frequently asked questions")}>
                 <Faq items={faq} />
               </BandSection>
             ),
@@ -127,14 +126,6 @@ export default function StudyAbroadCountryView({
         />
       );
     if (i === 2) return <AdSlot size="wide" />;
-    if (i === 4)
-      return (
-        <CtaStrip
-          title={t("cta", "apply_title", `Ready to apply to ${country.name}?`)}
-          text={t("cta", "apply_text", "An adviser can check your eligibility, documents and deadlines, free of charge.")}
-          primary={t("cta", "apply_button", "Start my application")}
-        />
-      );
     if (i === 5) return <AdSlot />;
     return null;
   };
@@ -151,14 +142,6 @@ export default function StudyAbroadCountryView({
         tile={<CountryTile code={country.country_code} />}
         title={withHighlight(fill(text(content, "hero", "title", "Study in {country}"), { ...v, country: `{${country.name}}` }))}
         lead={lead || undefined}
-        actions={
-          <>
-            <SaveButton item={{ kind: "country", title: `Study in ${country.name}`, country: { slug: country.slug, name: country.name, code: country.country_code } }} />
-            <a className="btn btn-dark" href="#advice">
-              {t("hero", "cta", "Talk to an expert")}
-            </a>
-          </>
-        }
         facts={[
           {
             icon: Globe,

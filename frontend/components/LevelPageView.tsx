@@ -7,13 +7,14 @@ import RichText from "@/components/RichText";
 import { itemEdit } from "@/lib/visual-editing";
 import { plainText } from "@/lib/plain-text";
 import type { LevelPageSections, Specialization, StudyLevel } from "@/lib/api";
+import { getCountrySections } from "@/lib/api";
+import CountryItems from "./CountryItems";
 import SectionBands, { type BandItem } from "./SectionBands";
 import { AdBlock, CtaBlock, SectionCards } from "./SubjectBlocks";
 import { inlineLevel, levelKindOf, type LevelKind } from "@/lib/levels";
 import type { LeadContext } from "./LeadForm";
 import { subjectHref, type Place } from "@/lib/place";
 import HomeCountryBlock from "./HomeCountryBlock";
-import SaveButton from "./SaveButton";
 import SubjectIcon from "./SubjectIcon";
 import SubNav from "./SubNav";
 import { LeadBand, CostTable, DetailHero, Faq, hrefFor, Note, NextStepsBand, Ph, Ticks } from "./ui";
@@ -74,7 +75,7 @@ function requirements(kind: LevelKind): ReactNode[] {
   return ["Previous qualification at the right level", ielts, "Personal statement"];
 }
 
-export default function LevelPageView({
+export default async function LevelPageView({
   crumbs,
   fieldName,
   level,
@@ -100,6 +101,8 @@ export default function LevelPageView({
   place?: Place | null; // country the visitor came from; text says "in <country>" instead of "abroad"
 }) {
   const where = place ? `in ${place.name}` : "abroad";
+  const scoped = !!place?.scoped; // inside one country: no cross-country comparison sections
+  const scholarships = scoped && place ? ((await getCountrySections(place.slug).catch(() => null))?.scholarships ?? []) : [];
   const kind = levelKindOf(level);
   const duration = level.duration ?? undefined;
   const lvl = inlineLevel(level.name);
@@ -166,7 +169,7 @@ export default function LevelPageView({
     ...(industries.length > 0 ? [{ id: "industries", title: `Popular industries for ${lvl} in ${fieldName}`, children: <SectionCards items={industries} /> }] : []),
     ...(companies.length > 0 ? [{ id: "companies", title: `Popular companies for ${lvl} in ${fieldName}`, children: <SectionCards items={companies} /> }] : []),
     ...(courses.length > 0 ? [{ id: "courses", title: `Recommended ${lvl} courses in ${fieldName}`, children: <SectionCards items={courses} linkLabel="View course" /> }] : []),
-    ...(destinations.length > 0 ? [{ id: "destinations", title: `Recommended destinations to study ${lvl} ${fieldName}`, children: <SectionCards items={destinations} linkLabel="Learn more" flags /> }] : []),
+    ...(!scoped && destinations.length > 0 ? [{ id: "destinations", title: `Recommended destinations to study ${lvl} ${fieldName}`, children: <SectionCards items={destinations} linkLabel="Learn more" flags /> }] : []),
     ...(universities.length > 0 ? [{ id: "universities", title: `Recommended universities for ${lvl} in ${fieldName}`, children: <SectionCards items={universities} linkLabel="Visit university" /> }] : []),
     ...(!hasProgrammes
       ? [
@@ -209,19 +212,37 @@ export default function LevelPageView({
         </>
       ),
     },
+    ...(scoped
+      ? []
+      : [
+          {
+            id: "costs",
+            title: "Costs by country",
+            intro: `Yearly tuition and living costs for ${lvl} study in ${fieldName}.`,
+            children: (
+              <>
+                <CostTable lastCol="duration" />
+                {subjectSlug && <HomeCountryBlock variant="banner" field={fieldName} subject={subjectSlug} spec={specSlug} level={level.slug} />}
+              </>
+            ),
+          },
+        ]),
     {
-      id: "costs",
-      title: "Costs by country",
-      intro: `Yearly tuition and living costs for ${lvl} study in ${fieldName}.`,
+      id: "scholarships",
+      title: scoped && place ? `Scholarships for ${lvl} students in ${place.name}` : `Scholarships for ${lvl} students`,
       children: (
         <>
-          <CostTable lastCol="duration" />
-          {subjectSlug && <HomeCountryBlock variant="banner" field={fieldName} subject={subjectSlug} spec={specSlug} level={level.slug} destination={place?.scoped ? place.slug : undefined} />}
+          {scoped && scholarships.length > 0 ? (
+            <CountryItems items={scholarships} sponsored="Sponsored" from={place!.slug} />
+          ) : (
+            <Note>{scoped && place ? `No scholarships listed yet for ${place.name}. Talk to an expert and we will find the latest options for you.` : "Scholarships for this level will appear here."}</Note>
+          )}
+          {/* Inside a country there is no costs block to hold the international-student link, so it sits here. */}
+          {scoped && subjectSlug && <HomeCountryBlock variant="banner" field={fieldName} subject={subjectSlug} spec={specSlug} level={level.slug} destination={place!.slug} />}
         </>
       ),
     },
-    { id: "scholarships", title: `Scholarships for ${lvl} students`, children: <Note>Scholarships for this level will appear here.</Note> },
-    {
+    ...(scoped ? [] : [{
       id: "careers",
       title: "Where it can take you",
       children: (
@@ -234,7 +255,7 @@ export default function LevelPageView({
           ))}
         </div>
       ),
-    },
+    }]),
     {
       id: "faq",
       title: "Frequently asked questions",
@@ -244,7 +265,9 @@ export default function LevelPageView({
             {
               q: `How long does ${lvl} study in ${fieldName} take?`,
               a: duration
-                ? `Usually ${duration}. Length can differ by country - in the UK many postgraduate degrees take one year; in the US and Canada they often take two.`
+                ? scoped
+                  ? `Usually ${duration}. Length can differ by university - check each programme page.`
+                  : `Usually ${duration}. Length can differ by country - in the UK many postgraduate degrees take one year; in the US and Canada they often take two.`
                 : "Length differs by country and university - check each programme page.",
             },
             {
@@ -269,18 +292,10 @@ export default function LevelPageView({
         tile={<SubjectIcon name={iconKey} slug={subjectSlug} size="lg" />}
         title={
           <>
-            Study {level.name} in <span className="hl">{fieldName}</span> {where}
+            Study <span className="hl">{level.name}</span> in <span className="hl">{fieldName}</span> {place ? <>in <span className="hl">{place.name}</span></> : where}
           </>
         }
         lead={`Compare ${level.name} programmes in ${fieldName} ${place ? `in ${place.name}` : "across countries"} - entry requirements, costs, intakes and scholarships in one place.`}
-        actions={
-          <>
-            <SaveButton item={{ kind: "level", title: `${level.name} in ${fieldName}`, subject: subjectSlug ? { slug: subjectSlug, name: fieldName } : undefined, country: place ?? undefined }} />
-            <a className="btn btn-dark" href="#advice">
-              Talk to an expert
-            </a>
-          </>
-        }
         facts={[
           { icon: Clock, label: "Duration", value: duration ?? <Ph>DURATION</Ph> },
           { icon: GraduationCap, label: "Entry", value: entryLabel[kind] },
@@ -313,13 +328,13 @@ export default function LevelPageView({
           { id: "industries", label: "Industries", show: industries.length > 0 },
           { id: "companies", label: "Companies", show: companies.length > 0 },
           { id: "courses", label: "Courses", show: courses.length > 0 },
-          { id: "destinations", label: "Where to study", show: destinations.length > 0 },
+          { id: "destinations", label: "Where to study", show: !scoped && destinations.length > 0 },
           { id: "universities", label: "Universities", show: universities.length > 0 },
           { id: "programmes", label: "Programmes", show: !hasProgrammes },
           { id: "requirements", label: "Entry requirements", show: true },
-          { id: "costs", label: "Costs", show: true },
+          { id: "costs", label: "Costs", show: !scoped },
           { id: "scholarships", label: "Scholarships", show: true },
-          { id: "careers", label: "Careers", show: true },
+          { id: "careers", label: "Careers", show: !scoped },
           { id: "faq", label: "FAQ", show: true },
         ].filter((t) => t.show)}
       />

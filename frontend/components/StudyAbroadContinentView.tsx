@@ -95,7 +95,7 @@ export default function StudyAbroadContinentView({
             )}
 
             {faq.length > 0 && (
-              <Section id="faq" title={t("faq", "title", "Studying in {continent}")}>
+              <Section id="faq" title={t("faq", "title", "Frequently asked questions")}>
                 <Faq items={faq} />
               </Section>
             )}

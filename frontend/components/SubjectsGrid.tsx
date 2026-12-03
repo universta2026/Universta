@@ -6,6 +6,7 @@ import { Search } from "lucide-react";
 import type { Subject } from "@/lib/api";
 import { plainText } from "@/lib/plain-text";
 import { subjectHref, type Place } from "@/lib/place";
+import { internationalHref } from "@/lib/eligibility";
 import SubjectIcon from "./SubjectIcon";
 
 // Search box + the subject cards, for use inside a section band (the page hero and headings come from the shared layout).
@@ -15,11 +16,13 @@ export default function SubjectsGrid({
   place,
   searchPlaceholder,
   emptyMessage,
+  pair,
 }: {
   subjects: Subject[];
   place?: Place | null;
   searchPlaceholder: string;
   emptyMessage: string;
+  pair?: { destination: string; from: string }; // "students from <from> studying in <destination>": links open that pair's subject pages
 }) {
   const [query, setQuery] = useState("");
 
@@ -65,7 +68,7 @@ export default function SubjectsGrid({
                   <SubjectIcon name={s.icon_key} slug={s.slug} />
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <h3 className="card-title">
-                      <Link className="stretched" href={subjectHref(s.slug, place)} style={{ color: "inherit" }}>
+                      <Link className="stretched" href={pair ? internationalHref({ subject: s.slug, ...pair }) : subjectHref(s.slug, place)} style={{ color: "inherit" }}>
                         {s.name}
                       </Link>
                     </h3>
@@ -73,7 +76,7 @@ export default function SubjectsGrid({
                     {shown.length > 0 && (
                       <div className="tags mt-4 above">
                         {shown.map((sp) => (
-                          <Link key={sp.id} className="tag tag-link" href={subjectHref(`${s.slug}/${sp.slug}`, place)}>
+                          <Link key={sp.id} className="tag tag-link" href={pair ? internationalHref({ subject: s.slug, spec: sp.slug, ...pair }) : subjectHref(`${s.slug}/${sp.slug}`, place)}>
                             {sp.name}
                           </Link>
                         ))}
