@@ -6,12 +6,15 @@ import { Flag } from "./Flag";
 import { DIAL_CODES, detectCountry } from "./phone-codes";
 import { EDUCATION_OPTIONS, LEAD_DESTINATIONS } from "./site-config";
 
-// "Talk to an expert" lead form shown as a 4-step quiz in the hero, one friendly step at a time:
+// Lead form ("Talk to an expert") shown as a 4-step quiz in the hero, one friendly step at a time:
 // dream country, preferred intake, highest education (completed / pursuing), then one last step for name, phone and email.
 // DESIGN ONLY for now: like LeadForm, nothing is sent to the backend yet. Send `answers` and the contact
 // fields from finish() when the enquiries endpoint exists.
 const NOT_SURE = "Not sure yet";
 const TOTAL = 4;
+
+// The question of each step is the heading at the top of the card (next to the back button).
+const HEADINGS = ["Choose your dream country", "Preferred intake", "Highest education completed / pursuing", "Great choices! How do we reach you?"];
 
 type Dest = { name: string; code?: string | null; popular?: boolean };
 
@@ -39,8 +42,12 @@ export default function HeroQuiz({
   // Popular countries are flagged in the backend; until any are, fall back to the usual lead-form destinations.
   const popular = useMemo(() => {
     const flagged = destinations.filter((c) => c.popular);
-    return flagged.length > 0 ? flagged : destinations.filter((c) => LEAD_DESTINATIONS.includes(c.name)).slice(0, 6);
-  }, [destinations]);
+    const base = flagged.length > 0 ? flagged : destinations.filter((c) => LEAD_DESTINATIONS.includes(c.name)).slice(0, 6);
+    // The first popular country is the one the visitor wants to study in: the country the page is about
+    // (also on the international-student pages: a student from India reading about France gets France first).
+    const lead = destinations.find((c) => c.name === destination);
+    return lead ? [lead, ...base.filter((c) => c !== lead)] : base;
+  }, [destinations, destination]);
   const rest = q ? countries : destinations.filter((c) => !popular.includes(c));
   const row = (c: Dest) => (
     <button
@@ -83,7 +90,7 @@ export default function HeroQuiz({
                 <ArrowLeft className="ico" aria-hidden />
               </button>
             )}
-            <span className="hq-title">Talk to an expert</span>
+            <h3 className="hq-q">{HEADINGS[i]}</h3>
           </div>
           <div className="hq-bar" aria-hidden>
             {Array.from({ length: TOTAL }, (_, n) => (
@@ -93,7 +100,6 @@ export default function HeroQuiz({
 
           {i === 0 && (
             <div key="dest" className="hq-step">
-              <h3 className="hq-q">Choose your dream country</h3>
               <div className="hq-search">
                 <Search className="ico" aria-hidden />
                 <input
@@ -124,7 +130,6 @@ export default function HeroQuiz({
 
           {i === 1 && (
             <div key="intake" className="hq-step">
-              <h3 className="hq-q">Preferred intake</h3>
               <p className="hq-sub">When would you like to start?</p>
               <div className="hq-opts">
                 {[...intakes, NOT_SURE].map((o) => (
@@ -141,7 +146,6 @@ export default function HeroQuiz({
 
           {i === 2 && (
             <div key="education" className="hq-step">
-              <h3 className="hq-q">Highest education completed / pursuing</h3>
               <div className="hq-opts">
                 {EDUCATION_OPTIONS.map((o) => (
                   <button key={o} type="button" className={`hq-opt${answers.education === o ? " is-on" : ""}`} onClick={() => pick("education", o)}>
@@ -157,7 +161,6 @@ export default function HeroQuiz({
 
           {i === 3 && (
             <form key="contact" className="hq-step" onSubmit={finish}>
-              <h3 className="hq-q">Great choices! How do we reach you?</h3>
               <div className="hq-fields">
                 <input
                   className="input"

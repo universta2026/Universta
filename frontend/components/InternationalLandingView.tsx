@@ -68,7 +68,7 @@ export default async function InternationalLandingView(props: InternationalLandi
   const countryHref = (from: string) => internationalHref({ ...scope, from });
 
   const copy = {
-    title: fill(text(content, "landing", "title", "Study {focus} abroad as an international student"), { ...v, subject: `{${subject.name}}`, focus: `{${focusLabel}}` }),
+    title: fill(text(content, "landing", "title", "Study {focus} abroad as an {international student}"), { ...v, subject: `{${subject.name}}`, focus: `{${focusLabel}}` }),
     intro: fill(text(content, "landing", "intro", "Tell us where you are from. We’ll show the countries, fields and entry requirements open to you."), v),
     placeholder: text(content, "landing", "search_placeholder", "Search your home country to study {focus} abroad"),
     popularTitle: fill(text(content, "landing", "popular_title", "Popular countries"), v),

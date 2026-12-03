@@ -4,8 +4,7 @@ import { notFound } from "next/navigation";
 import { Award, FileCheck, Globe, MessageCircle, Plane } from "lucide-react";
 import HomeCountryPicker from "@/components/HomeCountryPicker";
 import { CountryTile } from "@/components/PlaceTile";
-import PopularCountries from "@/components/PopularCountries";
-import SaveButton from "@/components/SaveButton";
+import PopularHomeCountries from "@/components/PopularHomeCountries";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import { getCountries, getStudyAbroadContent, getStudyLevels, getSubjects, text } from "@/lib/api";
@@ -56,8 +55,9 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
     focus ? internationalHref({ subject: focus.subject.slug, spec: focus.spec?.slug, level: focus.level?.slug, from: home, destination: country.slug }) : `${base}/international-students/${home}`;
 
   const homes = countries.filter((c) => c.slug !== country.slug);
-  // The home country (India) is always the first popular country, then the others flagged popular in the backend.
-  const popular = [...homes.filter((c) => c.slug === HOME_COUNTRY_SLUG), ...homes.filter((c) => c.is_popular && c.slug !== HOME_COUNTRY_SLUG)].map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: pairHref(c.slug) }));
+  // Every possible home country with its link; PopularHomeCountries picks the popular ones and puts the visitor's own
+  // country (by location) first. Without a location hint India is first, then the others flagged popular in the backend.
+  const choices = homes.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: pairHref(c.slug), popular: c.is_popular }));
   const faq = [
     {
       q: t("q1", "Can international students study in {country}?"),
@@ -106,17 +106,14 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
             focus={label || country.name}
             countries={homes.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
           />
-          {/* Hidden only when there is no home country and none flagged popular. */}
-          {popular.length > 0 && (
-            <div className="mt-8">
-              <h3 className="t-h3 mb-4">{t("popular_title", "Popular countries")}</h3>
-              <PopularCountries countries={popular} />
-            </div>
-          )}
+          <div className="mt-8">
+            <h3 className="t-h3 mb-4">{t("popular_title", "Popular countries")}</h3>
+            <PopularHomeCountries countries={choices} defaultSlug={HOME_COUNTRY_SLUG} />
+          </div>
         </>
       ),
     },
-    { id: "faq", title: t("faq_title", "Studying in {country} as an international student"), children: <Faq items={faq} /> },
+    { id: "faq", title: t("faq_title", "Frequently asked questions"), children: <Faq items={faq} /> },
   ];
 
   return (
@@ -137,16 +134,8 @@ export default async function StudyAbroadInternationalView({ slug, focus: f }: {
           { label: t("crumb", "International students") },
         ]}
         tile={focus ? <SubjectIcon name={focus.subject.icon_key} slug={focus.subject.slug} size="lg" /> : <CountryTile code={country.country_code} />}
-        title={withHighlight(focus ? fill(text(content, "intl", "subject_title", "Study {focus} in {country} as an international student"), { focus: label, country: `{${country.name}}` }) : fill(text(content, "intl", "title", "Study in {country} as an international student"), { country: `{${country.name}}` }))}
+        title={withHighlight(focus ? fill(text(content, "intl", "subject_title", "Study {focus} in {country} as an {international student}"), { focus: `{${label}}`, country: `{${country.name}}` }) : fill(text(content, "intl", "title", "Study in {country} as an {international student}"), { country: `{${country.name}}` }))}
         lead={focus ? t("subject_intro", "Tell us where you are from. We will show what you need to study {focus} in {country}: eligibility, exams, applications, the student visa, costs and scholarships.") : t("intro", "Tell us where you are from. We will show what you need to study in {country}: eligibility, exams, applications, the student visa, costs and scholarships.")}
-        actions={
-          <>
-            <SaveButton item={{ kind: "country-intl", title: focus ? `${label} in ${country.name} as an international student` : `${country.name} as an international student`, country: { slug: country.slug, name: country.name, code: country.country_code } }} />
-            <a className="btn btn-dark" href="#advice">
-              {text(content, "hero", "cta", "Talk to an expert")}
-            </a>
-          </>
-        }
         destination={country.name}
         facts={[
           { icon: Globe, label: t("home_label", "Home countries"), value: `${homes.length} countries` },

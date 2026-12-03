@@ -1,6 +1,6 @@
 // Specialization page body. Used by /subjects/[slug]/[specialization] (see that route).
 import Link from "next/link";
-import { ArrowRight, Award, BookOpen, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap } from "lucide-react";
+import { ArrowRight, Award, BookOpen, Plane, FileCheck, Globe, Landmark, Layers, MessageCircle, GraduationCap } from "lucide-react";
 import RichText from "@/components/RichText";
 import { itemEdit } from "@/lib/visual-editing";
 import { plainText } from "@/lib/plain-text";
@@ -9,7 +9,6 @@ import type { LeadContext } from "./LeadForm";
 import SectionBands, { type BandItem } from "./SectionBands";
 import { AdBlock, CtaBlock, SectionCards } from "./SubjectBlocks";
 import HomeCountryBlock from "./HomeCountryBlock";
-import SaveButton from "./SaveButton";
 import SubNav from "./SubNav";
 import SubjectIcon from "./SubjectIcon";
 import { subjectHref, type Place } from "@/lib/place";
@@ -43,6 +42,7 @@ export default function SpecializationView({
   sections?: LevelPageSections; // CMS blocks (subject_sections rows for this specialization)
 }) {
   const where = place ? `in ${place.name}` : "abroad";
+  const scoped = !!place?.scoped; // inside one country: no cross-country comparison sections
   const about = sections.about?.body ? sections.about : null;
   const why = sections.why?.body ? sections.why : null;
   const industries = sections.industries ?? [];
@@ -71,13 +71,13 @@ export default function SpecializationView({
                 <p>{intro}</p>
                 <p className="muted">
                   Studying {spec.name} {where} gives you access to specialist teaching, industry links and a global network.
-                  Below you’ll find the levels you can study, the universities that offer it, what it costs in each country,
+                  Below you’ll find the levels you can study, the universities that offer it{scoped ? "" : ", what it costs in each country"},
                   and where it can take your career.
                 </p>
               </>
             )}
           </div>
-          <StatCards />
+          <StatCards inCountry={scoped} />
         </>
       ),
     },
@@ -111,7 +111,7 @@ export default function SpecializationView({
         ]
       : []),
     ...(courses.length > 0 ? [{ id: "courses", title: `Recommended courses in ${spec.name}`, children: <SectionCards items={courses} linkLabel="View course" /> }] : []),
-    {
+    ...(scoped ? [] : [{
       id: "destinations",
       title: `Recommended destinations to study ${spec.name}`,
       intro: "Costs are typical yearly ranges. Check each university for exact fees.",
@@ -123,7 +123,7 @@ export default function SpecializationView({
             </div>
           )}
           <CostTable lastCol="post-study" />
-          <HomeCountryBlock variant="banner" field={spec.name} subject={subject.slug} spec={spec.slug} destination={place?.scoped ? place.slug : undefined} />
+          <HomeCountryBlock variant="banner" field={spec.name} subject={subject.slug} spec={spec.slug} />
         </>
       ),
       extra: (ad || cta) && (
@@ -132,7 +132,7 @@ export default function SpecializationView({
           {cta && <CtaBlock item={cta} />}
         </>
       ),
-    },
+    }]),
     {
       id: "universities",
       title: `Recommended universities for ${spec.name}`,
@@ -149,10 +149,18 @@ export default function SpecializationView({
               Browse all universities
             </a>
           </div>
+          {/* Inside a country the international-student link has no destinations block to live in, so it sits here. */}
+          {scoped && <HomeCountryBlock variant="banner" field={spec.name} subject={subject.slug} spec={spec.slug} destination={place!.slug} />}
+        </>
+      ),
+      extra: scoped && (ad || cta) && (
+        <>
+          {ad && <AdBlock item={ad} />}
+          {cta && <CtaBlock item={cta} />}
         </>
       ),
     },
-    {
+    ...(scoped ? [] : [{
       id: "learn",
       title: "What you’ll study",
       intro: "Typical modules. Exact content varies by university - check each course page.",
@@ -168,7 +176,7 @@ export default function SpecializationView({
           ))}
         </div>
       ),
-    },
+    }]),
     {
       id: "careers",
       title: "Careers and salaries",
@@ -192,18 +200,10 @@ export default function SpecializationView({
         tile={<SubjectIcon name={subject.icon_key} slug={subject.slug} size="lg" />}
         title={
           <>
-            Study <span className="hl">{spec.name}</span> {where}
+            Study <span className="hl">{spec.name}</span> {place ? <>in <span className="hl">{place.name}</span></> : where}
           </>
         }
         lead={intro}
-        actions={
-          <>
-            <SaveButton item={{ kind: "specialization", title: spec.name, detail: subject.name, subject: { slug: subject.slug, name: subject.name }, country: place ?? undefined }} />
-            <a className="btn btn-dark" href="#advice">
-              Talk to an expert
-            </a>
-          </>
-        }
         facts={[
           { icon: Layers, label: "Levels", value: levels.length > 0 ? `${levels.length} levels` : <Ph>N</Ph> },
           { icon: BookOpen, label: "Subject", value: <Link className="fact-link" href={subjectHref(`${subject.slug}`, place)}>{subject.name}</Link> },
@@ -219,9 +219,9 @@ export default function SpecializationView({
           { id: "companies", label: "Companies", show: companies.length > 0 },
           { id: "levels", label: "Study levels", show: levels.length > 0 },
           { id: "courses", label: "Courses", show: courses.length > 0 },
-          { id: "destinations", label: "Where to study", show: true },
+          { id: "destinations", label: "Where to study", show: !scoped },
           { id: "universities", label: "Universities", show: true },
-          { id: "learn", label: "What you’ll study", show: true },
+          { id: "learn", label: "What you’ll study", show: !scoped },
           { id: "careers", label: "Careers", show: true },
           { id: "faq", label: "FAQ", show: true },
         ].filter((t) => t.show)}
@@ -233,7 +233,9 @@ export default function SpecializationView({
         items={[
           { icon: Award, title: "Scholarships", desc: `Funding for ${spec.name} students`, key: "scholarships" },
           { icon: FileCheck, title: "Pick your test", desc: "IELTS, TOEFL, PTE, GRE", key: "exams" },
-          { icon: Globe, title: "Compare countries", desc: "Costs, intakes, work rights", key: "study-abroad" },
+          scoped
+            ? { icon: Plane, title: "Student visa", desc: "Step-by-step guides", key: "student-visa" }
+            : { icon: Globe, title: "Compare countries", desc: "Costs, intakes, work rights", key: "study-abroad" },
           { icon: MessageCircle, title: "Find a consultant", desc: "Verified, reviewed advisers", key: "consultants" },
         ]}
       />

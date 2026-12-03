@@ -75,7 +75,7 @@ export default async function InternationalCountryView({ slug, country, spec: sp
           { label: home.name },
         ]}
         tile={<SubjectIcon name={subject.icon_key} slug={subject.slug} size="lg" />}
-        title={withHighlight(fill(text(content, "country", "title", "Study {focus} abroad from {country}"), { ...v, focus: `{${v.focus}}` }))}
+        title={withHighlight(fill(text(content, "country", "title", "Study {focus} abroad from {country}"), { ...v, focus: `{${v.focus}}`, country: `{${v.country}}` }))}
         lead={t("country", "intro", "Everything open to a student from {country}: where you can study {focus}, and which other fields you can apply for.")}
         actions={
           <>
@@ -172,7 +172,7 @@ export default async function InternationalCountryView({ slug, country, spec: sp
             )}
 
             {faq.length > 0 && (
-              <Section id="faq" title={t("faq", "title", "Studying abroad from {country}")}>
+              <Section id="faq" title={t("faq", "title", "Frequently asked questions")}>
                 <Faq items={faq} />
               </Section>
             )}

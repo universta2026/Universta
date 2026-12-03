@@ -2,12 +2,12 @@ import type { ReactNode } from "react";
 import { AdSlot, BandSection, CtaStrip } from "./CountryBlocks";
 import { Band } from "./ui";
 
-export type BandItem = { id: string; title: string; intro?: string | null; children: ReactNode; extra?: ReactNode };
+export type BandItem = { id: string; title: string; intro?: string | null; children: ReactNode; extra?: ReactNode; viewAll?: string };
 
 // The study-abroad page layout for any page made of sections: each section is a full-width band
 // (white / light blue alternating, big page number in the corner), with call-to-action strips and
 // ad slots slotted in between by position. Pass only the sections that should show.
-export default function SectionBands({ items, about }: { items: BandItem[]; about: string }) {
+export default function SectionBands({ items, about, from }: { items: BandItem[]; about: string; from?: string }) {
   const extras = (i: number): ReactNode => {
     if (i === 1)
       return (
@@ -19,14 +19,6 @@ export default function SectionBands({ items, about }: { items: BandItem[]; abou
         />
       );
     if (i === 2) return <AdSlot size="wide" />;
-    if (i === 4)
-      return (
-        <CtaStrip
-          title={`Ready to apply for ${about}?`}
-          text="An adviser can check your eligibility, documents and deadlines, free of charge."
-          primary="Start my application"
-        />
-      );
     if (i === 5) return <AdSlot />;
     return null;
   };
@@ -35,7 +27,7 @@ export default function SectionBands({ items, about }: { items: BandItem[]; abou
     <div className="bands">
       {items.map((b, i) => (
         <Band key={b.id}>
-          <BandSection id={b.id} title={b.title} intro={b.intro}>
+          <BandSection id={b.id} title={b.title} intro={b.intro} from={from} viewAll={b.viewAll}>
             {b.children}
           </BandSection>
           {b.extra}

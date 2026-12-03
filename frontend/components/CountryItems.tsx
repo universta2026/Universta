@@ -6,11 +6,13 @@ import type { SectionItem } from "@/lib/api";
 
 // One block. A single item with text is shown as plain text (visa rules, eligibility...);
 // several items, or items without text, are shown as cards (universities, courses, scholarships...).
-export default function CountryItems({ items, sponsored, from, asTable }: { items: SectionItem[]; sponsored: string; from: string; asTable?: boolean }) {
+export default function CountryItems({ items, sponsored, from, asTable, home }: { items: SectionItem[]; sponsored: string; from: string; asTable?: boolean; home?: string }) {
   // Subject links (/subjects/engineering/...) open the country's own page (/study-abroad/<country>/engineering/...).
   // Other internal links carry ?from=<country> so the target page can say "in <country>".
   const withFrom = (url: string) => {
     const m = url.match(/^\/subjects(?:\/([^?#]*))?(.*)$/);
+    // With a home country (the "students from <home>" pages) a subject link opens that subject's page for that pair.
+    if (m && home && m[1]) return `/study-abroad/${from}/${m[1].replace(/\/$/, "")}/international-students/${home}`;
     if (m) return `/study-abroad/${from}/${m[1]?.replace(/\/$/, "") || "subjects"}${m[2] ?? ""}`;
     return url.includes("?") ? url : `${url}?from=${encodeURIComponent(from)}`;
   };

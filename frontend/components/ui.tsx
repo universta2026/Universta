@@ -243,10 +243,11 @@ export function Source({ children }: { children: ReactNode }) {
 }
 
 // Three headline numbers under "Overview" (values come later, so they are placeholders for now).
-export function StatCards() {
+export function StatCards({ inCountry = false }: { inCountry?: boolean }) {
+  // On a page that is already inside one country there are no "countries to choose from".
   const items: [LucideIcon, string, string][] = [
     [Landmark, "N", "Universities offering it"],
-    [Globe, "N", "Countries to choose from"],
+    ...(inCountry ? [] : [[Globe, "N", "Countries to choose from"] as [LucideIcon, string, string]]),
     [Wallet, "FEE", "Typical tuition / year"],
   ];
   return (

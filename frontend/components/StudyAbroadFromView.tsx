@@ -6,7 +6,6 @@ import Ph from "@/components/Ph";
 import CountryItems from "@/components/CountryItems";
 import { FlagName } from "@/components/Flag";
 import { PairTile } from "@/components/PlaceTile";
-import SaveButton from "@/components/SaveButton";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
 import UniversityCards, { toUniversity } from "@/components/UniversityCards";
@@ -17,7 +16,9 @@ import { getCountries, getCountrySections, getLevelSections, getSpecializationLe
 import { getLevels } from "@/lib/levels";
 import SubjectIcon from "@/components/SubjectIcon";
 import { continentSlug, groupByContinent } from "@/lib/continents";
-import { fill } from "@/lib/eligibility";
+import { fill, internationalHref } from "@/lib/eligibility";
+import { plainText } from "@/lib/plain-text";
+import SpecializationGrid from "@/components/SpecializationGrid";
 
 // Also used for the subject-specific versions (see `Focus` below):
 //   /study-abroad/<country>/<subject>/international-students/<home>
@@ -32,13 +33,14 @@ import { fill } from "@/lib/eligibility";
 // Text is editable in page_content (page_key "study-abroad", section "from"); the last argument of t() is the fallback.
 const BLOCKS: { id: keyof CountrySections; title: string; subjectTitle?: string; nav: string }[] = [
   { id: "eligibility", title: "Eligibility criteria for students from {home}", nav: "Eligibility" },
-  { id: "universities", title: "Top universities in {country}", subjectTitle: "Top universities for {focus} in {country}", nav: "Universities" },
+  { id: "subjects", title: "Top subjects in {country} from {home}", nav: "Subjects" },
   { id: "courses", title: "Top courses in {country}", subjectTitle: "Top {focus} courses in {country}", nav: "Courses" },
+  { id: "universities", title: "Top universities in {country}", subjectTitle: "Top universities for {focus} in {country}", nav: "Universities" },
   { id: "exams", title: "Exams you need for {country}", nav: "Exams" },
+  { id: "scholarships", title: "Scholarships in {country} for students from {home}", subjectTitle: "{focus} scholarships in {country} for students from {home}", nav: "Scholarships" },
   { id: "applications", title: "Application requirements for {country}", nav: "Application" },
   { id: "visa", title: "{country} student visa for students from {home}", nav: "Visa" },
   { id: "costs", title: "Cost of studying in {country}", nav: "Cost" },
-  { id: "scholarships", title: "Scholarships in {country} for students from {home}", subjectTitle: "{focus} scholarships in {country} for students from {home}", nav: "Scholarships" },
   { id: "intakes", title: "Intakes in {country}", nav: "Intakes" },
 ];
 
@@ -118,7 +120,8 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
   // On a subject page the universities block shows the subject's universities when it has any, otherwise the country's.
   const unis: SectionItem[] = (own.universities?.length ?? 0) > 0 ? own.universities! : sections.universities ?? [];
   // Every section is always shown (page and tab bar); one with no rows yet says so instead of disappearing.
-  const blocks = BLOCKS;
+  // Subjects are the way into a subject page, so a page that is already about one subject does not list them.
+  const blocks = BLOCKS.filter((b) => !(focus && b.id === "subjects"));
   const itemsFor = (id: keyof CountrySections): SectionItem[] =>
     id === "universities" ? unis : id === "courses" ? ((own.courses?.length ?? 0) > 0 ? own.courses! : sections.courses ?? []) : sections[id] ?? [];
   const faq = [
@@ -135,6 +138,27 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
       a: t("a3", "Yes, scholarships are offered by governments, universities and private bodies. Check the scholarships section and the deadline for your intake."),
     },
   ];
+
+  // A page about a whole subject (or a subject + level) lists the subject's specializations, each opening its own page for this pair.
+  const specs = focus && !focus.spec ? focus.subject.specializations : [];
+  const specItem: BandItem | null =
+    specs.length > 0 && focus
+      ? {
+          id: "specializations",
+          title: t("specializations_title", "{subject} specializations in {country}").replace("{subject}", focus.subject.name),
+          intro: t("specializations_intro", "Pick a specialization to see what a student from {home} needs to study it in {country}.") || undefined,
+          children: (
+            <SpecializationGrid
+              items={specs.map((sp) => ({
+                id: sp.id,
+                name: sp.name,
+                description: sp.description ? plainText(sp.description) : undefined,
+                href: internationalHref({ subject: focus.subject.slug, spec: sp.slug, level: focus.level?.slug, destination: country.slug, from: home.slug }),
+              }))}
+            />
+          ),
+        }
+      : null;
 
   const items: BandItem[] = [
     {
@@ -155,9 +179,9 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
         </>
       ),
     },
-    ...blocks.map((b) => {
+    ...blocks.flatMap((b) => {
       const list = itemsFor(b.id);
-      return {
+      const item = {
         id: b.id as string,
         title: t(focus ? `${b.id}_subject_title` : `${b.id}_title`, focus ? b.subjectTitle ?? b.title : b.title),
         intro: t(`${b.id}_intro`, "") || undefined,
@@ -167,18 +191,23 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
           ) : b.id === "universities" ? (
             <UniversityCards items={list.map(toUniversity)} country={country.name} countryCode={country.country_code} />
           ) : (
-            <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
+            <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} home={b.id === "subjects" ? home.slug : undefined} />
           ),
+        viewAll: b.id === "subjects" ? `${base}/international-students/${home.slug}/subjects` : undefined,
       };
+      return b.id === "eligibility" && specItem ? [item, specItem] : [item];
     }),
-    { id: "faq", title: t("faq_title", "Studying in {country} from {home}"), children: <Faq items={faq} /> },
+    { id: "faq", title: t("faq_title", "Frequently asked questions"), children: <Faq items={faq} /> },
   ];
 
   const count = (id: keyof CountrySections) => (itemsFor(id).length > 0 ? String(itemsFor(id).length) : <Ph>NUMBER</Ph>);
 
   const nav = [
     { id: "overview", label: t("nav_overview", "Overview") },
-    ...blocks.map((b) => ({ id: b.id as string, label: text(content, "nav", b.id, b.nav) })),
+    ...blocks.flatMap((b) => [
+      { id: b.id as string, label: text(content, "nav", b.id, b.nav) },
+      ...(b.id === "eligibility" && specItem ? [{ id: "specializations", label: text(content, "nav", "specializations", "Specializations") }] : []),
+    ]),
     { id: "faq", label: text(content, "nav", "faq", "FAQ") },
   ];
 
@@ -203,17 +232,9 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
         ]}
         tile={focus ? <SubjectIcon name={focus.subject.icon_key} slug={focus.subject.slug} size="lg" /> : <PairTile from={home.country_code} to={country.country_code} />}
         title={withHighlight(focus
-          ? fill(text(content, "from", "subject_title", "Study {focus} in {country} from {home}"), { focus: label, country: `{${country.name}}`, home: home.name })
-          : fill(text(content, "from", "title", "Study in {country} from {home}"), { country: `{${country.name}}`, home: home.name }))}
+          ? fill(text(content, "from", "subject_title", "Study {focus} in {country} from {home}"), { focus: `{${label}}`, country: `{${country.name}}`, home: `{${home.name}}` })
+          : fill(text(content, "from", "title", "Study in {country} from {home}"), { country: `{${country.name}}`, home: `{${home.name}}` }))}
         lead={focus ? t("subject_intro", "Everything a student from {home} needs to know to study {focus} in {country}: eligibility, exams, applications, the student visa, costs and scholarships.") : t("intro", "Everything a student from {home} needs to know to study in {country}: eligibility, exams, applications, the student visa, costs and scholarships.")}
-        actions={
-          <>
-            <SaveButton item={{ kind: "country-from", title: focus ? `${label} in ${country.name} from ${home.name}` : `${country.name} from ${home.name}`, detail: `From ${home.name}`, country: { slug: country.slug, name: country.name, code: country.country_code } }} />
-            <a className="btn btn-dark" href="#advice">
-              {text(content, "hero", "cta", "Talk to an expert")}
-            </a>
-          </>
-        }
         facts={[
           {
             icon: ShieldCheck,
@@ -234,7 +255,7 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
         ]}
       />
       <SubNav items={nav} />
-      <SectionBands items={items} about={country.name} />
+      <SectionBands items={items} about={country.name} from={country.slug} />
 
       <NextStepsBand
         title={text(content, "next_steps", "title", "Your next step")}

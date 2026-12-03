@@ -84,16 +84,18 @@ export function BandSection({
   title,
   intro,
   from,
+  viewAll,
   children,
 }: {
   id: string;
   title: string;
   intro?: string | null;
   from?: string; // country slug: "View all" subjects then opens that country's own subjects page
+  viewAll?: string; // overrides where "View all" goes
   children: ReactNode;
 }) {
   const Icon = sectionIcon(id);
-  const all = id === "subjects" && from ? `/study-abroad/${from}/subjects` : viewAllHref(id);
+  const all = viewAll ?? (id === "subjects" && from ? `/study-abroad/${from}/subjects` : viewAllHref(id));
   return (
     <section id={id} data-section className="band-section">
       <div className="band-head">
