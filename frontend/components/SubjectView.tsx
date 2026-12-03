@@ -297,7 +297,10 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
             Study <span className="hl">{subject.name}</span> {from ? <>in <span className="hl">{from.name}</span></> : where}
           </>
         }
-        lead={plainText(subject.description) || undefined}
+        lead={
+          plainText(subject.description) ||
+          `Explore ${subject.name} ${from ? `in ${from.name}` : "abroad"}: the specializations on offer, study levels, top universities and courses, costs and the careers it leads to. Compare your options and shortlist what fits you.`
+        }
         facts={[
           scoped
             ? { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> }
