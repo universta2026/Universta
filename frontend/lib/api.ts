@@ -32,8 +32,9 @@ async function get(path: string) {
   return fetch(`${API_URL}${path}`, { headers: HEADERS, next: { revalidate: 30 }, signal: AbortSignal.timeout(8000) });
 }
 
-export async function getSubjects(): Promise<Subject[]> {
-  const res = await get("/subjects");
+// `country` (slug) limits the list to the subjects that country offers.
+export async function getSubjects(country?: string): Promise<Subject[]> {
+  const res = await get(country ? `/subjects?country=${encodeURIComponent(country)}` : "/subjects");
   if (!res.ok) throw new Error(`GET /subjects failed with status ${res.status}`);
   return res.json();
 }

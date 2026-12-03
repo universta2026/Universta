@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CountrySubjectsPage({ params }: Props) {
   const place = await getScopedPlace((await params).slug);
   if (!place) notFound();
-  const [subjects, content, countries] = await Promise.all([getSubjects(), getPageContent("subjects"), getCountries().catch(() => [])]);
+  const [subjects, content, countries] = await Promise.all([getSubjects(place.slug), getPageContent("subjects"), getCountries().catch(() => [])]);
   const country = countries.find((c) => c.slug === place.slug);
   const v = { country: place.name };
   const t = (section: string, key: string, fallback: string) => fill(text(content, section, key, fallback), v);

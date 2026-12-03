@@ -1,0 +1,170 @@
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gen_country_subjects import write
+
+C = {}
+
+def mk(slug, name, short, degree, cost, visa, intake, tech, biz, health, arts, law, sci, unis):
+    C[slug] = dict(name=name, short=short, degree=degree, cost=cost, visa=visa, intake=intake,
+                   hl=dict(tech=tech, biz=biz, health=health, arts=arts, law=law, sci=sci), unis=unis)
+
+VISA = "Students apply for a student visa or study permit supported by the university. Work rights are limited, so check the current rules."
+EN_DEG = "Bachelor's degrees usually take 3-4 years and Master's degrees 1-2 years, taught in English."
+
+mk("moldova", "Moldova", "Moldova",
+ "Bachelor's degrees usually take 3-4 years and Master's degrees 2 years, taught in Romanian with some English and Russian options.",
+ "Tuition is typically about US$1,500-$4,000 a year, and living costs are roughly US$350-$700 a month.", VISA,
+ "The main intake is September/October.",
+ "Engineering and IT programmes at the Technical University of Moldova serve a growing outsourcing sector.",
+ "Chișinău's growing services economy supports business and finance study.",
+ "Medical programmes at Nicolae Testemițanu State University attract many international students.",
+ "Moldova's wine culture and Romanian heritage support design and tourism study.",
+ "Law and policy programmes engage with EU-accession reforms.",
+ "Agriculture, viticulture and food science are strengths of Moldovan higher education.",
+ [("Moldova State University","Chișinău","https://usm.md","KBLQYUSP"),
+  ("Technical University of Moldova","Chișinău","https://utm.md","ECWB"),
+  ("Nicolae Testemițanu State University of Medicine and Pharmacy","Chișinău","https://usmf.md","XRV"),
+  ("State Agrarian University of Moldova","Chișinău","https://uasm.md","GVK"),
+  ("Academy of Economic Studies of Moldova","Chișinău","https://ase.md","BF")])
+
+mk("belarus", "Belarus", "Belarus",
+ "Bachelor's degrees usually take 4 years (5-6 for medicine) and Master's degrees 1-2 years, taught in Russian, with some English options.",
+ "Tuition is typically about US$2,000-$5,000 a year, and living costs are roughly US$300-$600 a month.", VISA,
+ "The main intake is September.",
+ "Engineering and IT programmes in Minsk draw on a strong technical and software tradition.",
+ "Minsk's economy supports business and economics programmes.",
+ "Medical schools attract many international students with affordable clinical training.",
+ "Architecture, music and fine arts have strong conservatory traditions.",
+ "Law and policy programmes engage with Eastern European systems.",
+ "Physics, chemistry and applied science have long research traditions.",
+ [("Belarusian State University","Minsk","https://www.bsu.by","EKBLQVYUSP"),
+  ("Belarusian National Technical University","Minsk","https://www.bntu.by","ECWN"),
+  ("Belarusian State Medical University","Minsk","https://www.bsmu.by","XR"),
+  ("Belarusian State University of Informatics and Radioelectronics","Minsk","https://www.bsuir.by","EC"),
+  ("Vitebsk State Medical University","Vitebsk","https://www.vsmu.by","XR")])
+
+mk("montenegro", "Montenegro", "Montenegro",
+ "Bachelor's degrees usually take 3-4 years and Master's degrees 1-2 years, taught in Montenegrin with some English-taught options.",
+ "Tuition is typically about EUR 1,500-4,000 a year, and living costs are roughly EUR 500-900 a month.", VISA,
+ "The main intake is October.",
+ "Engineering and IT programmes are small but growing, with strong coastal and tourism links.",
+ "Tourism-led economy supports business and hospitality study.",
+ "Medical and health programmes serve a small, European-aligned health system.",
+ "Adriatic coast, Kotor and a lively festival scene support arts and tourism study.",
+ "Law and policy programmes engage with EU accession.",
+ "Mountains, coast and Lake Skadar support environmental and marine science.",
+ [("University of Montenegro","Podgorica","https://www.ucg.ac.me","EXKLBQVYUSP"),
+  ("University Mediterranean","Podgorica","https://www.unimediteran.net","BLEC"),
+  ("University Donja Gorica","Podgorica","https://www.udg.edu.me","BLECDH"),
+  ("Adriatic University","Bar","https://www.adriatic.edu.me","BH"),
+  ("Faculty of Maritime Studies Kotor","Kotor","https://www.fpkotor.ucg.ac.me","M")])
+
+mk("liechtenstein", "Liechtenstein", "Liechtenstein",
+ "Bachelor's degrees usually take 3 years and Master's degrees 1.5-2 years, taught in German and English.",
+ "Tuition is typically about CHF 1,000-4,000 a year, but living costs are among Europe's highest at roughly CHF 1,800-2,500 a month.", VISA,
+ "The main intake is September.",
+ "Small, specialised programmes link to precision engineering and high-tech manufacturing.",
+ "Liechtenstein's financial centre supports finance, wealth management and business study.",
+ "Health study is mostly via neighbouring Swiss and Austrian universities.",
+ "Alpine architecture and design heritage support creative study.",
+ "Liechtenstein's financial law, trust law and EEA membership make it a specialised place to study law.",
+ "Study here is often paired with nearby Swiss and Austrian universities.",
+ [("University of Liechtenstein","Vaduz","https://www.uni.li","BFLECA"),
+  ("International Academy of Philosophy","Bendern","https://www.iap.li","YQ"),
+  ("Liechtenstein Business School","Vaduz","https://www.uni.li","BF"),
+  ("Fachhochschule Liechtenstein","Vaduz","https://www.uni.li","ECB"),
+  ("Institute for Entrepreneurship","Vaduz","https://www.uni.li","B")])
+
+mk("andorra", "Andorra", "Andorra",
+ "Bachelor's degrees usually take 3-4 years and Master's degrees 1-2 years, taught mainly in Catalan, Spanish and French.",
+ "Tuition is modest, but living costs are moderate to high at roughly EUR 900-1,400 a month.", VISA,
+ "The main intake is September.",
+ "Programmes are small and often delivered in partnership with Spanish and French universities.",
+ "Andorra's tourism and retail economy supports business and hospitality study.",
+ "Health study is largely via partner universities in Spain and France.",
+ "Pyrenean architecture and heritage support design and cultural study.",
+ "Law and policy programmes engage with a small, distinctive European microstate.",
+ "Mountain environments support environmental and sports science.",
+ [("University of Andorra","Sant Julià de Lòria","https://www.uda.ad","BECUYHLX"),
+  ("Andorra Centre for Higher Education","Escaldes","https://www.uda.ad","BC"),
+  ("Escola d'Hoteleria i Turisme d'Andorra","Escaldes","https://www.hoteleria.ad","H"),
+  ("Escola d'Art d'Andorra","Escaldes","https://www.art.ad","D"),
+  ("Institut d'Estudis Andorrans","Sant Julià de Lòria","https://www.iea.ad","YQ")])
+
+mk("monaco", "Monaco", "Monaco",
+ "Bachelor's degrees usually take 3 years and Master's degrees 1-2 years, taught in English and French.",
+ "Tuition at international institutions is typically about EUR 10,000-25,000 a year, and living costs are among the world's highest.", VISA,
+ "The main intake is September.",
+ "Programmes focus on yachting, maritime technology and applied sciences in partnership with nearby universities.",
+ "Monaco is a global centre for wealth management, luxury brands and events management.",
+ "Health study is largely via partner universities in France and Italy.",
+ "Luxury design, events and Mediterranean tourism support creative and hospitality study.",
+ "Specialised law and policy study includes maritime and financial law.",
+ "Marine science is a strength, drawing on the Oceanographic Museum and Mediterranean research.",
+ [("International University of Monaco","Monaco","https://www.monaco.edu","BFHDJ"),
+  ("Monaco Institute of Fashion and Design","Monaco","https://www.monaco.edu","Do"),
+  ("Centre Scientifique de Monaco","Monaco","https://www.centrescientifique.mc","KV"),
+  ("Monaco Yacht Academy","Monaco","https://www.monacoyachtshow.com","M"),
+  ("École Supérieure d'Arts Plastiques de Monaco","Monaco","https://www.pavillonbosio.mc","D")])
+
+mk("seychelles", "Seychelles", "Seychelles", EN_DEG,
+ "Tuition is typically about US$3,000-$8,000 a year, and living costs are roughly US$800-$1,400 a month.", VISA,
+ "The main intake is September.",
+ "Engineering and IT programmes are small and coastal-focused.",
+ "A tourism and fisheries economy supports business and hospitality study.",
+ "Health and nursing programmes serve island healthcare needs.",
+ "Creole culture and tourism support arts and hospitality study.",
+ "Law and policy programmes engage with small-island-state issues.",
+ "Marine biology and conservation make Seychelles a leading place for ocean and island ecology.",
+ [("University of Seychelles","Mahé","https://www.unisey.ac.sc","EBXKUYGV"),
+  ("Seychelles Tourism Academy","Mahé","https://www.sta.edu.sc","H"),
+  ("Seychelles Maritime Academy","Mahé","https://www.sma.edu.sc","M"),
+  ("Seychelles Institute of Teacher Education","Mahé","https://www.unisey.ac.sc","U"),
+  ("Seychelles Agricultural Agency","Mahé","https://www.saa.gov.sc","GV")])
+
+mk("bahamas", "the Bahamas", "Bahamas", EN_DEG,
+ "Tuition is typically about US$6,000-$12,000 a year, and living costs are roughly US$1,200-$1,800 a month.", VISA,
+ "Most colleges start in August/September and January.",
+ "Engineering and IT programmes are small and tourism-linked.",
+ "A tourism and offshore-finance economy supports business and hospitality study.",
+ "Nursing and health programmes serve island healthcare needs.",
+ "Junkanoo culture and tourism support arts and hospitality study.",
+ "Law and policy programmes engage with Caribbean and financial services law.",
+ "Marine biology and coral-reef science make the Bahamas a leading place for ocean study.",
+ [("University of The Bahamas","Nassau","https://www.ub.edu.bs","EBXKUYGVLH"),
+  ("Lyford Cay International School","Nassau","https://www.lcis.edu.bs","UY"),
+  ("Bahamas Hotel Training College","Nassau","https://www.bahamas.edu.bs","H"),
+  ("Gerace Research Centre","San Salvador","https://www.geraceresearchcentre.com","KV"),
+  ("Bahamas Technical and Vocational Institute","Nassau","https://www.btvi.edu.bs","EC")])
+
+mk("guyana", "Guyana", "Guyana", EN_DEG,
+ "Tuition is typically about US$2,000-$5,000 a year, and living costs are roughly US$500-$900 a month.", VISA,
+ "The main intake is September.",
+ "Engineering and IT programmes are growing alongside the oil and gas sector.",
+ "A rapidly growing energy economy supports business, finance and energy study.",
+ "Medical and public-health programmes address regional health priorities.",
+ "Georgetown's wooden architecture and Caribbean culture support heritage and arts study.",
+ "Law and policy programmes engage with Commonwealth Caribbean systems and resource governance.",
+ "Rainforest and the Amazon basin make Guyana a distinctive place for ecology and conservation.",
+ [("University of Guyana","Georgetown","https://www.uog.edu.gy","EXKLBQVYUSPG"),
+  ("Texila American University","Georgetown","https://www.tauedu.org","XBC"),
+  ("Green Heart Medical University","Georgetown","https://www.greenheartmedical.edu.gy","X"),
+  ("Guyana School of Agriculture","Mon Repos","https://www.gsa.edu.gy","GV"),
+  ("Carnegie School of Home Economics","Georgetown","https://www.carnegie.edu.gy","H")])
+
+mk("belize", "Belize", "Belize", EN_DEG,
+ "Tuition is typically about US$3,000-$6,000 a year, and living costs are roughly US$600-$1,000 a month.", VISA,
+ "Most colleges start in August/September and January.",
+ "Engineering and IT programmes are small and growing.",
+ "A tourism and agriculture economy supports business and hospitality study.",
+ "Nursing and health programmes serve local healthcare needs.",
+ "Maya heritage, Garifuna culture and tourism support arts and cultural study.",
+ "Law and policy programmes engage with Commonwealth Caribbean and Central American systems.",
+ "The Belize Barrier Reef and rainforests make Belize a leading place for marine and tropical ecology.",
+ [("University of Belize","Belmopan","https://www.ub.edu.bz","EBXKUYGVL"),
+  ("Galen University","Belmopan","https://www.galen.edu.bz","BCUYLX"),
+  ("Belize Technical College","Belize City","https://www.btc.edu.bz","EC"),
+  ("Central American Health Sciences University","Belmopan","https://www.cahsu.edu.bz","X"),
+  ("Belize Tourism Board Training Institute","Belize City","https://www.travelbelize.org","H")])
+
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch12.sql"), "batch 12")

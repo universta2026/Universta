@@ -15,7 +15,8 @@ sys.path.insert(0, HERE)
 import gen_country_subjects as g
 
 NS = uuid.UUID("5d0c1b7e-3a52-4c1e-9a54-6b0f4f2f7a10")
-GROUPS = {"first50": ["batch2", "batch3", "batch4"], "next50": ["batch5", "batch6", "batch7"]}  # first50 also includes gen_country_subjects.C
+GROUPS = {"first50": ["batch2", "batch3", "batch4"], "next50": ["batch5", "batch6", "batch7"],
+          "third50": ["batch8", "batch9", "batch10", "batch11", "batch12"]}  # first50 also includes gen_country_subjects.C
 
 # level slug -> (display name, what it is, who it is for, what it leads to, country-cost caveat)
 LEVELS = {
@@ -47,13 +48,13 @@ LEVELS = {
 
 
 def load_countries(arg=None):
-    """arg: a country slug, "first50", "next50" (default) or "all"."""
+    """arg: a country slug, "first50", "next50", "third50" (default) or "all"."""
     mods = {k: dict(g.C) if k == "first50" else {} for k in GROUPS}
     for k, bs in GROUPS.items():
         for b in bs:
             with contextlib.redirect_stdout(io.StringIO()):  # the batch modules also rewrite their subject seed; harmless
                 mods[k].update(importlib.import_module(b).C)
-    allc = {**mods["first50"], **mods["next50"]}
+    allc = {k: v for m in mods.values() for k, v in m.items()}
     if arg in mods:
         return mods[arg]
     if arg == "all":
@@ -112,7 +113,7 @@ def write(slug, c):
 
 
 if __name__ == "__main__":
-    countries = load_countries(sys.argv[1] if len(sys.argv) > 1 else "next50")
+    countries = load_countries(sys.argv[1] if len(sys.argv) > 1 else "third50")
     total = 0
     for slug, c in countries.items():
         total += write(slug, c)

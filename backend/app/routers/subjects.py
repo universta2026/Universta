@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 from app.db.database import get_db
 from app.models.models import (
     Country,
+    CountrySection,
     Specialization,
     StudyLevel,
     Subject,
@@ -119,13 +120,23 @@ def build_page_sections(rows, owner=None, country_id=None) -> schemas.LevelPageS
 
 
 @router.get("/subjects", response_model=list[schemas.SubjectListItem])
-def list_subjects(db: Session = Depends(get_db)):
-    """All published subjects, each with its published specializations."""
-    subjects = db.scalars(
-        select(Subject)
-        .where(Subject.status == PUBLISHED)
-        .order_by(Subject.display_order, Subject.name)
-    ).all()
+def list_subjects(country: str | None = None, db: Session = Depends(get_db)):
+    """All published subjects, each with its published specializations.
+
+    ?country=<slug> keeps only the subjects that country offers (published country_sections
+    rows of type 'subject' linked to a subject). A country with none linked shows all subjects.
+    """
+    query = select(Subject).where(Subject.status == PUBLISHED)
+    if country:
+        allowed = select(CountrySection.subject_id).where(
+            CountrySection.section == "subject",
+            CountrySection.status == PUBLISHED,
+            CountrySection.subject_id.is_not(None),
+            CountrySection.country_id == select(Country.id).where(Country.slug == country).scalar_subquery(),
+        )
+        if db.scalar(select(allowed.subquery().c.subject_id).limit(1)) is not None:
+            query = query.where(Subject.id.in_(allowed))
+    subjects = db.scalars(query.order_by(Subject.display_order, Subject.name)).all()
 
     specs = db.scalars(
         select(Specialization)
