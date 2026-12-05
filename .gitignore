@@ -60,5 +60,6 @@ requirements.txt
 sitemap-export/
 
 # generated per-country specialization seeds (~130 MB): regenerate with country_content_gen/gen_spec_country.py
-backend/seed_specialization_content_*.sql
-backend/seed_level_content_*.sql
+backend/sql/seed_specialization_content_*.sql
+backend/sql/seed_level_content_*.sql
+backend/sql/seed_speclevel_content_*.sql

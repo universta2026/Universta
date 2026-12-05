@@ -181,4 +181,4 @@ mk("algeria", "Algeria", "Algeria",
   ("University of Oran 1","Oran","https://www.univ-oran1.dz","EXLBKYU"),
   ("University of Constantine 1","Constantine","https://www.umc.edu.dz","EXKBVYU")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch9.sql"), "batch 9")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch9.sql"), "batch 9")

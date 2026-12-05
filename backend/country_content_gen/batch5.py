@@ -387,4 +387,4 @@ mk("bangladesh", "Bangladesh", "Bangladesh",
   ("Bangladesh Agricultural University","Mymensingh","https://bau.edu.bd","GV"),
   ("BGMEA University of Fashion and Technology","Dhaka","https://www.buft.edu.bd","oDB")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch5.sql"), "batch 5")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch5.sql"), "batch 5")

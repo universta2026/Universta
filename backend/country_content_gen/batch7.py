@@ -181,4 +181,4 @@ mk("botswana", "Botswana", "Botswana",
   ("Botho University","Gaborone","https://www.bothouniversity.com","BCHEX"),
   ("Limkokwing University of Creative Technology Botswana","Gaborone","https://www.limkokwing.net/botswana","DJBC")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch7.sql"), "batch 7")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch7.sql"), "batch 7")

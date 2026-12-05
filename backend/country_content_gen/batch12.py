@@ -167,4 +167,4 @@ mk("belize", "Belize", "Belize", EN_DEG,
   ("Central American Health Sciences University","Belmopan","https://www.cahsu.edu.bz","X"),
   ("Belize Tourism Board Training Institute","Belize City","https://www.travelbelize.org","H")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch12.sql"), "batch 12")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch12.sql"), "batch 12")
