@@ -12,6 +12,11 @@ and linked to `countries` by ISO code. Territories that are not in `countries`
 Usage (from the backend folder, after `alembic upgrade head`):
     python load_universities.py            # refuses to run if the table already has rows
     python load_universities.py --replace  # deletes all universities first (also their subject links)
+
+Rows load as 'draft' (the website shows only 'published'). Add a flag to publish while loading:
+    python load_universities.py --publish       # publish the verified rows ("Institutions by City")
+    python load_universities.py --publish-all   # publish the "Needs Verification" rows too
+(The same can be done later in Directus or with sql/publish_universities.sql.)
 """
 import glob
 import os
@@ -32,7 +37,7 @@ COLUMNS = [
     "acronym", "city", "region", "other_campus_cities", "institution_type", "official_category",
     "ownership", "founded_year", "website", "total_students", "international_students",
     "international_students_status", "data_confidence", "needs_verification", "sources",
-    "ror_id", "wikidata_id", "official_register_id", "display_order",
+    "ror_id", "wikidata_id", "official_register_id", "display_order", "status",
 ]
 
 
@@ -59,6 +64,8 @@ def slugify(s):
 
 def main():
     replace = "--replace" in sys.argv
+    publish_all = "--publish-all" in sys.argv
+    publish = publish_all or "--publish" in sys.argv
 
     with engine.begin() as conn:
         existing = conn.execute(text("select count(*) from universities")).scalar()
@@ -138,6 +145,7 @@ def main():
                     "wikidata_id": clean(g(r, "Wikidata ID"), 40),
                     "official_register_id": clean(g(r, "Official Register ID"), 100),
                     "display_order": to_int(g(r, "S.No.")) or 0,
+                    "status": "published" if publish and (publish_all or not needs_ver) else "draft",
                 })
 
     insert = text(
@@ -148,7 +156,8 @@ def main():
             conn.execute(text("delete from universities"))
         for i in range(0, len(rows), 2000):
             conn.execute(insert, rows[i:i + 2000])
-    print(f"Inserted {len(rows)} universities from {len(index)} countries/territories.")
+    published = sum(r["status"] == "published" for r in rows)
+    print(f"Inserted {len(rows)} universities from {len(index)} countries/territories ({published} published).")
 
 
 if __name__ == "__main__":

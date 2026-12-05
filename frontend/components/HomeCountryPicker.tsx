@@ -18,6 +18,7 @@ export default function HomeCountryPicker({
   level,
   focus,
   placeholder,
+  onSelect,
 }: {
   placeholder: string; // template, e.g. "Search your home country to study {focus} abroad"
   focus: string; // subject or specialization name shown in the placeholder
@@ -28,6 +29,7 @@ export default function HomeCountryPicker({
   current?: string;
   spec?: string;
   level?: string;
+  onSelect?: (country: { name: string; slug: string; code?: string | null }) => void; // set: choosing stays on this page (no redirect)
 }) {
   const router = useRouter();
   const listId = useId();
@@ -53,6 +55,10 @@ export default function HomeCountryPicker({
     }
     setOpen(false);
     setQuery("");
+    if (onSelect) {
+      onSelect(c);
+      return;
+    }
     router.push(
       destination && scoped
         ? internationalHref({ subject: subject ?? "", from: c.slug, spec, level, destination })

@@ -4184,7 +4184,7 @@ a.card:focus-visible,
 
 .uni-filters {
   display: grid;
-  grid-template-columns: 2fr repeat(4, 1fr) auto;
+  grid-template-columns: 2fr repeat(5, 1fr) auto;
   gap: 12px;
   align-items: end;
   padding: 20px;
@@ -4216,3 +4216,8 @@ a.card:focus-visible,
 .pager a:hover { border-color: var(--blue); color: var(--blue); }
 .pager [aria-current="page"] { background: var(--blue); border-color: var(--blue); color: var(--white); }
 .pager .is-gap { border: 0; background: none; min-width: 0; }
+
+/* ---------- Home-country band on /universities ---------- */
+.intl-unis-pick { max-width: 640px; }
+.intl-unis-home { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/22px var(--font-body); }
+.intl-unis .empty { text-align: center; }

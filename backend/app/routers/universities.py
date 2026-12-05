@@ -43,6 +43,8 @@ def published_filters(
     city: str | None = None,
     type: str | None = None,
     ownership: str | None = None,
+    exclude_country: str | None = None,
+    international: bool = False,
 ):
     """WHERE conditions shared by the list and the filter counts."""
     conds = [University.status == PUBLISHED]
@@ -65,6 +67,11 @@ def published_filters(
         conds.append(University.institution_type == type)
     if ownership:
         conds.append(University.ownership == ownership)
+    if exclude_country:  # a student's home country: universities abroad only
+        conds.append(or_(Country.slug.is_(None), Country.slug != exclude_country))
+        conds.append(University.country_code != exclude_country.upper())
+    if international:  # the dataset lists international students for it
+        conds.append(University.international_students > 0)
     return conds
 
 
@@ -80,18 +87,22 @@ def list_universities(
     city: str | None = Query(None, max_length=200),
     type: str | None = Query(None, max_length=120),
     ownership: str | None = Query(None, max_length=30),
-    sort: str = Query("popular", pattern="^(popular|name|students|founded)$"),
+    exclude_country: str | None = Query(None, max_length=150),
+    international: bool = False,
+    sort: str = Query("popular", pattern="^(popular|name|students|international|founded)$"),
     page: int = Query(1, ge=1, le=100000),
     page_size: int = Query(24, ge=1, le=MAX_PAGE_SIZE),
     db: Session = Depends(get_db),
 ):
-    conds = published_filters(q, continent, country, city, type, ownership)
+    conds = published_filters(q, continent, country, city, type, ownership, exclude_country, international)
     total = db.scalar(university_query(func.count(University.id)).where(*conds)) or 0
 
     if sort == "name":
         order = [University.name]
     elif sort == "students":
         order = [University.total_students.desc().nulls_last(), University.name]
+    elif sort == "international":
+        order = [University.international_students.desc().nulls_last(), University.name]
     elif sort == "founded":
         order = [University.founded_year.asc().nulls_last(), University.name]
     else:  # popular: featured first, then the biggest institutions
@@ -145,6 +156,29 @@ def university_filters(
         types=facet(University.institution_type)[:30],
         ownerships=facet(University.ownership),
     )
+
+
+@router.get("/universities/cities", response_model=list[schemas.FacetCount])
+def university_cities(
+    country: str | None = Query(None, max_length=150),
+    continent: str | None = Query(None, max_length=30),
+    q: str | None = Query(None, max_length=100),
+    limit: int = Query(100, ge=1, le=300),
+    db: Session = Depends(get_db),
+):
+    """Cities with published universities, biggest first (for the city filter). Narrowed by country / continent / typed text."""
+    conds = published_filters(continent=continent, country=country)
+    conds.append(University.city.is_not(None))
+    if q and q.strip():
+        conds.append(University.city.ilike(f"%{like_escape(q.strip())}%", escape="\\"))
+    rows = db.execute(
+        university_query(University.city, func.count(University.id))
+        .where(*conds)
+        .group_by(University.city)
+        .order_by(func.count(University.id).desc(), University.city)
+        .limit(limit)
+    ).all()
+    return [schemas.FacetCount(value=c, label=c, count=n) for c, n in rows]
 
 
 @router.get("/universities/{slug}", response_model=schemas.UniversityOut)

@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowUpRight, BookOpen, Calendar, GraduationCap, MapPin, Trophy, Users } from "lucide-react";
+import { ArrowUpRight, BookOpen, Calendar, GraduationCap, MapPin, Trophy, Users, Wallet } from "lucide-react";
 import { Flag } from "./Flag";
+import Ph from "./Ph";
 import type { SectionItem, UniversityCard } from "@/lib/api";
 
 // University cards for a country (shown on the study-abroad pages).
@@ -149,8 +150,7 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
         {u.ownership && <span className="tag tag-blue">{u.ownership}</span>}
       </div>
 
-      {(u.total_students || u.international_students || u.founded_year) && (
-        <dl className="uni-stats">
+      <dl className="uni-stats">
           {u.total_students ? (
             <div>
               <dt>
@@ -175,8 +175,32 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
               <dd>{u.founded_year}</dd>
             </div>
           ) : null}
-        </dl>
-      )}
+          {/* Not in the dataset yet: placeholders until ranking, fee and course data are added (see DUMMY_DATA_LOG.md). */}
+          <div>
+            <dt>
+              <Trophy className="ico" aria-hidden /> Ranking
+            </dt>
+            <dd>
+              <Ph>RANK</Ph>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <Wallet className="ico" aria-hidden /> Tuition / year
+            </dt>
+            <dd>
+              <Ph>FEE</Ph>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <BookOpen className="ico" aria-hidden /> Courses
+            </dt>
+            <dd>
+              <Ph>N</Ph>
+            </dd>
+          </div>
+      </dl>
 
       <div className="uni-foot">
         {u.website ? (

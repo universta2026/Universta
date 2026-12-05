@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowUpRight, Building2, Calendar, GraduationCap, Users } from "lucide-react";
+import { ArrowUpRight, Award, BookOpen, Building2, Calendar, GraduationCap, Trophy, Users, Wallet } from "lucide-react";
 import { CountryTile } from "@/components/PlaceTile";
-import { AsideLinks, Band, DetailHero, Kv, LeadBand, Note, Section, Source } from "@/components/ui";
-import { getUniversity, type University } from "@/lib/api";
+import SubNav from "@/components/SubNav";
+import { UniversityListCard } from "@/components/UniversityCards";
+import { AsideLinks, Band, DataTable, DetailHero, Kv, LeadBand, Note, Ph, Section, Source, Ticks, withHighlight } from "@/components/ui";
+import { getUniversities, getUniversity, type University } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -22,48 +24,62 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 // /universities/<slug> : the page of one university.
+// What the dataset has (name, place, type, students, website...) is real. Everything shown as [BRACKETS] is a placeholder for
+// data that is not collected yet (description, ranking, fees, courses, admission, scholarships, campus, contact):
+// replace each with the real field when it exists and remove its line from DUMMY_DATA_LOG.md.
 export default async function UniversityPage({ params }: Props) {
   const u = await getUniversity((await params).slug);
   if (!u) notFound();
 
+  // Other universities in the same city (real data), for the last band.
+  const nearby = u.city
+    ? (await getUniversities({ city: u.city, country: u.country_slug ?? u.country_code, sort: "students", page_size: 4 + 1 })).items.filter((x) => x.id !== u.id).slice(0, 3)
+    : [];
+
   const flag = u.country_code.length === 2 ? u.country_code : null;
-  const details: [string, React.ReactNode][] = (
-    [
-      ["Full name", u.name],
-      ["Name in local language", u.name_local],
-      ["Also known as", u.acronym],
-      ["Type", u.institution_type],
-      ["Category / level", u.official_category],
-      ["Public / private", u.ownership],
-      ["Founded", u.founded_year],
-    ] as [string, React.ReactNode][]
-  ).filter(([, v]) => v);
+  const real = (rows: [string, React.ReactNode][]) => rows.filter(([, v]) => v);
 
-  const where: [string, React.ReactNode][] = (
-    [
-      ["Country", u.country_slug ? <Link key="c" href={`/study-abroad/${u.country_slug}`}>{u.country_name}</Link> : u.country_name],
-      ["Continent", u.continent],
-      ["Main city", u.city],
-      ["Region / state", u.region],
-      ["Other campus cities", u.other_campus_cities],
-    ] as [string, React.ReactNode][]
-  ).filter(([, v]) => v);
+  const details = real([
+    ["Full name", u.name],
+    ["Name in local language", u.name_local],
+    ["Also known as", u.acronym],
+    ["Type", u.institution_type],
+    ["Category / level", u.official_category],
+    ["Public / private", u.ownership],
+    ["Founded", u.founded_year],
+  ]);
 
-  const students: [string, React.ReactNode][] = (
-    [
-      ["Total students", number(u.total_students)],
-      ["International students", number(u.international_students)],
-      ["International students note", u.international_students_status],
-    ] as [string, React.ReactNode][]
-  ).filter(([, v]) => v);
+  const where = real([
+    ["Country", u.country_slug ? <Link key="c" href={`/study-abroad/${u.country_slug}`}>{u.country_name}</Link> : u.country_name],
+    ["Continent", u.continent],
+    ["Main city", u.city],
+    ["Region / state", u.region],
+    ["Other campus cities", u.other_campus_cities],
+  ]);
 
-  const ids: [string, React.ReactNode][] = (
-    [
-      ["ROR", u.ror_id ? <a key="r" href={`https://ror.org/${u.ror_id.replace(/^https?:\/\/ror\.org\//, "")}`} target="_blank" rel="noopener noreferrer">{u.ror_id}</a> : null],
-      ["Wikidata", u.wikidata_id ? <a key="w" href={`https://www.wikidata.org/wiki/${encodeURIComponent(u.wikidata_id)}`} target="_blank" rel="noopener noreferrer">{u.wikidata_id}</a> : null],
-      ["Official register ID", u.official_register_id],
-    ] as [string, React.ReactNode][]
-  ).filter(([, v]) => v);
+  const students = real([
+    ["Total students", number(u.total_students)],
+    ["International students", number(u.international_students)],
+    ["International students note", u.international_students_status],
+  ]);
+
+  const ids = real([
+    ["ROR", u.ror_id ? <a key="r" href={`https://ror.org/${u.ror_id.replace(/^https?:\/\/ror\.org\//, "")}`} target="_blank" rel="noopener noreferrer">{u.ror_id}</a> : null],
+    ["Wikidata", u.wikidata_id ? <a key="w" href={`https://www.wikidata.org/wiki/${encodeURIComponent(u.wikidata_id)}`} target="_blank" rel="noopener noreferrer">{u.wikidata_id}</a> : null],
+    ["Official register ID", u.official_register_id],
+  ]);
+
+  const tabs = [
+    { id: "overview", label: "Overview" },
+    { id: "courses", label: "Courses" },
+    { id: "fees", label: "Fees" },
+    { id: "admission", label: "Admission" },
+    { id: "rankings", label: "Rankings" },
+    { id: "scholarships", label: "Scholarships" },
+    { id: "campus", label: "Campus" },
+    { id: "location", label: "Location" },
+    { id: "contact", label: "Contact" },
+  ];
 
   // Structured data for Google. "<" is escaped so the text can never close the script tag.
   const jsonLd = JSON.stringify({
@@ -74,7 +90,7 @@ export default async function UniversityPage({ params }: Props) {
     ...(u.website && { url: u.website }),
     ...(u.founded_year && { foundingDate: String(u.founded_year) }),
     address: { "@type": "PostalAddress", ...(u.city && { addressLocality: u.city }), ...(u.region && { addressRegion: u.region }), addressCountry: u.country_name },
-  }).replace(/</g, "\u003c");
+  }).replace(/</g, "\\u003c");
 
   return (
     <main>
@@ -83,10 +99,11 @@ export default async function UniversityPage({ params }: Props) {
         crumbs={[
           { label: "Home", href: "/" },
           { label: "Universities", href: "/universities" },
+          ...(u.country_slug ? [{ label: u.country_name, href: `/universities?country=${u.country_slug}` }] : []),
           { label: u.name },
         ]}
         tile={<CountryTile code={flag} />}
-        title={u.name}
+        title={withHighlight(`{${u.name.replace(/[{}]/g, "")}}`)}
         lead={placeOf(u)}
         destination={u.country_slug ? u.country_name : undefined}
         facts={[
@@ -94,16 +111,23 @@ export default async function UniversityPage({ params }: Props) {
           { icon: Calendar, label: "Founded", value: u.founded_year ?? "-" },
           { icon: Users, label: "Students", value: number(u.total_students) ?? "-" },
           { icon: GraduationCap, label: "International", value: number(u.international_students) ?? "-" },
+          { icon: Trophy, label: "World ranking", value: <Ph>RANK</Ph> },
+          { icon: Wallet, label: "Tuition / year", value: <Ph>FEE</Ph> },
         ]}
       />
 
+      <SubNav items={tabs} />
+
       <div className="bands">
         <Band>
-          <Section id="overview" title="About this university">
-            {u.needs_verification && (
-              <Note>Some details of this university are still being verified. Check the official website before you apply.</Note>
-            )}
-            <Kv rows={details} />
+          <Section id="overview" title={`About ${u.name}`}>
+            {u.needs_verification && <Note>Some details of this university are still being verified. Check the official website before you apply.</Note>}
+            <p className="mt-4">
+              <Ph>UNIVERSITY DESCRIPTION: 2-3 paragraphs on history, strengths and what the university is known for</Ph>
+            </p>
+            <div className="mt-6">
+              <Kv rows={details} />
+            </div>
             {u.website && (
               <p className="mt-6">
                 <a className="btn btn-primary" href={u.website} target="_blank" rel="noopener noreferrer">
@@ -112,24 +136,141 @@ export default async function UniversityPage({ params }: Props) {
                 </a>
               </p>
             )}
+            {students.length > 0 && (
+              <div className="mt-6">
+                <Kv rows={students} />
+              </div>
+            )}
+          </Section>
+        </Band>
+
+        <Band>
+          <Section id="courses" title={`Courses at ${u.name}`} intro="Programmes by level, with duration, fee and next intake.">
+            <DataTable
+              head={["Course", "Level", "Duration", "Tuition / year", "Next intake"]}
+              rows={[1, 2, 3].map((n) => [
+                <Ph key="a">COURSE NAME {n}</Ph>,
+                <Ph key="b">BACHELOR / MASTER</Ph>,
+                <Ph key="c">DURATION</Ph>,
+                <Ph key="d">FEE</Ph>,
+                <Ph key="e">INTAKE</Ph>,
+              ])}
+            />
+            <p className="mt-4">
+              <Ph>LINK: view all courses of this university</Ph>
+            </p>
+          </Section>
+        </Band>
+
+        <Band>
+          <Section id="fees" title="Fees and living costs">
+            <Kv
+              rows={[
+                ["Undergraduate tuition / year", <Ph key="1">FEE</Ph>],
+                ["Postgraduate tuition / year", <Ph key="2">FEE</Ph>],
+                ["Application fee", <Ph key="3">FEE</Ph>],
+                ["Living costs / year (city)", <Ph key="4">COST</Ph>],
+                ["Accommodation", <Ph key="5">ON-CAMPUS / OFF-CAMPUS COST</Ph>],
+              ]}
+            />
+          </Section>
+        </Band>
+
+        <Band>
+          <Section id="admission" title="Admission and requirements">
+            <Kv
+              rows={[
+                ["Entry requirements", <Ph key="1">ACADEMIC REQUIREMENTS</Ph>],
+                ["English tests accepted", <Ph key="2">IELTS / TOEFL / PTE SCORES</Ph>],
+                ["Intakes", <Ph key="3">INTAKE MONTHS</Ph>],
+                ["Application deadlines", <Ph key="4">DEADLINES</Ph>],
+                ["Documents needed", <Ph key="5">DOCUMENT LIST</Ph>],
+                ["Acceptance rate", <Ph key="6">PERCENT</Ph>],
+              ]}
+            />
+          </Section>
+        </Band>
+
+        <Band>
+          <Section id="rankings" title="Rankings and recognition">
+            <Kv
+              rows={[
+                ["QS World University Rankings", <Ph key="1">RANK</Ph>],
+                ["Times Higher Education", <Ph key="2">RANK</Ph>],
+                ["National ranking", <Ph key="3">RANK</Ph>],
+                ["Accreditation", <Ph key="4">ACCREDITING BODY</Ph>],
+              ]}
+            />
+          </Section>
+        </Band>
+
+        <Band>
+          <Section id="scholarships" title="Scholarships and funding">
+            <DataTable
+              head={["Scholarship", "Amount", "Who can apply", "Deadline"]}
+              rows={[1, 2].map((n) => [<Ph key="a">SCHOLARSHIP {n}</Ph>, <Ph key="b">AMOUNT</Ph>, <Ph key="c">ELIGIBILITY</Ph>, <Ph key="d">DEADLINE</Ph>])}
+            />
+          </Section>
+        </Band>
+
+        <Band>
+          <Section id="campus" title="Campus and student life">
+            <Ticks
+              items={[
+                <Ph key="1">CAMPUS FACILITY: library, labs, sports</Ph>,
+                <Ph key="2">STUDENT SERVICES: international office, housing, career centre</Ph>,
+                <Ph key="3">CLUBS AND SOCIETIES</Ph>,
+              ]}
+            />
+            <p className="mt-6">
+              <Ph>PHOTO GALLERY / VIRTUAL TOUR</Ph>
+            </p>
           </Section>
         </Band>
 
         <Band>
           <Section id="location" title="Where it is">
             <Kv rows={where} />
+            <p className="mt-4">
+              <Ph>MAP</Ph>
+            </p>
             <p className="mt-6">
-              <Link className="link-arrow" href={`/universities?${u.country_slug ? `country=${u.country_slug}` : `country=${u.country_code}`}`}>
+              <Link className="link-arrow" href={`/universities?country=${u.country_slug ?? u.country_code}`}>
                 More universities in {u.country_name}
               </Link>
+              {u.city && (
+                <>
+                  {" · "}
+                  <Link className="link-arrow" href={`/universities?country=${u.country_slug ?? u.country_code}&city=${encodeURIComponent(u.city)}`}>
+                    All universities in {u.city}
+                  </Link>
+                </>
+              )}
             </p>
           </Section>
         </Band>
 
-        {students.length > 0 && (
+        <Band>
+          <Section id="contact" title="Contact">
+            <Kv
+              rows={[
+                ["Address", <Ph key="1">ADDRESS</Ph>],
+                ["Admissions email", <Ph key="2">EMAIL</Ph>],
+                ["Phone", <Ph key="3">PHONE</Ph>],
+                ...(u.website ? ([["Website", <a key="w" href={u.website} target="_blank" rel="noopener noreferrer">{u.website}</a>]] as [string, React.ReactNode][]) : []),
+              ]}
+            />
+          </Section>
+        </Band>
+
+        {nearby.length > 0 && (
           <Band>
-            <Section id="students" title="Students">
-              <Kv rows={students} />
+            <Section id="nearby" title={`Other universities in ${u.city}`}>
+              <div className="grid g-3">
+                {nearby.map((n) => (
+                  <UniversityListCard key={n.id} u={n} />
+                ))}
+              </div>
             </Section>
           </Band>
         )}

@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Globe, Landmark, MapPin } from "lucide-react";
 import { UniversityListCard } from "@/components/UniversityCards";
+import InternationalUniversities from "@/components/InternationalUniversities";
 import UniversityFilters from "@/components/UniversityFilters";
-import { DetailHero, LeadBand, withHighlight } from "@/components/ui";
+import { DetailHero, LeadBand, SecHead, withHighlight } from "@/components/ui";
 import { WorldTile } from "@/components/PlaceTile";
-import { getPageContent, getUniversities, getUniversityFilters, text, type UniversityQuery } from "@/lib/api";
+import { getCountries, getPageContent, getUniversities, getUniversityCities, getUniversityFilters, text, type UniversityQuery } from "@/lib/api";
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
@@ -25,6 +26,7 @@ function parse(sp: Record<string, string | string[] | undefined>): UniversityQue
     q: one(sp.q),
     continent: one(sp.continent),
     country: one(sp.country),
+    city: one(sp.city),
     type: one(sp.type),
     ownership: one(sp.ownership),
     sort: one(sp.sort),
@@ -57,14 +59,18 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 // /universities : every published university of the dataset as a card, with search, filters and pages.
 export default async function UniversitiesPage({ searchParams }: Props) {
   const query = parse(await searchParams);
-  const [result, facets, content] = await Promise.all([
+  const filtered = Boolean(query.q || query.continent || query.country || query.city || query.type || query.ownership);
+  const showPopular = !filtered && query.page === 1 && !query.sort; // the "most popular" row is for the plain list only
+  const [result, facets, cities, popular, countries, content] = await Promise.all([
     getUniversities({ ...query, page_size: PAGE_SIZE }),
     getUniversityFilters(query.continent),
+    getUniversityCities(query.country, query.continent),
+    showPopular ? getUniversities({ sort: "popular", page_size: 6 }) : Promise.resolve(null),
+    getCountries(),
     getPageContent("universities"), // rows in Directus: page_key = "universities"
   ]);
 
   const { items, total, page, pages } = result;
-  const filtered = Boolean(query.q || query.continent || query.country || query.type || query.ownership);
   const first = total === 0 ? 0 : (page - 1) * PAGE_SIZE + 1;
 
   return (
@@ -81,9 +87,27 @@ export default async function UniversitiesPage({ searchParams }: Props) {
         ]}
       />
 
-      <section className="section">
+      {popular && popular.items.length > 0 && (
+        <section className="section bg-cloud">
+          <div className="shell">
+            <SecHead
+              eyebrow={text(content, "popular", "eyebrow", "Most popular")}
+              title={text(content, "popular", "title", "Most popular universities")}
+              intro={text(content, "popular", "intro", "Large, well-known universities that students look at first.")}
+            />
+            <div className="grid g-3">
+              {popular.items.map((u) => (
+                <UniversityListCard key={u.id} u={u} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <section className="section" id="all-universities">
         <div className="shell">
-          <UniversityFilters facets={facets} current={query} />
+          <SecHead eyebrow={text(content, "list", "eyebrow", "All universities")} title={text(content, "list", "title", "Search and filter")} />
+          <UniversityFilters facets={facets} current={query} cities={cities} />
 
           <div className="uni-results-head">
             <p className="muted">
@@ -124,6 +148,27 @@ export default async function UniversitiesPage({ searchParams }: Props) {
           )}
 
           {pages > 1 && <Pager query={query} page={page} pages={pages} />}
+        </div>
+      </section>
+
+      <section className="section bg-cloud" id="from-your-country">
+        <div className="shell">
+          <SecHead
+            eyebrow={text(content, "international", "eyebrow", "International students")}
+            title={withHighlight(text(content, "international", "section_title", "Universities open to students from {your country}"))}
+            intro={text(content, "international", "section_intro", "Choose your home country to see universities abroad that welcome international students. The list changes right here.")}
+          />
+          <InternationalUniversities
+            countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
+            copy={{
+              placeholder: text(content, "international", "placeholder", "Search your home country"),
+              title: text(content, "international", "title", "Universities for students from {country}"),
+              intro: text(content, "international", "intro", "Universities in other countries that report international students, largest international community first."),
+              prompt: text(content, "international", "prompt", "Pick your home country above to see universities for you."),
+              empty: text(content, "international", "empty", "No universities with international students found yet."),
+              more: text(content, "international", "more", "Show more universities"),
+            }}
+          />
         </div>
       </section>
 
