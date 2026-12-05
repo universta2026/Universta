@@ -242,13 +242,13 @@ export function Source({ children }: { children: ReactNode }) {
   return <p className="source">{children}</p>;
 }
 
-// Three headline numbers under "Overview" (values come later, so they are placeholders for now).
+// Three headline numbers under "Overview". DUMMY values until real data exists. See DUMMY_DATA_LOG.md.
 export function StatCards({ inCountry = false }: { inCountry?: boolean }) {
   // On a page that is already inside one country there are no "countries to choose from".
   const items: [LucideIcon, string, string][] = [
-    [Landmark, "N", "Universities offering it"],
-    ...(inCountry ? [] : [[Globe, "N", "Countries to choose from"] as [LucideIcon, string, string]]),
-    [Wallet, "FEE", "Typical tuition / year"],
+    [Landmark, "100+", "Universities offering it"],
+    ...(inCountry ? [] : [[Globe, "6", "Countries to choose from"] as [LucideIcon, string, string]]),
+    [Wallet, "$12k–$40k", "Typical tuition / year"],
   ];
   return (
     <div className="grid g-4 mt-6">
@@ -257,9 +257,7 @@ export function StatCards({ inCountry = false }: { inCountry?: boolean }) {
           <span style={{ color: "var(--blue)" }}>
             <Icon className="ico" aria-hidden />
           </span>
-          <div className="t-h3 mt-2">
-            <Ph>{v}</Ph>
-          </div>
+          <div className="t-h3 mt-2">{v}</div>
           <div className="caption">{label}</div>
         </div>
       ))}
@@ -267,43 +265,59 @@ export function StatCards({ inCountry = false }: { inCountry?: boolean }) {
   );
 }
 
-// "Where to study" / "Costs" table: country names are static, fees are placeholders.
-export function CostTable({ lastCol }: { lastCol: "post-study" | "duration"; duration?: string }) {
+// "Where to study" / "Costs" table. DUMMY figures until real cost data exists in the backend. See DUMMY_DATA_LOG.md.
+// Typical yearly ranges, for illustration only: [tuition / year, living / year, post-study work].
+const DUMMY_COSTS: Record<string, [string, string, string]> = {
+  "United Kingdom": ["£12,000–£30,000", "£12,000–£15,000", "2 years (18 months from 2027)"],
+  "United States": ["$25,000–$55,000", "$12,000–$20,000", "1 year + 2 years STEM"],
+  Canada: ["CAD 15,000–35,000", "CAD 15,000–22,000", "Up to 3 years"],
+  Australia: ["AUD 22,000–45,000", "AUD 24,000–30,000", "2–4 years"],
+  Germany: ["€0–€3,000", "€11,000–€13,000", "18 months"],
+  Ireland: ["€12,000–€30,000", "€12,000–€15,000", "1–2 years"],
+};
+const DUMMY_FALLBACK: [string, string, string] = ["Varies", "Varies", "Varies"];
+
+export function CostTable({ lastCol, duration }: { lastCol: "post-study" | "duration"; duration?: string }) {
   const head = ["Country", "Tuition / year", "Living / year", lastCol === "post-study" ? "Post-study work" : "Typical duration"];
-  const rows = TABLE_COUNTRIES.map((c) => [
-    <strong key="c"><FlagName name={c} code={codeForName(c)} /></strong>,
-    <Ph key="f">FEE</Ph>,
-    <Ph key="l">COST</Ph>,
-    <Ph key="x">{lastCol === "post-study" ? "YEARS" : "DURATION"}</Ph>,
-  ]);
+  const rows = TABLE_COUNTRIES.map((c) => {
+    const [fee, living, post] = DUMMY_COSTS[c] ?? DUMMY_FALLBACK;
+    return [
+      <strong key="c"><FlagName name={c} code={codeForName(c)} /></strong>,
+      fee,
+      living,
+      lastCol === "post-study" ? post : (duration ?? "1–4 years"),
+    ];
+  });
   return (
     <>
       <DataTable head={head} rows={rows} />
-      <Source>
-        Fees: university websites · last checked <Ph>DATE</Ph>
-      </Source>
+      <Source>Illustrative figures only, to be updated with verified data. Check each university for exact fees.</Source>
     </>
   );
 }
+
+// DUMMY rows until real roles / salaries exist in the backend. Same for every subject. See DUMMY_DATA_LOG.md.
+const DUMMY_CAREERS: [string, string, string][] = [
+  ["Graduate specialist", "$35,000–$50,000", "High"],
+  ["Analyst / associate", "$40,000–$55,000", "High"],
+  ["Project coordinator", "$38,000–$52,000", "Medium"],
+  ["Research / technical officer", "$36,000–$48,000", "Medium"],
+];
 
 export function CareersTable() {
   return (
     <>
       <DataTable
         head={["Role", "Typical starting salary", "Demand"]}
-        rows={[1, 2, 3].map((n) => [
-          <strong key="r">
-            <Ph>ROLE</Ph>
-          </strong>,
-          <Ph key="s">SALARY</Ph>,
+        rows={DUMMY_CAREERS.map(([role, salary, demand]) => [
+          <strong key="r">{role}</strong>,
+          salary,
           <span key="d" className="tag tag-cloud">
-            <Ph>LEVEL</Ph>
+            {demand}
           </span>,
         ])}
       />
-      <Source>
-        Source: <Ph>labour market data</Ph> · last checked <Ph>DATE</Ph>
-      </Source>
+      <Source>Illustrative figures only, to be updated with verified labour-market data. Salaries vary a lot by country and experience.</Source>
     </>
   );
 }

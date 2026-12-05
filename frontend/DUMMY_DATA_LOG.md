@@ -1,0 +1,21 @@
+# Dummy data log
+
+Places where the frontend shows **dummy / illustrative data** instead of real data. Replace each one when the
+real data (backend table, Directus field or verified source) exists, then remove the entry here.
+
+All figures below are made up for illustration (rough ranges), are NOT verified, and are the same for every subject.
+
+| Added | Where (file) | What is dummy | Shown on | Replace with |
+|---|---|---|---|---|
+| 2026-12-04 | `components/ui.tsx` -> `DUMMY_COSTS`, `CostTable` | Tuition / year, living / year, post-study work for UK, US, Canada, Australia, Germany, Ireland. Level pages show "1–4 years" as duration | "Where to study" / "Costs" table on subject, specialization, level and specialization+level pages | Per-country cost data from the backend (verified from university / government sites) |
+| 2026-12-04 | `components/ui.tsx` -> `DUMMY_CAREERS`, `CareersTable` | Roles (generic), starting salaries, demand | "Careers and salaries" table on subject and specialization pages | Per-subject / per-specialization career data (labour-market source) |
+| 2026-12-04 | `components/ui.tsx` -> `StatCards` | "100+" universities, "6" countries, "$12k–$40k" tuition | Overview cards on subject and specialization pages | Counts from the universities / courses tables once they exist |
+
+## Still placeholders (`<Ph>` brackets such as [NUMBER]), not filled yet
+- Hero facts "Universities" / "Courses" (`SubjectView.tsx`, `SpecializationView.tsx`, `LevelPageView.tsx`)
+- Career role tags on level pages ("Where it can take you") and "What you'll study" modules on specialization pages
+- Study-abroad country / continent pages
+
+## Related content in the database (not frontend)
+- Courses and Universities sections on subject pages read "Updated in future" until those tables exist.
+  Seeds: `backend/seed_subject_content_*.sql`.

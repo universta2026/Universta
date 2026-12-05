@@ -616,6 +616,88 @@ class PageContent(Base):
 
 
 # -------------------------------------------------------------------
+# UNIVERSITIES (data only for now; no pages yet)
+# -------------------------------------------------------------------
+
+university_subjects = Table(
+    "university_subjects", Base.metadata,
+    Column("id", Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid()),
+    Column("university_id", Uuid(as_uuid=True), ForeignKey("universities.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("subject_id", Uuid(as_uuid=True), ForeignKey("subjects.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
+    UniqueConstraint("university_id", "subject_id", name="uq_university_subjects_pair"),
+)
+university_specializations = Table(
+    "university_specializations", Base.metadata,
+    Column("id", Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid()),
+    Column("university_id", Uuid(as_uuid=True), ForeignKey("universities.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("specialization_id", Uuid(as_uuid=True), ForeignKey("specializations.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
+    UniqueConstraint("university_id", "specialization_id", name="uq_university_specializations_pair"),
+)
+university_study_levels = Table(
+    "university_study_levels", Base.metadata,
+    Column("id", Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid()),
+    Column("university_id", Uuid(as_uuid=True), ForeignKey("universities.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("study_level_id", Uuid(as_uuid=True), ForeignKey("study_levels.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
+    UniqueConstraint("university_id", "study_level_id", name="uq_university_study_levels_pair"),
+)
+
+
+class University(Base):
+    __tablename__ = "universities"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    # null for territories that are not in `countries` (Hong Kong, Puerto Rico ...)
+    country_id: Mapped[Optional[uuid.UUID]] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="SET NULL"), index=True
+    )
+    country_code: Mapped[str] = mapped_column(String(3), nullable=False, index=True)
+    country_name: Mapped[str] = mapped_column(String(150), nullable=False)
+    continent: Mapped[str] = mapped_column(String(30), nullable=False)
+
+    name: Mapped[str] = mapped_column(String(400), nullable=False, index=True)
+    slug: Mapped[str] = mapped_column(String(450), unique=True, nullable=False)
+    name_local: Mapped[Optional[str]] = mapped_column(String(400))
+    acronym: Mapped[Optional[str]] = mapped_column(String(100))
+
+    city: Mapped[Optional[str]] = mapped_column(String(200), index=True)
+    region: Mapped[Optional[str]] = mapped_column(String(200))
+    other_campus_cities: Mapped[Optional[str]] = mapped_column(Text)
+
+    institution_type: Mapped[Optional[str]] = mapped_column(String(120), index=True)
+    official_category: Mapped[Optional[str]] = mapped_column(String(200))
+    ownership: Mapped[Optional[str]] = mapped_column(String(30))
+    founded_year: Mapped[Optional[int]] = mapped_column(Integer)
+    website: Mapped[Optional[str]] = mapped_column(String(500))
+
+    total_students: Mapped[Optional[int]] = mapped_column(Integer)
+    international_students: Mapped[Optional[int]] = mapped_column(Integer)
+    international_students_status: Mapped[Optional[str]] = mapped_column(String(200))
+
+    data_confidence: Mapped[Optional[str]] = mapped_column(String(20))
+    needs_verification: Mapped[bool] = mapped_column(
+        Boolean, nullable=False, default=False, server_default="false"
+    )
+    sources: Mapped[Optional[str]] = mapped_column(String(300))
+    ror_id: Mapped[Optional[str]] = mapped_column(String(40))
+    wikidata_id: Mapped[Optional[str]] = mapped_column(String(40))
+    official_register_id: Mapped[Optional[str]] = mapped_column(String(100))
+
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    display_order: Mapped[int] = mapped_column(Integer, nullable=False, default=0, server_default="0")
+    is_popular: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default="false")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    country: Mapped[Optional["Country"]] = relationship()
+    subjects: Mapped[list["Subject"]] = relationship(secondary=university_subjects)
+    specializations: Mapped[list["Specialization"]] = relationship(secondary=university_specializations)
+    study_levels: Mapped[list["StudyLevel"]] = relationship(secondary=university_study_levels)
+
+
+# -------------------------------------------------------------------
 # ENQUIRIES
 # -------------------------------------------------------------------
 
