@@ -9,6 +9,7 @@ from app.routers import (
     specializations,
     studylevels,
     subjects,
+    universities,
 )
 
 app = FastAPI(title="Universta API")
@@ -21,7 +22,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for module in (subjects, specializations, studylevels, countries, pages, enquireies):
+for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities):
     app.include_router(module.router, prefix="/api")
 
 

@@ -1,6 +1,7 @@
-import { ArrowUpRight, BookOpen, MapPin, Trophy } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, BookOpen, Calendar, GraduationCap, MapPin, Trophy, Users } from "lucide-react";
 import { Flag } from "./Flag";
-import type { SectionItem } from "@/lib/api";
+import type { SectionItem, UniversityCard } from "@/lib/api";
 
 // University cards for a country (shown on the study-abroad pages).
 // There is no universities table yet: today a university is a country_sections row (title, subtitle, url) where the
@@ -110,5 +111,86 @@ export default function UniversityCards({
         );
       })}
     </div>
+  );
+}
+
+const number = (n: number) => n.toLocaleString("en-US");
+
+// Card of the /universities directory: one university of the dataset, linking to its own page.
+export function UniversityListCard({ u }: { u: UniversityCard }) {
+  const place = [u.city, u.region && u.region !== u.city ? u.region : null].filter(Boolean).join(", ");
+  const href = `/universities/${u.slug}`;
+  return (
+    <article className="card uni-card">
+      <div className="uni-top">
+        <span className="uni-logo" aria-hidden>
+          {initials(u.name)}
+        </span>
+        <div className="uni-id">
+          <h3 className="card-title">
+            <Link href={href}>{u.name}</Link>
+          </h3>
+          <p className="uni-country">
+            <Flag code={u.country_code.length === 2 ? u.country_code : null} w={18} h={13} />
+            {u.country_name}
+          </p>
+        </div>
+      </div>
+
+      {place && (
+        <div className="uni-campus">
+          <MapPin className="ico" aria-hidden />
+          <p>{place}</p>
+        </div>
+      )}
+
+      <div className="uni-tags">
+        {u.institution_type && <span className="tag tag-cloud">{u.institution_type}</span>}
+        {u.ownership && <span className="tag tag-blue">{u.ownership}</span>}
+      </div>
+
+      {(u.total_students || u.international_students || u.founded_year) && (
+        <dl className="uni-stats">
+          {u.total_students ? (
+            <div>
+              <dt>
+                <Users className="ico" aria-hidden /> Students
+              </dt>
+              <dd>{number(u.total_students)}</dd>
+            </div>
+          ) : null}
+          {u.international_students ? (
+            <div>
+              <dt>
+                <GraduationCap className="ico" aria-hidden /> International
+              </dt>
+              <dd>{number(u.international_students)}</dd>
+            </div>
+          ) : null}
+          {u.founded_year ? (
+            <div>
+              <dt>
+                <Calendar className="ico" aria-hidden /> Founded
+              </dt>
+              <dd>{u.founded_year}</dd>
+            </div>
+          ) : null}
+        </dl>
+      )}
+
+      <div className="uni-foot">
+        {u.website ? (
+          <a className="uni-view" href={u.website} target="_blank" rel="noopener noreferrer">
+            Website
+            <ArrowUpRight className="ico" aria-hidden />
+          </a>
+        ) : (
+          <span />
+        )}
+        <Link className="btn btn-outline btn-sm" href={href}>
+          View university
+        </Link>
+      </div>
+    </article>
   );
 }

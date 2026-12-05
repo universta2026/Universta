@@ -156,3 +156,84 @@ class EnquiryCreate(BaseModel):
 
 class EnquiryCreated(BaseModel):
     message: str = "Thank you, we will contact you soon."
+
+
+# ---------- Universities (the directory at /universities) ----------
+
+def _safe_website(v: str | None) -> str | None:
+    """Websites come from spreadsheets: add https:// to a bare domain, drop anything that is not http(s)."""
+    if not v:
+        return None
+    v = v.strip()
+    if not v or " " in v:
+        return None
+    if "://" not in v:
+        v = "https://" + v
+    return v if v.lower().startswith(("https://", "http://")) else None
+
+
+class UniversityCard(ORMModel):
+    """What a card in the list needs."""
+
+    id: uuid.UUID
+    name: str
+    slug: str
+    acronym: str | None = None
+    city: str | None = None
+    region: str | None = None
+    country_code: str
+    country_name: str
+    country_slug: str | None = None  # null for territories that have no /study-abroad page
+    continent: str
+    institution_type: str | None = None
+    ownership: str | None = None
+    founded_year: int | None = None
+    total_students: int | None = None
+    international_students: int | None = None
+    website: str | None = None
+
+    @field_validator("website")
+    @classmethod
+    def safe_website(cls, v: str | None) -> str | None:
+        return _safe_website(v)
+
+
+class UniversityOut(UniversityCard):
+    """Everything the single-university page shows."""
+
+    name_local: str | None = None
+    other_campus_cities: str | None = None
+    official_category: str | None = None
+    international_students_status: str | None = None
+    data_confidence: str | None = None
+    needs_verification: bool = False
+    sources: str | None = None
+    ror_id: str | None = None
+    wikidata_id: str | None = None
+    official_register_id: str | None = None
+    is_popular: bool = False
+
+
+class UniversityPage(BaseModel):
+    items: list[UniversityCard]
+    total: int
+    page: int
+    page_size: int
+    pages: int
+
+
+class FacetCount(BaseModel):
+    value: str  # what to send back as the filter
+    label: str
+    count: int
+    code: str | None = None  # country code, for the flag
+
+
+class UniversityFacets(BaseModel):
+    """Options of the filter bar, with how many published universities each has."""
+
+    total: int
+    continents: list[FacetCount]
+    countries: list[FacetCount]
+    types: list[FacetCount]
+    ownerships: list[FacetCount]

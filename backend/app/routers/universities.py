@@ -1,0 +1,161 @@
+from fastapi import APIRouter, Depends, HTTPException, Query
+from sqlalchemy import func, or_, select
+from sqlalchemy.orm import Session
+
+from app.db.database import get_db
+from app.models.models import Country, University
+from app.schemas import schemas
+
+router = APIRouter(tags=["universities"])
+
+PUBLISHED = "published"
+MAX_PAGE_SIZE = 60
+
+# Columns that make a card, plus the slug of the linked country (null for territories).
+CARD_COLUMNS = (
+    University.id,
+    University.name,
+    University.slug,
+    University.acronym,
+    University.city,
+    University.region,
+    University.country_code,
+    University.country_name,
+    Country.slug.label("country_slug"),
+    University.continent,
+    University.institution_type,
+    University.ownership,
+    University.founded_year,
+    University.total_students,
+    University.international_students,
+    University.website,
+)
+
+
+def like_escape(s: str) -> str:
+    return s.replace("\\", "\\\\").replace("%", r"\%").replace("_", r"\_")
+
+
+def published_filters(
+    q: str | None = None,
+    continent: str | None = None,
+    country: str | None = None,
+    city: str | None = None,
+    type: str | None = None,
+    ownership: str | None = None,
+):
+    """WHERE conditions shared by the list and the filter counts."""
+    conds = [University.status == PUBLISHED]
+    if q and q.strip():
+        term = f"%{like_escape(q.strip())}%"
+        conds.append(
+            or_(
+                University.name.ilike(term, escape="\\"),
+                University.acronym.ilike(term, escape="\\"),
+                University.city.ilike(term, escape="\\"),
+            )
+        )
+    if continent:
+        conds.append(University.continent == continent)
+    if country:  # a country slug (study-abroad slug) or a country code
+        conds.append(or_(Country.slug == country, University.country_code == country.upper()))
+    if city:
+        conds.append(func.lower(University.city) == city.strip().lower())
+    if type:
+        conds.append(University.institution_type == type)
+    if ownership:
+        conds.append(University.ownership == ownership)
+    return conds
+
+
+def university_query(*columns):
+    return select(*columns).select_from(University).outerjoin(Country, University.country_id == Country.id)
+
+
+@router.get("/universities", response_model=schemas.UniversityPage)
+def list_universities(
+    q: str | None = Query(None, max_length=100),
+    continent: str | None = Query(None, max_length=30),
+    country: str | None = Query(None, max_length=150),
+    city: str | None = Query(None, max_length=200),
+    type: str | None = Query(None, max_length=120),
+    ownership: str | None = Query(None, max_length=30),
+    sort: str = Query("popular", pattern="^(popular|name|students|founded)$"),
+    page: int = Query(1, ge=1, le=100000),
+    page_size: int = Query(24, ge=1, le=MAX_PAGE_SIZE),
+    db: Session = Depends(get_db),
+):
+    conds = published_filters(q, continent, country, city, type, ownership)
+    total = db.scalar(university_query(func.count(University.id)).where(*conds)) or 0
+
+    if sort == "name":
+        order = [University.name]
+    elif sort == "students":
+        order = [University.total_students.desc().nulls_last(), University.name]
+    elif sort == "founded":
+        order = [University.founded_year.asc().nulls_last(), University.name]
+    else:  # popular: featured first, then the biggest institutions
+        order = [University.is_popular.desc(), University.display_order, University.total_students.desc().nulls_last(), University.name]
+
+    rows = db.execute(
+        university_query(*CARD_COLUMNS)
+        .where(*conds)
+        .order_by(*order, University.id)
+        .limit(page_size)
+        .offset((page - 1) * page_size)
+    ).mappings().all()
+    return schemas.UniversityPage(
+        items=[schemas.UniversityCard.model_validate(dict(r)) for r in rows],
+        total=total,
+        page=page,
+        page_size=page_size,
+        pages=max(1, -(-total // page_size)),
+    )
+
+
+@router.get("/universities/filters", response_model=schemas.UniversityFacets)
+def university_filters(
+    continent: str | None = Query(None, max_length=30),
+    db: Session = Depends(get_db),
+):
+    """Options for the filter bar. `continent` narrows the country list to that continent."""
+    base = [University.status == PUBLISHED]
+
+    def facet(col, *where):
+        rows = db.execute(
+            select(col, func.count(University.id)).where(*base, *where, col.is_not(None)).group_by(col).order_by(func.count(University.id).desc())
+        ).all()
+        return [schemas.FacetCount(value=v, label=v, count=n) for v, n in rows if v]
+
+    countries = db.execute(
+        select(University.country_code, University.country_name, Country.slug, func.count(University.id))
+        .select_from(University)
+        .outerjoin(Country, University.country_id == Country.id)
+        .where(*base, *([University.continent == continent] if continent else []))
+        .group_by(University.country_code, University.country_name, Country.slug)
+        .order_by(University.country_name)
+    ).all()
+    return schemas.UniversityFacets(
+        total=db.scalar(select(func.count(University.id)).where(*base)) or 0,
+        continents=sorted(facet(University.continent), key=lambda f: f.label),
+        countries=[
+            schemas.FacetCount(value=slug or code, label=name, count=n, code=code)
+            for code, name, slug, n in countries
+        ],
+        types=facet(University.institution_type)[:30],
+        ownerships=facet(University.ownership),
+    )
+
+
+@router.get("/universities/{slug}", response_model=schemas.UniversityOut)
+def get_university(slug: str, db: Session = Depends(get_db)):
+    row = db.execute(
+        university_query(University, Country.slug.label("country_slug"))
+        .where(University.slug == slug, University.status == PUBLISHED)
+    ).first()
+    if row is None:
+        raise HTTPException(status_code=404, detail="University not found")
+    uni, country_slug = row
+    data = {c.name: getattr(uni, c.name) for c in University.__table__.columns}
+    data["country_slug"] = country_slug
+    return schemas.UniversityOut.model_validate(data)

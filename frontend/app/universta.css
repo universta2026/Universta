@@ -4157,3 +4157,62 @@ a.card:focus-visible,
   .btn-flow::before,
   .btn-flow::after { animation: none; transition: none; }
 }
+
+/* ---------- /universities directory ---------- */
+.uni-card .card-title a { color: inherit; }
+.uni-card .card-title a:hover { color: var(--blue); }
+.uni-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.uni-tags:empty { display: none; }
+
+.uni-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.uni-stats dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: 600 12px/18px var(--font-body);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--slate-500);
+}
+.uni-stats dt .ico { width: 14px; height: 14px; color: var(--blue); }
+.uni-stats dd { margin: 2px 0 0; font: 600 16px/24px var(--font-body); color: var(--ink); }
+
+.uni-filters {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card, 12px);
+  background: var(--white);
+}
+.uni-filters-actions { display: flex; align-items: center; gap: 12px; }
+@media (max-width: 1100px) { .uni-filters { grid-template-columns: repeat(3, 1fr); } .uni-filters .field:first-child { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .uni-filters { grid-template-columns: 1fr; } }
+
+.uni-results-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin: 28px 0 20px; }
+.uni-results-head p { margin: 0; }
+
+.pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 40px; }
+.pager a, .pager span {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: var(--r-btn);
+  font: 600 14px/1 var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+}
+.pager a:hover { border-color: var(--blue); color: var(--blue); }
+.pager [aria-current="page"] { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.pager .is-gap { border: 0; background: none; min-width: 0; }
