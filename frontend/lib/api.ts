@@ -305,6 +305,8 @@ export type UniversityQuery = {
   city?: string;
   type?: string;
   ownership?: string;
+  exclude_country?: string; // a home country: only universities abroad
+  international?: boolean; // only universities that list international students
   sort?: string;
   page?: number;
   page_size?: number;
@@ -330,6 +332,19 @@ export async function getUniversityFilters(continent?: string): Promise<Universi
     return res.ok ? await res.json() : null;
   } catch {
     return null;
+  }
+}
+
+// Cities of the city filter, biggest first; narrowed by country slug / continent.
+export async function getUniversityCities(country?: string, continent?: string): Promise<FacetCount[]> {
+  const params = new URLSearchParams();
+  if (country) params.set("country", country);
+  if (continent) params.set("continent", continent);
+  try {
+    const res = await get(`/universities/cities?${params}`);
+    return res.ok ? await res.json() : [];
+  } catch {
+    return [];
   }
 }
 
