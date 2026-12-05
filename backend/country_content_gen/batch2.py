@@ -288,4 +288,4 @@ C["poland"] = dict(
   ("Łódź Film School","Łódź","https://www.filmschool.lodz.pl","JD"),
  ])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch2.sql"), "batch 2")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch2.sql"), "batch 2")

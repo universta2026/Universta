@@ -5,7 +5,7 @@ the generic level content; the API already prefers them (see prefer_country in a
 
 Usage: python gen_level_country.py [first50|next50|all]  -> default next50 (batches 5-7), one SQL file each
        python gen_level_country.py canada     -> one country
-Output: backend/seed_level_content_<slug>.sql (git-ignored like the specialization files; load with psql < file).
+Output: backend/sql/seed_level_content_<slug>.sql (git-ignored like the specialization files; load with psql < file).
 Needs no database: it covers the 6 levels that exist for every subject (the frontend-only MBA / PGDM have no rows).
 """
 import os, sys, glob, importlib, html, uuid, contextlib, io
@@ -16,7 +16,8 @@ import gen_country_subjects as g
 
 NS = uuid.UUID("5d0c1b7e-3a52-4c1e-9a54-6b0f4f2f7a10")
 GROUPS = {"first50": ["batch2", "batch3", "batch4"], "next50": ["batch5", "batch6", "batch7"],
-          "third50": ["batch8", "batch9", "batch10", "batch11", "batch12"]}  # first50 also includes gen_country_subjects.C
+          "third50": ["batch8", "batch9", "batch10", "batch11", "batch12"],
+          "fourth50": ["batch13", "batch14", "batch15", "batch16", "batch17"]}  # first50 also includes gen_country_subjects.C
 
 # level slug -> (display name, what it is, who it is for, what it leads to, country-cost caveat)
 LEVELS = {
@@ -48,7 +49,7 @@ LEVELS = {
 
 
 def load_countries(arg=None):
-    """arg: a country slug, "first50", "next50", "third50" (default) or "all"."""
+    """arg: a country slug, "first50", "next50", "third50", "fourth50" (default) or "all"."""
     mods = {k: dict(g.C) if k == "first50" else {} for k in GROUPS}
     for k, bs in GROUPS.items():
         for b in bs:
@@ -107,13 +108,13 @@ def write(slug, c):
             f"countries c WHERE s.slug = '{sslug}' AND c.slug = '{slug}' "
             "ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, subtitle = EXCLUDED.subtitle, body = EXCLUDED.body, url = EXCLUDED.url, status = 'published', display_order = EXCLUDED.display_order;")
     out.append("COMMIT;")
-    path = os.path.join(HERE, "..", f"seed_level_content_{slug}.sql")
+    path = os.path.join(HERE, "..", "sql", f"seed_level_content_{slug}.sql")
     open(path, "w", encoding="utf-8").write("\n".join(out) + "\n")
     return len(rows)
 
 
 if __name__ == "__main__":
-    countries = load_countries(sys.argv[1] if len(sys.argv) > 1 else "third50")
+    countries = load_countries(sys.argv[1] if len(sys.argv) > 1 else "fourth50")
     total = 0
     for slug, c in countries.items():
         total += write(slug, c)

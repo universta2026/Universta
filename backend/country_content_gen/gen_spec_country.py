@@ -84,6 +84,6 @@ for subj, spec, sec, title, sub, body, url, order in rows:
         f"FROM subjects s JOIN specializations sp ON sp.subject_id = s.id AND sp.slug = '{spec}', countries c WHERE s.slug = '{subj}' AND c.slug = '{slug}' "
         "ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, subtitle = EXCLUDED.subtitle, body = EXCLUDED.body, url = EXCLUDED.url, status = 'published', display_order = EXCLUDED.display_order;")
 lines.append("COMMIT;")
-path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', f'seed_specialization_content_{slug}.sql')
+path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sql', f'seed_specialization_content_{slug}.sql')
 open(path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 print(len(specs), "specializations,", len(rows), "rows ->", path)

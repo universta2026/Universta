@@ -1,5 +1,5 @@
 import os
-"""Generates backend/seed_subject_content_by_country.sql
+"""Generates backend/sql/seed_subject_content_by_country.sql
 Country-specific about / why / university blocks for the 30 subject pages of 10 countries.
 Rows go in subject_sections with country_id set (specialization_id and study_level_id empty)."""
 import uuid, html
@@ -400,4 +400,4 @@ def write(countries, path, label):
 
 
 if __name__ == "__main__":
-  write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country.sql"), "batch 1")
+  write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country.sql"), "batch 1")

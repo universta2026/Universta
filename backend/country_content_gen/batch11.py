@@ -159,4 +159,4 @@ mk("eswatini", "Eswatini", "Eswatini", EN_DEG,
   ("Eswatini Medical Christian University","Mbabane","https://www.emcu.ac.sz","X"),
   ("Royal Science and Technology Park","Mbabane","https://www.rstp.org.sz","EC")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch11.sql"), "batch 11")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch11.sql"), "batch 11")

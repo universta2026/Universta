@@ -186,4 +186,4 @@ mk("venezuela", "Venezuela", "Venezuela",
   ("University of Los Andes","Mérida","https://www.ula.ve","EXKGVLBYU"),
   ("Metropolitan University","Caracas","https://www.unimet.edu.ve","EBCDH")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch8.sql"), "batch 8")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch8.sql"), "batch 8")

@@ -372,4 +372,4 @@ mk("iceland", "Iceland", "Iceland",
   ("Agricultural University of Iceland","Hvanneyri","https://www.lbhi.is","GV"),
   ("Bifröst University","Borgarnes","https://www.bifrost.is","BLPF")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch6.sql"), "batch 6")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch6.sql"), "batch 6")

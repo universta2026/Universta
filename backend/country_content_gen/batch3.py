@@ -279,4 +279,4 @@ C["cyprus"] = dict(
   ("Cyprus International Institute of Management (CIIM)","Nicosia","https://www.ciim.ac.cy","B"),
  ])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch3.sql"), "batch 3")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch3.sql"), "batch 3")

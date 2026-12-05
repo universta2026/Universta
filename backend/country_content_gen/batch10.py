@@ -164,4 +164,4 @@ mk("togo", "Togo", "Togo", FR_DEG,
   ("Institut Africain d'Informatique","Lomé","https://www.iai-togo.tg","C"),
   ("Ecole Supérieure des Techniques Biologiques et Alimentaires","Lomé","https://www.univ-lome.tg","GVK")])
 
-write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seed_subject_content_by_country_batch10.sql"), "batch 10")
+write(C, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sql", "seed_subject_content_by_country_batch10.sql"), "batch 10")
