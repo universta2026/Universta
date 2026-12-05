@@ -251,3 +251,92 @@ export async function getCountries(): Promise<Country[]> {
     return [];
   }
 }
+
+// ---------- Universities (the /universities directory) ----------
+
+export type UniversityCard = {
+  id: string;
+  name: string;
+  slug: string;
+  acronym: string | null;
+  city: string | null;
+  region: string | null;
+  country_code: string;
+  country_name: string;
+  country_slug: string | null; // null: no /study-abroad page for this country (territories)
+  continent: string;
+  institution_type: string | null;
+  ownership: string | null;
+  founded_year: number | null;
+  total_students: number | null;
+  international_students: number | null;
+  website: string | null;
+};
+
+export type University = UniversityCard & {
+  name_local: string | null;
+  other_campus_cities: string | null;
+  official_category: string | null;
+  international_students_status: string | null;
+  data_confidence: string | null;
+  needs_verification: boolean;
+  sources: string | null;
+  ror_id: string | null;
+  wikidata_id: string | null;
+  official_register_id: string | null;
+  is_popular: boolean;
+};
+
+export type UniversityPage = { items: UniversityCard[]; total: number; page: number; page_size: number; pages: number };
+export type FacetCount = { value: string; label: string; count: number; code: string | null };
+export type UniversityFacets = {
+  total: number;
+  continents: FacetCount[];
+  countries: FacetCount[];
+  types: FacetCount[];
+  ownerships: FacetCount[];
+};
+
+// Filters of the list, the same names as the query string of /universities and of the API.
+export type UniversityQuery = {
+  q?: string;
+  continent?: string;
+  country?: string; // country slug or code
+  city?: string;
+  type?: string;
+  ownership?: string;
+  sort?: string;
+  page?: number;
+  page_size?: number;
+};
+
+const EMPTY_PAGE: UniversityPage = { items: [], total: 0, page: 1, page_size: 24, pages: 1 };
+
+// Never throws: if the API is down the page shows its empty state.
+export async function getUniversities(query: UniversityQuery = {}): Promise<UniversityPage> {
+  const params = new URLSearchParams();
+  for (const [k, v] of Object.entries(query)) if (v !== undefined && v !== "") params.set(k, String(v));
+  try {
+    const res = await get(`/universities?${params}`);
+    return res.ok ? await res.json() : EMPTY_PAGE;
+  } catch {
+    return EMPTY_PAGE;
+  }
+}
+
+export async function getUniversityFilters(continent?: string): Promise<UniversityFacets | null> {
+  try {
+    const res = await get(`/universities/filters${continent ? `?continent=${encodeURIComponent(continent)}` : ""}`);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+// null = not found (the page then shows a 404).
+export async function getUniversity(slug: string): Promise<University | null> {
+  const res = await get(`/universities/${encodeURIComponent(slug)}`);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`GET /universities/${slug} failed with status ${res.status}`);
+  return res.json();
+}
