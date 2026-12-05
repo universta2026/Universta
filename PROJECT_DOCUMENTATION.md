@@ -95,7 +95,7 @@ backend/
 │       ├── 3de303a568af_initial_tables.py
 │       ├── b7c1a9d2e4f1_auto_slug_triggers.py
 │       └── 94243856b009_subject_sections.py      <- current head
-└── *.sql  and  generate_seed_from_excel.py       seed / setup SQL files (section 8)
+└── sql/*.sql  and  generate_seed_from_excel.py       seed / setup SQL files (section 8)
 ```
 
 ### 4.2 Frontend (`frontend/`) - built by the frontend teammate

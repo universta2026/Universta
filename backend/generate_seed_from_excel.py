@@ -8,7 +8,7 @@ Excel layout expected (sheet 1):
 
 Usage (from the backend folder):
     python -m pip install openpyxl
-    python generate_seed_from_excel.py "All_Subjects___Specialization.xlsx" seed_all_subjects.sql
+    python generate_seed_from_excel.py "All_Subjects___Specialization.xlsx" sql/seed_all_subjects.sql
 """
 import re
 import sys
@@ -159,5 +159,5 @@ def main(xlsx_path: str, out_path: str):
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
-        raise SystemExit('Usage: python generate_seed_from_excel.py "file.xlsx" output.sql')
+        raise SystemExit('Usage: python generate_seed_from_excel.py "file.xlsx" sql/output.sql')
     main(sys.argv[1], sys.argv[2])
