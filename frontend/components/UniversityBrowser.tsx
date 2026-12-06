@@ -25,7 +25,8 @@ const SORTS: [string, string][] = [
   ["students", "Most students"],
   ["founded", "Oldest first"],
 ];
-const FILTER_KEYS = ["q", "continent", "country", "city", "type", "ownership"] as const;
+const FILTER_KEYS = ["q", "continent", "country", "city", "type", "ownership", "subject"] as const; // subject has no input: it comes from the link that opened the page
+const NO_FILTERS = { q: undefined, continent: undefined, country: undefined, city: undefined, type: undefined, ownership: undefined, subject: undefined };
 const TEXT_KEYS = ["q", "city"]; // typed in: wait for a pause before asking the server
 
 const isFiltered = (q: UniversityQuery) => FILTER_KEYS.some((k) => Boolean(q[k]));
@@ -39,8 +40,10 @@ export default function UniversityBrowser({
   initial,
   popular,
   copy,
+  subjectName,
 }: {
   initial: { query: UniversityQuery } & UniversitySearch;
+  subjectName?: string | null; // name of the ?subject=<slug> filter, if there is one
   popular: UniversityCard[];
   copy: BrowserCopy;
 }) {
@@ -168,13 +171,21 @@ export default function UniversityBrowser({
                     <button
                       className="link"
                       type="button"
-                      onClick={() => update({ q: undefined, continent: undefined, country: undefined, city: undefined, type: undefined, ownership: undefined })}
+                      onClick={() => update(NO_FILTERS)}
                     >
                       Clear
                     </button>
                   )}
                 </div>
               </form>
+              {query.subject && (
+                <p className="small" style={{ marginTop: 16 }}>
+                  Showing universities that offer <strong>{subjectName ?? query.subject}</strong>.{" "}
+                  <button className="link" type="button" onClick={() => update({ subject: undefined })}>
+                    Show all universities
+                  </button>
+                </p>
+              )}
             </BandSection>
           </div>
         </div>
@@ -244,7 +255,7 @@ export default function UniversityBrowser({
                         <button
                           className="btn btn-outline btn-sm"
                           type="button"
-                          onClick={() => update({ q: undefined, continent: undefined, country: undefined, city: undefined, type: undefined, ownership: undefined })}
+                          onClick={() => update(NO_FILTERS)}
                         >
                           Clear filters
                         </button>

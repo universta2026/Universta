@@ -36,6 +36,7 @@ export async function searchUniversities(input: UniversityQuery): Promise<Univer
     city: clean(input?.city),
     type: clean(input?.type),
     ownership: clean(input?.ownership),
+    subject: clean(input?.subject, 180), // a subject slug
     sort: SORT_KEYS.includes(input?.sort ?? "") ? input.sort : undefined,
   };
   const page = Number.isInteger(input?.page) && (input.page as number) >= 1 && (input.page as number) <= 5000 ? input.page : 1;

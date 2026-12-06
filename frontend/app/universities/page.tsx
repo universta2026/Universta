@@ -5,7 +5,7 @@ import UniversityBrowser from "@/components/UniversityBrowser";
 import { BandSection } from "@/components/CountryBlocks";
 import { DetailHero, LeadBand, withHighlight } from "@/components/ui";
 import { WorldTile } from "@/components/PlaceTile";
-import { getCountries, getPageContent, getUniversities, getUniversityCities, getUniversityFilters, text, type UniversityQuery } from "@/lib/api";
+import { getCountries, getPageContent, getUniversities, getUniversityCities, getUniversityFilters, getSubject, text, type UniversityQuery } from "@/lib/api";
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
@@ -21,6 +21,7 @@ function parse(sp: Record<string, string | string[] | undefined>): UniversityQue
     city: one(sp.city),
     type: one(sp.type),
     ownership: one(sp.ownership),
+    subject: one(sp.subject), // ?subject=<slug>: only universities that offer that subject (links from the subject pages)
     sort: one(sp.sort),
     page: Number.isInteger(page) && page > 0 ? page : 1,
   };
@@ -41,13 +42,14 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 // university as a card. The filtering itself happens in <UniversityBrowser> without reloading the page.
 export default async function UniversitiesPage({ searchParams }: Props) {
   const query = parse(await searchParams); // a shared / bookmarked filtered address opens already filtered
-  const [result, facets, cities, popular, countries, content] = await Promise.all([
+  const [result, facets, cities, popular, countries, content, subjectFilter] = await Promise.all([
     getUniversities({ ...query, page_size: PAGE_SIZE }),
     getUniversityFilters(query.continent),
     getUniversityCities(query.country, query.continent),
     getUniversities({ sort: "popular", page_size: 6 }),
     getCountries(),
     getPageContent("universities"), // rows in Directus: page_key = "universities"
+    query.subject ? getSubject(query.subject).catch(() => null) : Promise.resolve(null), // its name, for the "showing universities that offer ..." note
   ]);
 
   return (
@@ -67,6 +69,7 @@ export default async function UniversitiesPage({ searchParams }: Props) {
       <div className="bands">
         <UniversityBrowser
           initial={{ query, result, facets, cities }}
+          subjectName={subjectFilter?.name ?? query.subject ?? null}
           popular={popular.items}
           copy={{
             searchTitle: text(content, "search", "title", "Search and filter"),
