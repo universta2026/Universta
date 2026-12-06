@@ -12,13 +12,15 @@ import UniversityCards, { toUniversity } from "@/components/UniversityCards";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import type { CountrySections } from "@/lib/api";
 import type { LevelPageSections, SectionItem } from "@/lib/api";
-import { getCountries, getCountrySections, getLevelSections, getSpecializationLevelSections, getSpecializationSections, getStudyAbroadContent, getSubject, getSubjects, text } from "@/lib/api";
+import { getCountries, getCountrySections, getInternationalStudent, getLevelSections, getSpecializationLevelSections, getSpecializationSections, getStudyAbroadContent, getSubject, getSubjects, text } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import SubjectIcon from "@/components/SubjectIcon";
 import { continentSlug, groupByContinent } from "@/lib/continents";
 import { fill, internationalHref } from "@/lib/eligibility";
 import { plainText } from "@/lib/plain-text";
 import SpecializationGrid from "@/components/SpecializationGrid";
+import RichText from "@/components/RichText";
+import HomeCountryPicker from "@/components/HomeCountryPicker";
 
 // Also used for the subject-specific versions (see `Focus` below):
 //   /study-abroad/<country>/<subject>/international-students/<home>
@@ -84,6 +86,10 @@ export const focusName = (focus: { subject: { name: string }; spec?: { name: str
 export async function studyAbroadFromMetadata(slug: string, homeSlug: string, f?: Focus): Promise<Metadata> {
   const d = await load(slug, homeSlug, f);
   if (!d) return { title: "Page not found | Universta" };
+  if (d.focus && !f?.segment) {
+    const page = await getInternationalStudent(slug, d.focus.subject.slug, homeSlug);
+    if (page?.meta_title) return { title: page.meta_title };
+  }
   if (d.focus) return { title: `Study ${focusName(d.focus)} in ${d.country.name} from ${d.home.name} | Universta` };
   return { title: `Study in ${d.country.name} from ${d.home.name} | Universta` };
 }
@@ -92,11 +98,31 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
   const d = await load(slug, homeSlug, f);
   if (!d) notFound();
   const { country, home, countries, focus } = d;
-  const [content, sections, subjects] = await Promise.all([
+  // A whole-subject page (no specialization / level) can have its own text written for this home country in the
+  // international_student table. Without a row the page below shows the general content, as before.
+  const page = focus && !focus.spec && !focus.level ? await getInternationalStudent(slug, focus.subject.slug, homeSlug) : null;
+  const [content, baseSections, subjects] = await Promise.all([
     getStudyAbroadContent(slug),
     getCountrySections(country.slug),
     getSubjects().catch(() => []),
   ]);
+  const asItems = (list: Partial<SectionItem>[] | undefined, prefix: string): SectionItem[] =>
+    (list ?? []).map((x, i) => ({ id: `${prefix}-${i}`, title: x.title ?? "", subtitle: x.subtitle ?? null, body: x.body ?? null, url: x.url ?? null, is_sponsored: false }));
+  const textBlock = (title: string | null, body: string | null, id: string): SectionItem[] =>
+    body ? [{ id, title: title ?? "", subtitle: null, body, url: null, is_sponsored: false }] : [];
+  // The page's own blocks replace the general ones; a block it leaves empty keeps the general content.
+  const sections: Partial<CountrySections> = page
+    ? {
+        ...baseSections,
+        eligibility: textBlock(page.eligibility_title, page.eligibility_body, "e") .length ? textBlock(page.eligibility_title, page.eligibility_body, "e") : baseSections.eligibility,
+        visa: textBlock(page.visa_title, page.visa_body, "v").length ? textBlock(page.visa_title, page.visa_body, "v") : baseSections.visa,
+        applications: textBlock(page.application_title, page.application_body, "a").length ? textBlock(page.application_title, page.application_body, "a") : baseSections.applications,
+        costs: textBlock(page.cost_title, page.cost_body, "c").length ? textBlock(page.cost_title, page.cost_body, "c") : baseSections.costs,
+        exams: page.exams.length ? asItems(page.exams, "x") : baseSections.exams,
+        scholarships: page.scholarships.length ? asItems(page.scholarships, "s") : baseSections.scholarships,
+        intakes: page.intakes.length ? asItems(page.intakes, "i") : baseSections.intakes,
+      }
+    : baseSections;
 
   // Subject pages: the subject's own universities and courses (the country's blocks stay as they are).
   let own: LevelPageSections = {};
@@ -115,16 +141,21 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
 
   const continent = groupByContinent(countries).find((g) => g.countries.some((c) => c.slug === country.slug));
   const v = { country: country.name, home: home.name, focus: label };
-  const t = (key: string, fallback: string) => fill(text(content, "from", key, fallback), v);
+  const t0 = (key: string, fallback: string) => fill(text(content, "from", key, fallback), v);
+  // The page's own intro text wins over the editable general intro of the same block.
+  const pageIntro: Record<string, string | null | undefined> = page
+    ? { exams_intro: page.exams_intro, scholarships_intro: page.scholarships_intro, intakes_intro: page.intakes_intro, courses_intro: page.courses_intro, universities_intro: page.universities_intro }
+    : {};
+  const t = (key: string, fallback: string) => pageIntro[key] || t0(key, fallback);
 
   // On a subject page the universities block shows the subject's universities when it has any, otherwise the country's.
-  const unis: SectionItem[] = (own.universities?.length ?? 0) > 0 ? own.universities! : sections.universities ?? [];
+  const unis: SectionItem[] = (own.universities?.length ?? 0) > 0 ? own.universities! : (page?.universities.length ? asItems(page.universities, "u") : sections.universities ?? []);
   // Every section is always shown (page and tab bar); one with no rows yet says so instead of disappearing.
   // Subjects are the way into a subject page, so a page that is already about one subject does not list them.
   const blocks = BLOCKS.filter((b) => !(focus && b.id === "subjects"));
   const itemsFor = (id: keyof CountrySections): SectionItem[] =>
-    id === "universities" ? unis : id === "courses" ? ((own.courses?.length ?? 0) > 0 ? own.courses! : sections.courses ?? []) : sections[id] ?? [];
-  const faq = [
+    id === "universities" ? unis : id === "courses" ? ((own.courses?.length ?? 0) > 0 ? own.courses! : (page?.courses.length ? asItems(page.courses, "k") : sections.courses ?? [])) : sections[id] ?? [];
+  const faq = page?.faq?.length ? page.faq : [
     {
       q: t("q1", "Do I need a visa to study in {country} from {home}?"),
       a: t("a1", "Most international students need a student visa to study in {country}. The visa section on this page lists the current requirements. Always confirm with the official {country} immigration site or the {country} embassy in {home}."),
@@ -160,18 +191,37 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
         }
       : null;
 
+  // Section titles written for this home country (eligibility, application, visa, cost).
+  const pageTitle: Record<string, string | null | undefined> = page
+    ? { eligibility: page.eligibility_title, applications: page.application_title, visa: page.visa_title, costs: page.cost_title }
+    : {};
   const items: BandItem[] = [
     {
       id: "overview",
       title: focus ? t("subject_overview_title", "Studying {focus} in {country} as a student from {home}") : t("overview_title", "Studying in {country} as a student from {home}"),
       children: (
         <>
+          {/* Change the home country: opens this same page for that country. */}
+          <div style={{ marginBottom: 24, maxWidth: 520 }}>
+            <p className="muted small" style={{ marginBottom: 8 }}>{t0("change_home", "Showing details for students from {home}. Not from {home}? Pick your home country:")}</p>
+            <HomeCountryPicker
+              placeholder={t0("change_home_placeholder", "Search your home country")}
+              focus={label}
+              destination={country.slug}
+              scoped={!!focus}
+              subject={focus?.subject.slug}
+              spec={focus?.spec?.slug}
+              level={focus?.level?.slug}
+              current={home.slug}
+              countries={countries.filter((c) => c.slug !== country.slug).map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
+            />
+          </div>
           <div className="rich-panel">
-            <p>
+            {page?.overview ? <RichText html={page.overview} /> : <p>
               {focus
                 ? t("subject_overview_text", "Planning to study {focus} in {country} from {home}? This page lists what you need, in the order you will need it: whether you are eligible, the exams to take, how to apply, the student visa, what it costs and the scholarships open to you.")
                 : t("overview_text", "Planning to study in {country} from {home}? This page lists what you need, in the order you will need it: whether you are eligible, the exams to take, how to apply, the student visa, what it costs and the scholarships open to you.")}
-            </p>
+            </p>}
           </div>
           <div className="mt-6">
             <Note>{t("overview_note", "Requirements for students from {home} can differ from other countries. Always confirm the latest rules on the official {country} sites before you apply.")}</Note>
@@ -183,7 +233,7 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
       const list = itemsFor(b.id);
       const item = {
         id: b.id as string,
-        title: t(focus ? `${b.id}_subject_title` : `${b.id}_title`, focus ? b.subjectTitle ?? b.title : b.title),
+        title: pageTitle[b.id as string] || t(focus ? `${b.id}_subject_title` : `${b.id}_title`, focus ? b.subjectTitle ?? b.title : b.title),
         intro: t(`${b.id}_intro`, "") || undefined,
         children:
           list.length === 0 ? (
@@ -231,10 +281,12 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
           { label: home.name },
         ]}
         tile={focus ? <SubjectIcon name={focus.subject.icon_key} slug={focus.subject.slug} size="lg" /> : <PairTile from={home.country_code} to={country.country_code} />}
-        title={withHighlight(focus
+        title={withHighlight(page
+          ? `Study {${label}} in {${country.name}} for students from {${home.name}}`
+          : focus
           ? fill(text(content, "from", "subject_title", "Study {focus} in {country} from {home}"), { focus: `{${label}}`, country: `{${country.name}}`, home: `{${home.name}}` })
           : fill(text(content, "from", "title", "Study in {country} from {home}"), { country: `{${country.name}}`, home: `{${home.name}}` }))}
-        lead={focus ? t("subject_intro", "Everything a student from {home} needs to know to study {focus} in {country}: eligibility, exams, applications, the student visa, costs and scholarships.") : t("intro", "Everything a student from {home} needs to know to study in {country}: eligibility, exams, applications, the student visa, costs and scholarships.")}
+        lead={page?.intro ? page.intro : focus ? t("subject_intro", "Everything a student from {home} needs to know to study {focus} in {country}: eligibility, exams, applications, the student visa, costs and scholarships.") : t("intro", "Everything a student from {home} needs to know to study in {country}: eligibility, exams, applications, the student visa, costs and scholarships.")}
         facts={[
           {
             icon: ShieldCheck,

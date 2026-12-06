@@ -747,3 +747,75 @@ class Enquiry(Base):
         Index("ix_enquiries_status_created_at", "status", "created_at"),
         Index("ix_enquiries_assigned_to", "assigned_to"),
     )
+
+
+# -------------------------------------------------------------------
+# INTERNATIONAL STUDENT PAGES
+# -------------------------------------------------------------------
+
+class InternationalStudent(Base):
+    """Page content for "Study <subject> in <destination> for students from <home country>".
+
+    One row per (home country, destination country, subject). Countries and subjects are links to the
+    existing tables (no duplicate country / subject records). List blocks (courses ... faq) are JSONB arrays of
+    {"title", "subtitle", "body", "url"} (faq: {"q", "a"}); text blocks hold HTML.
+    Served by /api/international-student/<destination>/<subject>/<home>.
+    """
+
+    __tablename__ = "international_student"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    home_country_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="CASCADE"), nullable=False
+    )
+    destination_country_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="CASCADE"), nullable=False
+    )
+    subject_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("subjects.id", ondelete="CASCADE"), nullable=False
+    )
+
+    # Page head
+    title: Mapped[str] = mapped_column(String(300), nullable=False)  # "Study Engineering in Canada for students from India"
+    meta_title: Mapped[Optional[str]] = mapped_column(String(300))
+    intro: Mapped[Optional[str]] = mapped_column(Text)  # lead under the title
+    overview: Mapped[Optional[str]] = mapped_column(Text)  # HTML
+
+    # Sections of the page, in page order
+    eligibility_title: Mapped[Optional[str]] = mapped_column(String(300))
+    eligibility_body: Mapped[Optional[str]] = mapped_column(Text)
+    specializations_intro: Mapped[Optional[str]] = mapped_column(Text)
+    courses_intro: Mapped[Optional[str]] = mapped_column(Text)
+    courses: Mapped[Optional[list]] = mapped_column(JSONB)
+    universities_intro: Mapped[Optional[str]] = mapped_column(Text)
+    universities: Mapped[Optional[list]] = mapped_column(JSONB)
+    exams_intro: Mapped[Optional[str]] = mapped_column(Text)
+    exams: Mapped[Optional[list]] = mapped_column(JSONB)
+    scholarships_intro: Mapped[Optional[str]] = mapped_column(Text)
+    scholarships: Mapped[Optional[list]] = mapped_column(JSONB)
+    application_title: Mapped[Optional[str]] = mapped_column(String(300))
+    application_body: Mapped[Optional[str]] = mapped_column(Text)
+    visa_title: Mapped[Optional[str]] = mapped_column(String(300))
+    visa_body: Mapped[Optional[str]] = mapped_column(Text)
+    cost_title: Mapped[Optional[str]] = mapped_column(String(300))
+    cost_body: Mapped[Optional[str]] = mapped_column(Text)
+    intakes_intro: Mapped[Optional[str]] = mapped_column(Text)
+    intakes: Mapped[Optional[list]] = mapped_column(JSONB)
+    faq: Mapped[Optional[list]] = mapped_column(JSONB)
+
+    # Generated drafts start unreviewed: an editor ticks this once the facts are checked.
+    is_reviewed: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default="false")
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="published", server_default="published")
+
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    __table_args__ = (
+        UniqueConstraint("destination_country_id", "subject_id", "home_country_id", name="uq_international_student_triple"),
+        CheckConstraint("home_country_id <> destination_country_id", name="ck_international_student_home_not_destination"),
+        CheckConstraint(
+            "status IN ('draft', 'pending_review', 'published', 'archived')",
+            name="ck_international_student_status",
+        ),
+        Index("ix_international_student_home", "home_country_id"),
+    )

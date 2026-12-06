@@ -26,7 +26,8 @@ import {
   Ph,
   StatCards,
 } from "@/components/ui";
-import { getCountrySections, getPageContent, getSubjects, text, type CountrySections, type SubjectDetail } from "@/lib/api";
+import { getCountrySections, getPageContent, getSubjects, getUniversities, text, type CountrySections, type SubjectDetail } from "@/lib/api";
+import { UniversityListCard } from "@/components/UniversityCards";
 import { subjectHref, type Place } from "@/lib/place";
 import { getLevels } from "@/lib/levels";
 
@@ -39,11 +40,14 @@ const shortName = (name: string) => name.replace(" & IT", "").replace(" & Manage
 export default async function SubjectView({ subject, from }: { subject: SubjectDetail; from: Place | null }) {
   const where = from ? `in ${from.name}` : "abroad";
   const scoped = !!from?.scoped; // /study-abroad/<country>/<subject>: the country's scholarships, and no "where to study" comparison
-  const [content, allSubjects, countrySections] = await Promise.all([
+  const [content, allSubjects, countrySections, uniPage] = await Promise.all([
     getPageContent("subject-detail"), // editable headings, rows in Directus: page_key = "subject-detail"
     getSubjects().catch(() => []), // only used for the "Other subjects" links
     scoped && from ? getCountrySections(from.slug) : Promise.resolve<Partial<CountrySections>>({}),
+    // Six universities that offer this subject (largest international community first), inside the country when there is one.
+    getUniversities({ subject: subject.slug, country: scoped && from ? from.slug : undefined, sort: "international", page_size: 6 }),
   ]);
+  const allUniversitiesHref = `/universities?${new URLSearchParams({ subject: subject.slug, ...(scoped && from ? { country: from.slug } : {}) })}`;
   const scholarships = countrySections.scholarships ?? [];
 
   const short = shortName(subject.name);
@@ -213,18 +217,20 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
       intro: copy.unisIntro,
       children: (
         <>
-          {universities.length > 0 ? (
+          {uniPage.items.length > 0 ? (
+            <div className="grid g-3">
+              {uniPage.items.map((u) => (
+                <UniversityListCard key={u.id} u={u} />
+              ))}
+            </div>
+          ) : universities.length > 0 ? (
             <SectionCards items={universities} linkLabel="Visit university" />
           ) : (
             <Note>No programmes listed yet for this field.</Note>
           )}
-          <div className="mt-6">
-            <a className="btn btn-outline" href={hrefFor("universities")}>
-              Browse all universities
-            </a>
-          </div>
         </>
       ),
+      viewAll: allUniversitiesHref, // the section's own "View all" link opens /universities filtered to this subject
       extra: (ad || cta) && (
         <>
           {ad && <AdBlock item={ad} />}

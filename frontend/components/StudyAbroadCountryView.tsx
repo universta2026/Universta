@@ -9,7 +9,8 @@ import HomeCountryPicker from "@/components/HomeCountryPicker";
 import RichText from "@/components/RichText";
 import SubNav from "@/components/SubNav";
 import { Band, LeadBand, DetailHero, Faq, NextStepsBand, withHighlight } from "@/components/ui";
-import type { Country, CountrySections, PageSections, SectionItem, Subject } from "@/lib/api";
+import type { Country, CountrySections, PageSections, SectionItem, Subject, UniversityCard } from "@/lib/api";
+import { UniversityListCard } from "@/components/UniversityCards";
 import { text } from "@/lib/api";
 import { continentSlug, groupByContinent } from "@/lib/continents";
 import { fill } from "@/lib/eligibility";
@@ -41,12 +42,14 @@ export default function StudyAbroadCountryView({
   countries,
   subjects,
   sections,
+  universities = [],
   content,
 }: {
   country: Country;
   countries: Country[];
   subjects: Subject[];
   sections: Partial<CountrySections>;
+  universities?: UniversityCard[]; // first 6 universities of this country from the universities table
   content: PageSections;
 }) {
   const continent = groupByContinent(countries).find((g) => g.countries.some((c) => c.slug === country.slug));
@@ -54,7 +57,7 @@ export default function StudyAbroadCountryView({
   const t = (section: string, key: string, fallback: string) => fill(text(content, section, key, fallback), v);
 
   const lead = t("hero", "intro", "") || plainText(country.description);
-  const blocks = BLOCKS.filter((b) => (sections[b.id]?.length ?? 0) > 0);
+  const blocks = BLOCKS.filter((b) => (sections[b.id]?.length ?? 0) > 0 || (b.id === "universities" && universities.length > 0));
 
   const faq = [1, 2, 3, 4, 5, 6]
     .map((n) => ({ q: t("faq", `q${n}`, ""), a: t("faq", `a${n}`, "") }))
@@ -71,8 +74,22 @@ export default function StudyAbroadCountryView({
     ...blocks.map((b) => ({
       key: b.id,
       node: (
-        <BandSection id={b.id} title={t(b.id, "title", b.title)} intro={t(b.id, "intro", "")} from={country.slug}>
-          <CountryItems items={sections[b.id] ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
+        <BandSection
+          id={b.id}
+          title={t(b.id, "title", b.title)}
+          intro={t(b.id, "intro", "")}
+          from={country.slug}
+          viewAll={b.id === "universities" && universities.length > 0 ? `/universities?country=${encodeURIComponent(country.slug)}` : undefined}
+        >
+          {b.id === "universities" && universities.length > 0 ? (
+            <div className="grid g-2">
+              {universities.map((u) => (
+                <UniversityListCard key={u.id} u={u} />
+              ))}
+            </div>
+          ) : (
+            <CountryItems items={sections[b.id] ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
+          )}
         </BandSection>
       ),
     })),
