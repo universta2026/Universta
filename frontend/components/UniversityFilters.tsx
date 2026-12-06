@@ -16,6 +16,7 @@ export default function UniversityFilters({
   const has = Boolean(current.q || current.continent || current.country || current.city || current.type || current.ownership);
   return (
     <form className="uni-filters" method="get" action="/universities" role="search">
+      {current.subject && <input type="hidden" name="subject" value={current.subject} />}
       <div className="field">
         <label htmlFor="uf-q">Search</label>
         <div className="input-icon">

@@ -19,6 +19,7 @@ export default function HomeCountryPicker({
   focus,
   placeholder,
   onSelect,
+  remember = true,
 }: {
   placeholder: string; // template, e.g. "Search your home country to study {focus} abroad"
   focus: string; // subject or specialization name shown in the placeholder
@@ -29,6 +30,7 @@ export default function HomeCountryPicker({
   current?: string;
   spec?: string;
   level?: string;
+  remember?: boolean; // false: do not save the choice in this browser (the banner on subject pages keeps it in the page only)
   onSelect?: (country: { name: string; slug: string; code?: string | null }) => void; // set: choosing stays on this page (no redirect)
 }) {
   const router = useRouter();
@@ -48,7 +50,7 @@ export default function HomeCountryPicker({
   function choose(slug: string) {
     const c = countries.find((x) => x.slug === slug);
     if (!c) return;
-    try {
+    if (remember) try {
       localStorage.setItem(HOME_STORAGE_KEY, JSON.stringify({ slug: c.slug, name: c.name }));
     } catch {
       /* storage blocked: the page still works */

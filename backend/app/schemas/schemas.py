@@ -237,3 +237,33 @@ class UniversityFacets(BaseModel):
     countries: list[FacetCount]
     types: list[FacetCount]
     ownerships: list[FacetCount]
+
+
+class InternationalStudentOut(ORMModel):
+    """Page content for one (home country, destination country, subject), from international_student."""
+
+    title: str
+    meta_title: str | None = None
+    intro: str | None = None
+    overview: str | None = None
+    eligibility_title: str | None = None
+    eligibility_body: str | None = None
+    specializations_intro: str | None = None
+    courses_intro: str | None = None
+    courses: list[dict] = Field(default_factory=list)
+    universities_intro: str | None = None
+    universities: list[dict] = Field(default_factory=list)
+    exams_intro: str | None = None
+    exams: list[dict] = Field(default_factory=list)
+    scholarships_intro: str | None = None
+    scholarships: list[dict] = Field(default_factory=list)
+    application_title: str | None = None
+    application_body: str | None = None
+    visa_title: str | None = None
+    visa_body: str | None = None
+    cost_title: str | None = None
+    cost_body: str | None = None
+    intakes_intro: str | None = None
+    intakes: list[dict] = Field(default_factory=list)
+    faq: list[dict] = Field(default_factory=list)
+    is_reviewed: bool = False

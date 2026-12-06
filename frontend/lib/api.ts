@@ -307,6 +307,7 @@ export type UniversityQuery = {
   ownership?: string;
   exclude_country?: string; // a home country: only universities abroad
   international?: boolean; // only universities that list international students
+  subject?: string; // a subject slug: only universities that offer that subject
   sort?: string;
   page?: number;
   page_size?: number;
@@ -354,4 +355,44 @@ export async function getUniversity(slug: string): Promise<University | null> {
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GET /universities/${slug} failed with status ${res.status}`);
   return res.json();
+}
+
+
+// Page content for "Study <subject> in <destination> for students from <home>" (table international_student).
+// Returns null when no page was written for that combination: the caller then shows the general page.
+export type InternationalStudentPage = {
+  title: string;
+  meta_title: string | null;
+  intro: string | null;
+  overview: string | null;
+  eligibility_title: string | null;
+  eligibility_body: string | null;
+  specializations_intro: string | null;
+  courses_intro: string | null;
+  courses: Partial<SectionItem>[];
+  universities_intro: string | null;
+  universities: Partial<SectionItem>[];
+  exams_intro: string | null;
+  exams: Partial<SectionItem>[];
+  scholarships_intro: string | null;
+  scholarships: Partial<SectionItem>[];
+  application_title: string | null;
+  application_body: string | null;
+  visa_title: string | null;
+  visa_body: string | null;
+  cost_title: string | null;
+  cost_body: string | null;
+  intakes_intro: string | null;
+  intakes: Partial<SectionItem>[];
+  faq: { q: string; a: string }[];
+  is_reviewed: boolean;
+};
+
+export async function getInternationalStudent(destination: string, subject: string, home: string): Promise<InternationalStudentPage | null> {
+  try {
+    const res = await get(`/international-student/${encodeURIComponent(destination)}/${encodeURIComponent(subject)}/${encodeURIComponent(home)}`);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null; // API down or older: the general page is shown
+  }
 }

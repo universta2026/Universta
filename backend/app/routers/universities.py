@@ -3,7 +3,7 @@ from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from app.db.database import get_db
-from app.models.models import Country, University
+from app.models.models import Country, Subject, University, university_subjects
 from app.schemas import schemas
 
 router = APIRouter(tags=["universities"])
@@ -45,6 +45,7 @@ def published_filters(
     ownership: str | None = None,
     exclude_country: str | None = None,
     international: bool = False,
+    subject: str | None = None,
 ):
     """WHERE conditions shared by the list and the filter counts."""
     conds = [University.status == PUBLISHED]
@@ -72,6 +73,14 @@ def published_filters(
         conds.append(University.country_code != exclude_country.upper())
     if international:  # the dataset lists international students for it
         conds.append(University.international_students > 0)
+    if subject:  # a subject slug: universities linked to it in university_subjects
+        conds.append(
+            University.id.in_(
+                select(university_subjects.c.university_id)
+                .join(Subject, Subject.id == university_subjects.c.subject_id)
+                .where(Subject.slug == subject)
+            )
+        )
     return conds
 
 
@@ -89,12 +98,13 @@ def list_universities(
     ownership: str | None = Query(None, max_length=30),
     exclude_country: str | None = Query(None, max_length=150),
     international: bool = False,
+    subject: str | None = Query(None, max_length=180),
     sort: str = Query("popular", pattern="^(popular|name|students|international|founded)$"),
     page: int = Query(1, ge=1, le=100000),
     page_size: int = Query(24, ge=1, le=MAX_PAGE_SIZE),
     db: Session = Depends(get_db),
 ):
-    conds = published_filters(q, continent, country, city, type, ownership, exclude_country, international)
+    conds = published_filters(q, continent, country, city, type, ownership, exclude_country, international, subject)
     total = db.scalar(university_query(func.count(University.id)).where(*conds)) or 0
 
     if sort == "name":
