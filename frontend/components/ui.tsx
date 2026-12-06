@@ -63,8 +63,13 @@ export function SecHead({ eyebrow, title, intro }: { eyebrow: string; title: Rea
 export function Section({ id, title, intro, children }: { id: string; title: string; intro?: string | null; children: ReactNode }) {
   return (
     <section id={id} data-section>
-      <h2 className="t-h2">{title}</h2>
-      {intro && <p className="sec-intro">{intro}</p>}
+      <div className="sec-top">
+        <div className="sec-top-main">
+          <h2 className="t-h2">{title}</h2>
+          {intro && <p className="sec-intro">{intro}</p>}
+        </div>
+        <span className="band-no" aria-hidden />
+      </div>
       <div className="mt-6">{children}</div>
     </section>
   );
@@ -322,17 +327,18 @@ export function CareersTable() {
   );
 }
 
-export function NextStepsBand({ title = "Your next step", items }: { title?: string; items: { icon: LucideIcon; title: string; desc: string; key: string }[] }) {
+export function NextStepsBand({ title = "Your next step", eyebrow = "Keep exploring", items }: { title?: string; eyebrow?: string | false; items: { icon: LucideIcon; title: string; desc: string; key: string; href?: string }[] }) {
   return (
     <section className="section-sm bg-cloud">
       <div className="shell">
-        <span className="eyebrow">Keep exploring</span>
-        <h2 className="t-h3 mt-2" style={{ marginBottom: 24 }}>
+        {eyebrow && <span className="eyebrow">{eyebrow}</span>}
+        <h2 className={`t-h3 ${eyebrow ? "mt-2" : ""}`} style={{ marginBottom: 24 }}>
           {title}
         </h2>
-        <div className="next-steps">
+        {/* --cols: the cards share the full width, whether there are 3 or 4 of them */}
+        <div className="next-steps" style={{ "--cols": Math.min(items.length, 4) } as React.CSSProperties}>
           {items.map((n) => (
-            <a className="card" href={hrefFor(n.key)} key={n.key}>
+            <a className="card" href={n.href ?? hrefFor(n.key)} key={n.key}>
               <span className="ico-tile">
                 <n.icon className="ico" aria-hidden />
               </span>

@@ -7,23 +7,20 @@ import type { Subject } from "@/lib/api";
 import { plainText } from "@/lib/plain-text";
 import { subjectHref, type Place } from "@/lib/place";
 import SubjectIcon from "./SubjectIcon";
-import { Crumbs, SecHead, withHighlight } from "./ui";
+import { BandSection } from "./CountryBlocks";
 import { LEVEL_OPTIONS } from "./site-config";
 
 export type SubjectsCopy = {
-  title: string; // may contain {word} -> blue highlight block
-  intro: string;
   searchPlaceholder: string;
   searchButton: string;
   emptyMessage: string;
-  allEyebrow: string;
   allTitle: string; // {subjects} and {specializations} are replaced with the totals
   allIntro: string;
 };
 
 export type QuickLink = { name: string; slug: string; subjectSlug: string };
 
-// Subjects page: hero with search + the "All subjects" grid.
+// Subjects page: search bar + the "All subjects" grid (the hero is a DetailHero rendered by the page).
 // Search filtering is the same as before (subject name, description or specialization name).
 export default function SubjectsExplorer({
   subjects,
@@ -56,20 +53,12 @@ export default function SubjectsExplorer({
 
   return (
     <>
-      {/* Hero */}
-      <section className="page-hero">
+      {/* 01 All subjects */}
+      <div className="band">
         <div className="shell">
-          <Crumbs
-            items={[
-              { label: "Home", href: "/" },
-              ...(place?.scoped ? [{ label: place.name, href: `/study-abroad/${place.slug}` }] : []),
-              { label: "Subjects" },
-            ]}
-          />
-          <h1 className="t-h1 mt-6">{withHighlight(copy.title)}</h1>
-          <p className="lead">{copy.intro}</p>
-
-          <form className="searchbar" role="search" onSubmit={(e) => e.preventDefault()}>
+          <div className="detail-main">
+            <BandSection id="subjects" title={allTitle} intro={copy.allIntro} viewAll={false}>
+          <form className="searchbar" role="search" onSubmit={(e) => e.preventDefault()} style={{ marginBottom: 20 }}>
             <div className="input-icon">
               <Search className="ico" aria-hidden />
               <input
@@ -94,7 +83,7 @@ export default function SubjectsExplorer({
           </form>
 
           {quickLinks.length > 0 && (
-            <div className="quick-links">
+            <div className="quick-links" style={{ marginTop: 0, marginBottom: 28 }}>
               <span>Popular:</span>
               {quickLinks.map((q) => (
                 <Link key={q.slug} href={subjectHref(`${q.subjectSlug}/${q.slug}`, place)}>
@@ -103,13 +92,6 @@ export default function SubjectsExplorer({
               ))}
             </div>
           )}
-        </div>
-      </section>
-
-      {/* All subjects */}
-      <section className="section">
-        <div className="shell">
-          <SecHead eyebrow={copy.allEyebrow} title={allTitle} intro={copy.allIntro} />
 
           {visible.length === 0 ? (
             <div className="empty" style={{ display: "block" }}>
@@ -148,8 +130,10 @@ export default function SubjectsExplorer({
               })}
             </div>
           )}
+            </BandSection>
+          </div>
         </div>
-      </section>
+      </div>
     </>
   );
 }

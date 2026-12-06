@@ -110,6 +110,7 @@ export type SubjectDetail = Omit<Subject, "specializations"> & {
   courses?: SectionItem[];
   destinations?: SectionItem[];
   universities?: SectionItem[];
+  scholarships?: SectionItem[]; // not returned by the API yet: /subjects/<slug> then shows placeholder rows
 };
 
 // Extra content of one Subject + Study Level page (/subjects/engineering/bachelors).
