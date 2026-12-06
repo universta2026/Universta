@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowUpRight, Award, BookOpen, Building2, Calendar, GraduationCap, Trophy, Users, Wallet } from "lucide-react";
+import { ArrowUpRight, BookOpen, Building2, Calendar, Globe, GraduationCap, Landmark, Trophy, Users, Wallet } from "lucide-react";
 import { CountryTile } from "@/components/PlaceTile";
+import LocationRoadmap from "@/components/LocationRoadmap";
 import SubNav from "@/components/SubNav";
 import { UniversityListCard } from "@/components/UniversityCards";
-import { AsideLinks, Band, DataTable, DetailHero, Kv, LeadBand, Note, Ph, Section, Source, Ticks, withHighlight } from "@/components/ui";
+import { Band, DataTable, DetailHero, Faq, Kv, LeadBand, NextStepsBand, Note, Ph, Section, Ticks, withHighlight } from "@/components/ui";
 import { getUniversities, getUniversity, type University } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -49,25 +50,45 @@ export default async function UniversityPage({ params }: Props) {
     ["Founded", u.founded_year],
   ]);
 
-  const where = real([
-    ["Country", u.country_slug ? <Link key="c" href={`/study-abroad/${u.country_slug}`}>{u.country_name}</Link> : u.country_name],
-    ["Continent", u.continent],
-    ["Main city", u.city],
-    ["Region / state", u.region],
-    ["Other campus cities", u.other_campus_cities],
-  ]);
-
   const students = real([
     ["Total students", number(u.total_students)],
     ["International students", number(u.international_students)],
     ["International students note", u.international_students_status],
   ]);
 
-  const ids = real([
-    ["ROR", u.ror_id ? <a key="r" href={`https://ror.org/${u.ror_id.replace(/^https?:\/\/ror\.org\//, "")}`} target="_blank" rel="noopener noreferrer">{u.ror_id}</a> : null],
-    ["Wikidata", u.wikidata_id ? <a key="w" href={`https://www.wikidata.org/wiki/${encodeURIComponent(u.wikidata_id)}`} target="_blank" rel="noopener noreferrer">{u.wikidata_id}</a> : null],
-    ["Official register ID", u.official_register_id],
-  ]);
+  // FAQ answers use the real data of this university; a question with nothing to answer is left out.
+  const faq: { q: string; a: React.ReactNode }[] = [
+    {
+      q: `Where is ${u.name}?`,
+      a: `${u.name} is in ${placeOf(u)}.${u.other_campus_cities ? ` It also has campuses in ${u.other_campus_cities}.` : ""}`,
+    },
+    ...(u.institution_type || u.ownership
+      ? [
+          {
+            q: `Is ${u.name} a public or private university?`,
+            a: u.ownership
+              ? `${u.name} is a ${u.ownership.toLowerCase()} ${(u.institution_type ?? "institution").toLowerCase()}.`
+              : `${u.name} is classed as: ${u.institution_type}.`,
+          },
+        ]
+      : []),
+    ...(u.founded_year ? [{ q: `When was ${u.name} founded?`, a: `${u.name} was founded in ${u.founded_year}.` }] : []),
+    ...(u.total_students
+      ? [
+          {
+            q: `How many students does ${u.name} have?`,
+            a: `About ${number(u.total_students)} students${u.international_students ? `, of whom about ${number(u.international_students)} are international students` : ""}.`,
+          },
+        ]
+      : []),
+    {
+      q: `Can international students apply to ${u.name}?`,
+      a: "Most universities accept international applicants, but entry requirements, English-language scores, deadlines and fees differ by course. Check the course page on the official website, or talk to our experts for help with your application.",
+    },
+    ...(u.website
+      ? [{ q: `Where can I find the official website of ${u.name}?`, a: <a key="w" href={u.website} target="_blank" rel="noopener noreferrer">{u.website}</a> }]
+      : []),
+  ];
 
   const tabs = [
     { id: "overview", label: "Overview" },
@@ -79,6 +100,7 @@ export default async function UniversityPage({ params }: Props) {
     { id: "campus", label: "Campus" },
     { id: "location", label: "Location" },
     { id: "contact", label: "Contact" },
+    { id: "faq", label: "FAQ" },
   ];
 
   // Structured data for Google. "<" is escaped so the text can never close the script tag.
@@ -230,23 +252,7 @@ export default async function UniversityPage({ params }: Props) {
 
         <Band>
           <Section id="location" title="Where it is">
-            <Kv rows={where} />
-            <p className="mt-4">
-              <Ph>MAP</Ph>
-            </p>
-            <p className="mt-6">
-              <Link className="link-arrow" href={`/universities?country=${u.country_slug ?? u.country_code}`}>
-                More universities in {u.country_name}
-              </Link>
-              {u.city && (
-                <>
-                  {" · "}
-                  <Link className="link-arrow" href={`/universities?country=${u.country_slug ?? u.country_code}&city=${encodeURIComponent(u.city)}`}>
-                    All universities in {u.city}
-                  </Link>
-                </>
-              )}
-            </p>
+            <LocationRoadmap u={u} />
           </Section>
         </Band>
 
@@ -275,26 +281,22 @@ export default async function UniversityPage({ params }: Props) {
           </Band>
         )}
 
-        {(ids.length > 0 || u.sources) && (
-          <Band>
-            <Section id="sources" title="Data and sources">
-              {ids.length > 0 && <Kv rows={ids} />}
-              {u.sources && <Source>Source: {u.sources}</Source>}
-            </Section>
-          </Band>
-        )}
-
         <Band>
-          <AsideLinks
-            title="Keep exploring"
-            links={[
-              { label: "All universities", href: "/universities" },
-              ...(u.country_slug ? [{ label: `Study in ${u.country_name}`, href: `/study-abroad/${u.country_slug}` }] : []),
-              { label: "Browse subjects", href: "/subjects" },
-            ]}
-          />
+          <Section id="faq" title="Frequently asked questions">
+            <Faq items={faq} />
+          </Section>
         </Band>
       </div>
+
+      <NextStepsBand
+        items={[
+          { key: "universities", icon: Landmark, title: "All universities", desc: "Search and compare universities worldwide", href: "/universities" },
+          u.country_slug
+            ? { key: "country", icon: Globe, title: `Study in ${u.country_name}`, desc: "Costs, visas, scholarships and more", href: `/study-abroad/${u.country_slug}` }
+            : { key: "study-abroad", icon: Globe, title: "Study abroad", desc: "Pick a country and see what it offers", href: "/study-abroad" },
+          { key: "subjects", icon: BookOpen, title: "Browse subjects", desc: "Find the subject and level that fit you", href: "/subjects" },
+        ]}
+      />
 
       <LeadBand about={u.name} />
     </main>

@@ -65,7 +65,8 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: calc(var(--header-h) + 72px);
+    /* header + the section nav; SubNav sets --subnav-h to its real height (72px = fallback for pages without one) */
+    scroll-padding-top: calc(var(--header-h) + var(--subnav-h, 72px));
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1850,7 +1851,7 @@
   /* Next-step strip */
   .next-steps {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
     gap: 16px;
   }
 
@@ -3115,7 +3116,8 @@ html.js-reveal [data-reveal].is-in {
 }
 
 .band {
-  padding: 64px 0;
+  --band-pad: 64px;
+  padding: var(--band-pad) 0;
   background: var(--white);
 }
 
@@ -3140,7 +3142,7 @@ html.js-reveal [data-reveal].is-in {
 
 @media (max-width: 760px) {
   .band {
-    padding: 44px 0;
+    --band-pad: 44px;
   }
 }
 
@@ -3155,24 +3157,48 @@ html.js-reveal [data-reveal].is-in {
 .band {
   position: relative;
   overflow: hidden;
-  counter-increment: band;
 }
 
-/* big faded section number in the corner */
-.band::before {
-  content: counter(band, decimal-leading-zero);
-  position: absolute;
-  top: 18px;
-  right: max(24px, calc((100vw - 1200px) / 2));
-  font: 800 120px/1 var(--font-head);
+/* Section number: a real element (.band-no) at the end of the section's heading row, in the normal flow.
+   The title takes the remaining width and wraps next to it, so the number can never sit under the text or the
+   content below, whatever the heading length. It only exists for sections that have a heading, so numbers run
+   01, 02, 03... without gaps. The number itself comes from the counter, not from the markup. */
+.band-no {
+  display: none;
+}
+
+.band .band-no {
+  display: block;
+  flex: none;
+  align-self: flex-start;
+  margin-left: auto;
+  padding-left: 24px;
+  counter-increment: band;
+  font: 800 clamp(48px, 6vw, 88px)/.8 var(--font-head);
   color: var(--blue);
-  opacity: .06;
+  opacity: .07;
   pointer-events: none;
   user-select: none;
 }
 
-.band:nth-child(even)::before {
-  opacity: .09;
+.band .band-no::before {
+  content: counter(band, decimal-leading-zero);
+}
+
+.band:nth-child(even) .band-no {
+  opacity: .1;
+}
+
+/* heading row of a section: title block + number */
+.sec-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.sec-top-main {
+  flex: 1;
+  min-width: 0;
 }
 
 /* soft dotted pattern on the light-blue bands */
@@ -3201,8 +3227,11 @@ html.js-reveal [data-reveal].is-in {
   display: flex;
   align-items: flex-start;
   gap: 18px;
-  /* keep long headings clear of the big faded section number (.band::before, top right) */
-  padding-right: 150px;
+}
+
+.band-head-main {
+  flex: 1;
+  min-width: 0;
 }
 
 .band-ico {
@@ -3468,16 +3497,6 @@ a.info-card:hover .info-no,
     padding: 24px 22px;
   }
 
-  .band::before {
-    font-size: 56px;
-    top: 10px;
-    right: 16px;
-  }
-
-  .band-head {
-    padding-right: 76px;
-  }
-
   .rich-panel {
     padding: 24px 22px;
   }
@@ -3587,21 +3606,11 @@ a.card:focus-visible,
 }
 
 
-/* "View all" link at the bottom right of a section, under its cards */
+/* "View all" button centred under the cards of a section */
 .band-foot {
   display: flex;
-  justify-content: flex-end;
-  margin-top: 24px;
-}
-
-.band-viewall {
-  color: var(--blue);
-  white-space: nowrap;
-}
-
-.band-viewall:hover {
-  color: var(--blue-600);
-  text-decoration: underline;
+  justify-content: center;
+  margin-top: 32px;
 }
 
 /* ---------- Hero quiz (compact 5-question lead form, right side of the detail hero) ---------- */
@@ -4072,90 +4081,35 @@ a.card:focus-visible,
 }
 
 
-/* ---------- "View all" buttons: compact outlined button, blue water rises and flows on hover ---------- */
+/* ---------- "View all" buttons: wide, centred, outlined; fills blue on hover (no animation) ---------- */
 .btn-flow {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 8px;
-  height: 38px;
-  padding: 0 16px;
+  justify-content: center;
+  gap: 10px;
+  width: min(100%, 520px);
+  height: 52px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 24px;
   border: 1.5px solid var(--blue);
   border-radius: var(--r-btn);
   background: var(--white);
   color: var(--blue);
-  font: 600 14px/1 var(--font-body);
-  white-space: nowrap;
-  transition: color .3s ease, box-shadow .3s ease;
+  font: 600 16px/1 var(--font-body);
+  text-align: center;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
 }
 
 .btn-flow .ico {
-  width: 16px;
-  height: 16px;
-  transition: transform .2s ease;
-}
-
-/* Two wave layers: the front one is solid blue, the back one lighter and moving the other way. */
-.btn-flow::before,
-.btn-flow::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  height: calc(100% + 10px);
-  background-repeat: repeat-x, no-repeat;
-  background-position: 0 0, 0 9px;
-  background-size: 40px 10px, 100% 100%;
-  transform: translateY(105%);
-  transition: transform .55s cubic-bezier(.22, .8, .3, 1);
-  animation: btn-flow-wave 1.4s linear infinite;
-}
-
-.btn-flow::before {
-  z-index: -1;
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5 V10 H0Z' fill='%230233D6'/%3E%3C/svg%3E"),
-    linear-gradient(var(--blue-600), var(--blue-600));
-}
-
-.btn-flow::after {
-  z-index: -2;
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q10 10 20 5 T40 5 V10 H0Z' fill='%234A72FF'/%3E%3C/svg%3E"),
-    linear-gradient(var(--blue-400), var(--blue-400));
-  animation-direction: reverse;
-  animation-duration: 2s;
-  transition-delay: .06s;
+  width: 18px;
+  height: 18px;
 }
 
 .btn-flow:hover,
 .btn-flow:focus-visible {
+  background: var(--blue);
   color: var(--white);
-  box-shadow: var(--shadow-blue);
-}
-
-.btn-flow:hover::before,
-.btn-flow:focus-visible::before,
-.btn-flow:hover::after,
-.btn-flow:focus-visible::after {
-  transform: translateY(-4px);
-}
-
-.btn-flow:hover .ico,
-.btn-flow:focus-visible .ico {
-  transform: translateX(3px);
-}
-
-@keyframes btn-flow-wave {
-  to { background-position: 40px 0, 0 9px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .btn-flow::before,
-  .btn-flow::after { animation: none; transition: none; }
 }
 
 /* ---------- /universities directory ---------- */
@@ -4221,3 +4175,177 @@ a.card:focus-visible,
 .intl-unis-pick { max-width: 640px; }
 .intl-unis-home { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/22px var(--font-body); }
 .intl-unis .empty { text-align: center; }
+
+/* Filter / sort / pager controls on /universities are buttons now (the page no longer reloads) */
+.pager button {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: var(--r-btn);
+  font: 600 14px/1 var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+}
+.pager button:hover { border-color: var(--blue-200); color: var(--blue); }
+button.link { background: none; border: 0; padding: 0; font: inherit; color: var(--blue); cursor: pointer; }
+button.link:hover { text-decoration: underline; }
+
+/* In-page tabs (SubNav): the section's scroll target is placed so that
+   - a section inside a coloured band stops with the BAND's top edge right under the sticky nav
+     (scroll-margin = the band's top padding, so the padding is shown above the heading, not hidden), and
+   - a plain section (no band) keeps a small gap under the nav (only on pages that have the nav). */
+section[data-section] { scroll-margin-top: var(--section-gap, 0px); } /* --section-gap is set by SubNav */
+.band section[id] { scroll-margin-top: var(--band-pad); }
+
+/* ---------- University page: "Where it is" as a route ---------- */
+.roadmap-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 32px;
+  padding: 32px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+}
+
+.roadmap {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.roadmap li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 30px 60px;
+  min-height: 44px;
+}
+
+/* the road between two stops */
+.roadmap li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 44px;
+  bottom: 0;
+  border-left: 2px dashed var(--blue-200);
+}
+
+.roadmap li.is-dest {
+  padding-bottom: 0;
+}
+
+.roadmap li.is-dest + .roadmap-more {
+  margin-top: 0;
+}
+
+.roadmap-dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blue-50);
+  border: 2px solid var(--blue-200);
+  color: var(--blue);
+}
+
+.roadmap-dot .ico {
+  width: 20px;
+  height: 20px;
+}
+
+.roadmap li.is-dest .roadmap-dot {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--white);
+  box-shadow: 0 0 0 6px rgba(3, 62, 255, .14);
+}
+
+.roadmap-k {
+  font: 700 12px/16px var(--font-body);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--slate-500);
+  padding-top: 2px;
+}
+
+.roadmap-v {
+  font: 600 18px/26px var(--font-head);
+  color: var(--ink);
+}
+
+.roadmap li.is-dest .roadmap-v {
+  color: var(--blue);
+}
+
+.roadmap-v a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.roadmap-more {
+  margin-top: 28px;
+  padding: 18px 0 0 !important;
+  border-top: 1px solid var(--line);
+}
+
+.roadmap-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  font: inherit;
+}
+
+.roadmap-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.roadmap-map {
+  flex: 1;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: var(--r-card);
+  border: 1px dashed var(--blue-200);
+  background-color: var(--blue-50);
+  background-image: radial-gradient(var(--blue-200) 1.5px, transparent 1.6px);
+  background-size: 18px 18px;
+  color: var(--blue);
+}
+
+.roadmap-map .ico {
+  width: 34px;
+  height: 34px;
+}
+
+.roadmap-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 860px) {
+  .roadmap-card {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 22px;
+  }
+
+  .roadmap-map {
+    min-height: 200px;
+  }
+}

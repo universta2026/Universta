@@ -1,7 +1,9 @@
 import Link from "next/link";
-import { Landmark } from "lucide-react";
+import { BookOpen, GraduationCap, Landmark, Layers } from "lucide-react";
 import SubjectsExplorer from "@/components/SubjectsExplorer";
-import { CtaBand, Ph, SecHead, withHighlight } from "@/components/ui";
+import { BandSection } from "@/components/CountryBlocks";
+import { DetailHero, LeadBand, Ph, withHighlight } from "@/components/ui";
+import { WorldTile } from "@/components/PlaceTile";
 import { LEVEL_GUIDE } from "@/components/site-config";
 import { getPageContent, getSubjects, text } from "@/lib/api";
 
@@ -30,7 +32,6 @@ export default async function SubjectsPage() {
       "empty_message",
       "No subjects match your search. Try a different word or clear the filters.",
     ),
-    allEyebrow: text(content, "list", "eyebrow", "All subjects"),
     allTitle: text(content, "list", "title", "{subjects} subjects, {specializations} specializations"),
     allIntro: text(
       content,
@@ -38,22 +39,13 @@ export default async function SubjectsPage() {
       "intro",
       "Each subject page shows study levels, universities, costs by country and careers.",
     ),
-    popularEyebrow: text(content, "popular", "eyebrow", "Popular specializations"),
     popularTitle: text(content, "popular", "title", "What students are exploring"),
-    levelsEyebrow: text(content, "levels", "eyebrow", "Study levels"),
     levelsTitle: text(content, "levels", "title", "Not sure which level fits?"),
     levelsIntro: text(
       content,
       "levels",
       "intro",
       "Every subject can be studied at several levels. Here is what each one means.",
-    ),
-    ctaTitle: text(content, "cta", "title", "Can’t decide on a subject? {Let’s talk.}"),
-    ctaText: text(
-      content,
-      "cta",
-      "text",
-      "Tell us what you enjoy and where you want to go. We’ll suggest subjects and courses that fit - and explain the career paths.",
     ),
   };
 
@@ -64,50 +56,71 @@ export default async function SubjectsPage() {
 
   return (
     <main>
-      <SubjectsExplorer
-        subjects={subjects}
-        copy={copy}
-        quickLinks={featured.slice(0, 5).map((f) => ({ name: f.name, slug: f.slug, subjectSlug: f.subjectSlug }))}
+      <DetailHero
+        crumbs={[{ label: text(content, "crumbs", "home", "Home"), href: "/" }, { label: text(content, "crumbs", "subjects", "Subjects") }]}
+        tile={<WorldTile />}
+        title={withHighlight(copy.title)}
+        lead={copy.intro}
+        facts={[
+          { icon: BookOpen, label: text(content, "facts", "subjects_label", "Subjects"), value: String(subjects.length) },
+          { icon: Layers, label: text(content, "facts", "specializations_label", "Specializations"), value: String(subjects.reduce((n, s) => n + s.specializations.length, 0)) },
+          { icon: Landmark, label: text(content, "facts", "universities_label", "Universities"), value: <Ph>NUMBER</Ph> },
+          { icon: GraduationCap, label: text(content, "facts", "courses_label", "Courses"), value: <Ph>NUMBER</Ph> },
+        ]}
       />
 
-      {featured.length > 0 && (
-        <section className="section bg-cloud">
-          <div className="shell">
-            <SecHead eyebrow={copy.popularEyebrow} title={copy.popularTitle} />
-            <div className="grid g-4">
-              {featured.slice(0, 8).map((f) => (
-                <Link className="card" href={`/subjects/${f.subjectSlug}/${f.slug}`} key={f.id}>
-                  <span className="caption">{f.subjectName}</span>
-                  <h3 className="card-title mt-2">{f.name}</h3>
-                  <div className="card-meta mt-4">
-                    <span>
-                      <Landmark className="ico" aria-hidden />
-                      <Ph>N</Ph> universities
-                    </span>
+      <div className="bands">
+        <SubjectsExplorer
+          subjects={subjects}
+          copy={copy}
+          quickLinks={featured.slice(0, 5).map((f) => ({ name: f.name, slug: f.slug, subjectSlug: f.subjectSlug }))}
+        />
+
+        {featured.length > 0 && (
+          <div className="band">
+            <div className="shell">
+              <div className="detail-main">
+                <BandSection id="popular" title={copy.popularTitle} viewAll={false}>
+                  <div className="grid g-4">
+                    {featured.slice(0, 8).map((f) => (
+                      <Link className="card" href={`/subjects/${f.subjectSlug}/${f.slug}`} key={f.id}>
+                        <span className="caption">{f.subjectName}</span>
+                        <h3 className="card-title mt-2">{f.name}</h3>
+                        <div className="card-meta mt-4">
+                          <span>
+                            <Landmark className="ico" aria-hidden />
+                            <Ph>N</Ph> universities
+                          </span>
+                        </div>
+                      </Link>
+                    ))}
                   </div>
-                </Link>
-              ))}
+                </BandSection>
+              </div>
             </div>
           </div>
-        </section>
-      )}
+        )}
 
-      <section className="section">
-        <div className="shell">
-          <SecHead eyebrow={copy.levelsEyebrow} title={copy.levelsTitle} intro={copy.levelsIntro} />
-          <div className="grid g-4">
-            {LEVEL_GUIDE.map((l) => (
-              <div className="card" key={l.name}>
-                <span className="tag">{l.duration}</span>
-                <h3 className="card-title mt-4">{l.name}</h3>
-                <p className="muted small mt-2">{l.blurb}</p>
-              </div>
-            ))}
+        <div className="band">
+          <div className="shell">
+            <div className="detail-main">
+              <BandSection id="levels" title={copy.levelsTitle} intro={copy.levelsIntro} viewAll={false}>
+                <div className="grid g-4">
+                  {LEVEL_GUIDE.map((l) => (
+                    <div className="card" key={l.name}>
+                      <span className="tag">{l.duration}</span>
+                      <h3 className="card-title mt-4">{l.name}</h3>
+                      <p className="muted small mt-2">{l.blurb}</p>
+                    </div>
+                  ))}
+                </div>
+              </BandSection>
+            </div>
           </div>
         </div>
-      </section>
+      </div>
 
-      <CtaBand title={withHighlight(copy.ctaTitle)} text={copy.ctaText} lead={{ subjects: subjects.map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })) }} />
+      <LeadBand about="studying" lead={{ subjects: subjects.map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })) }} />
     </main>
   );
 }

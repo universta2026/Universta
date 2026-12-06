@@ -94,7 +94,7 @@ export const LEVEL_OPTIONS = ["Any level", ...LEAD_LEVELS];
 // Study levels offered in the lead form; names match the study_levels rows so the page's level pre-selects exactly.
 export const FORM_LEVELS = ["Foundation", "Pathway", "Diploma", "Bachelor's", "Master's", "MBA", "PGDM", "PhD"];
 // Hero form: "highest education completed / pursuing" options.
-export const EDUCATION_OPTIONS = ["Class 12 / High school", "Diploma", "Bachelor's degree", "Master's degree", "PhD / Doctorate", "Other"];
+export const EDUCATION_OPTIONS = ["+2 / High school", "Diploma", "Bachelor's degree", "Master's degree", "PhD / Doctorate", "Other"];
 // Hero form: the next intakes (January, May, September), counted from today. Computed on the server.
 export function upcomingIntakes(count = 5, from = new Date()): string[] {
   const months = [0, 4, 8]; // Jan, May, Sep

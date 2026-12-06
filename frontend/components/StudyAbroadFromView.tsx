@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, Award, FileCheck, GraduationCap, Landmark, MessageCircle, Plane, ShieldCheck } from "lucide-react";
 import Ph from "@/components/Ph";
 import CountryItems from "@/components/CountryItems";
-import { FlagName } from "@/components/Flag";
+import { Flag } from "@/components/Flag";
 import { PairTile } from "@/components/PlaceTile";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
@@ -240,11 +240,11 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
             icon: ShieldCheck,
             label: t("route_label", "Student want to study from"),
             value: (
-              <span className="row" style={{ gap: 8, flexWrap: "wrap" }}>
-                <FlagName name={home.name} code={home.country_code} />
+              <span className="row" style={{ gap: 12, flexWrap: "wrap", alignItems: "center" }}>
+                <FlagOnly name={home.name} code={home.country_code} />
                 <ArrowRight className="ico" aria-hidden />
                 <Link className="fact-link" href={`/study-abroad/${country.slug}`}>
-                  <FlagName name={country.name} code={country.country_code} />
+                  <FlagOnly name={country.name} code={country.country_code} />
                 </Link>
               </span>
             ),
@@ -268,5 +268,16 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
       />
       <LeadBand about={focus ? `${label} in ${country.name} from ${home.name}` : `${country.name} from ${home.name}`} lead={{ subjects: subjects.map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })), ...(focus ? { subject: focus.subject.name, ...(focus.spec ? { specialization: focus.spec.name } : {}), ...(focus.level ? { level: focus.level.name } : {}) } : {}) }} />
     </main>
+  );
+}
+
+// Only the flag, larger than the usual flag + name (the names are in the title right above). The name stays
+// available to screen readers and as a tooltip; a country without a flag file falls back to its name.
+function FlagOnly({ name, code }: { name: string; code?: string | null }) {
+  const has = code?.trim().length === 2;
+  return (
+    <span title={name} role="img" aria-label={name} style={{ display: "inline-flex", alignItems: "center" }}>
+      {has ? <Flag code={code} w={40} h={29} /> : name}
+    </span>
   );
 }

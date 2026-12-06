@@ -18,6 +18,7 @@ import {
   Landmark,
   Megaphone,
   Plane,
+  Search,
   ShieldCheck,
   Sparkles,
   Wallet,
@@ -54,9 +55,12 @@ const ICONS: Record<string, LucideIcon> = {
   careers: Briefcase,
   requirements: ClipboardList,
   programmes: Landmark,
+  search: Search,
+  popular: Sparkles,
+  results: Landmark,
 };
 
-// Sections that list "top ..." items get a blue "View all" link at the bottom right of the section.
+// Sections that list "top ..." items get a wide, centred "View all" button at the bottom of the section.
 // Value = the NAV key of the page that lists everything (see site-config.ts; pages not live yet link to "#").
 const VIEW_ALL: Record<string, string> = {
   subjects: "subjects",
@@ -91,26 +95,27 @@ export function BandSection({
   title: string;
   intro?: string | null;
   from?: string; // country slug: "View all" subjects then opens that country's own subjects page
-  viewAll?: string; // overrides where "View all" goes
+  viewAll?: string | false; // overrides where "View all" goes; false = no link
   children: ReactNode;
 }) {
   const Icon = sectionIcon(id);
-  const all = viewAll ?? (id === "subjects" && from ? `/study-abroad/${from}/subjects` : viewAllHref(id));
+  const all = viewAll === false ? null : viewAll ?? (id === "subjects" && from ? `/study-abroad/${from}/subjects` : viewAllHref(id));
   return (
     <section id={id} data-section className="band-section">
       <div className="band-head">
         <span className="band-ico">
           <Icon className="ico" aria-hidden />
         </span>
-        <div>
+        <div className="band-head-main">
           <h2 className="t-h2">{title}</h2>
           {intro && <p className="sec-intro">{intro}</p>}
         </div>
+        <span className="band-no" aria-hidden />
       </div>
       <div className="band-body">{children}</div>
       {all && (
         <div className="band-foot">
-          <Link className="btn-flow band-viewall" href={all}>
+          <Link className="btn-flow" href={all}>
             View all
             <ArrowRight className="ico" aria-hidden />
           </Link>

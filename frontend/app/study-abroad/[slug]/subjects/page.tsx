@@ -78,6 +78,7 @@ export default async function CountrySubjectsPage({ params }: Props) {
       <SectionBands items={items} about={place.name} />
 
       <NextStepsBand
+        eyebrow={false}
         title={t("next_steps", "title", "Your next step")}
         items={[
           { icon: Award, title: "Scholarships", desc: `Funding for ${place.name}`, key: "scholarships" },

@@ -16,6 +16,7 @@ import {
   LeadBand,
   CareersTable,
   CostTable,
+  DataTable,
   DetailHero,
   Faq,
   fieldFaq,
@@ -115,7 +116,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
     { id: "study-levels", label: copy.levelsTitle, show: hasLevels },
     { id: "courses", label: "Courses", show: courses.length > 0 },
     { id: "universities", label: "Universities", show: true },
-    { id: "scholarships", label: "Scholarships", show: scoped },
+    { id: "scholarships", label: "Scholarships", show: true },
     { id: "destinations", label: "Where to study", show: !scoped },
     { id: "careers", label: "Careers", show: true },
     { id: "faq", label: "FAQ", show: true },
@@ -250,6 +251,32 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
           },
         ]
       : []),
+    // /subjects/<slug> (no country chosen): scholarships for this field. The API has no subject-level scholarships yet,
+    // so until it returns `subject.scholarships` the rows are placeholders (see DUMMY_DATA_LOG.md).
+    ...(scoped
+      ? []
+      : [
+          {
+            id: "scholarships",
+            title: text(content, "scholarships", "title_general", `${short} scholarships`),
+            intro: text(content, "scholarships", "intro_general", "Funding open to international students who study this field abroad."),
+            children:
+              (subject.scholarships ?? []).length > 0 ? (
+                <SectionCards items={subject.scholarships ?? []} linkLabel="View scholarship" />
+              ) : (
+                <DataTable
+                  head={["Scholarship", "Where", "Amount", "Who can apply", "Deadline"]}
+                  rows={[1, 2, 3].map((n) => [
+                    <Ph key="a">SCHOLARSHIP {n}</Ph>,
+                    <Ph key="b">COUNTRY</Ph>,
+                    <Ph key="c">AMOUNT</Ph>,
+                    <Ph key="d">ELIGIBILITY</Ph>,
+                    <Ph key="e">DEADLINE</Ph>,
+                  ])}
+                />
+              ),
+          },
+        ]),
     // Inside one country the "where to study" comparison is meaningless: the visitor has already chosen.
     ...(scoped ? [] : [{
       id: "destinations",
