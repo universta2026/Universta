@@ -6,7 +6,7 @@ import InternationalUniversities from "@/components/InternationalUniversities";
 import UniversityFilters from "@/components/UniversityFilters";
 import { DetailHero, LeadBand, SecHead, withHighlight } from "@/components/ui";
 import { WorldTile } from "@/components/PlaceTile";
-import { getCountries, getPageContent, getUniversities, getUniversityCities, getUniversityFilters, text, type UniversityQuery } from "@/lib/api";
+import { getCountries, getPageContent, getUniversities, getUniversityCities, getUniversityFilters, getSubject, text, type UniversityQuery } from "@/lib/api";
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
@@ -29,6 +29,7 @@ function parse(sp: Record<string, string | string[] | undefined>): UniversityQue
     city: one(sp.city),
     type: one(sp.type),
     ownership: one(sp.ownership),
+    subject: one(sp.subject),
     sort: one(sp.sort),
     page: Number.isInteger(page) && page > 0 ? page : 1,
   };
@@ -59,15 +60,16 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 // /universities : every published university of the dataset as a card, with search, filters and pages.
 export default async function UniversitiesPage({ searchParams }: Props) {
   const query = parse(await searchParams);
-  const filtered = Boolean(query.q || query.continent || query.country || query.city || query.type || query.ownership);
+  const filtered = Boolean(query.q || query.continent || query.country || query.city || query.type || query.ownership || query.subject);
   const showPopular = !filtered && query.page === 1 && !query.sort; // the "most popular" row is for the plain list only
-  const [result, facets, cities, popular, countries, content] = await Promise.all([
+  const [result, facets, cities, popular, countries, content, subjectFilter] = await Promise.all([
     getUniversities({ ...query, page_size: PAGE_SIZE }),
     getUniversityFilters(query.continent),
     getUniversityCities(query.country, query.continent),
     showPopular ? getUniversities({ sort: "popular", page_size: 6 }) : Promise.resolve(null),
     getCountries(),
     getPageContent("universities"), // rows in Directus: page_key = "universities"
+    query.subject ? getSubject(query.subject).catch(() => null) : Promise.resolve(null), // ?subject=<slug>: shown as a filter note
   ]);
 
   const { items, total, page, pages } = result;
@@ -107,6 +109,12 @@ export default async function UniversitiesPage({ searchParams }: Props) {
       <section className="section" id="all-universities">
         <div className="shell">
           <SecHead eyebrow={text(content, "list", "eyebrow", "All universities")} title={text(content, "list", "title", "Search and filter")} />
+          {query.subject && (
+            <p className="small" style={{ marginBottom: 16 }}>
+              Showing universities that offer <strong>{subjectFilter?.name ?? query.subject}</strong>.{" "}
+              <Link href={href({ ...query, subject: undefined }, { page: 1 })}>Show all universities</Link>
+            </p>
+          )}
           <UniversityFilters facets={facets} current={query} cities={cities} />
 
           <div className="uni-results-head">

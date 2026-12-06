@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import StudyAbroadContinentView from "@/components/StudyAbroadContinentView";
 import StudyAbroadCountryView from "@/components/StudyAbroadCountryView";
-import { getCountries, getCountrySections, getStudyAbroadContent, getSubjects, text } from "@/lib/api";
+import { getCountries, getCountrySections, getStudyAbroadContent, getSubjects, getUniversities, text } from "@/lib/api";
 import { findContinent, groupByContinent } from "@/lib/continents";
 import { fill } from "@/lib/eligibility";
 
@@ -35,6 +35,7 @@ export default async function StudyAbroadView({ slug }: { slug: string }) {
   if (d.kind === "continent") {
     return <StudyAbroadContinentView continent={d.continent} allContinents={d.continents} subjects={subjects} content={content} />;
   }
-  const sections = await getCountrySections(d.country.slug);
-  return <StudyAbroadCountryView country={d.country} countries={d.countries} subjects={subjects} sections={sections} content={content} />;
+  // "Top universities" come from the universities table: the 6 most popular of this country (the rest are on /universities?country=<slug>).
+  const [sections, universities] = await Promise.all([getCountrySections(d.country.slug), getUniversities({ country: d.country.slug, sort: "popular", page_size: 6 })]);
+  return <StudyAbroadCountryView country={d.country} countries={d.countries} subjects={subjects} sections={sections} universities={universities.items} content={content} />;
 }

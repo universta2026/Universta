@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Globe } from "lucide-react";
-import { fill, HOME_STORAGE_KEY, internationalHref } from "@/lib/eligibility";
+import { fill, internationalHref } from "@/lib/eligibility";
+import HomeCountryPicker from "./HomeCountryPicker";
+import { HOME_COUNTRY_SLUG } from "./site-config";
 import { Flag } from "./Flag";
 import { withHighlight } from "./ui";
 
@@ -16,8 +18,8 @@ export type HomeCardCopy = {
 };
 
 // "Study engineering from India" block above the enquiry form on subject, specialization and level pages.
-// The home country is the one the visitor chose on the international-student page (kept in this browser only).
-// Until they choose, it links to the generic "international student" page. All text and countries come from the API.
+// The home country is India until the visitor picks another one under the banner (automatic detection comes later).
+// "Check my eligibility" opens that country's international-student page. All text and countries come from the API.
 export default function HomeCountryCard({
   copy,
   field,
@@ -37,26 +39,41 @@ export default function HomeCountryCard({
   destination?: string; // country-scoped pages: link to /study-abroad/<destination>/<subject>/.../international-students/<home>
   countries: { name: string; slug: string; code?: string | null }[]; // published countries from the API
 }) {
-  const [home, setHome] = useState<{ slug: string; name: string; code?: string | null } | null>(null);
+  // The home country of this banner is the site default (India) until the visitor picks another one below it.
+  // It is deliberately NOT read from the choice made on the international-student pages: automatic detection
+  // (from the visitor's location) will replace the default later. The pick below is kept in this page only.
+  const fallback = countries.find((c) => c.slug === HOME_COUNTRY_SLUG) ?? null;
+  const [picked, setPicked] = useState<{ slug: string; name: string; code?: string | null } | null>(null);
 
-  useEffect(() => {
-    try {
-      const v = JSON.parse(localStorage.getItem(HOME_STORAGE_KEY) ?? "null");
-      const match = countries.find((c) => c.slug === v?.slug); // only trust a country the API still knows
-      if (match) setHome({ slug: match.slug, name: match.name, code: match.code });
-    } catch {
-      /* storage blocked: show the generic version */
-    }
-  }, [countries]);
+  // On a country page the visitor cannot study "in India from India": show the generic version there.
+  const chosen = picked ?? fallback;
+  const home = chosen && chosen.slug !== destination ? chosen : null;
 
   const title = home ? fill(copy.title, { field, country: `{${home.name}}` }) : fill(copy.titleGeneric, { field });
   const text = home ? fill(copy.text, { field, country: home.name }) : fill(copy.textGeneric, { field });
 
+  // "Check my eligibility" opens the international-student page for the country chosen here.
   const href = internationalHref({ subject, from: home?.slug, spec, level, destination });
+
+  // Temporary chooser under the banner (until location detection exists).
+  const chooser = (
+    <div className="home-banner-pick" style={{ marginTop: 12, maxWidth: 420 }}>
+      <p className="muted small" style={{ marginBottom: 6 }}>Not from {home?.name ?? "there"}? Choose your home country</p>
+      <HomeCountryPicker
+        remember={false}
+        placeholder="Search your home country"
+        focus={field}
+        current={home?.slug}
+        countries={countries.filter((c) => c.slug !== destination)}
+        onSelect={setPicked}
+      />
+    </div>
+  );
 
   if (variant === "banner") {
     return (
-      <div className="home-banner">
+      <>
+        <div className="home-banner">
         <span className="ico-tile home-banner-ico">
           {home?.code ? <Flag code={home.code} w={28} h={20} /> : <Globe className="ico" aria-hidden />}
         </span>
@@ -68,7 +85,9 @@ export default function HomeCountryCard({
           {copy.link}
           <ArrowRight className="ico" aria-hidden />
         </Link>
-      </div>
+        </div>
+        {chooser}
+      </>
     );
   }
 
@@ -83,6 +102,7 @@ export default function HomeCountryCard({
         {copy.link}
         <ArrowRight className="ico" aria-hidden />
       </Link>
+      {chooser}
     </div>
   );
 }

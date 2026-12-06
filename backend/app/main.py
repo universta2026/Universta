@@ -5,6 +5,7 @@ from app.cors.config import settings
 from app.routers import (
     countries,
     enquireies,
+    international_student,
     pages,
     specializations,
     studylevels,
@@ -22,7 +23,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities):
+for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities, international_student):
     app.include_router(module.router, prefix="/api")
 
 
