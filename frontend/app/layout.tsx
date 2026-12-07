@@ -4,6 +4,7 @@ import SiteFooter from "@/components/SiteFooter";
 import ScrollReveal from "@/components/ScrollReveal";
 import SiteHeader from "@/components/SiteHeader";
 import VisualEditingInit from "@/components/VisualEditingInit";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 // Brand Kit v1.0: Montserrat for headlines, Inter for body and UI.
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <ScrollReveal />
         <VisualEditingInit />
+        <Analytics />
       </body>
     </html>
   );
