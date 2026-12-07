@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Search } from "lucide-react";
 import { searchUniversities, type UniversitySearch } from "@/app/universities/actions";
-import type { FacetCount, UniversityCard, UniversityFacets, UniversityQuery } from "@/lib/api";
+import type { UniversityCard, UniversityFacets, UniversityQuery } from "@/lib/api";
 import { BandSection } from "./CountryBlocks";
 import { UniversityListCard } from "./UniversityCards";
 
@@ -143,25 +143,18 @@ export default function UniversityBrowser({
                 <Select id="uf-continent" label="Continent" value={query.continent} all="All continents" options={facets?.continents} onChange={(v) => update({ continent: v })} />
                 <Select id="uf-country" label="Country" value={query.country} all="All countries" options={facets?.countries} onChange={(v) => update({ country: v })} />
                 <div className="field">
-                  <label htmlFor="uf-city">City</label>
-                  <input
-                    id="uf-city"
-                    className="input"
-                    type="text"
-                    list="uf-cities"
-                    value={query.city ?? ""}
-                    onChange={(e) => update({ city: e.target.value }, { wait: true })}
-                    placeholder="Any city"
-                    autoComplete="off"
-                  />
-                  <datalist id="uf-cities">
-                    {cities.map((c: FacetCount) => (
-                      <option key={c.value} value={c.value} />
-                    ))}
-                  </datalist>
+                  <label htmlFor="uf-ownership">Type of university</label>
+                  <select
+                    id="uf-ownership"
+                    className="select"
+                    value={query.ownership ?? ""}
+                    onChange={(e) => update({ ownership: e.target.value || undefined })}
+                  >
+                    <option value="">Public and private</option>
+                    <option value="Public">Public</option>
+                    <option value="Private">Private</option>
+                  </select>
                 </div>
-                <Select id="uf-type" label="Type" value={query.type} all="All types" options={facets?.types} onChange={(v) => update({ type: v })} />
-                <Select id="uf-ownership" label="Public / private" value={query.ownership} all="Any" options={facets?.ownerships} onChange={(v) => update({ ownership: v })} />
 
                 <div className="uni-filters-actions">
                   <button className="btn btn-primary" type="submit">

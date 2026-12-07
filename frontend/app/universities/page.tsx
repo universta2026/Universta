@@ -32,7 +32,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const filtered = Object.keys(await searchParams).length > 0;
   return {
     title: text(content, "meta", "title", "Universities and colleges worldwide | Universta"),
-    description: text(content, "meta", "description", "Browse universities and colleges by country, city and type."),
+    description: text(content, "meta", "description", "Browse universities and colleges by country and type."),
     alternates: { canonical: "/universities" },
     robots: filtered ? { index: false, follow: true } : undefined, // filter combinations are not separate pages for Google
   };
@@ -58,7 +58,7 @@ export default async function UniversitiesPage({ searchParams }: Props) {
         crumbs={[{ label: text(content, "crumbs", "home", "Home"), href: "/" }, { label: text(content, "crumbs", "universities", "Universities") }]}
         tile={<WorldTile />}
         title={withHighlight(text(content, "hero", "title", "Find your {university}"))}
-        lead={text(content, "hero", "intro", "Browse universities and colleges by country, city and type, then open a profile to see the details.")}
+        lead={text(content, "hero", "intro", "Browse universities and colleges by country and type, then open a profile to see the details.")}
         facts={[
           { icon: Landmark, label: text(content, "facts", "universities_label", "Universities"), value: (facets?.total ?? result.total).toLocaleString("en-US") },
           { icon: Globe, label: text(content, "facts", "countries_label", "Countries"), value: String(facets?.countries.length ?? "-") },
@@ -73,7 +73,7 @@ export default async function UniversitiesPage({ searchParams }: Props) {
           popular={popular.items}
           copy={{
             searchTitle: text(content, "search", "title", "Search and filter"),
-            searchIntro: text(content, "search", "intro", "Search by name, then narrow the list by country, city and type. The results update as you go."),
+            searchIntro: text(content, "search", "intro", "Search by name, then narrow the list by country and type. The results update as you go."),
             popularTitle: text(content, "popular", "title", "Most popular universities"),
             popularIntro: text(content, "popular", "intro", "Large, well-known universities that students look at first."),
             listTitle: text(content, "list", "title", "All universities"),
