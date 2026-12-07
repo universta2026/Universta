@@ -360,7 +360,8 @@ export async function getUniversity(slug: string): Promise<University | null> {
 
 
 // Page content for "Study <subject> in <destination> for students from <home>" (table international_student).
-// Returns null when no page was written for that combination: the caller then shows the general page.
+// Built on request from the destination's content + templates, with reviewed overrides applied (any subject, specialization or level).
+// Returns null only when the API is down or a country / subject is unknown: the caller then shows the general page.
 export type InternationalStudentPage = {
   title: string;
   meta_title: string | null;
@@ -387,11 +388,20 @@ export type InternationalStudentPage = {
   intakes: Partial<SectionItem>[];
   faq: { q: string; a: string }[];
   is_reviewed: boolean;
+  override_ids: Record<string, string>; // field -> international_student row that supplied it (only overridden blocks)
 };
 
-export async function getInternationalStudent(destination: string, subject: string, home: string): Promise<InternationalStudentPage | null> {
+export async function getInternationalStudent(
+  destination: string,
+  subject: string,
+  home: string,
+  opts: { spec?: string; level?: string } = {},
+): Promise<InternationalStudentPage | null> {
   try {
-    const res = await get(`/international-student/${encodeURIComponent(destination)}/${encodeURIComponent(subject)}/${encodeURIComponent(home)}`);
+    const q = new URLSearchParams();
+    if (opts.spec) q.set("spec", opts.spec);
+    if (opts.level) q.set("level", opts.level);
+    const res = await get(`/international-student/${encodeURIComponent(destination)}/${encodeURIComponent(subject)}/${encodeURIComponent(home)}${q.size ? `?${q}` : ""}`);
     return res.ok ? await res.json() : null;
   } catch {
     return null; // API down or older: the general page is shown

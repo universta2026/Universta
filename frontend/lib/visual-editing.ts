@@ -23,6 +23,6 @@ export function pageEdit(sections: PageSections, section: string, key: string, m
 }
 
 // A card of subject_sections or country_sections. Rich text bodies open in a modal.
-export function itemEdit(collection: "subject_sections" | "country_sections", id: string, fields: string[], mode: Mode = "drawer") {
+export function itemEdit(collection: "subject_sections" | "country_sections" | "international_student", id: string, fields: string[], mode: Mode = "drawer") {
   return editAttr(collection, id, fields, mode);
 }

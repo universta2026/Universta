@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universta Database to Page Map</title>
+<style>
+  :root {
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1b2430; --muted:#5d6b7d; --line:#d5dae1;
+    --hub:#2f6fed; --hub-bg:#e6eeff;
+    --sec:#12905a; --sec-bg:#dff5ea;
+    --lnk:#6b7686; --lnk-bg:#eceef2;
+    --uni:#d9731a; --uni-bg:#fdeede;
+    --oth:#8a4fd6; --oth-bg:#f0e8fb;
+    --hi:#e5484d; --edge:#9aa5b4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#12161c; --card:#1b212a; --ink:#e7ebf0; --muted:#9aa7b8; --line:#2f3844;
+      --hub:#6c9bff; --hub-bg:#1d2b4a;
+      --sec:#3ec58a; --sec-bg:#12382a;
+      --lnk:#9aa5b4; --lnk-bg:#262d37;
+      --uni:#f0993f; --uni-bg:#40291a;
+      --oth:#b98aff; --oth-bg:#2e2146;
+      --hi:#ff6b70; --edge:#5d6b7d;
+    }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:1240px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 6px; }
+  h2 { font-size:19px; margin:36px 0 8px; }
+  p { margin:6px 0; }
+  .muted { color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .how { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-top:16px; }
+  .how .card b { display:block; margin-bottom:4px; }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; margin:12px 0; font-size:13px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .sw { width:14px; height:14px; border-radius:4px; border:2px solid; }
+  .sw.hub { background:var(--hub-bg); border-color:var(--hub); }
+  .sw.sec { background:var(--sec-bg); border-color:var(--sec); }
+  .sw.lnk { background:var(--lnk-bg); border-color:var(--lnk); }
+  .sw.uni { background:var(--uni-bg); border-color:var(--uni); }
+  .sw.oth { background:var(--oth-bg); border-color:var(--oth); }
+  .layout { display:grid; grid-template-columns:minmax(0,1fr) 330px; gap:16px; align-items:start; }
+  @media (max-width:980px) { .layout { grid-template-columns:1fr; } }
+  .diagram { overflow-x:auto; padding:8px; }
+  svg { display:block; min-width:900px; width:100%; height:auto; }
+  .node { cursor:pointer; }
+  .node rect { stroke-width:2; transition:opacity .15s; }
+  .node text { pointer-events:none; }
+  .node .t { font:600 13px ui-monospace,Consolas,monospace; fill:var(--ink); }
+  .node .s { font:11px system-ui,sans-serif; fill:var(--muted); }
+  .node.hub rect { fill:var(--hub-bg); stroke:var(--hub); }
+  .node.sec rect { fill:var(--sec-bg); stroke:var(--sec); }
+  .node.lnk rect { fill:var(--lnk-bg); stroke:var(--lnk); }
+  .node.uni rect { fill:var(--uni-bg); stroke:var(--uni); }
+  .node.oth rect { fill:var(--oth-bg); stroke:var(--oth); }
+  .node.sel rect { stroke:var(--hi); stroke-width:4; }
+  .edge { fill:none; stroke:var(--edge); stroke-width:1.5; opacity:.55; }
+  .edge.dash { stroke-dasharray:5 4; }
+  .edge.on { stroke:var(--hi); stroke-width:2.6; opacity:1; }
+  .elabel { font:10.5px system-ui,sans-serif; fill:var(--muted); paint-order:stroke; stroke:var(--card); stroke-width:4px; }
+  .elabel.on { fill:var(--hi); font-weight:700; }
+  .dim .node:not(.in) { opacity:.28; }
+  .dim .edge:not(.on) { opacity:.12; }
+  .dim .elabel:not(.on) { opacity:.15; }
+  .panel { position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; }
+  .panel h3 { margin:0 0 4px; font:700 16px ui-monospace,Consolas,monospace; }
+  .panel h4 { margin:14px 0 4px; font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  .panel ul { margin:0; padding-left:18px; }
+  .panel li { margin:2px 0; }
+  code { font:12.5px ui-monospace,Consolas,monospace; background:var(--lnk-bg); padding:1px 5px; border-radius:4px; }
+  .pill { display:inline-block; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:3px 10px; margin:2px 4px 2px 0; font:12px ui-monospace,Consolas,monospace; cursor:pointer; }
+  .pill:hover { border-color:var(--hi); }
+  .pages { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 14px; }
+  .pbtn { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:8px; padding:7px 11px; font:13px ui-monospace,Consolas,monospace; cursor:pointer; text-align:left; }
+  .pbtn:hover { border-color:var(--hi); }
+  .pbtn.sel { background:var(--hi); border-color:var(--hi); color:#fff; }
+  .clear { border:0; background:none; color:var(--hi); cursor:pointer; font:600 13px system-ui; padding:6px 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  .tblwrap { overflow-x:auto; }
+  .flow { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0; font-size:13px; }
+  .flow .box { border:1px solid var(--line); background:var(--card); border-radius:8px; padding:6px 10px; }
+  .flow .arr { color:var(--muted); }
+  .note { border-left:4px solid var(--uni); background:var(--uni-bg); padding:10px 12px; border-radius:6px; margin:10px 0; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Universta: which database table fills which page</h1>
+  <p class="muted">Read straight from <code>backend/app/models/models.py</code>, the FastAPI routers and the Next.js pages in <code>frontend/</code>. Click a <b>table</b> in the diagram or a <b>page</b> below it.</p>
+
+  <div class="how">
+    <div class="card"><b>1. Tables hold the content</b>Editors write it in Directus. Only rows with <code>status = published</code> are ever returned by the API.</div>
+    <div class="card"><b>2. FastAPI joins them</b>One endpoint per page type (<code>/subjects/{slug}</code>, <code>/countries/{slug}/sections</code>, ...) reads the linked tables and returns one JSON.</div>
+    <div class="card"><b>3. Next.js renders blocks</b>Each page calls a helper in <code>frontend/lib/api.ts</code>, then draws the JSON as blocks: hero, lists, text sections, cards.</div>
+    <div class="card"><b>4. Lines = foreign keys</b>A line between two tables means one has a column pointing at the other. Dashed = audit/user link only. Red = what you selected.</div>
+  </div>
+
+  <h2>Table relationships</h2>
+  <div class="legend">
+    <span><i class="sw hub"></i> Core entities</span>
+    <span><i class="sw sec"></i> Content-block tables</span>
+    <span><i class="sw lnk"></i> Join tables (many-to-many)</span>
+    <span><i class="sw uni"></i> Universities</span>
+    <span><i class="sw oth"></i> Standalone / system</span>
+  </div>
+
+  <div class="layout">
+    <div class="card diagram" id="diagramCard">
+      <svg id="svg" viewBox="0 0 1180 810" role="img" aria-label="Table relationship diagram"></svg>
+    </div>
+    <aside class="card panel" id="panel"></aside>
+  </div>
+
+  <h2>Pages and the tables behind them</h2>
+  <p class="muted">Pick a page. The diagram lights up the tables it reads, and the list below shows every block of that page and where its content comes from.</p>
+  <div class="pages" id="pages"></div>
+  <button class="clear" id="clear" hidden>Clear selection</button>
+  <div class="card" id="pageDetail"><span class="muted">No page selected.</span></div>
+
+  <h2>How the pieces link, in plain words</h2>
+  <div class="card">
+    <div class="flow">
+      <span class="box"><b>subjects</b> (Engineering)</span><span class="arr">has many</span>
+      <span class="box"><b>specializations</b> (Civil Engineering)</span>
+    </div>
+    <div class="flow">
+      <span class="box"><b>subjects</b></span><span class="arr">&harr; many-to-many via <code>subject_study_levels</code> &harr;</span>
+      <span class="box"><b>study_levels</b> (Bachelors, Masters)</span>
+    </div>
+    <div class="flow">
+      <span class="box"><b>subject_sections</b></span><span class="arr">hangs off a subject, and can be narrowed to a level, a specialization and/or a country</span>
+    </div>
+    <div class="flow">
+      <span class="box"><b>country_sections</b></span><span class="arr">hangs off a country, and its subject / course rows can link to a subject or specialization</span>
+    </div>
+    <div class="flow">
+      <span class="box"><b>international_student</b></span><span class="arr">one row per (home country, destination country, subject): a combination of three existing rows</span>
+    </div>
+    <div class="flow">
+      <span class="box"><b>universities</b></span><span class="arr">belong to a country and link to subjects, specializations, levels through 3 join tables</span>
+    </div>
+    <div class="note"><b>Narrowing rule for <code>subject_sections</code>.</b> A row with no level and no specialization shows on the subject page. Add a level and it shows on Subject + Level. Add a specialization and it shows on the specialization page. Add a country and it replaces the generic block of the same type when the visitor arrives from that country (<code>?country=slug</code>).</div>
+    <div class="note"><b>Page text vs. block content.</b> <code>page_content</code> has no foreign keys. It stores headings and labels by key (<code>page_key / section_key / content_key</code>), for example <code>study-abroad:germany</code> overrides <code>study-abroad</code> for Germany only. Block lists (universities, courses, FAQs) live in the section tables instead.</div>
+    <div class="note"><b>Not shown on any page yet.</b> <code>popular_searches</code> has a model but no API route or page uses it. <code>enquiries</code> is written to by the lead form and read only inside Directus. <code>directus_users</code> is only referenced for created_by / updated_by / reviewed_by / assigned_to.</div>
+  </div>
+</div>
+
+<script>
+/* ---------------- DATA ---------------- */
+const W = 180, H = 54;
+const TABLES = {
+  countries:        {g:"hub", x:30,  y:330, sub:"destinations & home countries",
+    desc:"One row per country. Also holds 5 single-text blocks of the country page as columns.",
+    cols:["name, slug, country_code, description","is_popular, status, display_order","why_*, visa_*, application_*, cost_*, eligibility_* (title + body)"]},
+  country_sections: {g:"sec", x:30,  y:120, sub:"list items on a country page",
+    desc:"One row = one item in a block of /study-abroad/<country>. `section` picks the block.",
+    cols:["country_id -> countries","section: why | subject | course | university | exam | scholarship | visa | application | intake | cost | eligibility","title, subtitle, body, url, is_sponsored","subject_id -> subjects (optional), specialization_id -> specializations (optional)"]},
+  subjects:         {g:"hub", x:600, y:330, sub:"Engineering, Business, ...",
+    desc:"A study subject. Also holds the single blocks about / why / advertisement / cta of its own page as columns.",
+    cols:["name, slug, description, icon_key","about_*, why_*, ad_*, cta_* (blocks)","status, display_order","created_by / updated_by / reviewed_by -> directus_users"]},
+  specializations:  {g:"hub", x:600, y:120, sub:"Civil Engineering, ...",
+    desc:"A branch of a subject. Has its own page /specializations/<slug>.",
+    cols:["subject_id -> subjects","name, slug, description, is_featured","status, display_order"]},
+  study_levels:     {g:"hub", x:890, y:330, sub:"Bachelors, Masters, ...",
+    desc:"Study level. Name, duration and the entry requirements list shown on level pages.",
+    cols:["name, slug, description, duration","entry_label, requirements (JSON list)","status, display_order"]},
+  subject_study_levels:{g:"lnk", x:745, y:545, sub:"subject + level page",
+    desc:"Join table: which levels a subject offers. Each row is also the owner of the single blocks of the Subject + Level page.",
+    cols:["subject_id -> subjects","study_level_id -> study_levels","about_*, why_*, ad_*, cta_* (blocks for that page)","unique(subject_id, study_level_id)"]},
+  subject_sections: {g:"sec", x:310, y:330, sub:"list items on subject pages",
+    desc:"One row = one item (an industry, a company, a course, a destination, a university...). Works for the subject page, subject+level, specialization and specialization+level pages, depending on which optional keys are set.",
+    cols:["subject_id -> subjects","study_level_id -> study_levels (optional)","specialization_id -> specializations (optional)","country_id -> countries (optional, country override)","section: about | why | industry | company | advertisement | cta | course | destination | university","title, subtitle, body, url, is_sponsored"]},
+  international_student:{g:"sec", x:310, y:545, sub:"home x destination x subject",
+    desc:"A full page of copy for 'Study <subject> in <destination> for students from <home>'. Lists are stored as JSON inside the row.",
+    cols:["home_country_id -> countries","destination_country_id -> countries","subject_id -> subjects","title, meta_title, intro, overview","eligibility_*, application_*, visa_*, cost_*","courses, universities, exams, scholarships, intakes, faq (JSON lists)","is_reviewed, status","unique(destination, subject, home)"]},
+  universities:     {g:"uni", x:30,  y:600, sub:"university directory",
+    desc:"One row per university with location, type, size and verification info.",
+    cols:["country_id -> countries (null for territories)","country_code, country_name, continent","name, slug, acronym, city, region","institution_type, ownership, founded_year, website","total_students, international_students","is_popular, status, display_order, data_confidence"]},
+  university_subjects:{g:"lnk", x:310, y:705, sub:"join",
+    desc:"Which subjects a university offers. Powers the subject filter on /universities and the universities block on a subject page.",
+    cols:["university_id -> universities","subject_id -> subjects"]},
+  university_specializations:{g:"lnk", x:600, y:705, sub:"join",
+    desc:"Which specializations a university offers.",
+    cols:["university_id -> universities","specialization_id -> specializations"]},
+  university_study_levels:{g:"lnk", x:890, y:705, sub:"join",
+    desc:"Which study levels a university offers.",
+    cols:["university_id -> universities","study_level_id -> study_levels"]},
+  enquiries:        {g:"oth", x:310, y:120, sub:"lead form submissions",
+    desc:"Visitor enquiries from the lead form. Not displayed on any page; staff work them in Directus.",
+    cols:["full_name, email, phone, planned_intake","preferred_country_id -> countries","source_page, status, internal_notes","assigned_to -> directus_users"]},
+  popular_searches: {g:"oth", x:890, y:120, sub:"model only, no page yet",
+    desc:"Quick-search chips pointing at a subject or a specialization. No router or page reads it today.",
+    cols:["label, target_type","subject_id -> subjects  OR  specialization_id -> specializations","is_active, display_order"]},
+  page_content:     {g:"oth", x:890, y:10, sub:"headings & labels, no FKs",
+    desc:"Key/value text for page headings, buttons and labels. Linked to pages by key, not by foreign key.",
+    cols:["page_key, section_key, content_key (unique together)","content_value (JSON)","status"]},
+  directus_users:   {g:"oth", x:310, y:10, sub:"Directus system table",
+    desc:"Editors and staff. Only referenced for audit columns.",
+    cols:["id"]}
+};
+const EDGES = [
+  ["country_sections","countries","country_id",0],
+  ["country_sections","subjects","subject_id (opt.)",0],
+  ["country_sections","specializations","specialization_id (opt.)",-70],
+  ["specializations","subjects","subject_id",0],
+  ["subject_sections","subjects","subject_id",0],
+  ["subject_sections","countries","country_id (opt.)",0],
+  ["subject_sections","specializations","specialization_id (opt.)",0],
+  ["subject_sections","study_levels","study_level_id (opt.)",-95],
+  ["subject_study_levels","subjects","subject_id",0],
+  ["subject_study_levels","study_levels","study_level_id",0],
+  ["international_student","countries","home_country_id",-30],
+  ["international_student","countries","destination_country_id",35],
+  ["international_student","subjects","subject_id",0],
+  ["universities","countries","country_id (opt.)",0],
+  ["university_subjects","universities","university_id",0],
+  ["university_specializations","universities","university_id",-40],
+  ["university_study_levels","universities","university_id",-75],
+  ["university_subjects","subjects","subject_id",0],
+  ["university_specializations","specializations","specialization_id",260],
+  ["university_study_levels","study_levels","study_level_id",0],
+  ["enquiries","countries","preferred_country_id",0],
+  ["popular_searches","subjects","subject_id",0],
+  ["popular_searches","specializations","specialization_id",0],
+  ["directus_users","subjects","created/updated/reviewed_by","dash"],
+  ["directus_users","specializations","","dash"],
+  ["directus_users","enquiries","assigned_to","dash"]
+];
+
+/* Pages: tables read + each block of the page and where it comes from */
+const PAGES = [
+ {id:"subjects", route:"/subjects", comp:"app/subjects/page.tsx",
+  api:["GET /pages/subjects","GET /subjects"],
+  tables:["page_content","subjects","specializations"],
+  blocks:[
+   ["Hero title, intro, search labels","page_content","page_key = subjects"],
+   ["Subject cards (name, icon)","subjects","published, ordered by display_order"],
+   ["Specialization chips on each card","specializations","joined by subject_id, published only"]]},
+ {id:"subject", route:"/subjects/[slug]", comp:"components/SubjectView.tsx",
+  api:["GET /subjects/{slug}?country=","GET /pages/subject-detail","GET /universities?subject=","GET /countries/{from}/sections (only when ?from=country)"],
+  tables:["subjects","specializations","subject_study_levels","study_levels","subject_sections","page_content","universities","university_subjects","country_sections","countries"],
+  blocks:[
+   ["Hero: name, description, icon","subjects","name, description, icon_key"],
+   ["About / Why / Advertisement / CTA","subjects","the about_*, why_*, ad_*, cta_* columns; empty title = hidden"],
+   ["Specialization grid","specializations","subject_id = this subject"],
+   ["Study level tiles","study_levels via subject_study_levels","only levels linked to the subject"],
+   ["Industries, Companies, Courses, Destinations, Universities lists","subject_sections","subject_id = this subject, study_level_id and specialization_id both empty"],
+   ["Country-specific replacement of a block","subject_sections","rows with country_id = ?country replace the generic block of the same type"],
+   ["Top universities carousel","universities via university_subjects","universities linked to this subject (filtered to the country when scoped)"],
+   ["Scholarships (country-scoped view)","country_sections","section = scholarship of the 'from' country"],
+   ["Labels and headings","page_content","page_key = subject-detail"]]},
+ {id:"level", route:"/subjects/[slug]/[level or specialization]", comp:"app/subjects/[slug]/[segment]/page.tsx",
+  api:["GET /subjects/{slug}","GET /subjects/{slug}/levels/{level}/sections","GET /subjects/{slug}/specializations/{spec}/sections"],
+  tables:["subjects","specializations","study_levels","subject_study_levels","subject_sections","country_sections","countries"],
+  blocks:[
+   ["Header and breadcrumbs","subjects, study_levels / specializations","names resolved from the slug in the URL"],
+   ["If the segment is a LEVEL: About / Why / Ad / CTA","subject_study_levels","the block columns on the subject+level link row"],
+   ["If the segment is a LEVEL: lists","subject_sections","subject_id + study_level_id, specialization empty"],
+   ["If the segment is a SPECIALIZATION: all blocks","subject_sections","subject_id + specialization_id, level empty"],
+   ["Level info: duration, entry requirements","study_levels","duration, entry_label, requirements"],
+   ["Country-specific blocks","subject_sections","country_id override as on the subject page"]]},
+ {id:"speclevel", route:"/subjects/[slug]/[specialization]/[level]", comp:"app/subjects/[slug]/[segment]/[level]/page.tsx",
+  api:["GET /subjects/{slug}","GET /subjects/{slug}/specializations/{spec}/levels/{level}/sections","GET /countries/{slug}/sections (scholarships)"],
+  tables:["subjects","specializations","study_levels","subject_sections","country_sections","countries"],
+  blocks:[
+   ["Header: subject > specialization > level","subjects, specializations, study_levels","resolved from slugs"],
+   ["About, Why, Industries, Companies, Courses, Destinations, Universities, Ad, CTA","subject_sections","subject_id + specialization_id + study_level_id all set"],
+   ["Scholarships","country_sections","section = scholarship, only when the page is country-scoped"]]},
+ {id:"spec", route:"/specializations/[slug] (+ /[level])", comp:"app/specializations/[slug]/page.tsx",
+  api:["GET /specializations/{slug}"],
+  tables:["specializations","subjects"],
+  blocks:[
+   ["Title and description","specializations","name, description"],
+   ["Parent subject name and link","subjects","joined by subject_id (subject must be published too)"]]},
+ {id:"sa-home", route:"/study-abroad", comp:"app/study-abroad/page.tsx",
+  api:["GET /pages/study-abroad","GET /countries","GET /subjects"],
+  tables:["page_content","countries","subjects","specializations"],
+  blocks:[
+   ["Hero and section headings","page_content","page_key = study-abroad"],
+   ["Popular countries","countries","is_popular = true"],
+   ["Countries grouped by continent","countries","grouped in the frontend (lib/continents.ts), no table"],
+   ["Subject picker","subjects","published subjects"]]},
+ {id:"sa-continent", route:"/study-abroad/[continent]  e.g. europe", comp:"components/StudyAbroadContinentView.tsx",
+  api:["GET /pages/study-abroad:{continent}","GET /countries","GET /subjects"],
+  tables:["page_content","countries","subjects"],
+  blocks:[
+   ["Text (can override the default)","page_content","page_key = study-abroad:europe, merged over study-abroad"],
+   ["Country cards of the continent","countries","filtered in the frontend by continent list"],
+   ["Subjects","subjects","all published"]]},
+ {id:"sa-country", route:"/study-abroad/[country]  e.g. germany", comp:"components/StudyAbroadCountryView.tsx",
+  api:["GET /countries","GET /countries/{slug}/sections","GET /universities?country=&sort=popular&page_size=6","GET /pages/study-abroad:{country}","GET /subjects"],
+  tables:["countries","country_sections","universities","page_content","subjects","specializations"],
+  blocks:[
+   ["Hero: name and description","countries","name, description"],
+   ["Why study here, Visa, Application, Cost, Eligibility","countries","the *_title / *_body columns; empty title = hidden"],
+   ["Top subjects","country_sections -> subjects","section = subject; link built from subject_id when url empty"],
+   ["Top courses","country_sections -> specializations","section = course; link from specialization_id"],
+   ["Exams, Scholarships, Intakes","country_sections","plain text rows (no tables yet for these)"],
+   ["Top universities (6)","universities","country_id = this country, most popular first"],
+   ["Headings / labels","page_content","study-abroad + study-abroad:germany override"]]},
+ {id:"sa-subjects", route:"/study-abroad/[country]/subjects", comp:"app/study-abroad/[slug]/subjects/page.tsx",
+  api:["GET /countries","GET /subjects?country=","GET /pages/subjects"],
+  tables:["countries","subjects","specializations","country_sections","page_content"],
+  blocks:[
+   ["Subject list limited to this country","subjects filtered by country_sections","country_sections rows (section = subject) with subject_id; if none, all subjects"],
+   ["Specializations on cards","specializations","by subject_id"],
+   ["Headings","page_content","page_key = subjects"]]},
+ {id:"sa-subject", route:"/study-abroad/[country]/[subject] (+ /[spec] + /[level])", comp:"app/study-abroad/[slug]/[subject]/page.tsx",
+  api:["GET /subjects/{subject}?country={country}","GET /subjects/.../sections?country={country}","GET /countries/{slug}/sections"],
+  tables:["subjects","specializations","study_levels","subject_study_levels","subject_sections","country_sections","countries"],
+  blocks:[
+   ["Same layout as the subject pages","subjects, subject_sections, ...","identical to the /subjects/... pages above"],
+   ["Country flavour","subject_sections.country_id","rows tagged with this country replace the generic blocks of the same type"],
+   ["Scholarships","country_sections","section = scholarship of this country"]]},
+ {id:"sa-intl-landing", route:"/study-abroad/[country]/international-students", comp:"components/StudyAbroadInternationalView.tsx",
+  api:["GET /countries","GET /pages/study-abroad:{country}","GET /subjects","GET /study-levels"],
+  tables:["countries","page_content","subjects","study_levels"],
+  blocks:[
+   ["Hero and intro text","page_content","study-abroad(:country)"],
+   ["Home-country picker (popular first)","countries","is_popular, grouped by continent"],
+   ["Subject and level pickers","subjects, study_levels","published rows"]]},
+ {id:"sa-from", route:"/study-abroad/[country]/international-students/[home] (+ subject / spec / level)", comp:"components/StudyAbroadFromView.tsx",
+  api:["GET /international-student/{dest}/{subject}/{home}","GET /countries/{dest}/sections","GET /pages/study-abroad:{dest}","GET /subjects/... sections (for spec/level)"],
+  tables:["international_student","countries","subjects","country_sections","subject_sections","specializations","study_levels","page_content"],
+  blocks:[
+   ["Custom page copy when it exists","international_student","row matching (destination, subject, home); 404 = fall back to the general page"],
+   ["Intro, overview, eligibility, application, visa, cost","international_student","text columns"],
+   ["Courses, universities, exams, scholarships, intakes, FAQ","international_student","JSON list columns"],
+   ["General fallback: country info","countries + country_sections","destination country text and rows"],
+   ["Spec / level versions","subject_sections","same lookups as the subject pages, scoped to the destination"],
+   ["Headings","page_content","study-abroad:{destination}"]]},
+ {id:"intl", route:"/international-student  and  /subjects/[slug]/international-student/[country]", comp:"app/international-student/page.tsx",
+  api:["GET /pages/international-student","GET /subjects","GET /subjects/{slug}","GET /countries"],
+  tables:["page_content","subjects","countries","specializations"],
+  blocks:[
+   ["Hero and labels","page_content","page_key = international-student"],
+   ["Subject cards","subjects","published subjects, link built by internationalHref()"],
+   ["Home-country block","countries","is_popular first"]]},
+ {id:"unis", route:"/universities", comp:"app/universities/page.tsx",
+  api:["GET /pages/universities","GET /universities?filters","GET /universities?sort=popular&page_size=6","GET /universities/filters","GET /universities/cities","GET /countries","GET /subjects (for ?subject=)"],
+  tables:["universities","countries","university_subjects","subjects","page_content"],
+  blocks:[
+   ["Headings, helper text","page_content","page_key = universities"],
+   ["Most popular row","universities","is_popular first, then biggest"],
+   ["University cards + pagination","universities","published rows; country slug via country_id join"],
+   ["Filters: continent, country, city, type, ownership","universities (counts)","facet counts via GROUP BY; country slug from countries"],
+   ["Subject filter","university_subjects + subjects","universities linked to the chosen subject"]]},
+ {id:"uni", route:"/universities/[slug]", comp:"app/universities/[slug]/page.tsx",
+  api:["GET /universities/{slug}","GET /universities?city=&country="],
+  tables:["universities","countries"],
+  blocks:[
+   ["Details: name, type, year, students, website","universities","its own columns"],
+   ["Country link","countries","through country_id (null for territories)"],
+   ["More universities in the same city","universities","same city + country"]]}
+];
+
+/* ---------------- DIAGRAM ---------------- */
+const svg = document.getElementById("svg");
+const NS = "http://www.w3.org/2000/svg";
+const el = (n, a={}, p) => { const e=document.createElementNS(NS,n); for (const k in a) e.setAttribute(k,a[k]); if(p) p.appendChild(e); return e; };
+const ctr = t => ({x:TABLES[t].x+W/2, y:TABLES[t].y+H/2});
+function clip(c, o) {            // point on node border facing o
+  const dx=o.x-c.x, dy=o.y-c.y;
+  const s = Math.min(dx? (W/2)/Math.abs(dx):1e9, dy? (H/2)/Math.abs(dy):1e9);
+  return {x:c.x+dx*s, y:c.y+dy*s};
+}
+const gEdges = el("g",{},svg), gNodes = el("g",{},svg);
+const edgeEls = EDGES.map(([a,b,label,bend]) => {
+  const ca=ctr(a), cb=ctr(b);
+  const dash = bend==="dash"; const bd = dash?0:bend;
+  const p0=clip(ca,cb), p1=clip(cb,ca);
+  const mx=(p0.x+p1.x)/2, my=(p0.y+p1.y)/2;
+  const dx=p1.x-p0.x, dy=p1.y-p0.y, len=Math.hypot(dx,dy)||1;
+  const cx=mx+(-dy/len)*bd*1.6, cy=my+(dx/len)*bd*1.6;
+  const path = el("path",{d:`M${p0.x},${p0.y} Q${cx},${cy} ${p1.x},${p1.y}`, class:"edge"+(dash?" dash":"")}, gEdges);
+  const lx=.25*p0.x+.5*cx+.25*p1.x, ly=.25*p0.y+.5*cy+.25*p1.y;
+  const lab = el("text",{x:lx,y:ly,"text-anchor":"middle",class:"elabel"}, gEdges); lab.textContent=label;
+  return {a,b,path,lab};
+});
+const nodeEls = {};
+for (const [name,t] of Object.entries(TABLES)) {
+  const g = el("g",{class:`node ${t.g}`,tabindex:0,role:"button","aria-label":name}, gNodes);
+  el("rect",{x:t.x,y:t.y,width:W,height:H,rx:10}, g);
+  el("text",{x:t.x+W/2,y:t.y+23,"text-anchor":"middle",class:"t"}, g).textContent=name;
+  el("text",{x:t.x+W/2,y:t.y+40,"text-anchor":"middle",class:"s"}, g).textContent=t.sub;
+  g.addEventListener("click",()=>selectTable(name));
+  g.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){e.preventDefault();selectTable(name);} });
+  nodeEls[name]=g;
+}
+
+/* ---------------- STATE / RENDER ---------------- */
+let selTable=null, selPage=null;
+const panel=document.getElementById("panel"), pageDetail=document.getElementById("pageDetail");
+const esc = s => String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+function pagesUsing(t){ return PAGES.filter(p=>p.tables.includes(t)); }
+function relatedOf(t){ const r=[]; EDGES.forEach(([a,b,l])=>{ if(a===t) r.push([b,l,"out"]); if(b===t) r.push([a,l,"in"]); }); return r; }
+
+function apply() {
+  let set=null, edgeOn=()=>false;
+  if (selTable) {
+    set=new Set([selTable]); EDGES.forEach(([a,b])=>{ if(a===selTable) set.add(b); if(b===selTable) set.add(a); });
+    edgeOn=(a,b)=>a===selTable||b===selTable;
+  } else if (selPage) {
+    set=new Set(selPage.tables); edgeOn=(a,b)=>set.has(a)&&set.has(b);
+  }
+  svg.parentElement.classList.toggle("dim", !!set);
+  for (const [n,g] of Object.entries(nodeEls)) { g.classList.toggle("in", !!set&&set.has(n)); g.classList.toggle("sel", n===selTable); }
+  edgeEls.forEach(e=>{ const on=!!set&&edgeOn(e.a,e.b); e.path.classList.toggle("on",on); e.lab.classList.toggle("on",on); });
+  document.getElementById("clear").hidden = !(selTable||selPage);
+  document.querySelectorAll(".pbtn").forEach(b=>b.classList.toggle("sel", selPage&&b.dataset.id===selPage.id));
+}
+
+function renderPanel() {
+  if (!selTable) {
+    panel.innerHTML = `<h3>How to use</h3>
+      <p class="muted">Click any table in the diagram to see what it stores, which tables it links to and which pages read it.</p>
+      <h4>Quick facts</h4><ul>
+        <li><b>${Object.keys(TABLES).length}</b> tables in the diagram</li>
+        <li><b>${EDGES.filter(e=>e[3]!=="dash").length}</b> foreign-key links</li>
+        <li><b>${PAGES.length}</b> page types documented</li></ul>
+      <h4>Pick a table</h4>${Object.keys(TABLES).map(n=>`<span class="pill" data-t="${n}">${n}</span>`).join("")}`;
+  } else {
+    const t=TABLES[selTable], rel=relatedOf(selTable), pu=pagesUsing(selTable);
+    panel.innerHTML = `<h3>${selTable}</h3><p>${esc(t.desc)}</p>
+      <h4>Main columns</h4><ul>${t.cols.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
+      <h4>Linked tables</h4>${rel.length? `<ul>${rel.map(([o,l,d])=>`<li><span class="pill" data-t="${o}">${o}</span> ${d==="out"?"(this table holds":"(that table holds"} <code>${esc(l||"audit")}</code>)</li>`).join("")}</ul>` : `<p class="muted">No foreign keys. Linked to pages by key only.</p>`}
+      <h4>Pages that read it</h4>${pu.length? pu.map(p=>`<span class="pill" data-p="${p.id}">${esc(p.route.split("  ")[0])}</span>`).join("") : `<p class="muted">No page reads this table.</p>`}`;
+  }
+  panel.querySelectorAll("[data-t]").forEach(e=>e.onclick=()=>selectTable(e.dataset.t));
+  panel.querySelectorAll("[data-p]").forEach(e=>e.onclick=()=>selectPage(e.dataset.p));
+}
+
+function renderPage() {
+  if (!selPage) { pageDetail.innerHTML=`<span class="muted">No page selected.</span>`; return; }
+  const p=selPage;
+  pageDetail.innerHTML = `
+    <h3 style="margin:0 0 4px;font:700 17px ui-monospace,Consolas,monospace">${esc(p.route)}</h3>
+    <p class="muted">Rendered by <code>${esc(p.comp)}</code></p>
+    <p><b>API calls:</b> ${p.api.map(a=>`<code>${esc(a)}</code>`).join(" ")}</p>
+    <p><b>Tables read:</b> ${p.tables.map(t=>`<span class="pill" data-t="${t}">${t}</span>`).join("")}</p>
+    <div class="tblwrap"><table><thead><tr><th>Block on the page</th><th>Comes from</th><th>How</th></tr></thead><tbody>
+      ${p.blocks.map(([b,t,h])=>`<tr><td>${esc(b)}</td><td><code>${esc(t)}</code></td><td>${esc(h)}</td></tr>`).join("")}
+    </tbody></table></div>`;
+  pageDetail.querySelectorAll("[data-t]").forEach(e=>e.onclick=()=>{ selectTable(e.dataset.t); window.scrollTo({top:document.getElementById("diagramCard").offsetTop-20,behavior:"smooth"}); });
+}
+
+function selectTable(n){ selTable=n; selPage=null; apply(); renderPanel(); renderPage(); }
+function selectPage(id){ selPage=PAGES.find(p=>p.id===id); selTable=null; apply(); renderPanel(); renderPage();
+  if (selPage) panel.innerHTML = `<h3>${esc(selPage.route.split("  ")[0])}</h3><p class="muted">Highlighted tables are the ones this page reads. Click one for its columns.</p>
+   <h4>Tables</h4>${selPage.tables.map(t=>`<span class="pill" data-t="${t}">${t}</span>`).join("")}`;
+  panel.querySelectorAll("[data-t]").forEach(e=>e.onclick=()=>selectTable(e.dataset.t)); }
+function clearSel(){ selTable=null; selPage=null; apply(); renderPanel(); renderPage(); }
+
+const pagesEl=document.getElementById("pages");
+PAGES.forEach(p=>{ const b=document.createElement("button"); b.className="pbtn"; b.dataset.id=p.id; b.textContent=p.route.split("  ")[0]; b.onclick=()=>selectPage(p.id); pagesEl.appendChild(b); });
+document.getElementById("clear").onclick=clearSel;
+renderPanel(); apply();
+</script>
+</body>
+</html>

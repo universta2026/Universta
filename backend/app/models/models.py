@@ -27,6 +27,7 @@ from sqlalchemy import (
     UniqueConstraint,
     Uuid,
     func,
+    text,
 )
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
@@ -754,12 +755,14 @@ class Enquiry(Base):
 # -------------------------------------------------------------------
 
 class InternationalStudent(Base):
-    """Page content for "Study <subject> in <destination> for students from <home country>".
+    """Reviewed overrides for "Study <subject> in <destination> for students from <home country>".
 
-    One row per (home country, destination country, subject). Countries and subjects are links to the
-    existing tables (no duplicate country / subject records). List blocks (courses ... faq) are JSONB arrays of
-    {"title", "subtitle", "body", "url"} (faq: {"q", "a"}); text blocks hold HTML.
-    Served by /api/international-student/<destination>/<subject>/<home>.
+    The page itself is built on request (app/services/international_pages.py) from the destination's own content
+    plus wording templates. A row here exists only where an editor wrote real facts: every column that is filled
+    replaces that block of the built page, every empty column keeps the built one.
+    `subject_id` empty = applies to every subject (visa rules rarely depend on the subject).
+    List blocks (courses ... faq) are JSONB arrays of {"title", "subtitle", "body", "url"} (faq: {"q", "a"}); text blocks hold HTML.
+    Served inside /api/international-student/<destination>/<subject>/<home>.
     """
 
     __tablename__ = "international_student"
@@ -771,12 +774,12 @@ class InternationalStudent(Base):
     destination_country_id: Mapped[uuid.UUID] = mapped_column(
         Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="CASCADE"), nullable=False
     )
-    subject_id: Mapped[uuid.UUID] = mapped_column(
-        Uuid(as_uuid=True), ForeignKey("subjects.id", ondelete="CASCADE"), nullable=False
+    subject_id: Mapped[Optional[uuid.UUID]] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("subjects.id", ondelete="CASCADE"), nullable=True
     )
 
     # Page head
-    title: Mapped[str] = mapped_column(String(300), nullable=False)  # "Study Engineering in Canada for students from India"
+    title: Mapped[Optional[str]] = mapped_column(String(300))  # "Study Engineering in Canada for students from India"
     meta_title: Mapped[Optional[str]] = mapped_column(String(300))
     intro: Mapped[Optional[str]] = mapped_column(Text)  # lead under the title
     overview: Mapped[Optional[str]] = mapped_column(Text)  # HTML
@@ -811,7 +814,13 @@ class InternationalStudent(Base):
     updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
 
     __table_args__ = (
-        UniqueConstraint("destination_country_id", "subject_id", "home_country_id", name="uq_international_student_triple"),
+        Index(
+            "uq_international_student_override",
+            "destination_country_id",
+            "home_country_id",
+            text("coalesce(subject_id, '00000000-0000-0000-0000-000000000000'::uuid)"),
+            unique=True,
+        ),
         CheckConstraint("home_country_id <> destination_country_id", name="ck_international_student_home_not_destination"),
         CheckConstraint(
             "status IN ('draft', 'pending_review', 'published', 'archived')",
