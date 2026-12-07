@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, BookOpen, Calendar, GraduationCap, MapPin, Trophy, Users, Wallet } from "lucide-react";
+import { ArrowUpRight, Award, BookOpen, MapPin, Trophy } from "lucide-react";
 import { Flag } from "./Flag";
 import Ph from "./Ph";
 import type { SectionItem, UniversityCard } from "@/lib/api";
@@ -115,11 +115,8 @@ export default function UniversityCards({
   );
 }
 
-const number = (n: number) => n.toLocaleString("en-US");
-
 // Card of the /universities directory: one university of the dataset, linking to its own page.
 export function UniversityListCard({ u }: { u: UniversityCard }) {
-  const place = [u.city, u.region && u.region !== u.city ? u.region : null].filter(Boolean).join(", ");
   const href = `/universities/${u.slug}`;
   return (
     <article className="card uni-card">
@@ -138,79 +135,37 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
         </div>
       </div>
 
-      {place && (
-        <div className="uni-campus">
-          <MapPin className="ico" aria-hidden />
-          <p>{place}</p>
-        </div>
-      )}
-
       <div className="uni-tags">
         {u.institution_type && <span className="tag tag-cloud">{u.institution_type}</span>}
         {u.ownership && <span className="tag tag-blue">{u.ownership}</span>}
       </div>
 
+      {/* Not in the dataset yet: placeholders until course and scholarship data are added (see DUMMY_DATA_LOG.md). */}
       <dl className="uni-stats">
-          {u.total_students ? (
-            <div>
-              <dt>
-                <Users className="ico" aria-hidden /> Students
-              </dt>
-              <dd>{number(u.total_students)}</dd>
-            </div>
-          ) : null}
-          {u.international_students ? (
-            <div>
-              <dt>
-                <GraduationCap className="ico" aria-hidden /> International
-              </dt>
-              <dd>{number(u.international_students)}</dd>
-            </div>
-          ) : null}
-          {u.founded_year ? (
-            <div>
-              <dt>
-                <Calendar className="ico" aria-hidden /> Founded
-              </dt>
-              <dd>{u.founded_year}</dd>
-            </div>
-          ) : null}
-          {/* Not in the dataset yet: placeholders until ranking, fee and course data are added (see DUMMY_DATA_LOG.md). */}
-          <div>
-            <dt>
-              <Trophy className="ico" aria-hidden /> Ranking
-            </dt>
-            <dd>
-              <Ph>RANK</Ph>
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <Wallet className="ico" aria-hidden /> Tuition / year
-            </dt>
-            <dd>
-              <Ph>FEE</Ph>
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <BookOpen className="ico" aria-hidden /> Courses
-            </dt>
-            <dd>
-              <Ph>N</Ph>
-            </dd>
-          </div>
+        <div>
+          <dt>
+            <BookOpen className="ico" aria-hidden /> Courses
+          </dt>
+          <dd>
+            <Ph>N</Ph>
+          </dd>
+        </div>
+        <div>
+          <dt>
+            <Award className="ico" aria-hidden /> Scholarships
+          </dt>
+          <dd>
+            <Ph>N</Ph>
+          </dd>
+        </div>
       </dl>
 
       <div className="uni-foot">
-        {u.website ? (
-          <a className="uni-view" href={u.website} target="_blank" rel="noopener noreferrer">
-            Website
-            <ArrowUpRight className="ico" aria-hidden />
-          </a>
-        ) : (
-          <span />
-        )}
+        {/* QS ranking is not in the dataset yet. */}
+        <span className="tag tag-blue uni-rank">
+          <Trophy className="ico" aria-hidden />
+          QS <Ph>RANK</Ph>
+        </span>
         <Link className="btn btn-outline btn-sm" href={href}>
           View university
         </Link>

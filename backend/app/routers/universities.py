@@ -67,7 +67,11 @@ def published_filters(
     if type:
         conds.append(University.institution_type == type)
     if ownership:
-        conds.append(University.ownership == ownership)
+        # "Public" / "Private" are groups: the data also has "Public (state)", "Private not-for-profit" and so on.
+        if ownership.lower() in ("public", "private"):
+            conds.append(University.ownership.ilike(f"{ownership}%"))
+        else:
+            conds.append(University.ownership == ownership)
     if exclude_country:  # a student's home country: universities abroad only
         conds.append(or_(Country.slug.is_(None), Country.slug != exclude_country))
         conds.append(University.country_code != exclude_country.upper())
