@@ -46,6 +46,7 @@ field names. No content or secrets.
 | Subject, level, specialization pages: "about" and "why" blocks, and all cards (`SubjectBlocks.tsx`) | `subject_sections` | title, subtitle, body, url |
 | Country pages: every block and card (`StudyAbroadCountryView.tsx`) | `country_sections` | title, subtitle, body, url |
 | `/studyabroad` hero title and intro | `page_content` | content_value |
+| "Study <subject> in <country> for students from <home>" pages (`StudyAbroadFromView.tsx`): overview, eligibility, application, visa, cost, exams, scholarships, intakes, courses, universities, FAQ | `international_student` | the block's own fields, e.g. `visa_title,visa_body`. **Only blocks an editor has written (an override row) are clickable.** Text built from templates has no row. Inside the editor a yellow strip says so and links to "add an item" in Directus (`OverrideHint.tsx`). `backend/setup_directus_international_student.py` sets up the form and the editor permissions. |
 
 ### How to make another element editable
 - Text from `page_content` (`text(content, "section", "key", fallback)`): add the spread to the element

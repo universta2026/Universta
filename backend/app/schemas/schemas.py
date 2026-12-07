@@ -267,3 +267,6 @@ class InternationalStudentOut(ORMModel):
     intakes: list[dict] = Field(default_factory=list)
     faq: list[dict] = Field(default_factory=list)
     is_reviewed: bool = False
+    # field name -> id of the international_student row that supplied it (only overridden blocks). Lets the Directus
+    # Visual Editor open the right row; a block built from templates has no row and is not listed.
+    override_ids: dict[str, str] = Field(default_factory=dict)

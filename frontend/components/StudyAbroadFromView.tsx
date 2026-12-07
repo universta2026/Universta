@@ -3,8 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Award, FileCheck, GraduationCap, Landmark, MessageCircle, Plane, ShieldCheck } from "lucide-react";
 import Ph from "@/components/Ph";
-import CountryItems from "@/components/CountryItems";
-import { Flag } from "@/components/Flag";
+import CountryItems, { type EditTarget } from "@/components/CountryItems";
+import OverrideHint from "@/components/OverrideHint";
+import { itemEdit } from "@/lib/visual-editing";
+import { Flag, FlagName } from "@/components/Flag";
 import { PairTile } from "@/components/PlaceTile";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
@@ -86,8 +88,8 @@ export const focusName = (focus: { subject: { name: string }; spec?: { name: str
 export async function studyAbroadFromMetadata(slug: string, homeSlug: string, f?: Focus): Promise<Metadata> {
   const d = await load(slug, homeSlug, f);
   if (!d) return { title: "Page not found | Universta" };
-  if (d.focus && !f?.segment) {
-    const page = await getInternationalStudent(slug, d.focus.subject.slug, homeSlug);
+  if (d.focus) {
+    const page = await getInternationalStudent(slug, d.focus.subject.slug, homeSlug, { spec: d.focus.spec?.slug, level: d.focus.level?.slug });
     if (page?.meta_title) return { title: page.meta_title };
   }
   if (d.focus) return { title: `Study ${focusName(d.focus)} in ${d.country.name} from ${d.home.name} | Universta` };
@@ -98,9 +100,9 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
   const d = await load(slug, homeSlug, f);
   if (!d) notFound();
   const { country, home, countries, focus } = d;
-  // A whole-subject page (no specialization / level) can have its own text written for this home country in the
-  // international_student table. Without a row the page below shows the general content, as before.
-  const page = focus && !focus.spec && !focus.level ? await getInternationalStudent(slug, focus.subject.slug, homeSlug) : null;
+  // Subject, specialization and level pages get their text for this home country from the API: built on request from
+  // the destination's content and wording templates, with reviewed overrides (international_student) applied.
+  const page = focus ? await getInternationalStudent(slug, focus.subject.slug, homeSlug, { spec: focus.spec?.slug, level: focus.level?.slug }) : null;
   const [content, baseSections, subjects] = await Promise.all([
     getStudyAbroadContent(slug),
     getCountrySections(country.slug),
@@ -191,6 +193,18 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
         }
       : null;
 
+  // Visual Editor: a block is clickable only when an international_student override row supplied it.
+  const EDIT_FIELDS: Partial<Record<keyof CountrySections, string[]>> = {
+    eligibility: ["eligibility_title", "eligibility_body"], applications: ["application_title", "application_body"],
+    visa: ["visa_title", "visa_body"], costs: ["cost_title", "cost_body"],
+    exams: ["exams_intro", "exams"], scholarships: ["scholarships_intro", "scholarships"], intakes: ["intakes_intro", "intakes"],
+    courses: ["courses_intro", "courses"], universities: ["universities_intro", "universities"],
+  };
+  const editFor = (id: keyof CountrySections): EditTarget | undefined => {
+    if (!page) return undefined; // general page: items are country_sections rows
+    const fields = EDIT_FIELDS[id] ?? [];
+    return { collection: "international_student", fields, id: fields.map((f) => page.override_ids?.[f]).find(Boolean) };
+  };
   // Section titles written for this home country (eligibility, application, visa, cost).
   const pageTitle: Record<string, string | null | undefined> = page
     ? { eligibility: page.eligibility_title, applications: page.application_title, visa: page.visa_title, costs: page.cost_title }
@@ -216,7 +230,7 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
               countries={countries.filter((c) => c.slug !== country.slug).map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))}
             />
           </div>
-          <div className="rich-panel">
+          <div className="rich-panel" {...(page?.override_ids?.overview ? itemEdit("international_student", page.override_ids.overview, ["overview"]) : {})}>
             {page?.overview ? <RichText html={page.overview} /> : <p>
               {focus
                 ? t("subject_overview_text", "Planning to study {focus} in {country} from {home}? This page lists what you need, in the order you will need it: whether you are eligible, the exams to take, how to apply, the student visa, what it costs and the scholarships open to you.")
@@ -241,13 +255,13 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
           ) : b.id === "universities" ? (
             <UniversityCards items={list.map(toUniversity)} country={country.name} countryCode={country.country_code} />
           ) : (
-            <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} home={b.id === "subjects" ? home.slug : undefined} />
+            <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} home={b.id === "subjects" ? home.slug : undefined} edit={editFor(b.id)} />
           ),
         viewAll: b.id === "subjects" ? `${base}/international-students/${home.slug}/subjects` : undefined,
       };
       return b.id === "eligibility" && specItem ? [item, specItem] : [item];
     }),
-    { id: "faq", title: t("faq_title", "Frequently asked questions"), children: <Faq items={faq} /> },
+    { id: "faq", title: t("faq_title", "Frequently asked questions"), children: <div {...(page?.override_ids?.faq ? itemEdit("international_student", page.override_ids.faq, ["faq"]) : {})}><Faq items={faq} /></div> },
   ];
 
   const count = (id: keyof CountrySections) => (itemsFor(id).length > 0 ? String(itemsFor(id).length) : <Ph>NUMBER</Ph>);
@@ -263,6 +277,7 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
 
   return (
     <main>
+      {page && <OverrideHint destination={country.name} home={home.name} subject={label} reviewed={page.is_reviewed} overridden={Object.keys(page.override_ids ?? {}).length > 0} />}
       <DetailHero
         destination={country.name}
         crumbs={[
