@@ -24,6 +24,7 @@ class CountryOut(ORMModel):
     country_code: str | None = None
     description: str | None = None
     is_popular: bool = False
+    universities_count: int | None = None  # published universities in this country (live count)
 
 
 class SpecializationOut(ORMModel):
@@ -190,6 +191,8 @@ class UniversityCard(ORMModel):
     founded_year: int | None = None
     total_students: int | None = None
     international_students: int | None = None
+    qs_rank: str | None = None
+    qs_year: int | None = None
     website: str | None = None
 
     @field_validator("website")

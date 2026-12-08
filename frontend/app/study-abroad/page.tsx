@@ -44,7 +44,12 @@ export default async function StudyAbroadIndexPage() {
         }
         facts={[
           { icon: Globe, label: text(content, "facts", "countries_label", "Countries"), value: countries.length > 0 ? String(countries.length) : <Ph>NUMBER</Ph> },
-          { icon: Landmark, label: text(content, "facts", "universities_label", "Universities"), value: <Ph>NUMBER</Ph> },
+          {
+            icon: Landmark,
+            label: text(content, "facts", "universities_label", "Universities"),
+            // Sum of the published universities of every country listed on this page.
+            value: countries.some((c) => typeof c.universities_count === "number") ? countries.reduce((n, c) => n + (c.universities_count ?? 0), 0).toLocaleString("en-US") : <Ph>NUMBER</Ph>,
+          },
           { icon: GraduationCap, label: text(content, "facts", "courses_label", "Courses"), value: <Ph>NUMBER</Ph> },
           { icon: Award, label: text(content, "facts", "scholarships_label", "Scholarships"), value: <Ph>NUMBER</Ph> },
         ]}

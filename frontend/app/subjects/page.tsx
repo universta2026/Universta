@@ -5,13 +5,14 @@ import { BandSection } from "@/components/CountryBlocks";
 import { DetailHero, LeadBand, Ph, withHighlight } from "@/components/ui";
 import { WorldTile } from "@/components/PlaceTile";
 import { LEVEL_GUIDE } from "@/components/site-config";
-import { getPageContent, getSubjects, text } from "@/lib/api";
+import { getPageContent, getSubjects, getUniversityFilters, text } from "@/lib/api";
 
 // Server component: runs on the Next.js server, calls FastAPI, sends ready HTML to the browser.
 export default async function SubjectsPage() {
-  const [subjects, content] = await Promise.all([
+  const [subjects, content, facets] = await Promise.all([
     getSubjects(),
     getPageContent("subjects"), // rows in Directus: page_key = "subjects"
+    getUniversityFilters(), // same total as the /universities page
   ]);
 
   // Every text comes from Directus (page_content). The last value is the fallback.
@@ -64,7 +65,11 @@ export default async function SubjectsPage() {
         facts={[
           { icon: BookOpen, label: text(content, "facts", "subjects_label", "Subjects"), value: String(subjects.length) },
           { icon: Layers, label: text(content, "facts", "specializations_label", "Specializations"), value: String(subjects.reduce((n, s) => n + s.specializations.length, 0)) },
-          { icon: Landmark, label: text(content, "facts", "universities_label", "Universities"), value: <Ph>NUMBER</Ph> },
+          {
+            icon: Landmark,
+            label: text(content, "facts", "universities_label", "Universities"),
+            value: facets ? facets.total.toLocaleString("en-US") : <Ph>NUMBER</Ph>,
+          },
           { icon: GraduationCap, label: text(content, "facts", "courses_label", "Courses"), value: <Ph>NUMBER</Ph> },
         ]}
       />

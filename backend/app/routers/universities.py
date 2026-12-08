@@ -28,6 +28,8 @@ CARD_COLUMNS = (
     University.founded_year,
     University.total_students,
     University.international_students,
+    University.qs_rank,
+    University.qs_year,
     University.website,
 )
 
