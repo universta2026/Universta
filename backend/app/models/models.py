@@ -677,6 +677,11 @@ class University(Base):
     international_students: Mapped[Optional[int]] = mapped_column(Integer)
     international_students_status: Mapped[Optional[str]] = mapped_column(String(200))
 
+    # QS World University Rankings: "4", "=2" is stored as "2"; unranked-band entries keep the band, e.g. "801-850", "1401+"
+    qs_rank: Mapped[Optional[str]] = mapped_column(String(20))
+    qs_year: Mapped[Optional[int]] = mapped_column(Integer)
+    qs_source: Mapped[Optional[str]] = mapped_column(String(200))
+
     data_confidence: Mapped[Optional[str]] = mapped_column(String(20))
     needs_verification: Mapped[bool] = mapped_column(
         Boolean, nullable=False, default=False, server_default="false"

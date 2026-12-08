@@ -162,11 +162,19 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
       </dl>
 
       <div className="uni-foot">
-        {/* QS ranking is not in the dataset yet. */}
-        <span className="tag tag-blue uni-rank">
-          <Trophy className="ico" aria-hidden />
-          QS <Ph>RANK</Ph>
-        </span>
+        {u.qs_rank ? (
+          <span className="tag tag-blue uni-rank">
+            <Trophy className="ico" aria-hidden />
+            QS {u.qs_year ? `${u.qs_year}: ` : ""}
+            {u.qs_rank}
+          </span>
+        ) : (
+          // Not in the QS 2027 ranking (or not matched yet): keep the placeholder tag.
+          <span className="tag tag-blue uni-rank">
+            <Trophy className="ico" aria-hidden />
+            QS <Ph>RANK</Ph>
+          </span>
+        )}
         <Link className="btn btn-outline btn-sm" href={href}>
           View university
         </Link>

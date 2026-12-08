@@ -1,23 +1,37 @@
 import uuid
 
 from fastapi import APIRouter, Depends, HTTPException
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session, selectinload
 
 from app.db.database import get_db
-from app.models.models import Country, CountrySection
+from app.models.models import Country, CountrySection, University
 from app.schemas import schemas
 
 router = APIRouter(tags=["countries"])
 
 
+def university_counts(db: Session) -> dict:
+    """country id -> number of published universities (the same set the /universities page lists)."""
+    rows = db.execute(
+        select(University.country_id, func.count())
+        .where(University.status == "published", University.country_id.is_not(None))
+        .group_by(University.country_id)
+    ).all()
+    return dict(rows)
+
+
 @router.get("/countries", response_model=list[schemas.CountryOut])
 def list_countries(db: Session = Depends(get_db)):
-    return db.scalars(
+    countries = db.scalars(
         select(Country)
         .where(Country.status == "published")
         .order_by(Country.display_order, Country.name)
     ).all()
+    counts = university_counts(db)
+    for c in countries:
+        c.universities_count = counts.get(c.id, 0)
+    return countries
 
 
 @router.get("/countries/{slug}", response_model=schemas.CountryOut)
@@ -27,6 +41,9 @@ def get_country(slug: str, db: Session = Depends(get_db)):
     )
     if country is None:
         raise HTTPException(status_code=404, detail="Country not found")
+    country.universities_count = db.scalar(
+        select(func.count()).select_from(University).where(University.status == "published", University.country_id == country.id)
+    )
     return country
 
 

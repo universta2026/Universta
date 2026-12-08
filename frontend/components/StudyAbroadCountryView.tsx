@@ -171,7 +171,11 @@ export default function StudyAbroadCountryView({
               "-"
             ),
           },
-          { icon: Landmark, label: t("facts", "universities_label", "Universities"), value: <Ph>NUMBER</Ph> },
+          {
+            icon: Landmark,
+            label: t("facts", "universities_label", "Universities"),
+            value: typeof country.universities_count === "number" ? country.universities_count.toLocaleString("en-US") : <Ph>NUMBER</Ph>,
+          },
           { icon: GraduationCap, label: t("facts", "courses_label", "Courses"), value: <Ph>NUMBER</Ph> },
           { icon: Award, label: t("facts", "scholarships_label", "Scholarships"), value: <Ph>NUMBER</Ph> },
         ]}

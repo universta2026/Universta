@@ -219,6 +219,7 @@ export type Country = {
   // Backend column on the countries table. Optional so the frontend works before it is merged:
   // missing or false = not popular. Rename here if the backend names it differently.
   is_popular?: boolean;
+  universities_count?: number; // published universities in this country (live count from the backend)
 };
 
 // Content blocks of /study-abroad/<country> (rows of country_sections in Directus). Same item shape as the subject pages.
@@ -276,6 +277,8 @@ export type UniversityCard = {
   founded_year: number | null;
   total_students: number | null;
   international_students: number | null;
+  qs_rank: string | null; // "4" or a band such as "801-850", "1401+"; null = not in the QS ranking
+  qs_year: number | null;
   website: string | null;
 };
 
