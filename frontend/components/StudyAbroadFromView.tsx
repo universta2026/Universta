@@ -340,7 +340,7 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
 
 // Only the flag, larger than the usual flag + name (the names are in the title right above). The name stays
 // available to screen readers and as a tooltip; a country without a flag file falls back to its name.
-function FlagOnly({ name, code }: { name: string; code?: string | null }) {
+export function FlagOnly({ name, code }: { name: string; code?: string | null }) {
   const has = code?.trim().length === 2;
   return (
     <span title={name} role="img" aria-label={name} style={{ display: "inline-flex", alignItems: "center" }}>

@@ -33,8 +33,13 @@ async function get(path: string) {
 }
 
 // `country` (slug) limits the list to the subjects that country offers.
-export async function getSubjects(country?: string): Promise<Subject[]> {
-  const res = await get(country ? `/subjects?country=${encodeURIComponent(country)}` : "/subjects");
+// `university` (slug) limits the list to the subjects that university offers (empty when none are linked yet).
+export async function getSubjects(country?: string, university?: string): Promise<Subject[]> {
+  const params = new URLSearchParams();
+  if (country) params.set("country", country);
+  if (university) params.set("university", university);
+  const qs = params.toString();
+  const res = await get(qs ? `/subjects?${qs}` : "/subjects");
   if (!res.ok) throw new Error(`GET /subjects failed with status ${res.status}`);
   return res.json();
 }

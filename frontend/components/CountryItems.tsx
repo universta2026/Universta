@@ -3,6 +3,7 @@ import CostsTable from "@/components/CostsTable";
 import RichText from "@/components/RichText";
 import { itemEdit } from "@/lib/visual-editing";
 import type { SectionItem } from "@/lib/api";
+import { withUtm } from "@/lib/utm";
 
 // One block. A single item with text is shown as plain text (visa rules, eligibility...);
 // several items, or items without text, are shown as cards (universities, courses, scholarships...).
@@ -40,7 +41,7 @@ export default function CountryItems({ items, sponsored, from, asTable, home, ed
           <h3 className="card-title">
             {it.url ? (
               it.url.startsWith("http") ? (
-                <a className="stretched" href={it.url} target="_blank" rel="noopener noreferrer sponsored" style={{ color: "inherit" }}>
+                <a className="stretched" href={withUtm(it.url)} target="_blank" rel="noopener noreferrer sponsored" style={{ color: "inherit" }}>
                   {it.title}
                 </a>
               ) : (

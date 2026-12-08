@@ -13,6 +13,8 @@ from app.models.models import (
     Subject,
     SubjectSection,
     SubjectStudyLevel,
+    University,
+    university_subjects,
 )
 from app.schemas import schemas
 
@@ -120,13 +122,23 @@ def build_page_sections(rows, owner=None, country_id=None) -> schemas.LevelPageS
 
 
 @router.get("/subjects", response_model=list[schemas.SubjectListItem])
-def list_subjects(country: str | None = None, db: Session = Depends(get_db)):
+def list_subjects(country: str | None = None, university: str | None = None, db: Session = Depends(get_db)):
     """All published subjects, each with its published specializations.
 
     ?country=<slug> keeps only the subjects that country offers (published country_sections
     rows of type 'subject' linked to a subject). A country with none linked shows all subjects.
+    ?university=<slug> keeps only the subjects that university offers (university_subjects). Unlike a country,
+    a university with none linked returns an empty list: showing every subject would be wrong for it.
     """
     query = select(Subject).where(Subject.status == PUBLISHED)
+    if university:
+        query = query.where(
+            Subject.id.in_(
+                select(university_subjects.c.subject_id)
+                .join(University, University.id == university_subjects.c.university_id)
+                .where(University.slug == university, University.status == PUBLISHED)
+            )
+        )
     if country:
         allowed = select(CountrySection.subject_id).where(
             CountrySection.section == "subject",

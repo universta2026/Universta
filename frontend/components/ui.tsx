@@ -218,6 +218,11 @@ export function DataTable({ head, rows }: { head: string[]; rows: ReactNode[][] 
   );
 }
 
+// Label / value rows shown as a two-column table (same look as DataTable), e.g. fees, admission, contact.
+export function InfoTable({ rows, head = ["Detail", "Information"] }: { rows: [string, ReactNode][]; head?: [string, string] }) {
+  return <DataTable head={head} rows={rows.map(([k, v]) => [<strong key="k">{k}</strong>, v])} />;
+}
+
 export function Faq({ items }: { items: { q: string; a: ReactNode }[] }) {
   return (
     <div className="faq">

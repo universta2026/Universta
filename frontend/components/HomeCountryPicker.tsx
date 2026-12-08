@@ -16,6 +16,7 @@ export default function HomeCountryPicker({
   current,
   spec,
   level,
+  pathBase,
   focus,
   placeholder,
   onSelect,
@@ -30,6 +31,7 @@ export default function HomeCountryPicker({
   current?: string;
   spec?: string;
   level?: string;
+  pathBase?: string; // choosing a country opens <pathBase>/<home> (the university pages)
   remember?: boolean; // false: do not save the choice in this browser (the banner on subject pages keeps it in the page only)
   onSelect?: (country: { name: string; slug: string; code?: string | null }) => void; // set: choosing stays on this page (no redirect)
 }) {
@@ -62,7 +64,9 @@ export default function HomeCountryPicker({
       return;
     }
     router.push(
-      destination && scoped
+      pathBase
+        ? `${pathBase}/${c.slug}`
+        : destination && scoped
         ? internationalHref({ subject: subject ?? "", from: c.slug, spec, level, destination })
         : destination
         ? `/study-abroad/${destination}/international-students/${c.slug}`

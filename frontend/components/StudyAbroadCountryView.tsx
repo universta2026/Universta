@@ -79,7 +79,7 @@ export default function StudyAbroadCountryView({
           title={t(b.id, "title", b.title)}
           intro={t(b.id, "intro", "")}
           from={country.slug}
-          viewAll={b.id === "universities" && universities.length > 0 ? `/universities?country=${encodeURIComponent(country.slug)}` : undefined}
+          viewAll={b.id === "universities" ? `/study-abroad/${country.slug}/universities` : undefined}
         >
           {b.id === "universities" && universities.length > 0 ? (
             <div className="grid g-2">

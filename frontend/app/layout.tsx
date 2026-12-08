@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import SiteFooter from "@/components/SiteFooter";
+import PageMap from "@/components/PageMap";
 import ScrollReveal from "@/components/ScrollReveal";
 import SiteHeader from "@/components/SiteHeader";
 import VisualEditingInit from "@/components/VisualEditingInit";
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ScrollReveal />
         <VisualEditingInit />
         <Analytics />
+        {(process.env.NODE_ENV === "development" || process.env.NEXT_PUBLIC_PAGE_MAP === "1") && <PageMap />}
       </body>
     </html>
   );

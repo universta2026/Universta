@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { NAV, navHref } from "./site-config";
+import { withUtm } from "@/lib/utm";
 import {
   ArrowRight,
   Award,
@@ -166,7 +167,7 @@ export function AdSlot({ ad, size = "banner" }: { ad?: AdContent; size?: "banner
             {ad.text && <p>{ad.text}</p>}
           </div>
           {ad.href && (
-            <a className="btn btn-primary btn-sm" href={ad.href} target="_blank" rel="noopener noreferrer sponsored">
+            <a className="btn btn-primary btn-sm" href={withUtm(ad.href)} target="_blank" rel="noopener noreferrer sponsored">
               {ad.cta ?? "Learn more"}
             </a>
           )}
