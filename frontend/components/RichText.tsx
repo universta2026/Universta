@@ -3,6 +3,7 @@
 // below survive. Scripts, event handlers, unknown link types and any other inline CSS are removed.
 // Never use dangerouslySetInnerHTML with CMS content anywhere else without going through this component.
 import sanitizeHtml from "sanitize-html";
+import { withUtm } from "@/lib/utm";
 
 // Editors may set text and background colours: allow only hex and rgb()/rgba() values.
 const COLOR = [
@@ -48,7 +49,10 @@ const OPTIONS: sanitizeHtml.IOptions = {
     h4: "h5",
     h5: "h6",
     // h6 stays h6 (there is no lower level).
-    a: sanitizeHtml.simpleTransform("a", { rel: "noopener noreferrer", target: "_blank" }),
+    a: (tagName, attribs) => ({
+      tagName,
+      attribs: { ...attribs, rel: "noopener noreferrer", target: "_blank", ...(attribs.href ? { href: withUtm(attribs.href) } : {}) },
+    }),
   },
 };
 

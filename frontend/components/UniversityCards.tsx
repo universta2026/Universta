@@ -3,6 +3,7 @@ import { ArrowUpRight, Award, BookOpen, MapPin, Trophy } from "lucide-react";
 import { Flag } from "./Flag";
 import Ph from "./Ph";
 import type { SectionItem, UniversityCard } from "@/lib/api";
+import { withUtm } from "@/lib/utm";
 
 // University cards for a country (shown on the study-abroad pages).
 // There is no universities table yet: today a university is a country_sections row (title, subtitle, url) where the
@@ -67,7 +68,7 @@ export default function UniversityCards({
                 </p>
               </div>
               {u.url && (
-                <a className="uni-view" href={u.url} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+                <a className="uni-view" href={external ? withUtm(u.url) : u.url} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
                   {viewUniversity}
                   <ArrowUpRight className="ico" aria-hidden />
                 </a>
@@ -102,7 +103,7 @@ export default function UniversityCards({
                 <span />
               )}
               {coursesHref && (
-                <a className="btn btn-outline btn-sm" href={coursesHref} {...(coursesHref.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+                <a className="btn btn-outline btn-sm" href={withUtm(coursesHref)} {...(coursesHref.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
                   <BookOpen className="ico" aria-hidden />
                   {viewCourses}
                 </a>

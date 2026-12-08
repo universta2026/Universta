@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { AdSlot, BandSection, CtaStrip } from "./CountryBlocks";
 import { Band } from "./ui";
 
-export type BandItem = { id: string; title: string; intro?: string | null; children: ReactNode; extra?: ReactNode; viewAll?: string };
+export type BandItem = { id: string; title: string; intro?: string | null; children: ReactNode; extra?: ReactNode; viewAll?: string | false };
 
 // The study-abroad page layout for any page made of sections: each section is a full-width band
 // (white / light blue alternating, big page number in the corner), with call-to-action strips and

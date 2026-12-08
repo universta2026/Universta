@@ -17,18 +17,24 @@ export default function SubjectsGrid({
   searchPlaceholder,
   emptyMessage,
   pair,
+  hrefBase,
+  hrefSuffix = "",
+  limit,
 }: {
   subjects: Subject[];
   place?: Place | null;
   searchPlaceholder: string;
   emptyMessage: string;
   pair?: { destination: string; from: string }; // "students from <from> studying in <destination>": links open that pair's subject pages
+  limit?: number; // preview on another page: only the first <limit> subjects, no search box (the full list is the subjects page)
+  hrefSuffix?: string; // appended to every hrefBase link, e.g. /international-students/<home>
+  hrefBase?: string; // own link prefix, e.g. /universities/<slug>: links become <hrefBase>/<subject> and <hrefBase>/<subject>/<specialization> (a string, because this is a client component)
 }) {
   const [query, setQuery] = useState("");
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return subjects;
+    if (!q) return limit ? subjects.slice(0, limit) : subjects;
     return subjects.filter(
       (s) =>
         s.name.toLowerCase().includes(q) ||
@@ -39,6 +45,7 @@ export default function SubjectsGrid({
 
   return (
     <>
+      {!limit && (
       <form className="searchbar mb-6" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="input-icon">
           <Search className="ico" aria-hidden />
@@ -52,6 +59,7 @@ export default function SubjectsGrid({
           />
         </div>
       </form>
+      )}
 
       {visible.length === 0 ? (
         <div className="empty" style={{ display: "block" }}>
@@ -68,7 +76,7 @@ export default function SubjectsGrid({
                   <SubjectIcon name={s.icon_key} slug={s.slug} />
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <h3 className="card-title">
-                      <Link className="stretched" href={pair ? internationalHref({ subject: s.slug, ...pair }) : subjectHref(s.slug, place)} style={{ color: "inherit" }}>
+                      <Link className="stretched" href={hrefBase ? `${hrefBase}/${s.slug}${hrefSuffix}` : pair ? internationalHref({ subject: s.slug, ...pair }) : subjectHref(s.slug, place)} style={{ color: "inherit" }}>
                         {s.name}
                       </Link>
                     </h3>
@@ -76,7 +84,7 @@ export default function SubjectsGrid({
                     {shown.length > 0 && (
                       <div className="tags mt-4 above">
                         {shown.map((sp) => (
-                          <Link key={sp.id} className="tag tag-link" href={pair ? internationalHref({ subject: s.slug, spec: sp.slug, ...pair }) : subjectHref(`${s.slug}/${sp.slug}`, place)}>
+                          <Link key={sp.id} className="tag tag-link" href={hrefBase ? `${hrefBase}/${s.slug}/${sp.slug}${hrefSuffix}` : pair ? internationalHref({ subject: s.slug, spec: sp.slug, ...pair }) : subjectHref(`${s.slug}/${sp.slug}`, place)}>
                             {sp.name}
                           </Link>
                         ))}

@@ -37,6 +37,7 @@ export async function searchUniversities(input: UniversityQuery): Promise<Univer
     type: clean(input?.type),
     ownership: clean(input?.ownership),
     subject: clean(input?.subject, 180), // a subject slug
+    international: input?.international === true ? true : undefined, // the international-students pages of a country
     sort: SORT_KEYS.includes(input?.sort ?? "") ? input.sort : undefined,
   };
   const page = Number.isInteger(input?.page) && (input.page as number) >= 1 && (input.page as number) <= 5000 ? input.page : 1;

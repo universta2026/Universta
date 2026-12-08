@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { Bookmark } from "lucide-react";
 import { toggleSaved, useSaved, type SavedItem } from "@/lib/saved";
 
-// "Save" toggle in the page hero. Saves this page into the visitor's saved list (/saved), filed under its
+// "Save" toggle in the page hero. Saves this page into the visitor's saved list (to be shown in the student dashboard), filed under its
 // country (or subject). Pass what the page is about; the link is taken from the current URL.
 export default function SaveButton({ item }: { item: Omit<SavedItem, "href" | "savedAt"> }) {
   const pathname = usePathname();

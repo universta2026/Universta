@@ -19,6 +19,9 @@ export type BrowserCopy = {
 };
 
 const PAGE_SIZE = 24;
+// A country page (/study-abroad/<country>/universities) uses this same browser, locked to its country: no continent / country
+// filters, the address bar keeps the page's own path, and `international` keeps only universities that list international students.
+export type Fixed = { country: string; international?: boolean; path: string };
 const SORTS: [string, string][] = [
   ["popular", "Most popular"],
   ["name", "Name A-Z"],
@@ -29,7 +32,8 @@ const FILTER_KEYS = ["q", "continent", "country", "city", "type", "ownership", "
 const NO_FILTERS = { q: undefined, continent: undefined, country: undefined, city: undefined, type: undefined, ownership: undefined, subject: undefined };
 const TEXT_KEYS = ["q", "city"]; // typed in: wait for a pause before asking the server
 
-const isFiltered = (q: UniversityQuery) => FILTER_KEYS.some((k) => Boolean(q[k]));
+// `fixed`: the country (and international-students) scope of a country page is not a filter the visitor chose
+const isFiltered = (q: UniversityQuery, fixed?: Fixed) => FILTER_KEYS.some((k) => !(fixed && k === "country") && Boolean(q[k]));
 const num = (n: number) => n.toLocaleString("en-US");
 
 // /universities: search + filters on top, a "most popular" row under them, then the results.
@@ -41,11 +45,13 @@ export default function UniversityBrowser({
   popular,
   copy,
   subjectName,
+  fixed,
 }: {
   initial: { query: UniversityQuery } & UniversitySearch;
   subjectName?: string | null; // name of the ?subject=<slug> filter, if there is one
   popular: UniversityCard[];
   copy: BrowserCopy;
+  fixed?: Fixed;
 }) {
   const [query, setQuery] = useState<UniversityQuery>(initial.query);
   const [data, setData] = useState<UniversitySearch>({ result: initial.result, facets: initial.facets, cities: initial.cities });
@@ -78,11 +84,12 @@ export default function UniversityBrowser({
   function syncUrl(next: UniversityQuery) {
     const params = new URLSearchParams();
     for (const [k, v] of Object.entries(next)) {
-      if (v === undefined || v === "" || (k === "page" && v === 1) || (k === "sort" && v === "popular")) continue;
+      if (v === undefined || v === "" || (k === "page" && v === 1) || (k === "sort" && v === "popular") || (fixed && (k === "country" || k === "international"))) continue;
       params.set(k, String(v));
     }
     const qs = params.toString();
-    window.history.replaceState(window.history.state, "", qs ? `/universities?${qs}` : "/universities");
+    const path = fixed?.path ?? "/universities";
+    window.history.replaceState(window.history.state, "", qs ? `${path}?${qs}` : path);
   }
 
   function update(patch: UniversityQuery, opts: { wait?: boolean } = {}) {
@@ -91,6 +98,7 @@ export default function UniversityBrowser({
     if ("country" in patch) Object.assign(resets, { city: undefined });
     const next: UniversityQuery = { page: 1, ...query, ...resets, ...patch };
     if (!("page" in patch)) next.page = 1; // a new filter or sort starts again at page 1
+    if (fixed) Object.assign(next, { country: fixed.country, ...(fixed.international ? { international: true } : {}) }); // "Clear" never leaves the page's scope
     setQuery(next);
     syncUrl(next);
     if (timer.current) clearTimeout(timer.current);
@@ -104,7 +112,7 @@ export default function UniversityBrowser({
 
   const { result, facets, cities } = data;
   const { items, total, page, pages } = result;
-  const filtered = isFiltered(query);
+  const filtered = isFiltered(query, fixed);
   const first = total === 0 ? 0 : (page - 1) * PAGE_SIZE + 1;
   const showPopular = !filtered && popular.length > 0;
 
@@ -140,8 +148,12 @@ export default function UniversityBrowser({
                   </div>
                 </div>
 
-                <Select id="uf-continent" label="Continent" value={query.continent} all="All continents" options={facets?.continents} onChange={(v) => update({ continent: v })} />
-                <Select id="uf-country" label="Country" value={query.country} all="All countries" options={facets?.countries} onChange={(v) => update({ country: v })} />
+                {!fixed && (
+                  <>
+                    <Select id="uf-continent" label="Continent" value={query.continent} all="All continents" options={facets?.continents} onChange={(v) => update({ continent: v })} />
+                    <Select id="uf-country" label="Country" value={query.country} all="All countries" options={facets?.countries} onChange={(v) => update({ country: v })} />
+                  </>
+                )}
                 <div className="field">
                   <label htmlFor="uf-ownership">Type of university</label>
                   <select

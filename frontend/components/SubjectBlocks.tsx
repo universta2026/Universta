@@ -8,6 +8,7 @@ import type { SectionItem } from "@/lib/api";
 import { FlagName } from "./Flag";
 import { codeForName } from "@/lib/flags";
 import { safeHref } from "@/lib/url";
+import { withUtm } from "@/lib/utm";
 
 function SectionCard({ item, linkLabel, flags }: { item: SectionItem; linkLabel: string; flags?: boolean }) {
   const href = safeHref(item.url);
@@ -44,7 +45,7 @@ function CardLink({ href, label, sponsored }: { href: string; label: string; spo
     return (
       <a
         className="link-arrow mt-4"
-        href={href}
+        href={withUtm(href)}
         target="_blank"
         rel={sponsored ? "noopener noreferrer sponsored" : "noopener noreferrer"}
       >
@@ -105,7 +106,7 @@ export function CtaBlock({ item }: { item: SectionItem }) {
       )}
       <a
         className="btn btn-dark mt-4"
-        href={href}
+        href={external ? withUtm(href) : href}
         {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       >
         {item.subtitle || "Talk to an expert"}
