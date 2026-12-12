@@ -6,7 +6,7 @@ import SpecializationGrid from "@/components/SpecializationGrid";
 import SubNav from "@/components/SubNav";
 import SubjectIcon from "@/components/SubjectIcon";
 import RichText from "@/components/RichText";
-import { itemEdit } from "@/lib/visual-editing";
+import { blockEdit } from "@/lib/visual-editing";
 import { plainText } from "@/lib/plain-text";
 import { FlagName } from "@/components/Flag";
 import { codeForName } from "@/lib/flags";
@@ -129,7 +129,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
       title: about?.title ?? copy.overviewTitle,
       children: (
         <>
-          <div className="body-copy" {...(about ? itemEdit("subject_sections", about.id, ["title", "subtitle", "body"]) : {})}>
+          <div className="body-copy" {...(about ? blockEdit(about, "subject_sections", ["title", "subtitle", "body"]) : {})}>
             {about ? (
               <RichText html={about.body} />
             ) : (
@@ -172,7 +172,7 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
             id: "why",
             title: why.title,
             children: (
-              <div className="rich-panel" {...itemEdit("subject_sections", why.id, ["title", "subtitle", "body"])}>
+              <div className="rich-panel" {...blockEdit(why, "subject_sections", ["title", "subtitle", "body"])}>
                 <RichText html={why.body} />
               </div>
             ),

@@ -25,6 +25,9 @@ def include_object(obj, name, type_, reflected, compare_to):
         name.startswith("directus_") or obj.info.get("managed_by") == "directus"
     ):
         return False
+    # Partial indexes of migration l3b8d4e1a7c2 (rows that have a schedule date): not declared in the models on purpose
+    if type_ == "index" and reflected and name and name.endswith(("_publish_at", "_expire_at")):
+        return False
     return True
 
 

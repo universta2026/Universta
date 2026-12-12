@@ -1,0 +1,41 @@
+# Caddy: HTTPS for both public hostnames. DOMAIN and ACME_EMAIL come from deploy/.env.
+{
+	email {$ACME_EMAIL}
+}
+
+# www -> the bare domain
+www.{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}
+
+# the website
+{$DOMAIN} {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		# only the CMS may show the site in a frame (the Visual Editor); nobody else
+		Content-Security-Policy "frame-ancestors 'self' https://cms.{$DOMAIN}"
+		-Server
+	}
+	reverse_proxy web:3000
+}
+
+# the CMS (Directus sets its own security headers and CSP)
+cms.{$DOMAIN} {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		-Server
+	}
+	request_body {
+		max_size 30MB
+	}
+	# To open the CMS only to your office / VPN, uncomment and put your addresses in:
+	# @outside not remote_ip 203.0.113.10 198.51.100.0/24
+	# respond @outside "Not available" 403
+	reverse_proxy directus:8055
+}

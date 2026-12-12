@@ -5,6 +5,7 @@ from sqlalchemy.orm import Session
 from app.db.database import get_db
 from app.models.models import PageContent
 from app.schemas import schemas
+from app.db.visibility import visible
 
 router = APIRouter(tags=["page content"])
 
@@ -16,7 +17,7 @@ def get_page_content(page_key: str, db: Session = Depends(get_db)):
     rows = db.scalars(
         select(PageContent).where(
             PageContent.page_key == page_key,
-            PageContent.status == "published",
+            visible(db, PageContent.status),
         )
     ).all()
     if not rows:

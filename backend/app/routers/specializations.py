@@ -5,10 +5,10 @@ from sqlalchemy.orm import Session
 from app.db.database import get_db
 from app.models.models import Specialization, Subject
 from app.schemas import schemas
+from app.db.visibility import visible
 
 router = APIRouter(tags=["specializations"])
 
-PUBLISHED = "published"
 
 
 @router.get("/specializations", response_model=list[schemas.SpecializationOut])
@@ -18,7 +18,7 @@ def list_specializations(featured: bool | None = None, db: Session = Depends(get
     stmt = (
         select(Specialization)
         .join(Subject, Subject.id == Specialization.subject_id)
-        .where(Specialization.status == PUBLISHED, Subject.status == PUBLISHED)
+        .where(visible(db, Specialization.status), visible(db, Subject.status))
         .order_by(Specialization.display_order, Specialization.name)
     )
     if featured is not None:
@@ -33,8 +33,8 @@ def get_specialization(slug: str, db: Session = Depends(get_db)):
         .join(Subject, Subject.id == Specialization.subject_id)
         .where(
             Specialization.slug == slug,
-            Specialization.status == PUBLISHED,
-            Subject.status == PUBLISHED,
+            visible(db, Specialization.status),
+            visible(db, Subject.status),
         )
     ).first()
     if row is None:

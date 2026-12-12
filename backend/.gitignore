@@ -186,3 +186,7 @@ pyvenv.cfg
 pip-selfcheck.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python,venv
+# Directus setup output (contains generated admin passwords)
+directus_setup/.credentials.txt
+
+directus_setup/.users.txt

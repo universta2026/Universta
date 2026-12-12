@@ -7,7 +7,7 @@ import { fill, internationalHref } from "@/lib/eligibility";
 import HomeCountryPicker from "./HomeCountryPicker";
 import { HOME_COUNTRY_SLUG } from "./site-config";
 import { Flag } from "./Flag";
-import { withHighlight } from "./ui";
+import { withHighlight } from "./highlight";
 
 export type HomeCardCopy = {
   title: string; // "Study {field} from {country}"
