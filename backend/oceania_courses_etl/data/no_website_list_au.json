@@ -1,0 +1,836 @@
+[
+ {
+  "id": "d3498781-513c-47c9-8300-f3ec5073948c",
+  "name": "James Cook University Discipline of Dentistry",
+  "city": "Townsville",
+  "country": "Australia"
+ },
+ {
+  "id": "e2dc2743-d6e3-4192-b555-1e9f424f3bbd",
+  "name": "Jazz Music Institute",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "dc9081cf-95f6-4536-ae5f-52c54e4dd638",
+  "name": "John Curtin School of Medical Research",
+  "city": "Canberra",
+  "country": "Australia"
+ },
+ {
+  "id": "cd4fc22c-bd40-4df0-b888-55f08614ef58",
+  "name": "Johnston Institute",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "187ff93f-859b-4a63-bf4c-e7fbef4c4970",
+  "name": "Kaplan Business School Pty Limited",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "b2d83da8-82a7-4e4a-be77-d359b00d4830",
+  "name": "Kent Institute Australia, Kent Institute of Business and Technology",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "ce600aab-3bd1-4fb9-86ac-e2acb696db27",
+  "name": "Kingsford Institute of Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "e01d2b8e-51ce-463c-b189-be7d6e6d2b76",
+  "name": "King's Own Institute",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "db7c22d2-53fc-4e25-ab8e-7784d0172c52",
+  "name": "Kollel Beth HaTalmud Yehuda Fishman Institute",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "91a38bdb-8be2-4557-b5a6-e13adba71a30",
+  "name": "La Trobe Melbourne, La Trobe College Australia",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "885b8461-5225-4217-b34a-4348cb8aee73",
+  "name": "Laurus Higher Education",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "54693ce6-e887-4779-9aba-de7fca703d06",
+  "name": "LCI Melbourne",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "71d1f6c5-215e-497e-b52c-a5399e86152c",
+  "name": "Lead Institute of Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "a143cb51-f793-470c-880d-e156c08f3d0a",
+  "name": "Le Cordon Bleu",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "167b7599-fd3b-4004-9deb-7a0379876fe1",
+  "name": "Le Cordon Bleu Australia",
+  "city": "Adelaide",
+  "country": "Australia"
+ },
+ {
+  "id": "9e8fe360-b227-4198-bbfc-b01624ead485",
+  "name": "Leo Cussen Centre for Law",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "b73dbbf9-9932-43ca-9377-4c404b1d9a2c",
+  "name": "Lincoln Education Australia",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "8113cd50-578a-4e5c-a112-d67cdebfe7c5",
+  "name": "Lords Institute of Technology",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "ca867463-f702-4fdf-a252-8117058ed760",
+  "name": "Lyons College",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "766df94e-485f-478a-9d4c-3ee15fa6b154",
+  "name": "Mayfield Education",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "132db435-01bf-4008-aa43-0d5a50a10ff4",
+  "name": "Melbourne Free University",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "30832486-3436-416c-9f67-1f4477cdf06f",
+  "name": "Melbourne Institute of Business and Technology, MIBT, Deakin College",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "de40a2d3-1813-4f3d-a6fb-8aff707f143e",
+  "name": "Melbourne Institute of Higher Education (MIHE)",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "b50afd12-674f-47e3-91a3-614f11b04527",
+  "name": "Melbourne Teachers' College",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "e46a8486-6c8b-4901-a244-b9cb2c001c81",
+  "name": "MIECAT",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "e94d91b9-43cd-4f1a-85b8-73ac207e9507",
+  "name": "Monaro Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "ae39d35c-3835-42cd-ab93-89cf1929852c",
+  "name": "Monash College",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "16a3d434-7828-4fb7-8e62-a5bd9eaf6ce7",
+  "name": "Monash University Central Clinical School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "2ab32f4d-1cfc-4287-988c-081d7fe76118",
+  "name": "Monash University Central Medical School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "52d4ef08-bd4d-42d4-b44f-c0eb07d7bb5e",
+  "name": "Monash University Eastern Health Clinical School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "f957681c-8e1d-4588-9797-e5209bf1fee0",
+  "name": "Monash University Gippsland Medical School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "15c010be-4e9a-48fc-aec5-e1bffbe0fac3",
+  "name": "Monash University Institute of Railway Technology",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "0f55041c-449c-4ffc-b108-9b4856046472",
+  "name": "Monash University Southern Clinical School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "fedd472a-d51b-4687-9f4c-2b96ec8dcf16",
+  "name": "Mount Annan Christian College",
+  "city": "Campbelltown",
+  "country": "Australia"
+ },
+ {
+  "id": "71fe3df4-e8cc-4a1f-b37f-23041406e565",
+  "name": "Murdoch College, KAPLAN INTERNATIONAL PATHWAYS, Kaplan International College Adelaide, Kaplan Higher Education, University of Adelaide College, Kaplan Professional",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "23a6998b-6da6-4bef-8084-1afe693bb468",
+  "name": "National Academy of Professional Studies (NAPS)",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "9007104c-d6d7-49a9-bc09-7606e6780b9e",
+  "name": "National Institute of Dramatic Art, NIDA",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "ff868e5d-02d5-4b86-91cb-810dcf6f91e8",
+  "name": "National Institute of Organisation Dynamics Australia",
+  "city": "Toolern Vale",
+  "country": "Australia"
+ },
+ {
+  "id": "5a8cf7a9-d9fd-4d20-a8af-a352c5ba7644",
+  "name": "Navitas College of Public Safety",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "f42203ee-2c86-424f-bad2-61243e7b40e0",
+  "name": "Nexus Institute, NIHE",
+  "city": "Gosford",
+  "country": "Australia"
+ },
+ {
+  "id": "f88788ba-0e90-4550-a70d-36950061f373",
+  "name": "Norma Parker Correctional Centre",
+  "city": "Parramatta",
+  "country": "Australia"
+ },
+ {
+  "id": "4a90b73b-c478-4df3-a573-3492719b0e67",
+  "name": "Northern Territory University",
+  "city": "Darwin",
+  "country": "Australia"
+ },
+ {
+  "id": "11e3fef8-e96b-4b54-8f86-9cdb93f33f6b",
+  "name": "Nova Anglia College Pty Ltd",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "7ea26a38-4480-4554-8129-6f3eebdd8e50",
+  "name": "Nova Higher Education",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "224a92d5-4df8-4692-b7d7-bdf9c5094ed1",
+  "name": "Orange Agricultural College",
+  "city": "Orange",
+  "country": "Australia"
+ },
+ {
+  "id": "33f8d163-9b75-41ff-a36e-0c4ed2363f58",
+  "name": "OTEN",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "9605fe25-1d1a-463b-a5bb-1b95d2ad515c",
+  "name": "Ozford Institute of Higher Education",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "229b0916-065c-4028-bb28-bcfc43da2c6f",
+  "name": "Parkes College",
+  "city": "Geelong",
+  "country": "Australia"
+ },
+ {
+  "id": "7feb1cfb-21e5-4561-88b2-790c5dc071fb",
+  "name": "Path Forward Institute of Higher Education, South Australian Institute of Business and Technology",
+  "city": "Adelaide",
+  "country": "Australia"
+ },
+ {
+  "id": "fa257967-48ba-4b7b-b8a0-fc6dda0d778e",
+  "name": "Penrith Technical College",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "dfb60e8f-acf1-491d-a205-de01c7d84c05",
+  "name": "Phillip Institute of Technology",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "aa776203-20c4-4574-bcc5-2d9a186498a8",
+  "name": "Photography Studies College",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "f04998fd-08e0-41e4-b3dc-eb014e648406",
+  "name": "Polytechnic Institute Australia, Australian Polytechnic Institute",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "bd63028d-232a-42b9-8564-e0c1f5127013",
+  "name": "PSC Creative College, Photography Studies College (Melbourne), Photography Studies College",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "e6a513d9-38d9-471e-a585-aac5f3b7619c",
+  "name": "Quantum Institute of Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "b565487e-7e44-4bff-a2c1-9be3ef848720",
+  "name": "Queensland College of Art and Design",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "cc27de16-7e1b-4345-a9ef-38a7d7bd40c3",
+  "name": "Queensland Conservatorium Griffith University",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "3d6ce2e2-e23e-4a57-bcff-da1d983c2d85",
+  "name": "Queensland University of Technology Civil Engineering and Built Environment School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "d661453d-d90b-445d-9a50-5d17316dae33",
+  "name": "Queensland University of Technology Medical Radiation Sciences",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "51c37a65-3e5c-4a1a-b6d7-e064093b5079",
+  "name": "RMIT University College of Business",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "179e4c74-8f7b-41cd-a4b0-d6e69cbaf8dc",
+  "name": "RMIT University Discipline of Dental Studies",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "f679a23b-ef51-4d0c-9933-cdb2acaa1518",
+  "name": "RMIT University Research at Business",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "615d3f7d-885c-4557-aa9b-13f8680ddb87",
+  "name": "Roseworthy Agricultural College",
+  "city": "Gawler",
+  "country": "Australia"
+ },
+ {
+  "id": "f8f96649-4378-4987-9ee7-97256fbfec93",
+  "name": "Royal Australian Naval College, HMAS Creswell",
+  "city": "Sanctuary Point",
+  "country": "Australia"
+ },
+ {
+  "id": "b83d08fc-58fb-4085-af71-0763177fc1f9",
+  "name": "Rural Clinical School of Western Australia",
+  "city": "Busselton",
+  "country": "Australia"
+ },
+ {
+  "id": "589283e2-0c25-44e0-a15a-03c503be1a85",
+  "name": "Russo Institute of Higher Education, RIHE, Russo Business School",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "fd0e6e26-bfc2-4196-954f-547f60f05d62",
+  "name": "Skyline Higher Education Australia, Skyline Higher Education Australia (SHEA)",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "636f0c9b-dc57-48ca-b7d0-9b59d221eac7",
+  "name": "Southbank Institute of Technology",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "115d707f-9ae7-45d2-995f-05dbfcfb49e0",
+  "name": "Southern Academy of Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "b0e65e24-6c05-4085-b13c-034ac2938a33",
+  "name": "Southern Cross Education Institute (Higher Education) Pty Ltd",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "7efc4367-8c98-4c65-b13d-65376a4384d8",
+  "name": "Southern Cross Institute",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "6785f55a-e96e-4ddf-8db0-4a0453f6bbc6",
+  "name": "Southern Queensland Institute of TAFE",
+  "city": "Queensland",
+  "country": "Australia"
+ },
+ {
+  "id": "cc804b57-de4d-4f11-960d-2882413426e1",
+  "name": "Stanley College",
+  "city": "Perth",
+  "country": "Australia"
+ },
+ {
+  "id": "a89e421c-d987-4b62-b638-2ea7033bc5f8",
+  "name": "Stockdale Higher Education Institute",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "38db62b0-b2c7-4dbb-adff-42b04b0a5d5f",
+  "name": "St Patrick's Seminary",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "16d812f5-2df7-4bfc-9f4c-7121b32e3fd0",
+  "name": "St. Paul's Missionary College",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "a51d6ed7-1bcf-4729-a292-62632d0b2361",
+  "name": "Swinburne Film and Television School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "c8a21a4c-8b0d-44cb-85e1-e09746718fb3",
+  "name": "Sydney Community College",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "5a2de7fb-1f38-40dc-a9f3-a6def3f8351b",
+  "name": "Sydney Film School",
+  "city": "Redfern",
+  "country": "Australia"
+ },
+ {
+  "id": "51dfc216-47a6-46c0-adcd-7ff45baaca7b",
+  "name": "Sydney Global School of Technology and Commerce, Sydney International School of Technology and Commerce",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "e926281e-6a62-4714-abb1-e02f1f859981",
+  "name": "Sydney Institute of Business and Technology",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "f61fd812-ff5d-4e8b-820e-74830f8dd200",
+  "name": "Sydney Institute of Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "93e980ae-cf1a-459c-a451-cf502c37fd12",
+  "name": "Sydney Institute of Technology and Engineering",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "f7308864-dea3-45af-920b-f2dc64b64f53",
+  "name": "Sydney Institute of Traditional Chinese Medicine",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "cf6e89fb-a13c-4673-867b-5574be986aa1",
+  "name": "Sydney Met",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "47273623-6965-40d3-bba8-ca4b8b740432",
+  "name": "Sydney Polytechnic Institute",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "84357b2b-762d-43a1-abb0-7afb2e1345c3",
+  "name": "Sydney Technical College",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "947abc1f-d402-4a5a-8c2a-f58a7e7ee473",
+  "name": "Sydney University Musical Society",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "f8059315-e38d-467e-8b97-b46bac97869d",
+  "name": "Tabor, Tabor Adelaide",
+  "city": "Adelaide",
+  "country": "Australia"
+ },
+ {
+  "id": "c921ae95-bc87-421d-a372-1370c462e3b5",
+  "name": "TAFE Gold Coast",
+  "city": "Gold Coast",
+  "country": "Australia"
+ },
+ {
+  "id": "e4307759-561e-4116-b80b-41f89bfd9c21",
+  "name": "TAFE NSW Illawarra",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "2c378188-46ac-44d7-8d6a-9ce8f11ce94a",
+  "name": "TAFE Queensland Brisbane",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "bb7b9ee9-6da3-421b-bd39-09410e98ae54",
+  "name": "TAFE Queensland East Coast",
+  "city": "Queensland",
+  "country": "Australia"
+ },
+ {
+  "id": "1fd5ebd9-8bcb-49c7-8d3e-566a120fa74f",
+  "name": "TAFE Queensland North",
+  "city": "Queensland",
+  "country": "Australia"
+ },
+ {
+  "id": "c032280e-00b9-473e-a5a0-1a8c25cc2cca",
+  "name": "TAFE Queensland South West",
+  "city": "Queensland",
+  "country": "Australia"
+ },
+ {
+  "id": "31cf1e99-5d5d-462d-8f74-e3535881f15d",
+  "name": "TAFE SWSi Education and Training Centre",
+  "city": "Liverpool",
+  "country": "Australia"
+ },
+ {
+  "id": "9dad97df-30bb-402d-94a2-a593c4a45c47",
+  "name": "Tahlee Bible College",
+  "city": "Tea Gardens",
+  "country": "Australia"
+ },
+ {
+  "id": "21a40fac-90c2-420e-8b67-e8d66576106b",
+  "name": "Tauondi College",
+  "city": "Adelaide",
+  "country": "Australia"
+ },
+ {
+  "id": "2a667eda-38d1-42fd-add7-1fd01ce50cce",
+  "name": "Texila College Australia",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "ad11c481-25f3-4093-a8f5-172833a63eae",
+  "name": "The Australian Chiropractic College",
+  "city": "Adelaide",
+  "country": "Australia"
+ },
+ {
+  "id": "3cdb4c69-041e-46c6-82f1-47de92167db7",
+  "name": "The Fashion Institute, Whitecliffe Institute of Creative Arts and Technology, Whitecliffe",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "61dc6a69-203f-4b6b-bca9-61dc876b6523",
+  "name": "The Institute of International Studies (TIIS)",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "8ecb6f5e-aa1e-45a4-80fa-f38316f1a790",
+  "name": "The Metavision Institute",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "f09386c8-a561-406f-b3e8-b829a255090b",
+  "name": "The Tax Institute Higher Education",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "3802cf2e-687b-4acb-915e-13c277cec608",
+  "name": "Think: Colleges, The Practice Wellbeing Centre, Think Education, Australasian College of Natural Therapies, Southern School of Natural Therapies",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "c69eae17-d920-4696-9c97-1306ef6ee96c",
+  "name": "Titan Higher Education, IIBIT Australian Higher Education, IIBIT Australian Graduate School, Global Higher Education",
+  "city": "Adelaide",
+  "country": "Australia"
+ },
+ {
+  "id": "30f90d33-64f2-4b22-91e0-3145e48e4dca",
+  "name": "Tocal College",
+  "city": "Maitland",
+  "country": "Australia"
+ },
+ {
+  "id": "de841778-d165-40b5-9e57-40b2bf68528f",
+  "name": "Top Education Institute, Australian National Institute of Management and Commerce",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "3fcd27fd-4ce2-4341-a8be-76b46c930054",
+  "name": "Tropical North Queensland TAFE",
+  "city": "Cairns",
+  "country": "Australia"
+ },
+ {
+  "id": "05efb6d0-dc2f-45df-91c0-6e3dcb6f46c1",
+  "name": "Universal Business School Brisbane, Universal Business School Adelaide, Universal Business School Sydney (UBSS), Group Colleges Australia",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "31524a07-c7f8-438b-91d7-aa4b08882e81",
+  "name": "Universal Higher Education",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "33accd2d-c4d8-403b-94df-124554a20171",
+  "name": "University of Canberra Discipline of Nursing",
+  "city": "Canberra",
+  "country": "Australia"
+ },
+ {
+  "id": "8124346e-99d9-4b19-9401-db9bc15133d8",
+  "name": "University of Melbourne Oral Anatomy Medicine and Surgery Unit",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "0a3f0868-fc69-4f32-aa99-bf251bbeac0b",
+  "name": "University of New South Wales Law School",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "8144b4c7-08a5-4157-99d2-ef61226d1cc0",
+  "name": "University of New South Wales Network for Interdisciplinary Studies of Law",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "1fbacdc2-e864-4371-8d6b-9075793ea3a2",
+  "name": "University of New South Wales Water Research Laboratory",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "30f3b8d9-e581-48fc-9f42-8bf0f84a2a16",
+  "name": "University of South Australia Barbara Hardy Institute",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "39c02d61-4a63-4d94-99fb-83b128ce30b5",
+  "name": "University of Sydney China Studies Centre",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "07590bbe-b93f-4d76-8162-cda8783c0d7a",
+  "name": "University of Sydney Discipline of Finance",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "909f09ea-24a9-4778-98c2-12a9f79909a3",
+  "name": "University of Sydney Discipline of Work and Organisational Studies",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "7b97fc19-4967-4d95-a6e8-f030aee97c26",
+  "name": "University of Sydney Veterinary Centre Camden",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "e0a10d1b-2c0f-4cdb-990e-07b53ebf9cb9",
+  "name": "University of Tasmania Rural Clinical School",
+  "city": "Burnie",
+  "country": "Australia"
+ },
+ {
+  "id": "5bb5f701-f486-4dbf-a2fa-6b87d5677438",
+  "name": "University of Technology Mental Health Nursing Professorial Unit",
+  "city": "Kogarah",
+  "country": "Australia"
+ },
+ {
+  "id": "bae65aa2-da73-49cc-9f24-27a2dadb3408",
+  "name": "University of Western Australia Discipline of Accounting and Finance",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "083f1bc2-f12f-4c2b-b430-bbad046ae0cf",
+  "name": "University of Western Sydney Academic Program of Management",
+  "city": "South Penrith",
+  "country": "Australia"
+ },
+ {
+  "id": "8b3dfe10-4ded-417d-a152-878bafc4861b",
+  "name": "University of Western Sydney Academic Program of Marketing and International Business",
+  "city": "South Penrith",
+  "country": "Australia"
+ },
+ {
+  "id": "26def607-3c04-44f1-9e29-9436cebdf3be",
+  "name": "UNSW Art & Design",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "bf46f916-809a-48c4-b717-f4cad1d03a9e",
+  "name": "UNSW College",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "2ed078d5-e82e-49ed-8b1d-0c9c58f5c18c",
+  "name": "UOW College Australia",
+  "city": "Wollongong",
+  "country": "Australia"
+ },
+ {
+  "id": "31654838-44f3-4020-978b-c9f5183ebc9c",
+  "name": "UQ Business School",
+  "city": "Brisbane",
+  "country": "Australia"
+ },
+ {
+  "id": "872e02ff-ab3b-4536-ae52-5cf39065ac6e",
+  "name": "UTS College, INSEARCH Limited",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "51880706-c69c-43dc-8b66-7ae0aea347c9",
+  "name": "Victorian School of Commerce",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "844711a2-b550-4c89-b977-c677b1457dd8",
+  "name": "Victorian School of Forestry",
+  "city": "Creswick",
+  "country": "Australia"
+ },
+ {
+  "id": "c134616a-bdf8-41d1-bf27-63f23367821d",
+  "name": "Victoria Police Academy",
+  "city": "Balwyn North",
+  "country": "Australia"
+ },
+ {
+  "id": "a5d9c0a3-5db2-4a42-827e-2c396ddac52e",
+  "name": "Victoria University College of Business",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "566d3cd4-e8be-4ff6-91fc-25cd38dd645d",
+  "name": "Victoria University College of Law and Justice",
+  "city": null,
+  "country": "Australia"
+ },
+ {
+  "id": "de706b44-3403-4e1b-a563-eae12ca9edb3",
+  "name": "(VIT) Victorian Institute of Technology",
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ {
+  "id": "3ff02b8a-b8e8-47f0-a4f5-d6027b873f33",
+  "name": "Western Sydney University International College",
+  "city": "Sydney",
+  "country": "Australia"
+ },
+ {
+  "id": "ab57c3e9-e4ac-42aa-8a55-d708a519aaa6",
+  "name": "Whitehouse Institute of Design, Australia",
+  "city": "Sydney",
+  "country": "Australia"
+ }
+]

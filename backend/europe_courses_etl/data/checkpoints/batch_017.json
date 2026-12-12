@@ -1,0 +1,3040 @@
+{
+ "run": {
+  "batch": 17,
+  "started": "2026-12-11 06:23:31",
+  "finished": "2026-12-11 06:26:40",
+  "universities": 50,
+  "with_courses": 4,
+  "courses": 258,
+  "no_website": 0,
+  "unreachable_or_blocked": 39,
+  "options": "batch_size=50; only=['ES']"
+ },
+ "universities": [
+  {
+   "university_id": "802a9146-ba4c-40d0-b365-1305eb5fc87e",
+   "university_name": "CIP Pam. Virgen Camino",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Pamplona",
+   "website_db": "http://www.virgendelcamino.com/",
+   "website_used": "http://www.virgendelcamino.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:02"
+  },
+  {
+   "university_id": "4868f1a7-e501-48c0-b6b1-c6097dc76f05",
+   "university_name": "Ciudad de la Música de Navarra",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Barañáin",
+   "website_db": "https://ciudaddelamusica.navarra.es/",
+   "website_used": "https://ciudaddelamusica.navarra.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "d096dfd4-283f-422a-a9f3-976538f05b74",
+   "university_name": "Colegio y Seminario Inmaculada y San Dámaso",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Rozas de Puerto Real",
+   "website_db": "https://rozascs.org/",
+   "website_used": "https://rozascs.org/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "33ac70c7-01c2-4b72-bc76-ddf8261e9f22",
+   "university_name": "COMSA (Spain)",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Barcelona",
+   "website_db": "https://www.comsa.com",
+   "website_used": "https://www.comsa.com",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "a6c57d58-99f6-426f-a73f-d6d7f042e247",
+   "university_name": "Conservatori de Música de Vila-seca",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Vila-seca",
+   "website_db": "https://www.vila-secamusica.cat/eo/",
+   "website_used": "https://www.vila-secamusica.cat/eo/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "62bcf553-c98e-458e-8a26-f30d9fa37401",
+   "university_name": "Conservatorio profesional de música Adolfo Salazar",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Community of Madrid",
+   "website_db": "https://www.cpmadolfosalazar.com/",
+   "website_used": "https://www.cpmadolfosalazar.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "ac13247f-b858-4a72-a27f-c6497445c306",
+   "university_name": "Conservatorio Profesional de Música de A Coruña",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "A Coruña",
+   "website_db": "http://www.cmusprofesionalcoruna.es/",
+   "website_used": "http://www.cmusprofesionalcoruna.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "8bfff0b9-3e1f-49b0-8a22-68b07b06097c",
+   "university_name": "Conservatorio profesional de música de Alcalá de Henares",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Alcalá de Henares",
+   "website_db": "https://www.educa2.madrid.org/web/centro.cpm.alcala",
+   "website_used": "https://www.educa2.madrid.org/web/centro.cpm.alcala",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:31"
+  },
+  {
+   "university_id": "da2beca9-488d-4c5c-9373-3d7741515186",
+   "university_name": "Conservatorio profesional de música de Las Palmas de Gran Canaria",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "website_db": "http://www.conservatoriodelaspalmas.es/",
+   "website_used": "http://www.conservatoriodelaspalmas.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:35"
+  },
+  {
+   "university_id": "caff487d-5f7c-43d5-b181-2d490af6519f",
+   "university_name": "Conservatorio profesional de música de Santa Cruz de Tenerife",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Santa Cruz de Tenerife",
+   "website_db": "http://www.cpmtenerife.com",
+   "website_used": "http://www.cpmtenerife.com",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "e2ec4b38-7a60-42d2-80d5-305f49f1eac3",
+   "university_name": "Conservatorio profesional de música Joaquín Turina",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Community of Madrid",
+   "website_db": "http://www.conservatorioturina.com/NewTurina/",
+   "website_used": "http://www.conservatorioturina.com/NewTurina/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 202",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "429fa9a3-5e79-4ff2-88d2-e7a12b2745d9",
+   "university_name": "Conservatorio profesional de música Pablo Sarasate",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Pamplona",
+   "website_db": "http://centros.educacion.navarra.es/cmpablos",
+   "website_used": "http://centros.educacion.navarra.es/cmpablos",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "c6c1b447-1b02-4ecd-8075-c08a93db57a5",
+   "university_name": "Conservatorio Profesional de Música “Teresa Berganza”",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Madrid",
+   "website_db": "http://www.conservatorioteresaberganza.com/",
+   "website_used": "http://www.conservatorioteresaberganza.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "cabfe732-4a4d-42cf-825b-820c13c3f454",
+   "university_name": "Conservatorio profesional de música Victoria de los Ángeles",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "La Victoria",
+   "website_db": "http://www.conservatoriovictoriadelosangeles.es/",
+   "website_used": "http://www.conservatoriovictoriadelosangeles.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "cee0f5fe-514f-4783-9334-4373601a0184",
+   "university_name": "Conservatorio profesional de música Xoán Montes",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Lugo",
+   "website_db": "http://www.cmusxoanmonteslugo.edu.es/",
+   "website_used": "http://www.cmusxoanmonteslugo.edu.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "e0757322-a7a4-49cc-86f1-b5d02fd13bab",
+   "university_name": "Conservatorio Superior de Música Andrés de Vandelvira",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Jaén",
+   "website_db": "https://www.csmjaen.es/",
+   "website_used": "https://www.csmjaen.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 429",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "878aea80-9306-48ad-ba4e-e41ea07650c3",
+   "university_name": "Conservatorio Superior de Música de Aragón",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Zaragoza",
+   "website_db": "https://www.csma.es/csmawp/",
+   "website_used": "https://www.csma.es/csmawp/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: SSLError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "c021c568-fbfd-4148-a788-4205ca3d83f3",
+   "university_name": "Conservatorio Superior de Música Eduardo Martínez Torner",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Oviedo",
+   "website_db": "http://www.consmupa.es/",
+   "website_used": "http://www.consmupa.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "c5a22ff9-61c1-4e15-a651-688e9c332b5d",
+   "university_name": "Conservatori Superior de Música de Castelló",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Castelló de la Plana",
+   "website_db": "https://www.conservatorisuperiorcastello.com/",
+   "website_used": "https://www.conservatorisuperiorcastello.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 429",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "6899861b-38f4-4ca6-ab19-1c24c627ff41",
+   "university_name": "Cons. Mun. Mús. Tudela F. Remacha",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Tudela",
+   "website_db": "http://conservatoriodetudela.com",
+   "website_used": "http://conservatoriodetudela.com",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "73468b55-f63b-4910-90e0-ec4539aaa9f2",
+   "university_name": "CPFPED Jean Henry Dunant",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Santa Cruz de Tenerife",
+   "website_db": "http://www.cruzroja.es/principal/web/provincial-tenerife/centro-de-formacion-profesional",
+   "website_used": "http://www.cruzroja.es/principal/web/provincial-tenerife/centro-de-formacion-profesional",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 503",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:24:36"
+  },
+  {
+   "university_id": "4a2d0fd0-0005-4180-b005-56105f118418",
+   "university_name": "CSM Canarias (Sede Gran Canaria)",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "website_db": "http://www3.gobiernodecanarias.org/medusa/edublog/csmcanarias/",
+   "website_used": "http://www3.gobiernodecanarias.org/medusa/edublog/csmcanarias/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:08"
+  },
+  {
+   "university_id": "5eaf59ae-c576-4d2c-9e8c-2c528c91b200",
+   "university_name": "Dantzerti - Escuela Superior de Arte Dramático y Danza de Euskadi",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Department of Education, Language Policy and Culture",
+   "website_db": "https://www.dantzerti.eus/",
+   "website_used": "https://www.dantzerti.eus/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "f4077ecf-8c20-41b8-a33c-c709ffe2bcf1",
+   "university_name": "Diplomatic School of Spain",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Madrid",
+   "website_db": "http://www.maec.es/es/MenuPpal/Ministerio/EscuelaDiplomatica/Paginas/escuela_diplomatica.aspx",
+   "website_used": "http://www.maec.es/es/MenuPpal/Ministerio/EscuelaDiplomatica/Paginas/escuela_diplomatica.aspx",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "f7e1e066-2f95-416f-9cf3-6fa4d8abe714",
+   "university_name": "EASS",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Salamanca",
+   "website_db": "http://easalamanca.centros.educa.jcyl.es/",
+   "website_used": "http://easalamanca.centros.educa.jcyl.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "20a1d847-8938-46e3-8ba4-828abf2260a3",
+   "university_name": "efbs Grupo Educativo",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "A Coruña",
+   "website_db": "https://efbs.edu.es",
+   "website_used": "https://efbs.edu.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "dc776346-872e-4568-9c7f-96ccbf8a5472",
+   "university_name": "Escola Superior d’Hostaleria de Barcelona",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Barcelona",
+   "website_db": "https://www.eshob.com/ca/",
+   "website_used": "https://www.eshob.com/ca/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "019df542-a88a-4824-a057-f59e88cb7adf",
+   "university_name": "Escola Tècnica Superior d'Enginyeria del Disseny",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Valencia",
+   "website_db": "http://www.etsid.upv.es/v/estudiants/",
+   "website_used": "http://www.etsid.upv.es/v/estudiants/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "795782fb-b468-4e51-9652-3dde9397a319",
+   "university_name": "Escuela de Arte Casa de las Torres",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Úbeda",
+   "website_db": "http://www.escueladearteubeda.es/",
+   "website_used": "http://www.escueladearteubeda.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "b066456d-b0cb-4ea1-958a-b6b04c206577",
+   "university_name": "Escuela de Artes y Oficios de Avilés",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Avilés",
+   "website_db": "http://www.artesyoficios.org/",
+   "website_used": "http://www.artesyoficios.org/",
+   "website_source": "database",
+   "status": "blocked_by_robots",
+   "notes": "blocked_by_robots",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:09"
+  },
+  {
+   "university_id": "af068fe5-50e5-4600-b4ce-7bc12d15f04d",
+   "university_name": "Escuela de Capacitación Agraria de Tacoronte",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Tacoronte",
+   "website_db": "http://www.gobiernodecanarias.org/medusa/edublogs/ifpatacoronte",
+   "website_used": "http://www.gobiernodecanarias.org/medusa/edublogs/ifpatacoronte",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:37"
+  },
+  {
+   "university_id": "dad1be5a-1586-4f0f-922e-623f708d5e6a",
+   "university_name": "Escuela de Negocios CEU Castilla y León",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Valladolid",
+   "website_db": "https://www.ceucyl.com/",
+   "website_used": "https://www.ceucyl.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 429",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:25:37"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "university_name": "Escuela de Práctica Jurídica de la Universidad Complutense de Madrid",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Madrid",
+   "website_db": "http://www.epj.es/",
+   "website_used": "http://www.epj.es/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 06:25:37"
+  },
+  {
+   "university_id": "78015440-37f3-4c79-8e45-e44cea8110d3",
+   "university_name": "Escuela Española de Historia y Arqueología en Roma",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Rome",
+   "website_db": "http://www.eehar.csic.es/",
+   "website_used": "http://www.eehar.csic.es/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 14,
+   "crawled_at": "2026-12-11 06:25:37"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "university_name": "Escuela Internacional de Doctorado CEU",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Catalonia",
+   "website_db": "https://www.escueladoctorado.ceu.es/",
+   "website_used": "https://www.escueladoctorado.ceu.es/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "cc18b55b-b9af-4f05-9c30-eba536e7ddb4",
+   "university_name": "Escuela Nacional de Sanidad",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Madrid",
+   "website_db": "https://www.isciii.es/QuienesSomos/CentrosPropios/ENS/Paginas/default.aspx",
+   "website_used": "https://www.isciii.es/QuienesSomos/CentrosPropios/ENS/Paginas/default.aspx",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 4,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "0e4e7d82-806e-40d1-86ad-2802d5b87093",
+   "university_name": "Escuela Naval Militar",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Marín",
+   "website_db": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/Armadaespannola/personalenm/prefLang-es/",
+   "website_used": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/Armadaespannola/personalenm/prefLang-es/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "ea9d3b22-8f50-4834-901b-1ef7d10cc8a6",
+   "university_name": "Escuela Oficial de Idiomas de Granada",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Granada",
+   "website_db": "https://www.eoidegranada.org",
+   "website_used": "https://www.eoidegranada.org",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 11,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "78bcfc92-7334-4459-ae32-310722dad59c",
+   "university_name": "Escuela Politécnica de Cáceres",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Cáceres",
+   "website_db": "http://www.unex.es/conoce-la-uex/centros/epcc",
+   "website_used": "http://www.unex.es/conoce-la-uex/centros/epcc",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "6b0364e3-cad7-43da-bf9b-357899c83dd2",
+   "university_name": "Escuela Politécnica de Cuenca",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Cuenca",
+   "website_db": "https://politecnicacuenca.com/",
+   "website_used": "https://politecnicacuenca.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "922e8add-9804-4a76-ae6c-8579dde55c04",
+   "university_name": "Escuela Politécnica Superior de Linares",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Linares",
+   "website_db": "https://epsl.uja.es/",
+   "website_used": "https://epsl.uja.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "university_name": "Escuela Politécnica Superior de Lugo",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Lugo",
+   "website_db": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria",
+   "website_used": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "cdac5fa2-4c76-49d2-9676-a866663fa714",
+   "university_name": "Escuelas Profesionales de la Sagrada Familia",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Andalusia",
+   "website_db": "http://www.safa.edu/",
+   "website_used": "http://www.safa.edu/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: SSLError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "988063fe-73f4-4e8c-b7b1-316c0632c5c4",
+   "university_name": "Escuela Superior de Arte Dramático de Málaga",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Málaga",
+   "website_db": "http://www.esadmalaga.com",
+   "website_used": "http://www.esadmalaga.com",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "0e88131f-1436-4667-b845-a4a9358b1847",
+   "university_name": "Escuela Superior de Diseño de Aragón",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Zaragoza",
+   "website_db": "https://www.esda.es",
+   "website_used": "https://www.esda.es",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 13,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "university_name": "Escuela Superior de Enseñanzas Técnicas",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Moncada",
+   "website_db": "https://www.uchceu.es/facultad/eset",
+   "website_used": "https://www.uchceu.es/facultad/eset",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "334dc837-e7a5-4d97-894e-07ced6caebb3",
+   "university_name": "Escuela Superior de Gestion Comercial y Marketing (ESIC)",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": null,
+   "website_db": "http://www.esic.es/",
+   "website_used": "http://www.esic.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "b6d680f0-2a51-4bf6-b882-1d78e6f224ec",
+   "university_name": "Escuela Superior de Ingeniería y Tecnología (Universidad de La Laguna)",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "La Laguna",
+   "website_db": "https://www.ull.es/view/centros/etsii/Inicio/es",
+   "website_used": "https://www.ull.es/view/centros/etsii/Inicio/es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "7227edc5-bfd0-46e5-bd1a-d2d25d6459ba",
+   "university_name": "Escuela Técnica Superior de Arquitectura de San Sebastián",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Donostia / San Sebastián",
+   "website_db": "http://www.ehu.eus/es/web/arkitektura",
+   "website_used": "http://www.ehu.eus/es/web/arkitektura",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:26:40"
+  },
+  {
+   "university_id": "0f8edb6a-d0b3-4e38-8fee-eab6f68184d6",
+   "university_name": "Escuela Técnica Superior de Ingeniería de Bilbao",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Bilbao",
+   "website_db": "http://www.ingenierosbilbao.com",
+   "website_used": "http://www.ingenierosbilbao.com",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 06:26:40"
+  }
+ ],
+ "courses": [
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "Máster en Derecho de los Sectores Económicos Regulados Máster en Derecho de los Sectores Económicos Regulados",
+   "level": "Master",
+   "course_url": "https://www.epj.es/",
+   "method": "heading/list text",
+   "evidence": "Máster en Derecho de los Sectores Económicos Regulados Máster en Derecho de los Sectores Económicos Regulados",
+   "source_page_url": "https://www.epj.es/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA JURÍDICA DE SOCIEDADES",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_juridica_de_sociedades/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA JURÍDICA DE SOCIEDADES",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA FISCAL",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_fiscal/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA FISCAL",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS SECTORES ECONÓMICOS REGULADOS",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_sectores_economicos_regulados/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS SECTORES ECONÓMICOS REGULADOS",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS NEGOCIOS INTERNACIONALES",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_negocios_internacionales/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS NEGOCIOS INTERNACIONALES",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LAS NUEVAS TECNOLOGÍAS",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_las_nuevas_tecnologias/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LAS NUEVAS TECNOLOGÍAS",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA JURÍDICA DE SOCIEDADES",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_juridica_de_sociedades/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA JURÍDICA DE SOCIEDADES",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA FISCAL",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_fiscal/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA FISCAL",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS SECTORES ECONÓMICOS REGULADOS",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_sectores_economicos_regulados/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS SECTORES ECONÓMICOS REGULADOS",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS NEGOCIOS INTERNACIONALES",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_negocios_internacionales/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS NEGOCIOS INTERNACIONALES",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LAS NUEVAS TECNOLOGÍAS",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_las_nuevas_tecnologias/",
+   "method": "link text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LAS NUEVAS TECNOLOGÍAS",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA FISCAL",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_fiscal/",
+   "method": "heading/list text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA FISCAL",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_fiscal/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA JURÍDICA DE SOCIEDADES",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_juridica_de_sociedades/",
+   "method": "heading/list text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN ASESORÍA JURÍDICA DE SOCIEDADES",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_asesoria_juridica_de_sociedades/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LAS NUEVAS TECNOLOGÍAS",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_las_nuevas_tecnologias/",
+   "method": "heading/list text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LAS NUEVAS TECNOLOGÍAS",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_las_nuevas_tecnologias/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS NEGOCIOS INTERNACIONALES",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_negocios_internacionales/",
+   "method": "heading/list text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS NEGOCIOS INTERNACIONALES",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_negocios_internacionales/"
+  },
+  {
+   "university_id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+   "name": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS SECTORES ECONÓMICOS REGULADOS",
+   "level": "Master",
+   "course_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_sectores_economicos_regulados/",
+   "method": "heading/list text",
+   "evidence": "MÁSTER DE FORMACIÓN PERMANENTE Y ALTA ESPECIALIZACIÓN EN DERECHO DE LOS SECTORES ECONÓMICOS REGULADOS",
+   "source_page_url": "https://www.epj.es/oferta-formativa/masteres_de_alta_especializacion/master_en_derecho_de_los_sectores_economicos_regulados/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/admision-matricula/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/gestion-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporáneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "heading/list text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporáneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Health Science and Technology",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/",
+   "method": "link text",
+   "evidence": "PHD in Health Science and Technology",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/",
+   "method": "link text",
+   "evidence": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Social Comunication",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-social-communications/",
+   "method": "link text",
+   "evidence": "PHD in Social Comunication",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Law and Economics",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-law-and-economics/",
+   "method": "link text",
+   "evidence": "PHD in Law and Economics",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Humanities for the Contemporary World",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/",
+   "method": "link text",
+   "evidence": "PHD in Humanities for the Contemporary World",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Traslational Medicine",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-translational-medicine/",
+   "method": "link text",
+   "evidence": "PHD in Traslational Medicine",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/",
+   "method": "link text",
+   "evidence": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorate in Composition, History and Techniques in Architecture and Urban Planning",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/",
+   "method": "heading/list text",
+   "evidence": "Doctorate in Composition, History and Techniques in Architecture and Urban Planning",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Health Science and Technology",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/",
+   "method": "link text",
+   "evidence": "PHD in Health Science and Technology",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/",
+   "method": "link text",
+   "evidence": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Social Comunication",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-social-communications/",
+   "method": "link text",
+   "evidence": "PHD in Social Comunication",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Law and Economics",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-law-and-economics/",
+   "method": "link text",
+   "evidence": "PHD in Law and Economics",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Humanities for the Contemporary World",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/",
+   "method": "link text",
+   "evidence": "PHD in Humanities for the Contemporary World",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Traslational Medicine",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-translational-medicine/",
+   "method": "link text",
+   "evidence": "PHD in Traslational Medicine",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/",
+   "method": "link text",
+   "evidence": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorate in Engineering and Technological Development in Industrial, Biomedical and Computational Applications",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/",
+   "method": "heading/list text",
+   "evidence": "Doctorate in Engineering and Technological Development in Industrial, Biomedical and Computational Applications",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Health Science and Technology",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/",
+   "method": "link text",
+   "evidence": "PHD in Health Science and Technology",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/",
+   "method": "link text",
+   "evidence": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Social Comunication",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-social-communications/",
+   "method": "link text",
+   "evidence": "PHD in Social Comunication",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Law and Economics",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-law-and-economics/",
+   "method": "link text",
+   "evidence": "PHD in Law and Economics",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Humanities for the Contemporary World",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/",
+   "method": "link text",
+   "evidence": "PHD in Humanities for the Contemporary World",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Traslational Medicine",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-translational-medicine/",
+   "method": "link text",
+   "evidence": "PHD in Traslational Medicine",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/",
+   "method": "link text",
+   "evidence": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorate in Health Science and Technology",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/",
+   "method": "heading/list text",
+   "evidence": "Doctorate in Health Science and Technology",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Health Science and Technology",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-health-sciences-and-technology/",
+   "method": "link text",
+   "evidence": "PHD in Health Science and Technology",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-composition-history-and-techniques-in-architecture-and-urban-planning/",
+   "method": "link text",
+   "evidence": "PHD in Composition, History and Technique in Architecture and Urban Planning",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Social Comunication",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-social-communications/",
+   "method": "link text",
+   "evidence": "PHD in Social Comunication",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Law and Economics",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-law-and-economics/",
+   "method": "link text",
+   "evidence": "PHD in Law and Economics",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Humanities for the Contemporary World",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/",
+   "method": "link text",
+   "evidence": "PHD in Humanities for the Contemporary World",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Traslational Medicine",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-translational-medicine/",
+   "method": "link text",
+   "evidence": "PHD in Traslational Medicine",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/doctorate-in-engineering-and-technological/",
+   "method": "link text",
+   "evidence": "PHD in Engineering and Technological Development in Industrial Biomedical and Computational Applications",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/en/ceu-doctoral-programs/the-humanities-in-the-contemporary-world-phd-program/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Máster en otra universidad",
+   "level": "Master",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/",
+   "method": "heading/list text",
+   "evidence": "Máster en otra universidad",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/indicadores-arquitectura/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/recursos-y-servicios/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/calidad/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/comision-academica/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Máster en otra universidad",
+   "level": "Master",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/",
+   "method": "heading/list text",
+   "evidence": "Máster en otra universidad",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/indicadores-ciencia/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/perfil-de-ingreso/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/plan-de-formacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ciencia y Tecnología de la Salud",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/",
+   "method": "link text",
+   "evidence": "Doctorado en Ciencia y Tecnología de la Salud",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/arquitectura-urbanismo/",
+   "method": "link text",
+   "evidence": "Doctorado en Composición, Historia y Técnica en la Arquitectura y el Urbanismo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Comunicación Social",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/comunicacion-social/",
+   "method": "link text",
+   "evidence": "Doctorado en Comunicación Social",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Derecho y Economía",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/derecho-economia/",
+   "method": "link text",
+   "evidence": "Doctorado en Derecho y Economía",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/humanidades-mundo-contemporaneo/",
+   "method": "link text",
+   "evidence": "Doctorado en Humanidades para el Mundo Contemporaneo",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Medicina Traslacional",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/medicina-traslacional/",
+   "method": "link text",
+   "evidence": "Doctorado en Medicina Traslacional",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+   "name": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "level": "Doctorate",
+   "course_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ingenieria-desarrollo/",
+   "method": "link text",
+   "evidence": "Doctorado en Ingeniería y Desarrollo Tecnológico en Aplicaciones Industriales, Biomédicas y Computacionales",
+   "source_page_url": "https://www.escueladoctorado.ceu.es/programa-doctorado/ciencia-tecnologia-salud/profesorado-y-lineas-de-investigacion/"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Máster Universitario en Dirección de Proxectos (2ª edición)",
+   "level": "Master",
+   "course_url": "https://www.usc.gal/gl/estudos/masteres/enxenaria-arquitectura/master-universitario-direccion-proxectos-2a-edicion",
+   "method": "link text",
+   "evidence": "Máster Universitario en Dirección de Proxectos (2ª edición)",
+   "source_page_url": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Máster Universitario en Enxeñaría Agronómica (2ª edición)",
+   "level": "Master",
+   "course_url": "https://www.usc.gal/gl/estudos/masteres/enxenaria-arquitectura/master-universitario-enxenaria-agronomica-2a-edicion",
+   "method": "link text",
+   "evidence": "Máster Universitario en Enxeñaría Agronómica (2ª edición)",
+   "source_page_url": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Máster Universitario en Enxeñaría da Paisaxe, Infraestrutura Verde e Transición Rural",
+   "level": "Master",
+   "course_url": "https://www.usc.gal/gl/estudos/masteres/enxenaria-arquitectura/master-universitario-enxenaria-paisaxe-infraestrutura-verde-transicion-rural",
+   "method": "link text",
+   "evidence": "Máster Universitario en Enxeñaría da Paisaxe, Infraestrutura Verde e Transición Rural",
+   "source_page_url": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Máster Universitario en Enxeñaría de Montes (2ª edición)",
+   "level": "Master",
+   "course_url": "https://www.usc.gal/gl/estudos/masteres/enxenaria-arquitectura/master-universitario-enxenaria-montes-2a-edicion",
+   "method": "link text",
+   "evidence": "Máster Universitario en Enxeñaría de Montes (2ª edición)",
+   "source_page_url": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Máster Universitario en Sistemas Aéreos non Tripulados",
+   "level": "Master",
+   "course_url": "https://www.usc.gal/gl/estudos/masteres/enxenaria-arquitectura/master-universitario-sistemas-aereos-tripulados",
+   "method": "link text",
+   "evidence": "Máster Universitario en Sistemas Aéreos non Tripulados",
+   "source_page_url": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Máster Universitario en Vehículos Autónomos",
+   "level": "Master",
+   "course_url": "https://www.usc.gal/gl/estudos/masteres/enxenaria-arquitectura/master-universitario-vehiculos-autonomos",
+   "method": "link text",
+   "evidence": "Máster Universitario en Vehículos Autónomos",
+   "source_page_url": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria"
+  },
+  {
+   "university_id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+   "name": "Ingeniería de Procesos Químicos Industriales (que permite el ejercicio de la profesión de Ingeniero Técnico Industrial)",
+   "level": "Bachelor",
+   "course_url": "https://www.usc.gal/es/estudios/grados/ingenieria-arquitectura/programa-grado-abierto-5usc-ingenierias",
+   "method": "heading/list text",
+   "evidence": "Ingeniería de Procesos Químicos Industriales (que permite el ejercicio de la profesión de Ingeniero Técnico Industrial)",
+   "source_page_url": "https://www.usc.gal/es/estudios/grados/ingenieria-arquitectura/programa-grado-abierto-5usc-ingenierias"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Fundamentos de la Arquitectura",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado-fundamentos-arquitectura",
+   "method": "link text",
+   "evidence": "Grado en Fundamentos de la Arquitectura",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Ingeniería de Diseño Industrial y Desarrollo de Productos",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado-ingenieria-diseno-industrial-desarrollo-productos",
+   "method": "link text",
+   "evidence": "Grado en Ingeniería de Diseño Industrial y Desarrollo de Productos",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Arquitectura",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-arquitectura",
+   "method": "link text",
+   "evidence": "Máster Universitario en Arquitectura",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Diseño de Interiores",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-diseno-interiores",
+   "method": "link text",
+   "evidence": "Máster Universitario en Diseño de Interiores",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Diseño de Producto",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-diseno-producto",
+   "method": "link text",
+   "evidence": "Máster Universitario en Diseño de Producto",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Diseño y Comunicación Gráfica",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-diseno-comunicacion-grafica",
+   "method": "link text",
+   "evidence": "Máster Universitario en Diseño y Comunicación Gráfica",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Gestión Ambiental",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-gestion-ambiental",
+   "method": "link text",
+   "evidence": "Máster Universitario en Gestión Ambiental",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Gestión de Instalaciones Energéticas e Internacionalización de Proyectos",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-gestion-instalaciones-energeticas-internacionalizacion-proyectos",
+   "method": "link text",
+   "evidence": "Máster Universitario en Gestión de Instalaciones Energéticas e Internacionalización de Proyectos",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Gestión de Proyectos e Instalaciones Energéticas",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-gestion-proyectos-instalaciones-energeticas",
+   "method": "link text",
+   "evidence": "Máster Universitario en Gestión de Proyectos e Instalaciones Energéticas",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Inteligencia Artificial y Fabricación Aditiva para el Desarrollo de Producto",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-inteligencia-artificial-fabricacion-aditiva",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Inteligencia Artificial y Fabricación Aditiva para el Desarrollo de Producto",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Ingeniería del Diseño Industrial y Desarrollo de Productos",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado-ingenieria-diseno-industrial-desarrollo-productos",
+   "method": "link text",
+   "evidence": "Grado en Ingeniería del Diseño Industrial y Desarrollo de Productos",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Arquitectura",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado-fundamentos-arquitectura",
+   "method": "link text",
+   "evidence": "Grado en Arquitectura",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master Universitario en Diseño de Interiores",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-diseno-interiores",
+   "method": "link text",
+   "evidence": "Master Universitario en Diseño de Interiores",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master Universitario en Diseño y Comunicación Gráfica",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-diseno-comunicacion-grafica",
+   "method": "link text",
+   "evidence": "Master Universitario en Diseño y Comunicación Gráfica",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master Universitario en Diseño de Producto",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-diseno-producto",
+   "method": "link text",
+   "evidence": "Master Universitario en Diseño de Producto",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Inteligencia Artificial y Fabricación Aditiva para el Desarrollo Del Producto",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-inteligencia-artificial-fabricacion-aditiva",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Inteligencia Artificial y Fabricación Aditiva para el Desarrollo Del Producto",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Física*",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/facultad/eset",
+   "method": "heading/list text",
+   "evidence": "Grado en Física*",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Ingenieria Matemática*",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/facultad/eset",
+   "method": "heading/list text",
+   "evidence": "Grado en Ingenieria Matemática*",
+   "source_page_url": "https://www.uchceu.es/facultad/eset"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Gestión y Dirección de Centros Educativos",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-gestion-direccion-centros-educativos",
+   "method": "link text",
+   "evidence": "Máster Universitario en Gestión y Dirección de Centros Educativos",
+   "source_page_url": "https://www.uchceu.es/en/masters-degree-bilingual-education/programme"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-profesorado-eso-fp",
+   "method": "link text",
+   "evidence": "Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas",
+   "source_page_url": "https://www.uchceu.es/en/masters-degree-bilingual-education/programme"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master Programme for Lifelong Learning European Master in Digital Innovation and International Business (MAGELLAN)",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/en/postgraduate/master-digital-innovation-international-business-magellan",
+   "method": "link text",
+   "evidence": "Master Programme for Lifelong Learning European Master in Digital Innovation and International Business (MAGELLAN)",
+   "source_page_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan/programme"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master Thesis",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan/programme",
+   "method": "heading/list text",
+   "evidence": "Master Thesis",
+   "source_page_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan/programme"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en European Master in Digital Innovation and International Business (MAGELLAN)",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan",
+   "method": "schema.org JSON-LD",
+   "evidence": "Máster de Formación Permanente en European Master in Digital Innovation and International Business (MAGELLAN)",
+   "source_page_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master Programme for Lifelong Learning European Master in Digital Innovation and International Business (MAGELLAN)",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan",
+   "method": "heading/list text",
+   "evidence": "Master Programme for Lifelong Learning European Master in Digital Innovation and International Business (MAGELLAN)",
+   "source_page_url": "https://www.uchceu.es/en/master-digital-innovation-international-business-magellan"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-especializacion-ortodoncia",
+   "method": "schema.org JSON-LD",
+   "evidence": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-ortodoncia-ortopedia-dentofacial",
+   "method": "link text",
+   "evidence": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Odontopediatría Integral",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-odontopediatria-integral",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Odontopediatría Integral",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-estetica-protesis-avanzada",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-especializacion-ortodoncia",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/plan-estudios"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-ortodoncia-ortopedia-dentofacial",
+   "method": "link text",
+   "evidence": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/plan-estudios"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Odontopediatría Integral",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-odontopediatria-integral",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Odontopediatría Integral",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/plan-estudios"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-estetica-protesis-avanzada",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/plan-estudios"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Ortodoncia: Plan de estudios",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-especializacion-ortodoncia/plan-estudios",
+   "method": "heading/list text",
+   "evidence": "Máster de Formación Permanente en Especialización en Ortodoncia: Plan de estudios",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/plan-estudios"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-especializacion-ortodoncia",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/precios-becas"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-ortodoncia-ortopedia-dentofacial",
+   "method": "link text",
+   "evidence": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/precios-becas"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Odontopediatría Integral",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-odontopediatria-integral",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Odontopediatría Integral",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/precios-becas"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-estetica-protesis-avanzada",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/precios-becas"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-especializacion-ortodoncia",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Ortodoncia",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/profesores"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-ortodoncia-ortopedia-dentofacial",
+   "method": "link text",
+   "evidence": "Máster Universitario en Ortodoncia y Ortopedia Dentofacial",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/profesores"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Odontopediatría Integral",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-odontopediatria-integral",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Odontopediatría Integral",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/profesores"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-estetica-protesis-avanzada",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente en Especialización en Prótesis Avanzada",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/profesores"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster de Formación Permanente en Especialización en Ortodoncia: Profesores",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-especializacion-ortodoncia/profesores",
+   "method": "heading/list text",
+   "evidence": "Máster de Formación Permanente en Especialización en Ortodoncia: Profesores",
+   "source_page_url": "https://www.uchceu.es/master-especializacion-ortodoncia/profesores"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Graduate Certificate in Applied Sustainability",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bu.edu/met/degrees-certificates/applied-sustainability-graduate-certificate/",
+   "method": "link text",
+   "evidence": "Graduate Certificate in Applied Sustainability",
+   "source_page_url": "https://www.uchceu.es/en/international/international-programmes"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master's Degree in Architecture",
+   "level": "Not classified",
+   "course_url": "https://www.uchceu.es/en/master-degree-architecture",
+   "method": "schema.org JSON-LD",
+   "evidence": "Master's Degree in Architecture",
+   "source_page_url": "https://www.uchceu.es/en/master-degree-architecture"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Master's Degree in Bilingual Education. (English and Spanish)",
+   "level": "Not classified",
+   "course_url": "https://www.uchceu.es/en/masters-degree-bilingual-education",
+   "method": "schema.org JSON-LD",
+   "evidence": "Master's Degree in Bilingual Education. (English and Spanish)",
+   "source_page_url": "https://www.uchceu.es/en/masters-degree-bilingual-education"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Gestión y Dirección de Centros Educativos",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-gestion-direccion-centros-educativos",
+   "method": "link text",
+   "evidence": "Máster Universitario en Gestión y Dirección de Centros Educativos",
+   "source_page_url": "https://www.uchceu.es/en/masters-degree-bilingual-education"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/master-universitario-profesorado-eso-fp",
+   "method": "link text",
+   "evidence": "Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas",
+   "source_page_url": "https://www.uchceu.es/en/masters-degree-bilingual-education"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Diploma Universitario de Experto en Diseño de Producto para el Hábitat",
+   "level": "Not classified",
+   "course_url": "https://www.uchceu.es/diploma-universitario-diseno-producto-habitat",
+   "method": "schema.org JSON-LD",
+   "evidence": "Diploma Universitario de Experto en Diseño de Producto para el Hábitat",
+   "source_page_url": "https://www.uchceu.es/diploma-universitario-diseno-producto-habitat"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Diploma Universitario de Especialización en Diseño y Comunicación Gráfica",
+   "level": "Not classified",
+   "course_url": "https://www.uchceu.es/diploma-universitario-especializacion-diseno-comunicacion-grafica",
+   "method": "schema.org JSON-LD",
+   "evidence": "Diploma Universitario de Especialización en Diseño y Comunicación Gráfica",
+   "source_page_url": "https://www.uchceu.es/diploma-universitario-especializacion-diseno-comunicacion-grafica"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Diploma Universitario de Experto en Interiorismo de Espacios Comerciales y Residenciales",
+   "level": "Not classified",
+   "course_url": "https://www.uchceu.es/diploma-universitario-interiorismo-espacios-comerciales-residenciales",
+   "method": "schema.org JSON-LD",
+   "evidence": "Diploma Universitario de Experto en Interiorismo de Espacios Comerciales y Residenciales",
+   "source_page_url": "https://www.uchceu.es/diploma-universitario-interiorismo-espacios-comerciales-residenciales"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Ingeniería de Diseño Industrial y Desarrollo de Productos",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado/grado-ingenieria-diseno-industrial-desarrollo-productos",
+   "method": "link text",
+   "evidence": "Grado en Ingeniería de Diseño Industrial y Desarrollo de Productos",
+   "source_page_url": "https://www.uchceu.es/diploma-universitario-interiorismo-espacios-comerciales-residenciales"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Arquitectura",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado-fundamentos-arquitectura",
+   "method": "link text",
+   "evidence": "Grado en Arquitectura",
+   "source_page_url": "https://www.uchceu.es/diploma-universitario-interiorismo-espacios-comerciales-residenciales"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Máster Universitario en Arquitectura",
+   "level": "Master",
+   "course_url": "https://www.uchceu.es/posgrado/master-universitario-arquitectura",
+   "method": "link text",
+   "evidence": "Máster Universitario en Arquitectura",
+   "source_page_url": "https://www.uchceu.es/grado-fundamentos-arquitectura"
+  },
+  {
+   "university_id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+   "name": "Grado en Fundamentos de la Arquitectura",
+   "level": "Bachelor",
+   "course_url": "https://www.uchceu.es/grado-fundamentos-arquitectura",
+   "method": "heading/list text",
+   "evidence": "Grado en Fundamentos de la Arquitectura",
+   "source_page_url": "https://www.uchceu.es/grado-fundamentos-arquitectura"
+  }
+ ],
+ "govt_courses": []
+}

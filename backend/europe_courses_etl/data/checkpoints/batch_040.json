@@ -1,0 +1,3041 @@
+{
+ "run": {
+  "batch": 40,
+  "started": "2026-12-11 15:15:34",
+  "finished": "2026-12-11 15:18:43",
+  "universities": 25,
+  "with_courses": 8,
+  "courses": 297,
+  "no_website": 3,
+  "unreachable_or_blocked": 5,
+  "options": "batch_size=25; only=['RU']"
+ },
+ "universities": [
+  {
+   "university_id": "5f7b80a5-d7bb-465a-a240-76e95e7960d2",
+   "university_name": "Academy of Choral Art named after V.S. Popov",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Khimki",
+   "website_db": "http://axu.ru/en",
+   "website_used": "http://axu.ru/en",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 15:15:41"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "university_name": "Academy of Economic Security",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "https://www.ucheba.ru/",
+   "website_used": "https://www.ucheba.ru/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "time budget reached",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "6661df98-9a33-443e-851a-ea597867ed52",
+   "university_name": "Academy of Federal Security Guard Service of Russian Federation",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Orël",
+   "website_db": "http://academ.msk.rsnet.ru/",
+   "website_used": "http://academ.msk.rsnet.ru/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "9e5a5234-b5d7-4cc0-b804-e5d823507f71",
+   "university_name": "Academy of Foreign Intelligence",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Mytishchi",
+   "website_db": null,
+   "website_used": null,
+   "website_source": "database",
+   "status": "no_website_in_db",
+   "notes": "DB has no usable website",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "ffbda4c1-2087-4640-8b18-70fe305f288d",
+   "university_name": "Academy of Innovation Management",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "http://www.akami.ru",
+   "website_used": "http://www.akami.ru",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "6d79fd92-3ddc-4d5b-9bec-81103ad3f1dc",
+   "university_name": "Academy of Labour and Social Relations",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "http://www.atiso.ru",
+   "website_used": "http://www.atiso.ru",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: SSLError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "f43101a6-46ab-4975-94f3-533e7fc1425a",
+   "university_name": "Academy of Law Management of the Federal Penal Service of Russia",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Ryazan’",
+   "website_db": "http://apu.fsin.su/",
+   "website_used": "http://apu.fsin.su/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "f41623fc-9e2d-4fda-ba6f-7b83efa3e962",
+   "university_name": "Academy of Management and Entrepreneurship",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": null,
+   "website_db": "http://www.ame.ru/",
+   "website_used": "http://www.ame.ru/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "bba93f87-b219-4811-a278-35bbda1a5dba",
+   "university_name": "Academy of Management of the Interior Ministry of Russia",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "https://xn--80a.xn--b1aew.xn--p1ai/",
+   "website_used": "https://xn--80a.xn--b1aew.xn--p1ai/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "8cc93d7a-be4b-4457-9949-c9c220b620e9",
+   "university_name": "Academy of Professional Development and Retraining of Educators",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "http://www.apkpro.ru/",
+   "website_used": "http://www.apkpro.ru/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: TooManyRedirects",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "b20df52a-3315-41b3-80fb-0acff904791a",
+   "university_name": "Academy of Public Administration",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "https://kuro-mo.ru/",
+   "website_used": "https://kuro-mo.ru/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "ea05d829-d499-4fe4-91e5-03d8c23706e0",
+   "university_name": "Academy of Sciences of the Republic of Sakha",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Yakutsk",
+   "website_db": "https://yakutia.science/",
+   "website_used": "https://yakutia.science/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 3,
+   "crawled_at": "2026-12-11 15:18:09"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "university_name": "Academy of Social and Economic Development",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "http://amp1996.ru/",
+   "website_used": "http://amp1996.ru/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "39527270-005e-4925-a898-9d21e627b113",
+   "university_name": "Academy of Social Education",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Kazan",
+   "website_db": "http://www.aso-ksui.ru/",
+   "website_used": "http://www.aso-ksui.ru/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "c8c5bfd4-a5e5-477b-9aba-606d2b525e31",
+   "university_name": "Academy of the Federal Security Service of the Russian Federation",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "http://www.academy.fsb.ru/",
+   "website_used": "http://www.academy.fsb.ru/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 3,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "355ddd26-f22c-4963-8d0f-4546c79131ce",
+   "university_name": "Academy of the State Fire Service EMERCOM of Russia",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Moscow",
+   "website_db": "https://academygps.ru/",
+   "website_used": "https://academygps.ru/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "c4eea3ec-df6c-4eed-b7b6-cfde2ecfe000",
+   "university_name": "Achinsk Aviation Technical School",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Achinsk",
+   "website_db": "http://www.avatu.sitecity.ru/",
+   "website_used": "http://www.avatu.sitecity.ru/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "c4062d7e-1423-48b7-8a6b-19f417176d07",
+   "university_name": "Adamant Art School",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Gorno-Altaysk",
+   "website_db": null,
+   "website_used": null,
+   "website_source": "database",
+   "status": "no_website_in_db",
+   "notes": "DB has no usable website",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+   "university_name": "Admiral Makarov State University of Maritime and Inland Shipping",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Saint Petersburg",
+   "website_db": "https://gumrf.ru",
+   "website_used": "https://gumrf.ru",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 7,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "09762e49-35ab-48ef-9c0e-5a7ed977bae2",
+   "university_name": "Admiral Nevelskoy Maritime State University",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Vladivostok",
+   "website_db": "https://msun.ru",
+   "website_used": "https://msun.ru",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "university_name": "Admiral Ushakov State Maritime University",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Novorossiysk",
+   "website_db": "http://www.aumsu.ru",
+   "website_used": "http://www.aumsu.ru",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 16,
+   "crawled_at": "2026-12-11 15:18:21"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "university_name": "Adyghe State University",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Maykop",
+   "website_db": "http://www.adygnet.ru",
+   "website_used": "http://www.adygnet.ru",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 13,
+   "crawled_at": "2026-12-11 15:18:41"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "university_name": "Agrarian State University of Northern Zauralye",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Tyumen",
+   "website_db": "http://www.tsaa.ru",
+   "website_used": "http://www.tsaa.ru",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-11 15:18:43"
+  },
+  {
+   "university_id": "5090af5b-cb5a-4e16-bcc7-512758f74c4c",
+   "university_name": "Agricultural College named after. K. A. Timiryazeva",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Svetlyy",
+   "website_db": null,
+   "website_used": null,
+   "website_source": "database",
+   "status": "no_website_in_db",
+   "notes": "DB has no usable website",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 15:18:43"
+  },
+  {
+   "university_id": "7823e90c-21a2-4fef-91a1-0489251cfe72",
+   "university_name": "Air Force Academy named after Professor NE Zhukovsky and Yu.A. Gagarin",
+   "country_name": "Russia",
+   "country_code": "RU",
+   "city": "Voronezh",
+   "website_db": "http://www.vaiu.ru/",
+   "website_used": "http://www.vaiu.ru/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-11 15:18:43"
+  }
+ ],
+ "courses": [
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/courses/master-klass/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/courses/master-klass/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/courses/master-klass/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/courses/moskva-i-oblast/master-klass/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/courses/moskva-i-oblast/master-klass/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/courses/moskva-i-oblast/master-klass/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/budzhetnye-mesta"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/budzhetnye-mesta"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/budzhetnye-mesta"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области с бюджетными местами",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/budzhetnye-mesta",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области с бюджетными местами",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/budzhetnye-mesta"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/distancionno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/distancionno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/distancionno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области дистанционно",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/distancionno",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области дистанционно",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/distancionno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/obschezhitie"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/obschezhitie"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/obschezhitie"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/obschezhitie",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/obschezhitie"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno-zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno-zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno-zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno-zaochno",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/ochno-zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/voennaya-kafedra"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/voennaya-kafedra"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/voennaya-kafedra"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/voennaya-kafedra",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/voennaya-kafedra"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "level": "Master",
+   "course_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/zaochno",
+   "method": "heading/list text",
+   "evidence": "Магистратура по информационной безопасности в вузах Москвы и области",
+   "source_page_url": "https://www.ucheba.ru/for-specialists/master-programs/moskva-i-oblast/information-security/zaochno"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://abakan.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://abakan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://abakan.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://abakan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://abakan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Республики Хакасия",
+   "level": "Master",
+   "course_url": "https://abakan.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Республики Хакасия",
+   "source_page_url": "https://abakan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://anadyr.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://anadyr.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://anadyr.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://anadyr.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://anadyr.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Чукотского автономного округа",
+   "level": "Master",
+   "course_url": "https://anadyr.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Чукотского автономного округа",
+   "source_page_url": "https://anadyr.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://arkhangelsk.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://arkhangelsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://arkhangelsk.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://arkhangelsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://arkhangelsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Архангельской области",
+   "level": "Master",
+   "course_url": "https://arkhangelsk.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Архангельской области",
+   "source_page_url": "https://arkhangelsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://astrahan.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://astrahan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://astrahan.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://astrahan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://astrahan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Астраханской области",
+   "level": "Master",
+   "course_url": "https://astrahan.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Астраханской области",
+   "source_page_url": "https://astrahan.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://barnaul.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://barnaul.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://barnaul.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://barnaul.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://barnaul.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Алтайского края",
+   "level": "Master",
+   "course_url": "https://barnaul.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Алтайского края",
+   "source_page_url": "https://barnaul.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://belgorod.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://belgorod.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://belgorod.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://belgorod.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://belgorod.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Белгородской области",
+   "level": "Master",
+   "course_url": "https://belgorod.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Белгородской области",
+   "source_page_url": "https://belgorod.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://bir.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://bir.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://bir.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://bir.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://bir.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Еврейской автономной области",
+   "level": "Master",
+   "course_url": "https://bir.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Еврейской автономной области",
+   "source_page_url": "https://bir.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://blagoveshchensk.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://blagoveshchensk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://blagoveshchensk.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://blagoveshchensk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://blagoveshchensk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Амурской области",
+   "level": "Master",
+   "course_url": "https://blagoveshchensk.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Амурской области",
+   "source_page_url": "https://blagoveshchensk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://bryansk.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://bryansk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://bryansk.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://bryansk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://bryansk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Брянской области",
+   "level": "Master",
+   "course_url": "https://bryansk.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Брянской области",
+   "source_page_url": "https://bryansk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://cheboksary.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://cheboksary.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://cheboksary.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://cheboksary.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://cheboksary.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Чувашской Республики",
+   "level": "Master",
+   "course_url": "https://cheboksary.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Чувашской Республики",
+   "source_page_url": "https://cheboksary.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://chelyabinsk.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://chelyabinsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://chelyabinsk.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://chelyabinsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://chelyabinsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Челябинской области",
+   "level": "Master",
+   "course_url": "https://chelyabinsk.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Челябинской области",
+   "source_page_url": "https://chelyabinsk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://cherkessk.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://cherkessk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://cherkessk.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://cherkessk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://cherkessk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Карачаево-Черкесской Республики",
+   "level": "Master",
+   "course_url": "https://cherkessk.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Карачаево-Черкесской Республики",
+   "source_page_url": "https://cherkessk.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://chita.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://chita.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://chita.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://chita.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://chita.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах Забайкальского края",
+   "level": "Master",
+   "course_url": "https://chita.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах Забайкальского края",
+   "source_page_url": "https://chita.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://crimea.ucheba.ru/for-specialists/master-programs",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://crimea.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://crimea.ucheba.ru/for-specialists/postgraduate",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://crimea.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура МГУ им. М.В.Ломоносова",
+   "level": "Master",
+   "course_url": "https://odp.ucheba.ru/msu_chemical_magistracy?utm_campaign=MSU_magistracy&utm_source=ucheba&utm_medium=banner&utm_content=black_strip",
+   "method": "link text",
+   "evidence": "Магистратура МГУ им. М.В.Ломоносова",
+   "source_page_url": "https://crimea.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+   "name": "Магистратура в вузах",
+   "level": "Master",
+   "course_url": "https://crimea.ucheba.ru/for-specialists/master-programs",
+   "method": "heading/list text",
+   "evidence": "Магистратура в вузах",
+   "source_page_url": "https://crimea.ucheba.ru/for-specialists/master-programs"
+  },
+  {
+   "university_id": "b20df52a-3315-41b3-80fb-0acff904791a",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://mo-kuro.ru/vpo/programms/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://mo-kuro.ru/vpo/programms/bakalavriat"
+  },
+  {
+   "university_id": "b20df52a-3315-41b3-80fb-0acff904791a",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://mo-kuro.ru/vpo/programms/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://mo-kuro.ru/vpo/programms/bakalavriat"
+  },
+  {
+   "university_id": "b20df52a-3315-41b3-80fb-0acff904791a",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://mo-kuro.ru/vpo/programms/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://mo-kuro.ru/vpo/programms/magistratura"
+  },
+  {
+   "university_id": "b20df52a-3315-41b3-80fb-0acff904791a",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://mo-kuro.ru/vpo/programms/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://mo-kuro.ru/vpo/programms/magistratura"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vo/bak",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/abitur/bachelor/"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vo/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/abitur/bachelor/"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/obrazovatelnyj-kredit"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/obrazovatelnyj-kredit"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/obrazovatelnyj-kredit",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/obrazovatelnyj-kredit"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vo/magistratura"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vo/magistratura"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vo/magistratura",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vo/magistratura"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vo/bak",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/ekonomika"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/ekonomika"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/ekonomika",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/ekonomika"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/elektroenergetika-i-elektrotekhnika"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/elektroenergetika-i-elektrotekhnika"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/elektroenergetika-i-elektrotekhnika",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/elektroenergetika-i-elektrotekhnika"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/gosudarstvennoe-i-munitsipalnoe-upravlenie"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/gosudarstvennoe-i-munitsipalnoe-upravlenie"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/gosudarstvennoe-i-munitsipalnoe-upravlenie",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/gosudarstvennoe-i-munitsipalnoe-upravlenie"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/informatsionnye-sistemy-i-tekhnologii"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/informatsionnye-sistemy-i-tekhnologii"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/informatsionnye-sistemy-i-tekhnologii",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/informatsionnye-sistemy-i-tekhnologii"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/menedzhment"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/menedzhment"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/menedzhment",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/menedzhment"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/pedagogicheskoe-obrazovanie"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/pedagogicheskoe-obrazovanie"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/pedagogicheskoe-obrazovanie",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/pedagogicheskoe-obrazovanie"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/psikhologiya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/psikhologiya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/psikhologiya",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/psikhologiya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/yurisprudentsiya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/yurisprudentsiya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/yurisprudentsiya",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru:443/vysshee-obrazovanie/bakalavrs/yurisprudentsiya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://amp1996.ru/vysshee-obrazovanie/bakalavrs",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://amp1996.ru/podberi-programmu-obucheniya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://amp1996.ru/vysshee-obrazovanie/mag",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://amp1996.ru/podberi-programmu-obucheniya"
+  },
+  {
+   "university_id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+   "name": "Магистратура Психология Менеджмент Юриспруденция",
+   "level": "Master",
+   "course_url": "https://amp1996.ru/podberi-programmu-obucheniya",
+   "method": "heading/list text",
+   "evidence": "Магистратура Психология Менеджмент Юриспруденция",
+   "source_page_url": "https://amp1996.ru/podberi-programmu-obucheniya"
+  },
+  {
+   "university_id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://gumrf.ru/sveden/struct/us/aspdoc/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://gumrf.ru/"
+  },
+  {
+   "university_id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://gumrf.ru/sveden/struct/us/aspdoc/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://gumrf.ru/Abitur/bachelor"
+  },
+  {
+   "university_id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://gumrf.ru/sveden/struct/us/aspdoc/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://gumrf.ru/Abitur/magistr"
+  },
+  {
+   "university_id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://gumrf.ru/sveden/struct/us/aspdoc/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://gumrf.ru/Abitur/bachelor"
+  },
+  {
+   "university_id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://gumrf.ru/sveden/struct/us/aspdoc/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://gumrf.ru/Abitur/magistr"
+  },
+  {
+   "university_id": "09762e49-35ab-48ef-9c0e-5a7ed977bae2",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://msun.ru/ru/csi_post",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://msun.ru/"
+  },
+  {
+   "university_id": "09762e49-35ab-48ef-9c0e-5a7ed977bae2",
+   "name": "Магистратура по международной логистике и торговле • МГИМО",
+   "level": "Master",
+   "course_url": "https://asiaedu.ru/",
+   "method": "link text",
+   "evidence": "Магистратура по международной логистике и торговле • МГИМО",
+   "source_page_url": "https://msun.ru/"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/svedeniya-o-rezultatakh-nauchnoj-i-nauchno-issledovatelskoj-deyatelnosti-rukovoditelej-programm-magistratury"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/svedeniya-o-rezultatakh-nauchnoj-i-nauchno-issledovatelskoj-deyatelnosti-rukovoditelej-programm-magistratury"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/svedeniya-o-rezultatakh-nauchnoj-i-nauchno-issledovatelskoj-deyatelnosti-rukovoditelej-programm-magistratury"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/svedeniya-o-rezultatakh-nauchnoj-i-nauchno-issledovatelskoj-deyatelnosti-rukovoditelej-programm-magistratury"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/science/nauchnye-napravleniya-i-shkoly"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/science/nauchnye-napravleniya-i-shkoly"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/bakalavriat"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/bakalavriat"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/bakalavriat"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/bakalavriat"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/fotogalereya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/fotogalereya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/fotogalereya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/fotogalereya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/kontakty"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/kontakty"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/kontakty"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/kontakty"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/normativno-pravovaya-baza"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/normativno-pravovaya-baza"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/normativno-pravovaya-baza"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/normativno-pravovaya-baza"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/obv_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/obv_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/obv_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/obv_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/per_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/per_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/per_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/per_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/portfolio"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/portfolio"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/portfolio"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/portfolio"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/poryadok_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/poryadok_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/poryadok_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/poryadok_mag"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/stoimost-obucheniya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/stoimost-obucheniya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/stoimost-obucheniya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/stoimost-obucheniya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebno-metodicheskoe-obespechenie"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebno-metodicheskoe-obespechenie"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebno-metodicheskoe-obespechenie"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebno-metodicheskoe-obespechenie"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebnyj-protsess"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebnyj-protsess"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.aumsu.ru/education/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebnyj-protsess"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.aumsu.ru/education/specialitet",
+   "method": "link text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.aumsu.ru/education/magistratura/uchebnyj-protsess"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.aumsu.ru/education/magistratura",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.aumsu.ru/science/nauchnye-napravleniya-i-shkoly/nauchno-issledovatelskaya-laboratoriya"
+  },
+  {
+   "university_id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.aumsu.ru/science/aspirantura",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.aumsu.ru/science/nauchnye-napravleniya-i-shkoly/nauchno-issledovatelskaya-laboratoriya"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/dogovory-s-bazami-praktik/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/dogovory-s-bazami-praktik/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/",
+   "method": "heading/list text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Специалитет",
+   "level": "Specialist",
+   "course_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/",
+   "method": "heading/list text",
+   "evidence": "Специалитет",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/",
+   "method": "heading/list text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/obrazovatelnye-programmy/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/universitet/strategicheskoe-razvitie/ekspertnyy-sovet-programmy-razvitiya/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/universitet/strategicheskoe-razvitie/ekspertnyy-sovet-programmy-razvitiya/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/universitet/strategicheskoe-razvitie/ekspertnyy-sovet-programmy-razvitiya/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/universitet/strategicheskoe-razvitie/ekspertnyy-sovet-programmy-razvitiya/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/dopolnitelnye-obrazovatelnye-uslugi/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/dopolnitelnye-obrazovatelnye-uslugi/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/mezhdunarodnyy-obrazovatelno-ekzamenatsionnyy-tsentr/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/mezhdunarodnyy-obrazovatelno-ekzamenatsionnyy-tsentr/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/universitet/rukovodstvo/direktor-po-obrazovatelnoy-deyatelnosti/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/universitet/rukovodstvo/direktor-po-obrazovatelnoy-deyatelnosti/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/universitet/strategicheskoe-razvitie/programma-strategicheskogo-razvitija-agu/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/universitet/strategicheskoe-razvitie/programma-strategicheskogo-razvitija-agu/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/molodezhnaya-masterskaya-psikhologicheskogo-konsultirovaniya/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/molodezhnaya-masterskaya-psikhologicheskogo-konsultirovaniya/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://adygnet.ru/obrazovanie/dopolnitelnye-obrazovatelnye-uslugi/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://adygnet.ru/obrazovanie/dopolnitelnye-obrazovatelnye-uslugi/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/dopolnitelnye-obrazovatelnye-uslugi/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/obrazovanie/dopolnitelnye-obrazovatelnye-uslugi/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура, диссертационные советы",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура, диссертационные советы",
+   "source_page_url": "https://www.adygnet.ru/universitet/rukovodstvo/direktor-po-obrazovatelnoy-deyatelnosti/"
+  },
+  {
+   "university_id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+   "name": "Аспирантура, докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.adygnet.ru/nauka/aspirantura-doktorantura-dissertatsionnye-sovety/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура, докторантура",
+   "source_page_url": "https://www.adygnet.ru/universitet/rukovodstvo/direktor-po-obrazovatelnoy-deyatelnosti/"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushchimsya/aspirantura-i-doktorantura.html",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (очная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-ochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (очная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (заочная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-zaochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (заочная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/spisok-napravlenij-podgotovki-magistratury.html",
+   "method": "link text",
+   "evidence": "Магистратура:",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushchimsya/aspirantura-i-doktorantura.html",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (очная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-ochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (очная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (заочная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-zaochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (заочная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/spisok-napravlenij-podgotovki-magistratury.html",
+   "method": "link text",
+   "evidence": "Магистратура:",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushchimsya/aspirantura-i-doktorantura.html",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (очная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-ochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (очная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (заочная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-zaochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (заочная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/spisok-napravlenij-podgotovki-magistratury.html",
+   "method": "link text",
+   "evidence": "Магистратура:",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-bakalavrov-spetsialnostyam.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/telezhurnal/proagrovuz_2"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/telezhurnal/proagrovuz_2"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/bakalavriat-i-magistratura/bakalavriat",
+   "method": "link text",
+   "evidence": "Бакалавриат",
+   "source_page_url": "https://www.tsaa.ru/telezhurnal/proagrovuz_2"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/bakalavriat-i-magistratura/magistratura/",
+   "method": "link text",
+   "evidence": "Магистратура",
+   "source_page_url": "https://www.tsaa.ru/telezhurnal/proagrovuz_2"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/telezhurnal/proagrovuz_2",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/telezhurnal/proagrovuz_2"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/novosti/derevenskie-motivyi-v-detskom-sadu"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/novosti/derevenskie-motivyi-v-detskom-sadu"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/novosti/derevenskie-motivyi-v-detskom-sadu",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/novosti/derevenskie-motivyi-v-detskom-sadu"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/mezhdunarodniy_otdel/zarubezhnyie-argo-stazhirovki-dlya-studentov-gau-severnogo-zauralya"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/mezhdunarodniy_otdel/zarubezhnyie-argo-stazhirovki-dlya-studentov-gau-severnogo-zauralya"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/mezhdunarodniy_otdel/zarubezhnyie-argo-stazhirovki-dlya-studentov-gau-severnogo-zauralya",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/mezhdunarodniy_otdel/zarubezhnyie-argo-stazhirovki-dlya-studentov-gau-severnogo-zauralya"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/institutyi/institut-distanczionnogo-obrazovaniya-ido_2/sotrudniki-instituta_2/konoplin-mixail-andreevich"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/institutyi/institut-distanczionnogo-obrazovaniya-ido_2/sotrudniki-instituta_2/konoplin-mixail-andreevich"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/institutyi/institut-distanczionnogo-obrazovaniya-ido_2/sotrudniki-instituta_2/konoplin-mixail-andreevich",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/strukturnyie-podrazdeleniya/institutyi/institut-distanczionnogo-obrazovaniya-ido_2/sotrudniki-instituta_2/konoplin-mixail-andreevich"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/fotogalereya_5/zamestitel-ministra-selskogo-xozyajstva-rf-igor-kuzin-posetil-laboratorii-gau-severnogo-zauralya"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/fotogalereya_5/zamestitel-ministra-selskogo-xozyajstva-rf-igor-kuzin-posetil-laboratorii-gau-severnogo-zauralya"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/o-nas/fotogalereya_5/zamestitel-ministra-selskogo-xozyajstva-rf-igor-kuzin-posetil-laboratorii-gau-severnogo-zauralya",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/o-nas/fotogalereya_5/zamestitel-ministra-selskogo-xozyajstva-rf-igor-kuzin-posetil-laboratorii-gau-severnogo-zauralya"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/nauka/ipaiir/konsaltingovyie-uslugi/laboratoriya-ovoshhnyix-i-texnicheskix-kultur"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/nauka/ipaiir/konsaltingovyie-uslugi/laboratoriya-ovoshhnyix-i-texnicheskix-kultur"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/nauka/ipaiir/konsaltingovyie-uslugi/laboratoriya-ovoshhnyix-i-texnicheskix-kultur",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/nauka/ipaiir/konsaltingovyie-uslugi/laboratoriya-ovoshhnyix-i-texnicheskix-kultur"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в приоритете: почему стоит продолжить образование в ГАУ Северного Зауралья?",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-prioritete-pochemu-stoit-prodolzhit-obrazovanie-v-gau-severnogo-zauralya?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в приоритете: почему стоит продолжить образование в ГАУ Северного Зауралья?",
+   "source_page_url": "https://www.tsaa.ru/novosti/v-universitete-sostoyalis-sorevnovaniya-po-plavaniyu?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: Землеустройство и кадастры",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-zemleustrojstvo-i-kadastryi?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: Землеустройство и кадастры",
+   "source_page_url": "https://www.tsaa.ru/novosti/v-universitete-sostoyalis-sorevnovaniya-po-plavaniyu?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: Садоводство",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-sadovodstvo?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: Садоводство",
+   "source_page_url": "https://www.tsaa.ru/novosti/v-universitete-sostoyalis-sorevnovaniya-po-plavaniyu?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: Агрохимия и агропочвоведение",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-agroximiya-i-agropochvovedenie?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: Агрохимия и агропочвоведение",
+   "source_page_url": "https://www.tsaa.ru/novosti/v-universitete-sostoyalis-sorevnovaniya-po-plavaniyu?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: «Водные биоресурсы и аквакультура»",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-vodnyie-bioresursyi-i-akvakultura?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: «Водные биоресурсы и аквакультура»",
+   "source_page_url": "https://www.tsaa.ru/novosti/v-universitete-sostoyalis-sorevnovaniya-po-plavaniyu?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: «Агрономия»",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-agronomiya?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: «Агрономия»",
+   "source_page_url": "https://www.tsaa.ru/novosti/v-universitete-sostoyalis-sorevnovaniya-po-plavaniyu?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushchimsya/aspirantura-i-doktorantura.html",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (очная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-ochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (очная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (заочная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-zaochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (заочная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/spisok-napravlenij-podgotovki-magistratury.html",
+   "method": "link text",
+   "evidence": "Магистратура:",
+   "source_page_url": "https://www.tsaa.ru/programmy-vstupitelnykh-ispytanij-po-napravleniyam-podgotovki-magistrov.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в приоритете: почему стоит продолжить образование в ГАУ Северного Зауралья?",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-prioritete-pochemu-stoit-prodolzhit-obrazovanie-v-gau-severnogo-zauralya?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в приоритете: почему стоит продолжить образование в ГАУ Северного Зауралья?",
+   "source_page_url": "https://www.tsaa.ru/novosti/nash-rabotnik-luchshij-v-molodezhnoj-politike?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: Землеустройство и кадастры",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-zemleustrojstvo-i-kadastryi?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: Землеустройство и кадастры",
+   "source_page_url": "https://www.tsaa.ru/novosti/nash-rabotnik-luchshij-v-molodezhnoj-politike?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: Садоводство",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-sadovodstvo?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: Садоводство",
+   "source_page_url": "https://www.tsaa.ru/novosti/nash-rabotnik-luchshij-v-molodezhnoj-politike?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: Агрохимия и агропочвоведение",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-agroximiya-i-agropochvovedenie?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: Агрохимия и агропочвоведение",
+   "source_page_url": "https://www.tsaa.ru/novosti/nash-rabotnik-luchshij-v-molodezhnoj-politike?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: «Водные биоресурсы и аквакультура»",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-vodnyie-bioresursyi-i-akvakultura?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: «Водные биоресурсы и аквакультура»",
+   "source_page_url": "https://www.tsaa.ru/novosti/nash-rabotnik-luchshij-v-molodezhnoj-politike?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура в ГАУ Северного Зауралья: «Агрономия»",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/novosti/magistratura-v-gau-severnogo-zauralya-agronomiya?cecutient=1",
+   "method": "link text",
+   "evidence": "Магистратура в ГАУ Северного Зауралья: «Агрономия»",
+   "source_page_url": "https://www.tsaa.ru/novosti/nash-rabotnik-luchshij-v-molodezhnoj-politike?cecutient=1"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushchimsya/aspirantura-i-doktorantura.html",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/studencheskie-obshchezhitiya.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (очная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-ochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (очная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/studencheskie-obshchezhitiya.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Бакалавриат (заочная форма обучения)",
+   "level": "Bachelor",
+   "course_url": "https://www.tsaa.ru/perechen-napravlenij-podgotovki-zaochnoj-formy-obucheniya-bakalavriat.html",
+   "method": "link text",
+   "evidence": "Бакалавриат (заочная форма обучения):",
+   "source_page_url": "https://www.tsaa.ru/studencheskie-obshchezhitiya.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Магистратура",
+   "level": "Master",
+   "course_url": "https://www.tsaa.ru/spisok-napravlenij-podgotovki-magistratury.html",
+   "method": "link text",
+   "evidence": "Магистратура:",
+   "source_page_url": "https://www.tsaa.ru/studencheskie-obshchezhitiya.html"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/priemnaya-komissiya/priyomnaya-komissiya-kopiya-2018/informacziya-dlya-postupleniya-v-aspiranturu_2/4.-perechen-vstupitelnyix-ispyitanij-i-ix-prioritetnost-pri-ranzhirovanii-spiskov-postupayushhix"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/priemnaya-komissiya/priyomnaya-komissiya-kopiya-2018/informacziya-dlya-postupleniya-v-aspiranturu_2/4.-perechen-vstupitelnyix-ispyitanij-i-ix-prioritetnost-pri-ranzhirovanii-spiskov-postupayushhix"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/priemnaya-komissiya/priyomnaya-komissiya-kopiya-2018/informacziya-dlya-postupleniya-v-aspiranturu_2/4.-perechen-vstupitelnyix-ispyitanij-i-ix-prioritetnost-pri-ranzhirovanii-spiskov-postupayushhix",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/priemnaya-komissiya/priyomnaya-komissiya-kopiya-2018/informacziya-dlya-postupleniya-v-aspiranturu_2/4.-perechen-vstupitelnyix-ispyitanij-i-ix-prioritetnost-pri-ranzhirovanii-spiskov-postupayushhix"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/novosti/agrarnyij-universitet-provel-masshtabnyij-den-otkryityix-dverej"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/novosti/agrarnyij-universitet-provel-masshtabnyij-den-otkryityix-dverej"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/novosti/agrarnyij-universitet-provel-masshtabnyij-den-otkryityix-dverej",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/novosti/agrarnyij-universitet-provel-masshtabnyij-den-otkryityix-dverej"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/",
+   "method": "link text",
+   "evidence": "Аспирантура и докторантура",
+   "source_page_url": "https://www.tsaa.ru/nauka/dissertaczionnyie-sovetyi/dissertaczionnyij-sovet-35.2.010.01/"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/obuchayushhimsya/aspirantura-i-doktorantura/aspirantura/",
+   "method": "link text",
+   "evidence": "Аспирантура",
+   "source_page_url": "https://www.tsaa.ru/nauka/dissertaczionnyie-sovetyi/dissertaczionnyij-sovet-35.2.010.01/"
+  },
+  {
+   "university_id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+   "name": "Аспирантура и докторантура Аспирантура Докторантура",
+   "level": "Doctorate",
+   "course_url": "https://www.tsaa.ru/nauka/dissertaczionnyie-sovetyi/dissertaczionnyij-sovet-35.2.010.01/",
+   "method": "heading/list text",
+   "evidence": "Аспирантура и докторантура Аспирантура Докторантура",
+   "source_page_url": "https://www.tsaa.ru/nauka/dissertaczionnyie-sovetyi/dissertaczionnyij-sovet-35.2.010.01/"
+  }
+ ],
+ "govt_courses": []
+}

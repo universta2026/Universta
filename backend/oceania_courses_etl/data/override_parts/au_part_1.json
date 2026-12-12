@@ -1,0 +1,27 @@
+{"found": {
+"0": {"url": "https://jcu.edu.au/smd/dentistry", "evidence": "web search: jcu.edu.au dentistry page returned for JCU Discipline of Dentistry (own page on parent university site)"},
+"1": {"url": "https://www.jazz.qld.edu.au/", "evidence": "web search: jazz.qld.edu.au 'The JMI Story'/'about JMI' pages for Jazz Music Institute Bowen Hills Brisbane"},
+"2": {"url": "https://jcsmr.anu.edu.au/", "evidence": "web search: 'Welcome to the John Curtin School of Medical Research' on anu.edu.au subdomain (school of ANU)"},
+"3": {"url": "https://ji.edu.au", "evidence": "web fetch: ji.edu.au names Australian National Institute of Technology Pty Ltd t/a Johnston Institute, Level 5A 333 Queen St Melbourne, CRICOS 04486G; matches TEQSA trading name"},
+"4": {"url": "https://www.kbs.edu.au/", "evidence": "web search: kbs.edu.au about-us/why-kbs/brochure pages for Kaplan Business School"},
+"5": {"url": "https://kent.edu.au", "evidence": "web search: kent.edu.au 'Kent Institute Australia' homepage; Sydney 10 Barrack St; TEQSA trading names Kent Institute Australia / Kent Institute of Business and Technology"},
+"7": {"url": "https://koi.edu.au/", "evidence": "web search: koi.edu.au/about-us/about-koi 'King's Own Institute is a leading private institution in central Sydney'"},
+"8": {"url": "https://www.kollel.edu.au/", "evidence": "web search: kollel.edu.au about-us page; TEQSA lists Kollel Academy of Advanced Jewish Education trading as Kollel Beth HaTalmud Yehuda Fishman Institute, Balaclava Melbourne"},
+"9": {"url": "https://www.latrobecollegeaustralia.edu.au/", "evidence": "web search: latrobecollegeaustralia.edu.au is La Trobe's pathway college on Melbourne campus; result states it was previously known as La Trobe Melbourne and renamed La Trobe College Australia (same institution)"},
+"11": {"url": "https://lcimelbourne.edu.au/", "evidence": "web search: lcimelbourne.edu.au pages (meet our students) for LCI Melbourne, 150 Oxford St Collingwood"},
+"14": {"url": "https://www.cordonbleu.edu/adelaide/en", "evidence": "web search: cordonbleu.edu/adelaide official Le Cordon Bleu Australia Adelaide (Regency Park) page"},
+"15": {"url": "https://www.leocussen.edu.au/", "evidence": "web search: leocussen.edu.au about-us pages for Leo Cussen Centre for Law, Melbourne"},
+"16": {"url": "https://www.lincolnau.nsw.edu.au", "evidence": "web search: lincolnau.nsw.edu.au 'Lincoln Institute of Higher Education (LIHE) trading as Lincoln Education Australia (LEA)', TEQSA PRV14352 CRICOS 04097J"},
+"18": {"url": "https://lyons.edu.au", "evidence": "web fetch: lyons.edu.au shows Lyons College, Level 4/303 Collins St Melbourne, CRICOS 03578M (matches search listings)"},
+"20": {"url": "https://melbourne-free-university.org", "evidence": "web search: melbourne-free-university.org/about, site describes Melbourne Free University"},
+"21": {"url": "https://www.deakincollege.edu.au/", "evidence": "web search: MIBT (Melbourne Institute of Business and Technology Pty Ltd) renamed Deakin College per Deakin news release and TEQSA trading name; deakincollege.edu.au is its site"},
+"12": {"url": "https://www.lihe.edu.au", "evidence": "web fetch: lihe.edu.au footer 'Copyright Lead Institute of Higher Education', TEQSA PRV14389, Level 1 37-39 George St Parramatta (matches TEQSA address)"}
+},
+"not_found": {
+"6": "Kingsford Institute of Higher Education (TEQSA-registered 2024, 545 Kent St): only regulator/aggregator listings found, no own site confirmed",
+"10": "Laurus Higher Education Pty Ltd: only TEQSA/Study Melbourne/aggregator listings, no own site found",
+"13": "Le Cordon Bleu with no city: ambiguous generic entry, no Australia-specific official page confirmed (Adelaide entry 14 found separately)",
+"17": "Lords Institute of Technology Pty Ltd: only TEQSA record found, no own site confirmed",
+"19": "Mayfield Education Inc: only government/aggregator listings, no own site found",
+"22": "Melbourne Institute of Higher Education (MIHE): only TEQSA/aggregator listings, own site not found"
+}}

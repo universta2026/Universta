@@ -1,0 +1,762 @@
+{
+ "925d0f6f-547c-4b0c-9d5a-453db2ad862f": {
+  "url": "https://www.aut.ac.nz/business",
+  "evidence": "web search: official AUT Business School pages on aut.ac.nz",
+  "name": "AUT Business School"
+ },
+ "fcf1d7c1-a0ad-4f2c-9df5-5568aad268ce": {
+  "url": "https://aut.ac.nz/law",
+  "evidence": "web search: official AUT Law School pages on aut.ac.nz",
+  "name": "AUT Law School"
+ },
+ "db490457-aac9-4285-919b-729b5767bd86": {
+  "url": "https://www.otago.ac.nz/dunedin-school-of-medicine",
+  "evidence": "web search: official page on otago.ac.nz (school now Faculty of Medicine - Dunedin)",
+  "name": "Dunedin School of Medicine"
+ },
+ "e09686e4-b3de-48ca-a11e-1186524f9115": {
+  "url": "https://www.ipu.ac.nz",
+  "evidence": "web search: IPC (International Pacific College) renamed Institute of the Pacific United in 2015; official site ipu.ac.nz",
+  "name": "IPC Tertiary Institute"
+ },
+ "d6fd7e49-ba6b-480b-8c50-e097c226e501": {
+  "url": "https://www.massey.ac.nz/about/colleges-schools-and-institutes/massey-business-school/",
+  "evidence": "web search: official Massey page (College of Business now Massey Business School)",
+  "name": "Massey University College of Business"
+ },
+ "94c74c65-42f3-40ed-ab8e-761fc8da28a9": {
+  "url": "https://www.cicc.net.ck/index.php/takamoa-theological-college",
+  "evidence": "web search: Takamoa page on Cook Islands Christian Church site (the church that owns the college)",
+  "name": "Takamoa Theological College"
+ },
+ "00899b4b-918b-4733-8c69-e1eab5e44449": {
+  "url": "https://tekupenga.ac.nz/",
+  "evidence": "web search: official Te Kupenga site",
+  "name": "Te Kupenga"
+ },
+ "d4bf57a1-5a27-4082-bd31-bca8fa0db7cd": {
+  "url": "https://www.otago.ac.nz/christchurch/index.html",
+  "evidence": "web search: otago.ac.nz/christchurch is the University of Otago, Christchurch campus's own page on the parent university domain.",
+  "name": "University of Otago, Christchurch"
+ },
+ "beb603f3-c6ef-42d7-aea8-5214104c85b4": {
+  "url": "https://waikato.ac.nz/about/faculties-schools/management",
+  "evidence": "web search: Te Raupapa | Waikato Management School page on waikato.ac.nz.",
+  "name": "University of Waikato Waikato Management School"
+ },
+ "a3c444a4-a26f-442b-b906-d201231951cd": {
+  "url": "https://www.wgtn.ac.nz/som/about",
+  "evidence": "web search: school pages on wgtn.ac.nz/som (School of Management, formerly Victoria Management School) on the university domain.",
+  "name": "Victoria University of Wellington Victoria Management School"
+ },
+ "5fe5a3ba-af62-466a-916a-ac80b2a13d0d": {
+  "url": "https://www.yoobee.ac.nz/",
+  "evidence": "web search: yoobee.ac.nz is the site of Yoobee Colleges Limited, listed as provider website.",
+  "name": "Yoobee Colleges"
+ },
+ "30d1edd1-ff76-4ad5-8c17-5b3b306fd857": {
+  "url": "https://www.aapoly.edu.au/",
+  "evidence": "web search: Academies group brief and listings give www.aapoly.edu.au as the AAPoly site.",
+  "name": "Academies Australasia Polytechnic, AMI Education, AAPoly"
+ },
+ "dab7c310-3082-4b07-a62f-da686c16b644": {
+  "url": "https://www.aihe.sa.edu.au/",
+  "evidence": "web search: multiple listings give aihe.sa.edu.au as the Adelaide Institute of Higher Education site.",
+  "name": "Adelaide Institute of Higher Education Pty Ltd"
+ },
+ "ec6edf1a-faad-4a0f-85dc-9f0c15cafcb7": {
+  "url": "https://www.aibi.edu.au/",
+  "evidence": "web search: listings give www.aibi.edu.au as AIBI Higher Education's official site and aibi.edu.au contact domain.",
+  "name": "AIBI Higher Education, AIBI HE"
+ },
+ "0b3e63c4-4c5c-438e-b33d-d5ea1fbd5d58": {
+  "url": "https://aieinstitute.edu.au/about-us",
+  "evidence": "web search: aieinstitute.edu.au has AIE Institute About Us and Canberra campus pages.",
+  "name": "AIE Institute Limited"
+ },
+ "99f9f15e-0bfb-4be0-8bf6-cd3c4a714ff9": {
+  "url": "https://aih.edu.au/",
+  "evidence": "web search: aih.edu.au is the AIH Higher Education site with Sydney campus pages and student handbook.",
+  "name": "AIH Higher Education"
+ },
+ "a86f1960-a0a1-4d9a-b32e-5e0cf2fa8416": {
+  "url": "https://www.aim.com.au/",
+  "evidence": "web search: aim.com.au hosts AIM Business School content (Australian Institute of Management Education and Training).",
+  "name": "AIM Business School, Australian Institute of Management"
+ },
+ "a24cff4e-ba48-4afc-bd34-3ac6d681d585": {
+  "url": "https://www.aipc.net.au/about",
+  "evidence": "web search: aipc.net.au About page, site with AIPC CRICOS number matching TEQSA trading names.",
+  "name": "AIPC Professional, Australian Institute of Professional Counsellors, Australian Institute of Psychology, College of Leadership and Business"
+ },
+ "228adf19-60aa-47cb-9372-13d535278351": {
+  "url": "https://clgp.anu.edu.au",
+  "evidence": "web search: top result clgp.anu.edu.au is the college's own page on the ANU domain, with About and Contact pages.",
+  "name": "ANU College of Law, Governance and Policy"
+ },
+ "017f2144-7022-461c-aa84-ee7b092dadf9": {
+  "url": "https://apicollege.edu.au/",
+  "evidence": "web search: result titled 'Asia Pacific International College (APIC) - Homepage' at apicollege.edu.au, with its own Sydney campus page.",
+  "name": "Asia Pacific International College"
+ },
+ "efd3de2d-8654-4f22-bed1-f78187d53185": {
+  "url": "https://aipm.gov.au/",
+  "evidence": "web search: aipm.gov.au homepage and About page describe the Australian Institute of Police Management at North Head, Manly.",
+  "name": "Australian Institute of Police Management"
+ },
+ "410a66d7-c89f-47bc-854d-f31c790fa265": {
+  "url": "https://cbe.anu.edu.au/",
+  "evidence": "web search: cbe.anu.edu.au homepage and about pages returned as the ANU College of Business and Economics own site.",
+  "name": "Australian National University College of Business and Economics"
+ },
+ "d23ed9b5-8c33-4ebc-a5a5-9fcba2dcd5ee": {
+  "url": "https://apac.edu.au/",
+  "evidence": "web search: apac.edu.au pages (about us, homepage) returned as the Australian Performing Arts Conservatory site.",
+  "name": "Australian Performing Arts Conservatory"
+ },
+ "0a8bd99f-0e20-4d67-a6b1-83c5f950e60d": {
+  "url": "https://butlercollege.wa.edu.au/",
+  "evidence": "web search: butlercollege.wa.edu.au is the school's own site (about, contact, enrolments pages).",
+  "name": "Butler College"
+ },
+ "f5cce6fd-3a61-4e67-ae93-04cc296176fd": {
+  "url": "https://www.campion.edu.au/",
+  "evidence": "web search: campion.edu.au pages (about, our campus) are Campion College's own site.",
+  "name": "Campion College Australia"
+ },
+ "abb6b4a7-8161-486b-b367-e02f3b50845c": {
+  "url": "https://soad.cass.anu.edu.au/",
+  "evidence": "web search: ANU School of Art & Design (renamed from Canberra School of Art) site on soad.cass.anu.edu.au with history page.",
+  "name": "Canberra School of Art"
+ },
+ "5becf0c2-47bb-4331-9297-3929f08a7270": {
+  "url": "https://www.charteredaccountantsanz.com/",
+  "evidence": "web search: charteredaccountantsanz.com/about-us is the organisation's own site.",
+  "name": "Chartered Accountants Australia and New Zealand, Institute of Chartered Accountants in Australia"
+ },
+ "ff9aa708-8a48-4971-8bca-b86f2e90085e": {
+  "url": "https://www.torrens.edu.au/about/schools/chifley-business-school",
+  "evidence": "web search: official Chifley Business School page on Torrens University domain.",
+  "name": "Chifley Business School"
+ },
+ "63ad21fd-8215-4259-8f28-35c4819bb57e": {
+  "url": "https://www.cihe.edu.au/",
+  "evidence": "web search: www.cihe.edu.au/home returned as CIHE Australia (Crown Institute of Higher Education) own site.",
+  "name": "CIHE Australia, Crown Institute of Higher Education"
+ },
+ "106f28f2-4075-4d16-8c31-43e1f3583a22": {
+  "url": "https://www.collarts.edu.au/",
+  "evidence": "web search: collarts.edu.au about-us and campuses pages are Collarts' own site.",
+  "name": "Collarts"
+ },
+ "7afa9ab0-6e55-4291-9edc-6ce7187a29fe": {
+  "url": "https://www.curtincollege.edu.au/",
+  "evidence": "web search: curtincollege.edu.au homepage and about pages returned as Curtin College's own site.",
+  "name": "Curtin College"
+ },
+ "fd1c8527-8b32-4e48-981f-8feac47ca6c4": {
+  "url": "https://danfordhe.vic.edu.au/",
+  "evidence": "web search: site-restricted search returned danfordhe.vic.edu.au pages (About Us, Courses, Contact) titled Danford Higher Education.",
+  "name": "Danford Higher Education"
+ },
+ "fcccef34-c7d2-44fe-84f8-968e492f0208": {
+  "url": "https://www.deakin.edu.au/faculty-of-business-and-law/deakin-business-school",
+  "evidence": "web search: official Deakin Business School page on deakin.edu.au listing the Burwood campus.",
+  "name": "Deakin Business School"
+ },
+ "d0e91e59-079b-47fa-bfa6-adf9fb1db84c": {
+  "url": "https://www.eastern.edu.au",
+  "evidence": "web search: eastern.edu.au results (about-us, students) for Eastern College Australia.",
+  "name": "Eastern College Australia Limited (formerly Eastern College Australia Incorporated)"
+ },
+ "3508cf12-bb10-481b-8780-fa8b4dbeef2a": {
+  "url": "https://eca.edu.au",
+  "evidence": "web search: eca.edu.au (ECA Group) hosts College of Health Sciences brochures and Sydney campus pages.",
+  "name": "ECA College of Health Sciences"
+ },
+ "fcccf39a-aea7-484d-a98f-04f9e7df743c": {
+  "url": "https://ee.edu.au/",
+  "evidence": "web search: ee.edu.au results (About Us, Contact) describe Elite Education Institute, CRICOS 03390A.",
+  "name": "Elite Education Institute"
+ },
+ "f15ac3db-2211-41de-be29-749699cd1643": {
+  "url": "https://equals.edu.au/",
+  "evidence": "web search: equals.edu.au results (About, Contact, Registration) for EQUALS International Adelaide.",
+  "name": "EQUALS International"
+ },
+ "3ba64369-5b4f-4ef6-b504-78812c62912c": {
+  "url": "https://www.eynesbury.edu.au/",
+  "evidence": "web search: eynesbury.edu.au results (About, History, Campus) for Eynesbury College Adelaide.",
+  "name": "Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury"
+ },
+ "74944f3e-5644-4482-8bc8-f7395bfac481": {
+  "url": "https://gatewaycollege.edu.au/",
+  "evidence": "web search: gatewaycollege.edu.au pages (about us, Sydney Campus) for Gateway Business College.",
+  "name": "Gateway Business College"
+ },
+ "40ac655e-dcd3-4ef7-9da2-30e70e9afb13": {
+  "url": "https://www.governanceinstitute.com.au/",
+  "evidence": "web search: governanceinstitute.com.au pages (board, annual reports) for Governance Institute of Australia.",
+  "name": "Governance Institute of Australia, Chartered Secretaries Australia Ltd"
+ },
+ "31afa14a-5352-4cc8-8fbc-088615b0a321": {
+  "url": "https://www.griffith.edu.au/griffith-business-school",
+  "evidence": "web search: official Griffith Business School pages on griffith.edu.au.",
+  "name": "Griffith Business School"
+ },
+ "49d4d1e4-ce62-4694-86fb-e4aae16916b7": {
+  "url": "https://www.griffithcollege.edu.au/",
+  "evidence": "web search: griffithcollege.edu.au About page says Griffith College is governed by QIBT Pty Ltd.",
+  "name": "Griffith College, QIBT"
+ },
+ "eeb7ed3d-15ab-46c1-889b-c626f8ef7417": {
+  "url": "https://harveyag.wa.edu.au/",
+  "evidence": "web search: harveyag.wa.edu.au homepage and college history/handbook pages are the college's own site.",
+  "name": "Harvey Agricultural College (former)"
+ },
+ "40fd47c3-ae33-432d-8c7e-0b36fef5603a": {
+  "url": "https://ichm.edu.au/",
+  "evidence": "web search: ichm.edu.au was the top result and is the International College of Hotel Management's own site.",
+  "name": "ICHM"
+ },
+ "c2b3f7d3-f1fe-47b7-b331-05cc49368596": {
+  "url": "https://ihm.edu.au/",
+  "evidence": "web search: ihm.edu.au pages (Melbourne campuses, about us) are the Institute of Health & Management (IHM Australia) own site.",
+  "name": "IHM Australia"
+ },
+ "33c927ed-84d1-4409-ad7f-d5a282fe10bd": {
+  "url": "https://iia.org.au/",
+  "evidence": "web search: iia.org.au is the Institute of Internal Auditors Australia (IIA-Australia) own site.",
+  "name": "IIA-Australia"
+ },
+ "6d883ba0-50b9-4808-bb52-5dc7a81d56a3": {
+  "url": "https://icb.qld.edu.au/",
+  "evidence": "web search: icb.qld.edu.au is the Islamic College of Brisbane's own site (Karawatha, Logan area).",
+  "name": "Islamic College of Brisbane"
+ },
+ "deb15a6a-67b8-4a29-9739-6dc8d2d602d5": {
+  "url": "https://isn.edu.au/",
+  "evidence": "web search: isn.edu.au is the ISN Psychology own site with Melbourne campuses and courses.",
+  "name": "ISN Psychology Pty Ltd"
+ },
+ "d3498781-513c-47c9-8300-f3ec5073948c": {
+  "url": "https://jcu.edu.au/smd/dentistry",
+  "evidence": "web search: jcu.edu.au dentistry page returned for JCU Discipline of Dentistry (own page on parent university site)",
+  "name": "James Cook University Discipline of Dentistry"
+ },
+ "e2dc2743-d6e3-4192-b555-1e9f424f3bbd": {
+  "url": "https://www.jazz.qld.edu.au/",
+  "evidence": "web search: jazz.qld.edu.au 'The JMI Story'/'about JMI' pages for Jazz Music Institute Bowen Hills Brisbane",
+  "name": "Jazz Music Institute"
+ },
+ "dc9081cf-95f6-4536-ae5f-52c54e4dd638": {
+  "url": "https://jcsmr.anu.edu.au/",
+  "evidence": "web search: 'Welcome to the John Curtin School of Medical Research' on anu.edu.au subdomain (school of ANU)",
+  "name": "John Curtin School of Medical Research"
+ },
+ "cd4fc22c-bd40-4df0-b888-55f08614ef58": {
+  "url": "https://ji.edu.au",
+  "evidence": "web fetch: ji.edu.au names Australian National Institute of Technology Pty Ltd t/a Johnston Institute, Level 5A 333 Queen St Melbourne, CRICOS 04486G; matches TEQSA trading name",
+  "name": "Johnston Institute"
+ },
+ "187ff93f-859b-4a63-bf4c-e7fbef4c4970": {
+  "url": "https://www.kbs.edu.au/",
+  "evidence": "web search: kbs.edu.au about-us/why-kbs/brochure pages for Kaplan Business School",
+  "name": "Kaplan Business School Pty Limited"
+ },
+ "b2d83da8-82a7-4e4a-be77-d359b00d4830": {
+  "url": "https://kent.edu.au",
+  "evidence": "web search: kent.edu.au 'Kent Institute Australia' homepage; Sydney 10 Barrack St; TEQSA trading names Kent Institute Australia / Kent Institute of Business and Technology",
+  "name": "Kent Institute Australia, Kent Institute of Business and Technology"
+ },
+ "e01d2b8e-51ce-463c-b189-be7d6e6d2b76": {
+  "url": "https://koi.edu.au/",
+  "evidence": "web search: koi.edu.au/about-us/about-koi 'King's Own Institute is a leading private institution in central Sydney'",
+  "name": "King's Own Institute"
+ },
+ "db7c22d2-53fc-4e25-ab8e-7784d0172c52": {
+  "url": "https://www.kollel.edu.au/",
+  "evidence": "web search: kollel.edu.au about-us page; TEQSA lists Kollel Academy of Advanced Jewish Education trading as Kollel Beth HaTalmud Yehuda Fishman Institute, Balaclava Melbourne",
+  "name": "Kollel Beth HaTalmud Yehuda Fishman Institute"
+ },
+ "91a38bdb-8be2-4557-b5a6-e13adba71a30": {
+  "url": "https://www.latrobecollegeaustralia.edu.au/",
+  "evidence": "web search: latrobecollegeaustralia.edu.au is La Trobe's pathway college on Melbourne campus; result states it was previously known as La Trobe Melbourne and renamed La Trobe College Australia (same institution)",
+  "name": "La Trobe Melbourne, La Trobe College Australia"
+ },
+ "54693ce6-e887-4779-9aba-de7fca703d06": {
+  "url": "https://lcimelbourne.edu.au/",
+  "evidence": "web search: lcimelbourne.edu.au pages (meet our students) for LCI Melbourne, 150 Oxford St Collingwood",
+  "name": "LCI Melbourne"
+ },
+ "167b7599-fd3b-4004-9deb-7a0379876fe1": {
+  "url": "https://www.cordonbleu.edu/adelaide/en",
+  "evidence": "web search: cordonbleu.edu/adelaide official Le Cordon Bleu Australia Adelaide (Regency Park) page",
+  "name": "Le Cordon Bleu Australia"
+ },
+ "9e8fe360-b227-4198-bbfc-b01624ead485": {
+  "url": "https://www.leocussen.edu.au/",
+  "evidence": "web search: leocussen.edu.au about-us pages for Leo Cussen Centre for Law, Melbourne",
+  "name": "Leo Cussen Centre for Law"
+ },
+ "b73dbbf9-9932-43ca-9377-4c404b1d9a2c": {
+  "url": "https://www.lincolnau.nsw.edu.au",
+  "evidence": "web search: lincolnau.nsw.edu.au 'Lincoln Institute of Higher Education (LIHE) trading as Lincoln Education Australia (LEA)', TEQSA PRV14352 CRICOS 04097J",
+  "name": "Lincoln Education Australia"
+ },
+ "ca867463-f702-4fdf-a252-8117058ed760": {
+  "url": "https://lyons.edu.au",
+  "evidence": "web fetch: lyons.edu.au shows Lyons College, Level 4/303 Collins St Melbourne, CRICOS 03578M (matches search listings)",
+  "name": "Lyons College"
+ },
+ "132db435-01bf-4008-aa43-0d5a50a10ff4": {
+  "url": "https://melbourne-free-university.org",
+  "evidence": "web search: melbourne-free-university.org/about, site describes Melbourne Free University",
+  "name": "Melbourne Free University"
+ },
+ "30832486-3436-416c-9f67-1f4477cdf06f": {
+  "url": "https://www.deakincollege.edu.au/",
+  "evidence": "web search: MIBT (Melbourne Institute of Business and Technology Pty Ltd) renamed Deakin College per Deakin news release and TEQSA trading name; deakincollege.edu.au is its site",
+  "name": "Melbourne Institute of Business and Technology, MIBT, Deakin College"
+ },
+ "71d1f6c5-215e-497e-b52c-a5399e86152c": {
+  "url": "https://www.lihe.edu.au",
+  "evidence": "web fetch: lihe.edu.au footer 'Copyright Lead Institute of Higher Education', TEQSA PRV14389, Level 1 37-39 George St Parramatta (matches TEQSA address)",
+  "name": "Lead Institute of Higher Education"
+ },
+ "e46a8486-6c8b-4901-a244-b9cb2c001c81": {
+  "url": "https://www.miecat.org.au",
+  "evidence": "web search: search results for The MIECAT Institute Inc. (formerly Melbourne Institute for Experiential and Creative Arts Therapy) list www.miecat.org.au as its official website (direct fetch failed on DNS error)",
+  "name": "MIECAT"
+ },
+ "e94d91b9-43cd-4f1a-85b8-73ac207e9507": {
+  "url": "https://monaro.edu.au",
+  "evidence": "web search/fetch: sister-brand page on ssbt.edu.au (Monaro Education Pty Ltd group) points visitors to monaro.edu.au for Monaro Higher Education; TEQSA lists Monaro Education Pty Limited t/a Monaro Higher Education",
+  "name": "Monaro Higher Education"
+ },
+ "ae39d35c-3835-42cd-ab93-89cf1929852c": {
+  "url": "https://www.monashcollege.edu.au",
+  "evidence": "web search: monashcollege.edu.au pages (Getting to campus, Study with us, Docklands campus news) are Monash College's own site",
+  "name": "Monash College"
+ },
+ "16a3d434-7828-4fb7-8e62-a5bd9eaf6ce7": {
+  "url": "https://www.monash.edu/medicine/translational/about",
+  "evidence": "web search: monash.edu pages state Central Clinical School was renamed School of Translational Medicine on 1 March 2024 (same unit, old URL monash.edu/medicine/ccs/about)",
+  "name": "Monash University Central Clinical School"
+ },
+ "52d4ef08-bd4d-42d4-b44f-c0eb07d7bb5e": {
+  "url": "https://www.monash.edu/medicine/ehcs",
+  "evidence": "web search: Eastern Health Clinical School home page on monash.edu, school of Monash Faculty of Medicine, Nursing and Health Sciences",
+  "name": "Monash University Eastern Health Clinical School"
+ },
+ "f957681c-8e1d-4588-9797-e5209bf1fee0": {
+  "url": "https://www.monash.edu/medicine/rural-health/locations/gippsland",
+  "evidence": "web search: Monash pages show the Gippsland Medical School graduate-entry program continues as Monash Rural Health (Gippsland/Churchill); successor page on monash.edu",
+  "name": "Monash University Gippsland Medical School"
+ },
+ "15c010be-4e9a-48fc-aec5-e1bffbe0fac3": {
+  "url": "https://www.monash.edu/irt",
+  "evidence": "web search: Monash Institute of Railway Technology's own site on monash.edu (about, contact pages, Clayton campus)",
+  "name": "Monash University Institute of Railway Technology"
+ },
+ "0f55041c-449c-4ffc-b108-9b4856046472": {
+  "url": "https://www.monash.edu/medicine/scs",
+  "evidence": "web search: monash.edu pages state Southern Clinical School was renamed School of Clinical Sciences at Monash Health (est. 2002, renamed 2015); same unit",
+  "name": "Monash University Southern Clinical School"
+ },
+ "fedd472a-d51b-4687-9f4c-2b96ec8dcf16": {
+  "url": "https://macc.nsw.edu.au",
+  "evidence": "web search: macc.nsw.edu.au is the college's own site (Headmaster's welcome, annual reports, our distinctives)",
+  "name": "Mount Annan Christian College"
+ },
+ "71fe3df4-e8cc-4a1f-b37f-23041406e565": {
+  "url": "https://www.kaplan.edu.au/pathways/",
+  "evidence": "web search: Kaplan Australia/NZ site (kaplan.edu.au) pathways page 'Who Are We?' covers Kaplan Pathways incl. Murdoch College; Murdoch University news confirms Murdoch College operated by Kaplan",
+  "name": "Murdoch College, KAPLAN INTERNATIONAL PATHWAYS, Kaplan International College Adelaide, Kaplan Higher Education, University of Adelaide College, Kaplan Professional"
+ },
+ "23a6998b-6da6-4bef-8084-1afe693bb468": {
+  "url": "https://www.naps.edu.au",
+  "evidence": "web search: naps.edu.au pages (why choose NAPS, blog, news) are National Academy of Professional Studies' own site; matches TEQSA PRV14303 listing",
+  "name": "National Academy of Professional Studies (NAPS)"
+ },
+ "9007104c-d6d7-49a9-bc09-7606e6780b9e": {
+  "url": "https://www.nida.edu.au",
+  "evidence": "web search: nida.edu.au is NIDA's own site (about us, news)",
+  "name": "National Institute of Dramatic Art, NIDA"
+ },
+ "ff868e5d-02d5-4b86-91cb-810dcf6f91e8": {
+  "url": "https://www.nioda.org.au",
+  "evidence": "web search: nioda.org.au is the National Institute of Organisation Dynamics Australia's own site (course guide, our history)",
+  "name": "National Institute of Organisation Dynamics Australia"
+ },
+ "4a90b73b-c478-4df3-a573-3492719b0e67": {
+  "url": "https://www.cdu.edu.au",
+  "evidence": "web search: Northern Territory University became Charles Darwin University (1 Jan 2004 after merger with Centralian College); cdu.edu.au history page (successor, defunct as NTU)",
+  "name": "Northern Territory University"
+ },
+ "224a92d5-4df8-4692-b7d7-bdf9c5094ed1": {
+  "url": "https://about.csu.edu.au/locations/campuses/orange",
+  "evidence": "web search: CSU's own history page says Charles Sturt University's Orange campus began as Orange Agricultural College (1973) and was absorbed via Univ of Sydney into CSU; successor campus page",
+  "name": "Orange Agricultural College"
+ },
+ "33f8d163-9b75-41ff-a36e-0c4ed2363f58": {
+  "url": "https://www.tafensw.edu.au/digital/why-tafe-digital/about-us",
+  "evidence": "web search: tafensw.edu.au page says TAFE Digital combines OTEN, TAFEnow and TAFE Online; OTEN rebranded TAFE Digital in 2018 (same TAFE NSW service)",
+  "name": "OTEN"
+ },
+ "9605fe25-1d1a-463b-a5bb-1b95d2ad515c": {
+  "url": "https://www.ozford.edu.au",
+  "evidence": "web search: site's own pages (ozford.edu.au/about, pre-enrolment guide) list Website https://www.ozford.edu.au for Ozford Institute of Higher Education, 333 Queen St Melbourne",
+  "name": "Ozford Institute of Higher Education"
+ },
+ "7feb1cfb-21e5-4561-88b2-790c5dc071fb": {
+  "url": "https://saibt.sa.edu.au",
+  "evidence": "web search: TEQSA lists Online Institute of Higher Education Pty Ltd (formerly South Australian Institute of Business and Technology) with trading names Path Forward and SAIBT; saibt.sa.edu.au is SAIBT's own site",
+  "name": "Path Forward Institute of Higher Education, South Australian Institute of Business and Technology"
+ },
+ "aa776203-20c4-4574-bcc5-2d9a186498a8": {
+  "url": "https://psc.edu.au",
+  "evidence": "web search: psc.edu.au is the college's own site, states PSC Creative College (formerly Photography Studies College), South Melbourne",
+  "name": "Photography Studies College"
+ },
+ "f04998fd-08e0-41e4-b3dc-eb014e648406": {
+  "url": "https://pia.edu.au",
+  "evidence": "web search: pia.edu.au own site (about-pia, courses) for Polytechnic Institute Australia, 233 Castlereagh St Sydney, info@pia.edu.au; TEQSA lists trading name Australian Polytechnic Institute",
+  "name": "Polytechnic Institute Australia, Australian Polytechnic Institute"
+ },
+ "bd63028d-232a-42b9-8564-e0c1f5127013": {
+  "url": "https://psc.edu.au",
+  "evidence": "web search: psc.edu.au is own site of PSC Creative College (formerly Photography Studies College), Melbourne",
+  "name": "PSC Creative College, Photography Studies College (Melbourne), Photography Studies College"
+ },
+ "b565487e-7e44-4bff-a2c1-9be3ef848720": {
+  "url": "https://www.griffith.edu.au/arts-education-law/queensland-college-art-design",
+  "evidence": "web search: Griffith University's own QCAD page (college renamed from Queensland College of Art, part of Griffith)",
+  "name": "Queensland College of Art and Design"
+ },
+ "cc27de16-7e1b-4345-a9ef-38a7d7bd40c3": {
+  "url": "https://www.griffith.edu.au/arts-education-law/queensland-conservatorium",
+  "evidence": "web search: Griffith University's own Queensland Conservatorium page",
+  "name": "Queensland Conservatorium Griffith University"
+ },
+ "3d6ce2e2-e23e-4a57-bcff-da1d983c2d85": {
+  "url": "https://qut.edu.au/about/faculty-of-engineering/school-of-civil-and-environmental-engineering",
+  "evidence": "web search: QUT's own School of Civil and Environmental Engineering page; eprints.qut.edu.au lists the earlier School of Civil Engineering & Built Environment as past school, successor accepted",
+  "name": "Queensland University of Technology Civil Engineering and Built Environment School"
+ },
+ "d661453d-d90b-445d-9a50-5d17316dae33": {
+  "url": "https://research.qut.edu.au/medrad",
+  "evidence": "web search: QUT's own Medical Radiation Sciences research group page (also QUT courses in medical imaging/radiation therapy)",
+  "name": "Queensland University of Technology Medical Radiation Sciences"
+ },
+ "51c37a65-3e5c-4a1a-b6d7-e064093b5079": {
+  "url": "https://www.rmit.edu.au/about/schools-colleges/college-of-business-and-law",
+  "evidence": "web search: RMIT's own College of Business and Law page (College of Business renamed/merged with law)",
+  "name": "RMIT University College of Business"
+ },
+ "179e4c74-8f7b-41cd-a4b0-d6e69cbaf8dc": {
+  "url": "https://www.rmit.edu.au/study-with-us/health-science/dental-studies",
+  "evidence": "web search: RMIT's own Dental studies page",
+  "name": "RMIT University Discipline of Dental Studies"
+ },
+ "f679a23b-ef51-4d0c-9933-cdb2acaa1518": {
+  "url": "https://www.rmit.edu.au/about/schools-colleges/college-of-business-and-law/research",
+  "evidence": "web search: RMIT's own College of Business and Law research page",
+  "name": "RMIT University Research at Business"
+ },
+ "615d3f7d-885c-4557-aa9b-13f8680ddb87": {
+  "url": "https://www.adelaide.edu.au/campuses/roseworthy",
+  "evidence": "web search: University of Adelaide page; Roseworthy Agricultural College merged into University of Adelaide in 1991 and is now its Roseworthy Campus (university archives lists it as related institution)",
+  "name": "Roseworthy Agricultural College"
+ },
+ "f8f96649-4378-4987-9ee7-97256fbfec93": {
+  "url": "https://www.navy.gov.au/about-navy/recruit-school-naval-college/royal-australian-naval-college",
+  "evidence": "web search: official Royal Australian Navy (navy.gov.au) page for the Royal Australian Naval College at HMAS Creswell",
+  "name": "Royal Australian Naval College, HMAS Creswell"
+ },
+ "b83d08fc-58fb-4085-af71-0763177fc1f9": {
+  "url": "https://www.uwa.edu.au/rcswa",
+  "evidence": "web search: UWA's own Rural Clinical School of Western Australia site, with Busselton site page",
+  "name": "Rural Clinical School of Western Australia"
+ },
+ "b0e65e24-6c05-4085-b13c-034ac2938a33": {
+  "url": "https://scei-he.edu.au",
+  "evidence": "fetched page: Southern Cross Education Institute - Higher Education, TEQSA registered HE provider; linked from scei.edu.au and VTAC",
+  "name": "Southern Cross Education Institute (Higher Education) Pty Ltd"
+ },
+ "7efc4367-8c98-4c65-b13d-65376a4384d8": {
+  "url": "https://www.sci.edu.au",
+  "evidence": "fetched page: Southern Cross Institute (SCI), private HE provider Parramatta Sydney, TEQSA PRV14353",
+  "name": "Southern Cross Institute"
+ },
+ "cc804b57-de4d-4f11-960d-2882413426e1": {
+  "url": "https://stanleycollege.edu.au",
+  "evidence": "fetched page: Stanley College, Perth WA; marketing PDF on info.stanleycollege.edu.au",
+  "name": "Stanley College"
+ },
+ "a51d6ed7-1bcf-4729-a292-62632d0b2361": {
+  "url": "https://swinburne.edu.au/study/find-a-course/film-television",
+  "evidence": "web search: Swinburne Film and Television School now operates as Swinburne School of Film and Television; own page on Swinburne site (successor, same school)",
+  "name": "Swinburne Film and Television School"
+ },
+ "c8a21a4c-8b0d-44cb-85e1-e09746718fb3": {
+  "url": "https://www.sydneycommunitycollege.edu.au",
+  "evidence": "web search: site listed in results for Sydney Community College (Rozelle), about/faq pages on that domain",
+  "name": "Sydney Community College"
+ },
+ "5a2de7fb-1f38-40dc-a9f3-a6def3f8351b": {
+  "url": "https://sydneyfilmschool.edu.au/",
+  "evidence": "fetched page: Sydney Film School, 242 Young St Waterloo (not Redfern); now part of Collarts",
+  "name": "Sydney Film School"
+ },
+ "51dfc216-47a6-46c0-adcd-7ff45baaca7b": {
+  "url": "https://sistc.nsw.edu.au/",
+  "evidence": "web search: TEQSA lists Australia Advance Education Group trading as Sydney International School of Technology and Commerce; sistc.nsw.edu.au has its courses/apply pages",
+  "name": "Sydney Global School of Technology and Commerce, Sydney International School of Technology and Commerce"
+ },
+ "e926281e-6a62-4714-abb1-e02f1f859981": {
+  "url": "https://sibt.nsw.edu.au/",
+  "evidence": "fetched page: Sydney Institute of Business and Technology (SIBT), diplomas pathway to Western Sydney University",
+  "name": "Sydney Institute of Business and Technology"
+ },
+ "f7308864-dea3-45af-920b-f2dc64b64f53": {
+  "url": "https://www.sitcm.edu.au",
+  "evidence": "fetched page: Sydney Institute of Traditional Chinese Medicine (SITCM); listed as official website in provider directory",
+  "name": "Sydney Institute of Traditional Chinese Medicine"
+ },
+ "cf6e89fb-a13c-4673-867b-5574be986aa1": {
+  "url": "https://www.sydneymet.edu.au",
+  "evidence": "fetched page: Sydney Metropolitan Institute of Technology (Sydney Met), IHE in Sydney",
+  "name": "Sydney Met"
+ },
+ "47273623-6965-40d3-bba8-ca4b8b740432": {
+  "url": "https://spi.nsw.edu.au/",
+  "evidence": "fetched page: Sydney Polytechnic Institute (SPI), IHE Sydney",
+  "name": "Sydney Polytechnic Institute"
+ },
+ "947abc1f-d402-4a5a-8c2a-f58a7e7ee473": {
+  "url": "https://sums.aicsa.org.au",
+  "evidence": "web search: Wikipedia infobox and site content show this is the Sydney University Musical Society's own site (student choir, not a course provider)",
+  "name": "Sydney University Musical Society"
+ },
+ "f8059315-e38d-467e-8b97-b46bac97869d": {
+  "url": "https://tabor.edu.au",
+  "evidence": "web search: Tabor College Australia, Millswood Adelaide; domain used for its learning portal and staff emails",
+  "name": "Tabor, Tabor Adelaide"
+ },
+ "c921ae95-bc87-421d-a372-1370c462e3b5": {
+  "url": "https://tafeqld.edu.au/goldcoast",
+  "evidence": "web search: TAFE Queensland's own Gold Coast page (TAFE Gold Coast is now part of TAFE Queensland)",
+  "name": "TAFE Gold Coast"
+ },
+ "e4307759-561e-4116-b80b-41f89bfd9c21": {
+  "url": "https://www.tafensw.edu.au/locations/illawarra/wollongong",
+  "evidence": "web search: TAFE NSW own Illawarra/Wollongong campus page; Illawarra Institute is part of TAFE NSW",
+  "name": "TAFE NSW Illawarra"
+ },
+ "2c378188-46ac-44d7-8d6a-9ce8f11ce94a": {
+  "url": "https://tafeqld.edu.au/courses/study-locations/greater-brisbane/index.html",
+  "evidence": "web search: TAFE Queensland own Greater Brisbane page; TAFE Queensland Brisbane is a region of TAFE Queensland",
+  "name": "TAFE Queensland Brisbane"
+ },
+ "bb7b9ee9-6da3-421b-bd39-09410e98ae54": {
+  "url": "https://tafeqld.edu.au/",
+  "evidence": "TAFE Queensland East Coast region merged into TAFE Queensland (no separate RTO); web search shows tafeqld.edu.au is the official successor site",
+  "name": "TAFE Queensland East Coast"
+ },
+ "1fd5ebd9-8bcb-49c7-8d3e-566a120fa74f": {
+  "url": "https://tafeqld.edu.au/",
+  "evidence": "TAFE Queensland North region is part of TAFE Queensland (no separate RTO); search shows tafeqld.edu.au is the official site",
+  "name": "TAFE Queensland North"
+ },
+ "c032280e-00b9-473e-a5a0-1a8c25cc2cca": {
+  "url": "https://tafeqld.edu.au/",
+  "evidence": "TAFE Queensland South West region is part of TAFE Queensland; official site tafeqld.edu.au (successor)",
+  "name": "TAFE Queensland South West"
+ },
+ "31cf1e99-5d5d-462d-8f74-e3535881f15d": {
+  "url": "https://tafensw.edu.au/locations/south-western-sydney/liverpool",
+  "evidence": "web search: SWSi TAFE Liverpool campus/Education and Training Centre now under TAFE NSW official site, Liverpool location page",
+  "name": "TAFE SWSi Education and Training Centre"
+ },
+ "21a40fac-90c2-420e-8b67-e8d66576106b": {
+  "url": "https://tauondi.sa.edu.au/",
+  "evidence": "web search: official site of Tauondi Aboriginal College, Port Adelaide, hosts 2026 student handbook and study pages",
+  "name": "Tauondi College"
+ },
+ "2a667eda-38d1-42fd-add7-1fd01ce50cce": {
+  "url": "https://www.texila.edu.au",
+  "evidence": "fetched page: Texila College Australia, Melbourne with Pakenham campus, Bachelor of Business",
+  "name": "Texila College Australia"
+ },
+ "ad11c481-25f3-4093-a8f5-172833a63eae": {
+  "url": "https://www.acc.sa.edu.au",
+  "evidence": "fetched page: Australian Chiropractic College, Adelaide, Bachelor of Chiropractic",
+  "name": "The Australian Chiropractic College"
+ },
+ "3cdb4c69-041e-46c6-82f1-47de92167db7": {
+  "url": "https://www.thefashioninstitute.com.au",
+  "evidence": "fetched page: The Fashion Institute, footer says registered business name of Whitecliffe Institute of Creative Arts and Technology Pty Ltd (Sydney)",
+  "name": "The Fashion Institute, Whitecliffe Institute of Creative Arts and Technology, Whitecliffe"
+ },
+ "61dc6a69-203f-4b6b-bca9-61dc876b6523": {
+  "url": "https://www.tiis.edu.au",
+  "evidence": "fetched page: TIIS site, Sydney campus listed; LinkedIn mentions tiis.edu.au",
+  "name": "The Institute of International Studies (TIIS)"
+ },
+ "8ecb6f5e-aa1e-45a4-80fa-f38316f1a790": {
+  "url": "https://www.metavision.edu.au",
+  "evidence": "fetched page: Metavision Institute, TEQSA-registered, Brisbane head office",
+  "name": "The Metavision Institute"
+ },
+ "f09386c8-a561-406f-b3e8-b829a255090b": {
+  "url": "https://www.taxinstitute.com.au/education",
+  "evidence": "web search: The Tax Institute's own site, Higher Education (HEPCO trading as The Tax Institute Higher Education) education page",
+  "name": "The Tax Institute Higher Education"
+ },
+ "3802cf2e-687b-4acb-915e-13c277cec608": {
+  "url": "https://www.think.edu.au/colleges",
+  "evidence": "web search: Think Education's own site lists Think Colleges, ACNT, SSNT as heritage colleges",
+  "name": "Think: Colleges, The Practice Wellbeing Centre, Think Education, Australasian College of Natural Therapies, Southern School of Natural Therapies"
+ },
+ "c69eae17-d920-4696-9c97-1306ef6ee96c": {
+  "url": "https://titan.edu.au",
+  "evidence": "fetched page: TITAN Higher Education, IIBIT AHE Pty Ltd, Adelaide Rundle Mall",
+  "name": "Titan Higher Education, IIBIT Australian Higher Education, IIBIT Australian Graduate School, Global Higher Education"
+ },
+ "30f90d33-64f2-4b22-91e0-3145e48e4dca": {
+  "url": "https://www.tocal.nsw.edu.au",
+  "evidence": "web search: Tocal College's own site (tocal.nsw.edu.au), Paterson campus pages",
+  "name": "Tocal College"
+ },
+ "de841778-d165-40b5-9e57-40b2bf68528f": {
+  "url": "https://top.edu.au/about-group/group-introduction/higher-education/",
+  "evidence": "web search: Top Education Group site; Top Education Institute is former name of Australian National Institute of Management and Commerce (IMC), per TEQSA trading names",
+  "name": "Top Education Institute, Australian National Institute of Management and Commerce"
+ },
+ "3fcd27fd-4ce2-4341-a8be-76b46c930054": {
+  "url": "https://tafeqld.edu.au/about/campus-locations/north-queensland/cairns",
+  "evidence": "web search: Tropical North Queensland TAFE merged 2013 into TAFE Queensland North, now TAFE Queensland; Cairns campus page on official site",
+  "name": "Tropical North Queensland TAFE"
+ },
+ "05efb6d0-dc2f-45df-91c0-6e3dcb6f46c1": {
+  "url": "https://ubss.edu.au",
+  "evidence": "web search: ubss.edu.au about-us page, Universal Business School Sydney, Group Colleges Australia",
+  "name": "Universal Business School Brisbane, Universal Business School Adelaide, Universal Business School Sydney (UBSS), Group Colleges Australia"
+ },
+ "31524a07-c7f8-438b-91d7-aa4b08882e81": {
+  "url": "https://www.uhe.edu.au",
+  "evidence": "web search: uhe.edu.au about page, Universal Higher Education Melbourne, Queen Street",
+  "name": "Universal Higher Education"
+ },
+ "33accd2d-c4d8-403b-94df-124554a20171": {
+  "url": "https://www.canberra.edu.au/future-students/study-at-uc/study-areas/health/nursing",
+  "evidence": "web search: University of Canberra's own nursing study area page",
+  "name": "University of Canberra Discipline of Nursing"
+ },
+ "0a3f0868-fc69-4f32-aa99-bf251bbeac0b": {
+  "url": "https://www.unsw.edu.au/law-justice",
+  "evidence": "web search: UNSW's own Law & Justice faculty site (renamed from UNSW Law School)",
+  "name": "University of New South Wales Law School"
+ },
+ "8144b4c7-08a5-4157-99d2-ef61226d1cc0": {
+  "url": "https://www.unsw.edu.au/law-justice/our-research/centres-and-institutes/network-interdisciplinary-studies-law",
+  "evidence": "web search: UNSW Law & Justice page for Network for Interdisciplinary Studies of Law",
+  "name": "University of New South Wales Network for Interdisciplinary Studies of Law"
+ },
+ "1fbacdc2-e864-4371-8d6b-9075793ea3a2": {
+  "url": "https://wrl.unsw.edu.au",
+  "evidence": "web search: UNSW WRL own site, also listed at unsw.edu.au/research/wrl",
+  "name": "University of New South Wales Water Research Laboratory"
+ },
+ "39c02d61-4a63-4d94-99fb-83b128ce30b5": {
+  "url": "https://www.sydney.edu.au/china-studies-centre",
+  "evidence": "web search: University of Sydney China Studies Centre page on sydney.edu.au",
+  "name": "University of Sydney China Studies Centre"
+ },
+ "07590bbe-b93f-4d76-8162-cda8783c0d7a": {
+  "url": "https://www.sydney.edu.au/business/schools/school-of-finance.html",
+  "evidence": "web search: Sydney Business School page; Discipline of Finance now presented as School of Finance (same unit, renamed)",
+  "name": "University of Sydney Discipline of Finance"
+ },
+ "909f09ea-24a9-4778-98c2-12a9f79909a3": {
+  "url": "https://www.sydney.edu.au/business/schools/school-of-work-and-organisational-studies.html",
+  "evidence": "web search: sydney.edu.au page; Discipline of WOS now named School of Work and Organisational Studies (same unit, renamed)",
+  "name": "University of Sydney Discipline of Work and Organisational Studies"
+ },
+ "7b97fc19-4967-4d95-a6e8-f030aee97c26": {
+  "url": "https://www.sydney.edu.au/vet-hospital/about-us/locations/camden.html",
+  "evidence": "web search: University Veterinary Teaching Hospital Camden page on sydney.edu.au",
+  "name": "University of Sydney Veterinary Centre Camden"
+ },
+ "e0a10d1b-2c0f-4cdb-990e-07b53ebf9cb9": {
+  "url": "https://www.utas.edu.au/rural-clinical-school",
+  "evidence": "web search: UTAS Rural Clinical School, Burnie campus, utas.edu.au",
+  "name": "University of Tasmania Rural Clinical School"
+ },
+ "bae65aa2-da73-49cc-9f24-27a2dadb3408": {
+  "url": "https://uwa.edu.au/schools/business/accounting-and-finance",
+  "evidence": "web search: UWA Business School Accounting and Finance page on uwa.edu.au",
+  "name": "University of Western Australia Discipline of Accounting and Finance"
+ },
+ "8b3dfe10-4ded-417d-a152-878bafc4861b": {
+  "url": "https://www.westernsydney.edu.au/disciplines/marketing-international-business-hospitality-and-sports-management",
+  "evidence": "web search: Western Sydney University page; academic program now named Marketing, International Business, Hospitality and Sports Management (successor of UWS program)",
+  "name": "University of Western Sydney Academic Program of Marketing and International Business"
+ },
+ "26def607-3c04-44f1-9e29-9436cebdf3be": {
+  "url": "https://www.unsw.edu.au/arts-design-architecture/our-schools/art-design",
+  "evidence": "web search: UNSW Art & Design school page on unsw.edu.au (also artdesign.unsw.edu.au)",
+  "name": "UNSW Art & Design"
+ },
+ "bf46f916-809a-48c4-b717-f4cad1d03a9e": {
+  "url": "https://www.unswcollege.edu.au",
+  "evidence": "web search: UNSW College own site unswcollege.edu.au, owned by UNSW",
+  "name": "UNSW College"
+ },
+ "31654838-44f3-4020-978b-c9f5183ebc9c": {
+  "url": "https://business.uq.edu.au",
+  "evidence": "web search: UQ Business School official site business.uq.edu.au",
+  "name": "UQ Business School"
+ },
+ "872e02ff-ab3b-4536-ae52-5cf39065ac6e": {
+  "url": "https://utscollege.edu.au",
+  "evidence": "web search: utscollege.edu.au is UTS College (formerly Insearch Limited) own domain",
+  "name": "UTS College, INSEARCH Limited"
+ },
+ "844711a2-b550-4c89-b977-c677b1457dd8": {
+  "url": "https://science.unimelb.edu.au/about/our-locations/creswick",
+  "evidence": "web search: Victorian School of Forestry merged into University of Melbourne; site is now its Creswick campus (successor, same site); page found is creswick campus walking tour on unimelb",
+  "name": "Victorian School of Forestry"
+ },
+ "c134616a-bdf8-41d1-bf27-63f23367821d": {
+  "url": "https://www.police.vic.gov.au/police-officer-training",
+  "evidence": "web search: Victoria Police official page for Victoria Police Academy (Glen Waverley)",
+  "name": "Victoria Police Academy"
+ },
+ "a5d9c0a3-5db2-4a42-827e-2c396ddac52e": {
+  "url": "https://www.vu.edu.au/business",
+  "evidence": "web search: VU Business School on vu.edu.au; College of Business now VU Business School (successor)",
+  "name": "Victoria University College of Business"
+ },
+ "566d3cd4-e8be-4ff6-91fc-25cd38dd645d": {
+  "url": "https://www.vu.edu.au/about-vu/teaching-colleges-schools/college-of-arts-business-law-education-it/victoria-law-school",
+  "evidence": "web search: Victoria Law School on vu.edu.au; College of Law and Justice is older name (successor)",
+  "name": "Victoria University College of Law and Justice"
+ },
+ "de706b44-3403-4e1b-a563-eae12ca9edb3": {
+  "url": "https://www.vit.edu.au",
+  "evidence": "web search: vit.edu.au/who-we-are is VIT own site",
+  "name": "(VIT) Victorian Institute of Technology"
+ },
+ "3ff02b8a-b8e8-47f0-a4f5-d6027b873f33": {
+  "url": "https://internationalcollege.westernsydney.edu.au/",
+  "evidence": "web search: WSU International College own site on westernsydney.edu.au subdomain",
+  "name": "Western Sydney University International College"
+ },
+ "ab57c3e9-e4ac-42aa-8a55-d708a519aaa6": {
+  "url": "https://www.whitehouse-design.edu.au",
+  "evidence": "web search: whitehouse-design.edu.au/about is Whitehouse Institute of Design own site",
+  "name": "Whitehouse Institute of Design, Australia"
+ }
+}

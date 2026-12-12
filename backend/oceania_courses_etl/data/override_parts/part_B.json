@@ -1,0 +1,25 @@
+{"found": {
+"40": {"url": "https://clgp.anu.edu.au", "evidence": "web search: top result clgp.anu.edu.au is the college's own page on the ANU domain, with About and Contact pages."},
+"44": {"url": "https://apicollege.edu.au/", "evidence": "web search: result titled 'Asia Pacific International College (APIC) - Homepage' at apicollege.edu.au, with its own Sydney campus page."},
+"46": {"url": "https://www.une.edu.au/campus-life/une-accommodation/colleges/austin", "evidence": "web search: official UNE page for Austin College on the parent university domain une.edu.au."},
+"55": {"url": "https://aipm.gov.au/", "evidence": "web search: aipm.gov.au homepage and About page describe the Australian Institute of Police Management at North Head, Manly."}
+},
+"not_found": {
+"37": "only registry/aggregator listings in results; no own site shown",
+"38": "domain seen only in a third-party listing; not confirmed",
+"39": "centre is part of JCU/AITHM; no own official page identified in results",
+"41": "domain seen only in aggregator listing; not confirmed",
+"42": "domain seen only in directory listings; likely historical/merged; not confirmed",
+"43": "only registry/aggregator listings; no own site shown",
+"45": "only registry/aggregator listings; no own site shown",
+"47": "domain seen only in a VTAC listing; not confirmed",
+"48": "no own site in results",
+"49": "only aggregator listings (Leaders Institute); no own site shown",
+"50": "historical program of AIS; no own site",
+"51": "only directory listings; no own site shown",
+"52": "disbanded 2019; no official site",
+"53": "renamed Australian Guild of Education; domain only from Wikipedia infobox; not confirmed",
+"54": "only aggregator listings; no own site shown",
+"56": "only registry/aggregator listings; no own site shown",
+"57": "domain seen only in a third-party listing; not confirmed"
+}}

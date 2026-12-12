@@ -1,0 +1,28 @@
+{"found": {
+"115": {"url": "https://wrl.unsw.edu.au", "evidence": "web search: UNSW WRL own site, also listed at unsw.edu.au/research/wrl"},
+"117": {"url": "https://www.sydney.edu.au/china-studies-centre", "evidence": "web search: University of Sydney China Studies Centre page on sydney.edu.au"},
+"118": {"url": "https://www.sydney.edu.au/business/schools/school-of-finance.html", "evidence": "web search: Sydney Business School page; Discipline of Finance now presented as School of Finance (same unit, renamed)"},
+"119": {"url": "https://www.sydney.edu.au/business/schools/school-of-work-and-organisational-studies.html", "evidence": "web search: sydney.edu.au page; Discipline of WOS now named School of Work and Organisational Studies (same unit, renamed)"},
+"120": {"url": "https://www.sydney.edu.au/vet-hospital/about-us/locations/camden.html", "evidence": "web search: University Veterinary Teaching Hospital Camden page on sydney.edu.au"},
+"121": {"url": "https://www.utas.edu.au/rural-clinical-school", "evidence": "web search: UTAS Rural Clinical School, Burnie campus, utas.edu.au"},
+"123": {"url": "https://uwa.edu.au/schools/business/accounting-and-finance", "evidence": "web search: UWA Business School Accounting and Finance page on uwa.edu.au"},
+"125": {"url": "https://www.westernsydney.edu.au/disciplines/marketing-international-business-hospitality-and-sports-management", "evidence": "web search: Western Sydney University page; academic program now named Marketing, International Business, Hospitality and Sports Management (successor of UWS program)"},
+"126": {"url": "https://www.unsw.edu.au/arts-design-architecture/our-schools/art-design", "evidence": "web search: UNSW Art & Design school page on unsw.edu.au (also artdesign.unsw.edu.au)"},
+"127": {"url": "https://www.unswcollege.edu.au", "evidence": "web search: UNSW College own site unswcollege.edu.au, owned by UNSW"},
+"129": {"url": "https://business.uq.edu.au", "evidence": "web search: UQ Business School official site business.uq.edu.au"},
+"130": {"url": "https://utscollege.edu.au", "evidence": "web search: utscollege.edu.au is UTS College (formerly Insearch Limited) own domain"},
+"132": {"url": "https://science.unimelb.edu.au/about/our-locations/creswick", "evidence": "web search: Victorian School of Forestry merged into University of Melbourne; site is now its Creswick campus (successor, same site); page found is creswick campus walking tour on unimelb"},
+"133": {"url": "https://www.police.vic.gov.au/police-officer-training", "evidence": "web search: Victoria Police official page for Victoria Police Academy (Glen Waverley)"},
+"134": {"url": "https://www.vu.edu.au/business", "evidence": "web search: VU Business School on vu.edu.au; College of Business now VU Business School (successor)"},
+"135": {"url": "https://www.vu.edu.au/about-vu/teaching-colleges-schools/college-of-arts-business-law-education-it/victoria-law-school", "evidence": "web search: Victoria Law School on vu.edu.au; College of Law and Justice is older name (successor)"},
+"136": {"url": "https://www.vit.edu.au", "evidence": "web search: vit.edu.au/who-we-are is VIT own site"},
+"137": {"url": "https://internationalcollege.westernsydney.edu.au/", "evidence": "web search: WSU International College own site on westernsydney.edu.au subdomain"},
+"138": {"url": "https://www.whitehouse-design.edu.au", "evidence": "web search: whitehouse-design.edu.au/about is Whitehouse Institute of Design own site"}
+},
+"not_found": {
+"116": "search returned no official unisa.edu.au page for Barbara Hardy Institute",
+"122": "historic UTS handbook unit only (2004-2008); no current official page found",
+"124": "no official page found for UWS Academic Program of Management; successor page not confirmed",
+"128": "no official UOW College site URL appeared in search results",
+"131": "no such institution found; no official site (defunct)"
+}}

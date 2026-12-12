@@ -1,0 +1,77 @@
+{
+ "found": {
+  "69": {
+   "url": "https://scei-he.edu.au",
+   "evidence": "fetched page: Southern Cross Education Institute - Higher Education, TEQSA registered HE provider; linked from scei.edu.au and VTAC"
+  },
+  "70": {
+   "url": "https://www.sci.edu.au",
+   "evidence": "fetched page: Southern Cross Institute (SCI), private HE provider Parramatta Sydney, TEQSA PRV14353"
+  },
+  "72": {
+   "url": "https://stanleycollege.edu.au",
+   "evidence": "fetched page: Stanley College, Perth WA; marketing PDF on info.stanleycollege.edu.au"
+  },
+  "76": {
+   "url": "https://swinburne.edu.au/study/find-a-course/film-television",
+   "evidence": "web search: Swinburne Film and Television School now operates as Swinburne School of Film and Television; own page on Swinburne site (successor, same school)"
+  },
+  "77": {
+   "url": "https://www.sydneycommunitycollege.edu.au",
+   "evidence": "web search: site listed in results for Sydney Community College (Rozelle), about/faq pages on that domain"
+  },
+  "78": {
+   "url": "https://sydneyfilmschool.edu.au/",
+   "evidence": "fetched page: Sydney Film School, 242 Young St Waterloo (not Redfern); now part of Collarts"
+  },
+  "79": {
+   "url": "https://sistc.nsw.edu.au/",
+   "evidence": "web search: TEQSA lists Australia Advance Education Group trading as Sydney International School of Technology and Commerce; sistc.nsw.edu.au has its courses/apply pages"
+  },
+  "80": {
+   "url": "https://sibt.nsw.edu.au/",
+   "evidence": "fetched page: Sydney Institute of Business and Technology (SIBT), diplomas pathway to Western Sydney University"
+  },
+  "83": {
+   "url": "https://www.sitcm.edu.au",
+   "evidence": "fetched page: Sydney Institute of Traditional Chinese Medicine (SITCM); listed as official website in provider directory"
+  },
+  "84": {
+   "url": "https://www.sydneymet.edu.au",
+   "evidence": "fetched page: Sydney Metropolitan Institute of Technology (Sydney Met), IHE in Sydney"
+  },
+  "85": {
+   "url": "https://spi.nsw.edu.au/",
+   "evidence": "fetched page: Sydney Polytechnic Institute (SPI), IHE Sydney"
+  },
+  "87": {
+   "url": "https://sums.aicsa.org.au",
+   "evidence": "web search: Wikipedia infobox and site content show this is the Sydney University Musical Society's own site (student choir, not a course provider)"
+  },
+  "88": {
+   "url": "https://tabor.edu.au",
+   "evidence": "web search: Tabor College Australia, Millswood Adelaide; domain used for its learning portal and staff emails"
+  },
+  "89": {
+   "url": "https://tafeqld.edu.au/goldcoast",
+   "evidence": "web search: TAFE Queensland's own Gold Coast page (TAFE Gold Coast is now part of TAFE Queensland)"
+  },
+  "90": {
+   "url": "https://www.tafensw.edu.au/locations/illawarra/wollongong",
+   "evidence": "web search: TAFE NSW own Illawarra/Wollongong campus page; Illawarra Institute is part of TAFE NSW"
+  },
+  "91": {
+   "url": "https://tafeqld.edu.au/courses/study-locations/greater-brisbane/index.html",
+   "evidence": "web search: TAFE Queensland own Greater Brisbane page; TAFE Queensland Brisbane is a region of TAFE Queensland"
+  }
+ },
+ "not_found": {
+  "71": "Merged 2013 into TAFE Queensland South West, later statewide TAFE Queensland; not clearly same institution",
+  "73": "No official site found in search (only directory listings)",
+  "74": "No own website found; Manly seminary closed, site now St Patrick's Estate, training moved to Strathfield",
+  "75": "No official site found; formation house of Missionary Society of St Paul, Wantirna South",
+  "81": "No official site found in search (only TEQSA/directories)",
+  "82": "No official site found in search (only TEQSA/directories)",
+  "86": "Historic college, now Ultimo campus of TAFE NSW; defunct as institution"
+ }
+}

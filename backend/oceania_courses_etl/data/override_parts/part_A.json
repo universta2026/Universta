@@ -1,0 +1,26 @@
+{"found": {
+"16": {"url": "https://www.otago.ac.nz/christchurch/index.html", "evidence": "web search: otago.ac.nz/christchurch is the University of Otago, Christchurch campus's own page on the parent university domain."},
+"17": {"url": "https://waikato.ac.nz/about/faculties-schools/management", "evidence": "web search: Te Raupapa | Waikato Management School page on waikato.ac.nz."},
+"18": {"url": "https://www.wgtn.ac.nz/som/about", "evidence": "web search: school pages on wgtn.ac.nz/som (School of Management, formerly Victoria Management School) on the university domain."},
+"21": {"url": "https://www.yoobee.ac.nz/", "evidence": "web search: yoobee.ac.nz is the site of Yoobee Colleges Limited, listed as provider website."},
+"29": {"url": "https://www.aapoly.edu.au/", "evidence": "web search: Academies group brief and listings give www.aapoly.edu.au as the AAPoly site."},
+"30": {"url": "https://www.aihe.sa.edu.au/", "evidence": "web search: multiple listings give aihe.sa.edu.au as the Adelaide Institute of Higher Education site."},
+"31": {"url": "https://www.aibi.edu.au/", "evidence": "web search: listings give www.aibi.edu.au as AIBI Higher Education's official site and aibi.edu.au contact domain."},
+"32": {"url": "https://aieinstitute.edu.au/about-us", "evidence": "web search: aieinstitute.edu.au has AIE Institute About Us and Canberra campus pages."},
+"33": {"url": "https://aih.edu.au/", "evidence": "web search: aih.edu.au is the AIH Higher Education site with Sydney campus pages and student handbook."},
+"34": {"url": "https://www.aim.com.au/", "evidence": "web search: aim.com.au hosts AIM Business School content (Australian Institute of Management Education and Training)."},
+"35": {"url": "https://www.aipc.net.au/about", "evidence": "web search: aipc.net.au About page, site with AIPC CRICOS number matching TEQSA trading names."}
+},
+"not_found": {
+"14": "Hamilton Teachers' College merged into University of Waikato; no standalone site.",
+"19": "Only directory listing found; no confirmed own site.",
+"20": "Merged into UCOL; no standalone school site found.",
+"22": "Now Bulolo campus of PNG University of Technology; historical/merged, not confident.",
+"23": "No official site found in results.",
+"24": "No official site found in results.",
+"25": "Merged into Tonga National University; no standalone site.",
+"26": "No official site found in results.",
+"27": "No official site found in results.",
+"28": "Only Ministry of Health government listing pages found; no own site.",
+"36": "No official site found; historical heritage building, Albury College is a different organisation."
+}}

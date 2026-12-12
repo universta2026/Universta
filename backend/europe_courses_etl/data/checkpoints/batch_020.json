@@ -1,0 +1,882 @@
+{
+ "run": {
+  "batch": 20,
+  "started": "2026-12-11 06:38:23",
+  "finished": "2026-12-11 06:41:11",
+  "universities": 18,
+  "with_courses": 1,
+  "courses": 68,
+  "no_website": 0,
+  "unreachable_or_blocked": 17,
+  "options": "batch_size=50; only=['ES']"
+ },
+ "universities": [
+  {
+   "university_id": "5ec9d476-c82e-48a9-9f77-6b4fc38919a7",
+   "university_name": "Universidad Internacional de Andalucía, Sede La Rábida",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": null,
+   "website_db": "http://www.uniara.uia.es/",
+   "website_used": "http://www.uniara.uia.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:38:46"
+  },
+  {
+   "university_id": "f4fa2e98-b23f-4ca4-a3aa-09a45d890a48",
+   "university_name": "Universidad Laboral de Gijón",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Gijón",
+   "website_db": "https://www.laboralciudaddelacultura.com/",
+   "website_used": "https://www.laboralciudaddelacultura.com/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:39:23"
+  },
+  {
+   "university_id": "ef1f20fb-27de-4cbe-b03b-95a741a3edd7",
+   "university_name": "Universidad Tecnológica de las Islas Canarias",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "La Laguna",
+   "website_db": "https://www.techtitute.com/es-es",
+   "website_used": "https://www.techtitute.com/es-es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:39:23"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "university_name": "University of Alcalá",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Alcalá de Henares",
+   "website_db": "http://www.uah.es",
+   "website_used": "http://www.uah.es",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "time budget reached",
+   "pages_fetched": 10,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "6c3c84b1-8046-4069-93f9-b338c2ed4063",
+   "university_name": "University of Almeria",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Almería",
+   "website_db": "http://www.ual.es",
+   "website_used": "http://www.ual.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "52321f06-f03c-4b7a-b013-865a2e378598",
+   "university_name": "University of Barcelona",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Barcelona",
+   "website_db": "http://www.ub.edu",
+   "website_used": "http://www.ub.edu",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "dd640c34-e92e-446b-b468-d8fbb7ab95db",
+   "university_name": "University of Burgos",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Burgos",
+   "website_db": "http://www.ubu.es",
+   "website_used": "http://www.ubu.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "6e821df7-cdf2-4520-a621-e787eb907893",
+   "university_name": "University of Cantabria",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Santander",
+   "website_db": "http://www.unican.es",
+   "website_used": "http://www.unican.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "37d3d99b-1cfb-4e18-9077-624512b429fb",
+   "university_name": "University of Castilla-La Mancha",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Ciudad Real",
+   "website_db": "http://www.uclm.es",
+   "website_used": "http://www.uclm.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "ead2d76f-ce08-46a7-ba0c-7ec8d52ef6db",
+   "university_name": "University of Deusto",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Bilbao",
+   "website_db": "http://www.deusto.es",
+   "website_used": "http://www.deusto.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "017b89e5-fc4f-4748-ace1-915c6d0c6f73",
+   "university_name": "University of Extremadura",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Badajoz",
+   "website_db": "http://www.unex.es",
+   "website_used": "http://www.unex.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "f57bacfe-a445-4692-b192-c1975d8249a1",
+   "university_name": "University of Huelva",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Huelva",
+   "website_db": "http://www.uhu.es",
+   "website_used": "http://www.uhu.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "04a3c37e-b252-4a67-bb6d-6bb8ae63a7b9",
+   "university_name": "University of Las Palmas de Gran Canaria",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "website_db": "http://www.ulpgc.es",
+   "website_used": "http://www.ulpgc.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "fa5f1281-916d-4f12-bf0e-331a0913b6fc",
+   "university_name": "University of Technology and Business",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Madrid",
+   "website_db": "http://unitye.es",
+   "website_used": "http://unitye.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "d90e32fc-1e87-4d04-92c2-3b02be0a6f4f",
+   "university_name": "University of the Balearic Islands",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Palma",
+   "website_db": "http://www.uib.cat",
+   "website_used": "http://www.uib.cat",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "f61027db-5139-4a62-bccb-f7e93b0055cc",
+   "university_name": "University of the Basque Country",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Leioa",
+   "website_db": "http://www.ehu.es",
+   "website_used": "http://www.ehu.es",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "a8811486-875c-4176-b75f-8f13625e94ee",
+   "university_name": "University of Valladolid",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Valladolid",
+   "website_db": "http://www.uva.es/",
+   "website_used": "http://www.uva.es/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  },
+  {
+   "university_id": "3d15fddc-6e16-4eb7-900b-495c84b2f0f0",
+   "university_name": "Villanueva International University",
+   "country_name": "Spain",
+   "country_code": "ES",
+   "city": "Madrid",
+   "website_db": "https://www.villanueva.edu/",
+   "website_used": "https://www.villanueva.edu/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-11 06:41:11"
+  }
+ ],
+ "courses": [
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/admision-y-ayudas/becas/Becas-AUIP-Asociacion-Universitaria-Iberoamericana-de-Postgrado-para-cursar-estudios-de-Master-Universitario-en-la-UAH-en-el-Curso-Academico-2026-27/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Medicina",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Medicina",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Medicina (Centro Universitario de la Defensa)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Medicina (Centro Universitario de la Defensa)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Guadalajara)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Guadalajara)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Dermatological-Advice-Qualification/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Derecho",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Grado en Derecho",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Administración y Dirección de Empresas",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Grado en Administración y Dirección de Empresas",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Finanzas",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Grado en Finanzas",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Economía",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Grado en Economía",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Economía y Negocios Internacionales.",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Grado en Economía y Negocios Internacionales.",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Economía y Negocios Internacionales. Docencia en Inglés",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/",
+   "method": "heading/list text",
+   "evidence": "Grado en Economía y Negocios Internacionales. Docencia en Inglés",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Administracion-de-Fincas/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Medicina",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Medicina",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Guadalajara)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Guadalajara)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/",
+   "method": "heading/list text",
+   "evidence": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Atencion-a-las-necesidades-especificas-de-apoyo-educativo/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Medicina",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Medicina",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Guadalajara)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Guadalajara)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Audiologia-protesica-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Medicina",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Medicina",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Guadalajara)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Guadalajara)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Higiene-Bucodental-Curso-de-actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Medicina",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Medicina",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia (Torrejón de Ardoz)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Fisioterapia",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Fisioterapia",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Enfermería (Guadalajara)",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Enfermería (Guadalajara)",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/",
+   "method": "heading/list text",
+   "evidence": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diploma-de-Formacion-Superior-en-Laboratorio-Curso-de-Actualizacion/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente en Diplomacia y Relaciones Internacionales",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Máster de Formación Permanente en Diplomacia y Relaciones Internacionales",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Administración y Dirección de Empresas",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Grado en Administración y Dirección de Empresas",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Finanzas",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Grado en Finanzas",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Economía",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Grado en Economía",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Economía y Negocios Internacionales.",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Grado en Economía y Negocios Internacionales.",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Economía y Negocios Internacionales. Docencia en Inglés",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Grado en Economía y Negocios Internacionales. Docencia en Inglés",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Derecho",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Grado en Derecho",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/",
+   "method": "heading/list text",
+   "evidence": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Diplomacia-y-Relaciones-Internacionales/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/ensenanzas-propias/Master-de-Formacion-Permanente",
+   "method": "link text",
+   "evidence": "Máster de Formación Permanente",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Máster de Formación Permanente en Information and Communication Technology in Education",
+   "level": "Master",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Máster de Formación Permanente en Information and Communication Technology in Education",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Historia",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Grado en Historia",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Estudios Ingleses",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Grado en Estudios Ingleses",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Humanidades",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Grado en Humanidades",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Doble Grado en Estudios Ingleses y Lenguas Modernas y Traducción",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Doble Grado en Estudios Ingleses y Lenguas Modernas y Traducción",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Lenguas Modernas y Traducción. Guadalajara",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Grado en Lenguas Modernas y Traducción. Guadalajara",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Doble Grado en Humanidades y Magisterio en Educación Primaria",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Doble Grado en Humanidades y Magisterio en Educación Primaria",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  },
+  {
+   "university_id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+   "name": "Grado en Estudios Hispánicos",
+   "level": "Bachelor",
+   "course_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/",
+   "method": "heading/list text",
+   "evidence": "Grado en Estudios Hispánicos",
+   "source_page_url": "https://www.uah.es/es/estudios/estudios-oficiales/grados/Information-and-Communication-Technology-in-Education/"
+  }
+ ],
+ "govt_courses": []
+}

@@ -1,0 +1,253 @@
+subfield_id,field,subfield,subjects
+1102,Agricultural and Biological Sciences,Agronomy and Crop Science,agriculture-environmental-sciences;biological-life-sciences
+1103,Agricultural and Biological Sciences,Animal Science and Zoology,agriculture-environmental-sciences;biological-life-sciences
+1104,Agricultural and Biological Sciences,Aquatic Science,biological-life-sciences;agriculture-environmental-sciences
+1105,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",biological-life-sciences;agriculture-environmental-sciences
+1106,Agricultural and Biological Sciences,Food Science,agriculture-environmental-sciences;hospitality-culinary-food
+1107,Agricultural and Biological Sciences,Forestry,agriculture-environmental-sciences;biological-life-sciences
+1100,Agricultural and Biological Sciences,General Agricultural and Biological Sciences,agriculture-environmental-sciences;biological-life-sciences
+1108,Agricultural and Biological Sciences,Horticulture,agriculture-environmental-sciences;biological-life-sciences
+1109,Agricultural and Biological Sciences,Insect Science,biological-life-sciences
+1110,Agricultural and Biological Sciences,Plant Science,agriculture-environmental-sciences;biological-life-sciences
+1111,Agricultural and Biological Sciences,Soil Science,agriculture-environmental-sciences;biological-life-sciences
+1204,Arts and Humanities,Archeology (arts and humanities),arts-humanities-social-sciences
+1205,Arts and Humanities,Classics,arts-humanities-social-sciences
+1206,Arts and Humanities,Conservation,arts-humanities-social-sciences
+1200,Arts and Humanities,General Arts and Humanities,arts-humanities-social-sciences
+1202,Arts and Humanities,History,arts-humanities-social-sciences
+1207,Arts and Humanities,History and Philosophy of Science,arts-humanities-social-sciences
+1203,Arts and Humanities,Language and Linguistics,arts-humanities-social-sciences
+1208,Arts and Humanities,Literature and Literary Theory,arts-humanities-social-sciences
+1209,Arts and Humanities,Museology,arts-humanities-social-sciences
+1210,Arts and Humanities,Music,arts-humanities-social-sciences;creative-arts-design-communication
+1211,Arts and Humanities,Philosophy,arts-humanities-social-sciences
+1212,Arts and Humanities,Religious studies,arts-humanities-social-sciences
+1213,Arts and Humanities,Visual Arts and Performing Arts,arts-humanities-social-sciences;creative-arts-design-communication
+1302,"Biochemistry, Genetics and Molecular Biology",Aging,biological-life-sciences;health-medicine-veterinary-studies
+1303,"Biochemistry, Genetics and Molecular Biology",Biochemistry,biological-life-sciences
+1304,"Biochemistry, Genetics and Molecular Biology",Biophysics,biological-life-sciences
+1305,"Biochemistry, Genetics and Molecular Biology",Biotechnology,biological-life-sciences
+1306,"Biochemistry, Genetics and Molecular Biology",Cancer Research,biological-life-sciences;health-medicine-veterinary-studies
+1307,"Biochemistry, Genetics and Molecular Biology",Cell Biology,biological-life-sciences
+1308,"Biochemistry, Genetics and Molecular Biology",Clinical Biochemistry,biological-life-sciences;health-medicine-veterinary-studies
+1309,"Biochemistry, Genetics and Molecular Biology",Developmental Biology,biological-life-sciences
+1310,"Biochemistry, Genetics and Molecular Biology",Endocrinology,biological-life-sciences;health-medicine-veterinary-studies
+1311,"Biochemistry, Genetics and Molecular Biology",Genetics,biological-life-sciences
+1312,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,biological-life-sciences
+1313,"Biochemistry, Genetics and Molecular Biology",Molecular Medicine,biological-life-sciences;health-medicine-veterinary-studies
+1314,"Biochemistry, Genetics and Molecular Biology",Physiology,biological-life-sciences
+1315,"Biochemistry, Genetics and Molecular Biology",Structural Biology,biological-life-sciences
+1402,"Business, Management and Accounting",Accounting,business-management
+1403,"Business, Management and Accounting",Business and International Management,business-management
+1410,"Business, Management and Accounting",Industrial relations,business-management
+1404,"Business, Management and Accounting",Management Information Systems,business-management;computing-information-technology
+1405,"Business, Management and Accounting",Management of Technology and Innovation,business-management
+1406,"Business, Management and Accounting",Marketing,business-management
+1407,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,business-management
+1408,"Business, Management and Accounting",Strategy and Management,business-management
+1409,"Business, Management and Accounting","Tourism, Leisure and Hospitality Management",business-management;hospitality-tourism-events
+1502,Chemical Engineering,Bioengineering,engineering;biological-life-sciences
+1503,Chemical Engineering,Catalysis,engineering;science
+1504,Chemical Engineering,Chemical Health and Safety,engineering
+1506,Chemical Engineering,Filtration and Separation,engineering
+1507,Chemical Engineering,Fluid Flow and Transfer Processes,engineering
+1508,Chemical Engineering,Process Chemistry and Technology,engineering
+1602,Chemistry,Analytical Chemistry,science
+1603,Chemistry,Electrochemistry,science
+1604,Chemistry,Inorganic Chemistry,science
+1605,Chemistry,Organic Chemistry,science
+1606,Chemistry,Physical and Theoretical Chemistry,science
+1607,Chemistry,Spectroscopy,science
+1702,Computer Science,Artificial Intelligence,computing-information-technology;emerging-interdisciplinary-subjects
+1703,Computer Science,Computational Theory and Mathematics,computing-information-technology
+1704,Computer Science,Computer Graphics and Computer-Aided Design,computing-information-technology;media-entertainment-gaming
+1705,Computer Science,Computer Networks and Communications,computing-information-technology;engineering
+1706,Computer Science,Computer Science Applications,computing-information-technology
+1707,Computer Science,Computer Vision and Pattern Recognition,computing-information-technology
+1708,Computer Science,Hardware and Architecture,computing-information-technology;engineering
+1709,Computer Science,Human-Computer Interaction,computing-information-technology
+1710,Computer Science,Information Systems,computing-information-technology
+1711,Computer Science,Signal Processing,computing-information-technology;engineering
+1712,Computer Science,Software,computing-information-technology
+1800,Decision Sciences,General Decision Sciences,business-management
+1802,Decision Sciences,Information Systems and Management,business-management;computing-information-technology
+1803,Decision Sciences,Management Science and Operations Research,business-management;mathematics-statistics
+1804,Decision Sciences,"Statistics, Probability and Uncertainty",mathematics-statistics
+3500,Dentistry,General Dentistry,health-medicine-veterinary-studies
+3504,Dentistry,Oral Surgery,health-medicine-veterinary-studies
+3505,Dentistry,Orthodontics,health-medicine-veterinary-studies
+3506,Dentistry,Periodontics,health-medicine-veterinary-studies
+1902,Earth and Planetary Sciences,Atmospheric Science,science
+1904,Earth and Planetary Sciences,Earth-Surface Processes,science
+1906,Earth and Planetary Sciences,Geochemistry and Petrology,science
+1907,Earth and Planetary Sciences,Geology,science
+1908,Earth and Planetary Sciences,Geophysics,science
+1910,Earth and Planetary Sciences,Oceanography,science
+1911,Earth and Planetary Sciences,Paleontology,science
+1912,Earth and Planetary Sciences,Space and Planetary Science,science;aviation-aerospace
+2002,"Economics, Econometrics and Finance",Economics and Econometrics,economics-finance
+2003,"Economics, Econometrics and Finance",Finance,economics-finance;business-management
+2000,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",economics-finance
+2102,Energy,Energy Engineering and Power Technology,energy-oil-gas;engineering
+2103,Energy,Fuel Technology,energy-oil-gas
+2100,Energy,General Energy,energy-oil-gas
+2104,Energy,Nuclear Energy and Engineering,energy-oil-gas;engineering
+2105,Energy,"Renewable Energy, Sustainability and the Environment",energy-oil-gas;engineering
+2202,Engineering,Aerospace Engineering,engineering;aviation-aerospace
+2216,Engineering,Architecture,architecture-built-environment
+2203,Engineering,Automotive Engineering,engineering;transport-logistics
+2204,Engineering,Biomedical Engineering,engineering;health-medicine-veterinary-studies
+2215,Engineering,Building and Construction,architecture-built-environment;engineering
+2205,Engineering,Civil and Structural Engineering,engineering;architecture-built-environment
+2206,Engineering,Computational Mechanics,engineering
+2207,Engineering,Control and Systems Engineering,engineering
+2208,Engineering,Electrical and Electronic Engineering,engineering
+2200,Engineering,General Engineering,engineering
+2209,Engineering,Industrial and Manufacturing Engineering,engineering
+2210,Engineering,Mechanical Engineering,engineering
+2211,Engineering,Mechanics of Materials,engineering
+2214,Engineering,Media Technology,engineering;media-entertainment-gaming
+2212,Engineering,Ocean Engineering,engineering;maritime-shipping
+2213,Engineering,"Safety, Risk, Reliability and Quality",engineering;security-defence-emergency-management
+2302,Environmental Science,Ecological Modeling,agriculture-environmental-sciences
+2303,Environmental Science,Ecology,agriculture-environmental-sciences
+2304,Environmental Science,Environmental Chemistry,agriculture-environmental-sciences
+2305,Environmental Science,Environmental Engineering,agriculture-environmental-sciences;engineering
+2306,Environmental Science,Global and Planetary Change,agriculture-environmental-sciences;science
+2307,Environmental Science,"Health, Toxicology and Mutagenesis",agriculture-environmental-sciences;health-medicine-veterinary-studies
+2308,Environmental Science,"Management, Monitoring, Policy and Law",agriculture-environmental-sciences;public-policy-government-international-studies
+2309,Environmental Science,Nature and Landscape Conservation,agriculture-environmental-sciences
+2310,Environmental Science,Pollution,agriculture-environmental-sciences
+2311,Environmental Science,Waste Management and Disposal,agriculture-environmental-sciences
+2312,Environmental Science,Water Science and Technology,agriculture-environmental-sciences;engineering
+3603,Health Professions,Complementary and Manual Therapy,health-medicine-veterinary-studies
+3604,Health Professions,Emergency Medical Services,health-medicine-veterinary-studies
+3600,Health Professions,General Health Professions,health-medicine-veterinary-studies
+3605,Health Professions,Health Information Management,health-medicine-veterinary-studies
+3607,Health Professions,Medical Laboratory Technology,health-medicine-veterinary-studies
+3608,Health Professions,Medical Terminology,health-medicine-veterinary-studies
+3609,Health Professions,Occupational Therapy,health-medicine-veterinary-studies
+3611,Health Professions,Pharmacy,health-medicine-veterinary-studies;pharmaceutical-pharmaceutical-sciences
+3612,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",health-medicine-veterinary-studies;sports-exercise
+3614,Health Professions,Radiological and Ultrasound Technology,health-medicine-veterinary-studies
+3616,Health Professions,Speech and Hearing,health-medicine-veterinary-studies
+2402,Immunology and Microbiology,Applied Microbiology and Biotechnology,biological-life-sciences;health-medicine-veterinary-studies
+2403,Immunology and Microbiology,Immunology,biological-life-sciences;health-medicine-veterinary-studies
+2404,Immunology and Microbiology,Microbiology,biological-life-sciences;health-medicine-veterinary-studies
+2405,Immunology and Microbiology,Parasitology,biological-life-sciences;health-medicine-veterinary-studies
+2406,Immunology and Microbiology,Virology,biological-life-sciences;health-medicine-veterinary-studies
+2502,Materials Science,Biomaterials,engineering;science
+2503,Materials Science,Ceramics and Composites,engineering;science
+2504,Materials Science,"Electronic, Optical and Magnetic Materials",engineering;science
+2500,Materials Science,General Materials Science,engineering;science
+2505,Materials Science,Materials Chemistry,engineering;science
+2506,Materials Science,Metals and Alloys,engineering;science
+2507,Materials Science,Polymers and Plastics,engineering;science
+2508,Materials Science,"Surfaces, Coatings and Films",engineering;science
+2602,Mathematics,Algebra and Number Theory,mathematics-statistics
+2604,Mathematics,Applied Mathematics,mathematics-statistics
+2605,Mathematics,Computational Mathematics,mathematics-statistics
+2607,Mathematics,Discrete Mathematics and Combinatorics,mathematics-statistics
+2608,Mathematics,Geometry and Topology,mathematics-statistics
+2610,Mathematics,Mathematical Physics,mathematics-statistics;science
+2611,Mathematics,Modeling and Simulation,mathematics-statistics
+2612,Mathematics,Numerical Analysis,mathematics-statistics
+2613,Mathematics,Statistics and Probability,mathematics-statistics
+2614,Mathematics,Theoretical Computer Science,mathematics-statistics;computing-information-technology
+2702,Medicine,Anatomy,health-medicine-veterinary-studies
+2703,Medicine,Anesthesiology and Pain Medicine,health-medicine-veterinary-studies
+2704,Medicine,Biochemistry (medical),health-medicine-veterinary-studies
+2705,Medicine,Cardiology and Cardiovascular Medicine,health-medicine-veterinary-studies
+2728,Medicine,Clinical Neurology,health-medicine-veterinary-studies
+2707,Medicine,Complementary and alternative medicine,health-medicine-veterinary-studies
+2706,Medicine,Critical Care and Intensive Care Medicine,health-medicine-veterinary-studies
+2708,Medicine,Dermatology,health-medicine-veterinary-studies
+2711,Medicine,Emergency Medicine,health-medicine-veterinary-studies
+2712,Medicine,"Endocrinology, Diabetes and Metabolism",health-medicine-veterinary-studies
+2713,Medicine,Epidemiology,health-medicine-veterinary-studies
+2714,Medicine,Family Practice,health-medicine-veterinary-studies
+2715,Medicine,Gastroenterology,health-medicine-veterinary-studies
+2716,Medicine,Genetics (clinical),health-medicine-veterinary-studies
+2717,Medicine,Geriatrics and Gerontology,health-medicine-veterinary-studies
+2718,Medicine,Health Informatics,health-medicine-veterinary-studies;computing-information-technology
+2720,Medicine,Hematology,health-medicine-veterinary-studies
+2721,Medicine,Hepatology,health-medicine-veterinary-studies
+2723,Medicine,Immunology and Allergy,health-medicine-veterinary-studies
+2725,Medicine,Infectious Diseases,health-medicine-veterinary-studies
+2724,Medicine,Internal Medicine,health-medicine-veterinary-studies
+2726,Medicine,Microbiology (medical),health-medicine-veterinary-studies
+2727,Medicine,Nephrology,health-medicine-veterinary-studies
+2729,Medicine,Obstetrics and Gynecology,health-medicine-veterinary-studies
+2730,Medicine,Oncology,health-medicine-veterinary-studies
+2731,Medicine,Ophthalmology,health-medicine-veterinary-studies
+2732,Medicine,Orthopedics and Sports Medicine,health-medicine-veterinary-studies;sports-exercise
+2733,Medicine,Otorhinolaryngology,health-medicine-veterinary-studies
+2734,Medicine,Pathology and Forensic Medicine,health-medicine-veterinary-studies
+2735,Medicine,"Pediatrics, Perinatology and Child Health",health-medicine-veterinary-studies
+2736,Medicine,Pharmacology (medical),health-medicine-veterinary-studies;pharmaceutical-pharmaceutical-sciences
+2737,Medicine,Physiology (medical),health-medicine-veterinary-studies
+2738,Medicine,Psychiatry and Mental health,health-medicine-veterinary-studies
+2739,Medicine,"Public Health, Environmental and Occupational Health",health-medicine-veterinary-studies
+2740,Medicine,Pulmonary and Respiratory Medicine,health-medicine-veterinary-studies
+2741,Medicine,"Radiology, Nuclear Medicine and Imaging",health-medicine-veterinary-studies
+2742,Medicine,Rehabilitation,health-medicine-veterinary-studies;sports-exercise
+2743,Medicine,Reproductive Medicine,health-medicine-veterinary-studies
+2745,Medicine,Rheumatology,health-medicine-veterinary-studies
+2746,Medicine,Surgery,health-medicine-veterinary-studies
+2747,Medicine,Transplantation,health-medicine-veterinary-studies
+2748,Medicine,Urology,health-medicine-veterinary-studies
+2802,Neuroscience,Behavioral Neuroscience,biological-life-sciences;psychology-behavioural-sciences
+2803,Neuroscience,Biological Psychiatry,health-medicine-veterinary-studies;psychology-behavioural-sciences
+2804,Neuroscience,Cellular and Molecular Neuroscience,biological-life-sciences;health-medicine-veterinary-studies
+2805,Neuroscience,Cognitive Neuroscience,psychology-behavioural-sciences;biological-life-sciences
+2806,Neuroscience,Developmental Neuroscience,biological-life-sciences;health-medicine-veterinary-studies
+2807,Neuroscience,Endocrine and Autonomic Systems,biological-life-sciences;health-medicine-veterinary-studies
+2808,Neuroscience,Neurology,biological-life-sciences;health-medicine-veterinary-studies
+2809,Neuroscience,Sensory Systems,biological-life-sciences;health-medicine-veterinary-studies
+2910,Nursing,"Issues, ethics and legal aspects",health-medicine-veterinary-studies
+2911,Nursing,Leadership and Management,health-medicine-veterinary-studies
+2916,Nursing,Nutrition and Dietetics,health-medicine-veterinary-studies
+2922,Nursing,Research and Theory,health-medicine-veterinary-studies
+3002,"Pharmacology, Toxicology and Pharmaceutics",Drug Discovery,pharmaceutical-pharmaceutical-sciences;health-medicine-veterinary-studies
+3003,"Pharmacology, Toxicology and Pharmaceutics",Pharmaceutical Science,pharmaceutical-pharmaceutical-sciences
+3004,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,pharmaceutical-pharmaceutical-sciences;health-medicine-veterinary-studies
+3005,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,pharmaceutical-pharmaceutical-sciences;health-medicine-veterinary-studies
+3102,Physics and Astronomy,Acoustics and Ultrasonics,science
+3103,Physics and Astronomy,Astronomy and Astrophysics,science
+3107,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",science
+3104,Physics and Astronomy,Condensed Matter Physics,science
+3105,Physics and Astronomy,Instrumentation,science
+3106,Physics and Astronomy,Nuclear and High Energy Physics,science
+3108,Physics and Astronomy,Radiation,science
+3109,Physics and Astronomy,Statistical and Nonlinear Physics,science
+3202,Psychology,Applied Psychology,psychology-behavioural-sciences
+3203,Psychology,Clinical Psychology,psychology-behavioural-sciences
+3204,Psychology,Developmental and Educational Psychology,psychology-behavioural-sciences;education-pgce-teaching
+3205,Psychology,Experimental and Cognitive Psychology,psychology-behavioural-sciences
+3200,Psychology,General Psychology,psychology-behavioural-sciences
+3206,Psychology,Neuropsychology and Physiological Psychology,psychology-behavioural-sciences
+3207,Psychology,Social Psychology,psychology-behavioural-sciences
+3314,Social Sciences,Anthropology,arts-humanities-social-sciences
+3302,Social Sciences,Archeology,arts-humanities-social-sciences
+3315,Social Sciences,Communication,communication-media-journalism;media-entertainment-gaming
+3316,Social Sciences,Cultural Studies,arts-humanities-social-sciences
+3317,Social Sciences,Demography,arts-humanities-social-sciences
+3303,Social Sciences,Development,public-policy-government-international-studies;arts-humanities-social-sciences
+3304,Social Sciences,Education,education-pgce-teaching;arts-humanities-social-sciences
+3318,Social Sciences,Gender Studies,arts-humanities-social-sciences
+3300,Social Sciences,General Social Sciences,arts-humanities-social-sciences
+3305,Social Sciences,"Geography, Planning and Development",arts-humanities-social-sciences;architecture-built-environment
+3306,Social Sciences,Health,health-medicine-veterinary-studies
+3307,Social Sciences,Human Factors and Ergonomics,arts-humanities-social-sciences
+3308,Social Sciences,Law,law
+3309,Social Sciences,Library and Information Sciences,arts-humanities-social-sciences
+3319,Social Sciences,Life-span and Life-course Studies,psychology-behavioural-sciences;social-work-community-services
+3310,Social Sciences,Linguistics and Language,arts-humanities-social-sciences
+3320,Social Sciences,Political Science and International Relations,public-policy-government-international-studies;arts-humanities-social-sciences
+3321,Social Sciences,Public Administration,public-policy-government-international-studies
+3311,Social Sciences,Safety Research,security-defence-emergency-management
+3312,Social Sciences,Sociology and Political Science,arts-humanities-social-sciences;public-policy-government-international-studies
+3313,Social Sciences,Transportation,transport-logistics
+3322,Social Sciences,Urban Studies,architecture-built-environment;public-policy-government-international-studies
+3402,Veterinary,Equine,health-medicine-veterinary-studies
+3404,Veterinary,Small Animals,health-medicine-veterinary-studies

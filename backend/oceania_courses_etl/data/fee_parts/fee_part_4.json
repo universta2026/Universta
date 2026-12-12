@@ -1,0 +1,231 @@
+{
+ "found": {
+  "60": [
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "2027 Diploma Level Tuition Fees (AQF5), single unit (9 credit points): Standard BTM (Bible, Theology and Ministry areas) $2,090",
+    "url": "https://acom.edu.au/fees/",
+    "basis": "official"
+   },
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "2027 Bachelor Level Tuition Fees (AQF7), single unit (9 credit points) / double unit (18 credit points): Standard BTM (Bible, Theology and Ministry areas) $2,690 / $5,380",
+    "url": "https://acom.edu.au/fees/",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "2027 Graduate Level Tuition Fees (AQF8-9), single unit (9 credit points) / double unit (18 credit points): Standard BTM (Bible, Theology and Ministry areas) $3,290 / $6,580",
+    "url": "https://acom.edu.au/fees/",
+    "basis": "official"
+   }
+  ],
+  "63": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "domestic",
+    "text": "Indicative first year fee $30,500; Indicative total fee $45,750 (Torrens University Australia MBA, 2026; page by Open Universities Australia, for Australian citizens studying full-time)",
+    "url": "https://www.open.edu.au/degrees/master-of-business-administration-torrens-university-australia-tua-mob-mas?year=2026",
+    "basis": "web estimate"
+   }
+  ],
+  "64": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Total tuition cost AUD $63,000; Full-time - 3 years (Bachelor of Business, Adelaide Institute of Higher Education, Study Australia listing)",
+    "url": "https://search.studyaustralia.gov.au/course/bachelor-of-business/63be86643488d92689701da38be14adc",
+    "basis": "web estimate"
+   }
+  ],
+  "65": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "2027 (estimated, full-time, 120 points) Bachelor of Arts (except performance and science-based courses): NZ$42,236.40; Bachelor of Commerce: NZ$51,020.40; Bachelor of Engineering (Honours): NZ$60,909.60",
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "Annual international tuition fees are estimates for full-time study (120 points). 2027: Arts NZ$47,217.60; Science NZ$58,257.60; Business and Economics (excl. coursework masters) NZ$50,534.40 - 53,110.80",
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/postgraduate-international-fees.html",
+    "basis": "official"
+   }
+  ],
+  "66": [
+   {
+    "level_group": "undergraduate",
+    "audience": "domestic",
+    "text": "2026 Schedule of Fees: Bachelor of Arts Screen: Production indicative course fee (Domestic, 144 CP, 3.0000 EFTSL): $52,128.00; subject fee $2,172.00 per 6 CP",
+    "url": "https://www.aftrs.edu.au/wp-content/uploads/2025/12/2026_Fees_Schedule_1.3.pdf",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "domestic",
+    "text": "2026 Schedule of Fees: Graduate Diploma in Radio and Podcasting indicative course fee (Domestic, 48 CP, 1.0000 EFTSL): $30,912.00; subject fee $3,864.00 per 6 CP",
+    "url": "https://www.aftrs.edu.au/wp-content/uploads/2025/12/2026_Fees_Schedule_1.3.pdf",
+    "basis": "official"
+   },
+   {
+    "level_group": "any",
+    "audience": "not stated",
+    "text": "Tuition fees are set annually. Tuition fees are charged on a per-subject basis, each semester. The tuition fee for each subject is based on its credit point value.",
+    "url": "https://www.aftrs.edu.au/wp-content/uploads/2025/12/2026_Fees_Schedule_1.3.pdf",
+    "basis": "official"
+   }
+  ],
+  "67": [
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "Tuition fees are calculated using an hourly rate multiplied by the course hours in any one year. The actual hourly rate varies for each course and is also dependent on whether you are eligible for a government subsidy or concession.",
+    "url": "https://kangan.edu.au/content/dam/shared/fees-and-charges-guide/KI%20Fees%20and%20Charges%204pp%20A5%20Brochure%202025.pdf",
+    "basis": "official"
+   }
+  ],
+  "68": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "2027 (estimated, full-time, 120 points) Bachelor of Fine Arts: NZ$47,221.20 (Elam is part of the University of Auckland; not listed separately)",
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "Fine Arts 2027: NZ$51,298.80 - 55,484.40 (annual international tuition estimate, full-time 120 points)",
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/postgraduate-international-fees.html",
+    "basis": "official"
+   }
+  ],
+  "69": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "Fees for full-time international student (2027): AU$19,500 per semester. (Bachelor of Laws)",
+    "url": "https://www.vu.edu.au/courses/bachelor-of-laws-blaw/international",
+    "basis": "official"
+   }
+  ],
+  "70": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "International students, 2026: Applied Buddhist Studies: subject $3,500; Master of Arts $42,000, Graduate Diploma $28,000, Graduate Certificate $14,000",
+    "url": "https://www.nantien.edu.au/?p=219",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "International students, 2027: Subject cost is $3,100 across all programs. Applied Buddhist Studies: Master of Arts $37,200, Graduate Diploma $24,800, Graduate Certificate $12,400",
+    "url": "https://www.nantien.edu.au/?p=219",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "domestic",
+    "text": "Domestic students, 2026: Applied Buddhist Studies: subject $2,850; Master of Arts $34,200, Graduate Diploma $22,800, Graduate Certificate $11,400",
+    "url": "https://www.nantien.edu.au/?p=219",
+    "basis": "official"
+   }
+  ],
+  "71": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "Fees for full-time international student (2027): AU$19,500 per semester. (Bachelor of Laws)",
+    "url": "https://www.vu.edu.au/courses/bachelor-of-laws-blaw/international",
+    "basis": "official"
+   },
+   {
+    "level_group": "any",
+    "audience": "international",
+    "text": "For higher education, fees are charged per semester or trimester, based on a full-time load of 48 credit points (0.5 EFTSL). Current international student tuition fees are published in our online course finder",
+    "url": "https://www.vu.edu.au/apply-to-study/fees/international-student-fees",
+    "basis": "official"
+   }
+  ],
+  "72": [
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "Diploma of Counselling: Course fee $6,940 (third-party listing)",
+    "url": "https://www.courses.com.au/provider-course/diploma-of-counselling-australian-institute-of-professional-counsellors",
+    "basis": "web estimate"
+   }
+  ],
+  "73": [
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "NZD 16800 tuition, one-year Diploma in Business Administration (Level 5) (third-party listing, jeduka.com)",
+    "url": "https://www.jeduka.com/new-zealand/universities/new-zealand-college-of-business",
+    "basis": "web estimate"
+   }
+  ],
+  "75": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "International Undergraduate Course Fees_2027: Bachelor of Arts 088388C 3 years Melbourne Mar/Aug A$37,800/year; Bachelor of Criminal Justice and Criminology A$38,400/year",
+    "url": "https://www.swinburne.edu.au/downloads/Undergraduate-Course-Fees-2027-International.pdf",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "International Postgraduate Course Fees_2027: Master of Business Administration 2 years Melbourne Mar/Aug A$50,360/year; Master of Professional Accounting A$40,300/year",
+    "url": "https://www.swinburne.edu.au/downloads/Postgraduate-Course-Fees-2027-International.pdf",
+    "basis": "official"
+   }
+  ],
+  "77": [
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "Diploma of Business: Total tuition cost AUD $21,600; Full-time - 54 weeks (Surry Hills campus), Wentworth Institute of Higher Education Pty Ltd",
+    "url": "https://search.studyaustralia.gov.au/course/Diploma-of-Business/37432f024e3756f50f4d1b90715f8369",
+    "basis": "web estimate"
+   }
+  ],
+  "78": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "domestic",
+    "text": "At the College of Law, domestic PLT fees are $9,200 and international fees are $13,270.",
+    "url": "https://colau-prod-payments.collaw.edu.au/practical-legal-training/how-much-does-plt-cost",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "At the College of Law, domestic PLT fees are $9,200 and international fees are $13,270.",
+    "url": "https://colau-prod-payments.collaw.edu.au/practical-legal-training/how-much-does-plt-cost",
+    "basis": "official"
+   }
+  ],
+  "79": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "^ Indicative annual fees: Published fees are for international students starting in 2027. ... Bachelor of Commerce BCOMM 115684M 3 years Feb, Jul $54,300; Bachelor of Viticulture and Oenology $45,100",
+    "url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/about/pdfs/adelaide-university-2027-international-student-guide-condensed.pdf",
+    "basis": "official"
+   }
+  ]
+ },
+ "not_found": {
+  "61": "No fee page found for Trinity Theological College (Auckland) in searches; only other institutions' fees surfaced",
+  "62": "No official DWU fee schedule found; official site pages not retrievable (dwu.ac.pg/fees 404); only aggregator unipage figures seen via search summary",
+  "74": "CDU official page states fees are shown per course in course finder only ('The fees advertised are the annual fee for the course') with no dollar amounts retrievable; third-party figures only via search summaries",
+  "76": "Curtin official pages give no amounts (fee calculator / course Fees tab only); third-party ranges not verifiable verbatim"
+ }
+}

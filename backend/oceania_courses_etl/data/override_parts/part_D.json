@@ -1,0 +1,25 @@
+{"found": {
+"79": {"url": "https://danfordhe.vic.edu.au/", "evidence": "web search: site-restricted search returned danfordhe.vic.edu.au pages (About Us, Courses, Contact) titled Danford Higher Education."},
+"82": {"url": "https://www.deakin.edu.au/faculty-of-business-and-law/deakin-business-school", "evidence": "web search: official Deakin Business School page on deakin.edu.au listing the Burwood campus."},
+"83": {"url": "https://www.eastern.edu.au", "evidence": "web search: eastern.edu.au results (about-us, students) for Eastern College Australia."},
+"84": {"url": "https://eca.edu.au", "evidence": "web search: eca.edu.au (ECA Group) hosts College of Health Sciences brochures and Sydney campus pages."},
+"86": {"url": "https://ee.edu.au/", "evidence": "web search: ee.edu.au results (About Us, Contact) describe Elite Education Institute, CRICOS 03390A."},
+"87": {"url": "https://equals.edu.au/", "evidence": "web search: equals.edu.au results (About, Contact, Registration) for EQUALS International Adelaide."},
+"88": {"url": "https://www.eynesbury.edu.au/", "evidence": "web search: eynesbury.edu.au results (About, History, Campus) for Eynesbury College Adelaide."},
+"91": {"url": "https://gatewaycollege.edu.au/", "evidence": "web search: gatewaycollege.edu.au pages (about us, Sydney Campus) for Gateway Business College."},
+"95": {"url": "https://www.governanceinstitute.com.au/", "evidence": "web search: governanceinstitute.com.au pages (board, annual reports) for Governance Institute of Australia."},
+"97": {"url": "https://www.griffith.edu.au/griffith-business-school", "evidence": "web search: official Griffith Business School pages on griffith.edu.au."},
+"98": {"url": "https://www.griffithcollege.edu.au/", "evidence": "web search: griffithcollege.edu.au About page says Griffith College is governed by QIBT Pty Ltd."}
+},
+"not_found": {
+"80": "Historical institution, became University of Southern Queensland; no own site",
+"81": "Historical college, merged into Charles Darwin University; no own site",
+"85": "Only government/aggregator listings found; no own site in results",
+"89": "No results for this institution",
+"90": "Business school page on federation.edu.au not confirmed in results (structure unclear)",
+"92": "Only directory/therapist listings found; no own site in results",
+"93": "Only TEQSA register found; own site not shown",
+"94": "Only TEQSA/aggregator listings found; own site not shown",
+"96": "Only TEQSA/aggregator/ILSC pages found; domain not confirmed by a result",
+"99": "No dedicated centre site found; historical NCREN, not confirmed"
+}}

@@ -1,0 +1,25 @@
+{"found": {
+"58": {"url": "https://cbe.anu.edu.au/", "evidence": "web search: cbe.anu.edu.au homepage and about pages returned as the ANU College of Business and Economics own site."},
+"59": {"url": "https://apac.edu.au/", "evidence": "web search: apac.edu.au pages (about us, homepage) returned as the Australian Performing Arts Conservatory site."},
+"67": {"url": "https://butlercollege.wa.edu.au/", "evidence": "web search: butlercollege.wa.edu.au is the school's own site (about, contact, enrolments pages)."},
+"68": {"url": "https://www.campion.edu.au/", "evidence": "web search: campion.edu.au pages (about, our campus) are Campion College's own site."},
+"69": {"url": "https://soad.cass.anu.edu.au/", "evidence": "web search: ANU School of Art & Design (renamed from Canberra School of Art) site on soad.cass.anu.edu.au with history page."},
+"72": {"url": "https://www.charteredaccountantsanz.com/", "evidence": "web search: charteredaccountantsanz.com/about-us is the organisation's own site."},
+"73": {"url": "https://www.torrens.edu.au/about/schools/chifley-business-school", "evidence": "web search: official Chifley Business School page on Torrens University domain."},
+"75": {"url": "https://www.cihe.edu.au/", "evidence": "web search: www.cihe.edu.au/home returned as CIHE Australia (Crown Institute of Higher Education) own site."},
+"77": {"url": "https://www.collarts.edu.au/", "evidence": "web search: collarts.edu.au about-us and campuses pages are Collarts' own site."},
+"78": {"url": "https://www.curtincollege.edu.au/", "evidence": "web search: curtincollege.edu.au homepage and about pages returned as Curtin College's own site."}
+},
+"not_found": {
+"60": "Official domain only mentioned in third-party listing, no own-site result shown",
+"61": "Defunct; merged into TAFE Queensland North in 2013",
+"62": "No own-site result found, only government/directory listings",
+"63": "Domain bedford.edu.au only cited by third-party listings, no own-site result shown",
+"64": "No confirmed own-site result; only regulator/directory listings",
+"65": "Historical institution (absorbed into QIT/QUT), no website",
+"66": "Only a restricted BoM learning portal (learn.bom.gov.au), not a distinct institutional site",
+"70": "No own-site result; only TEQSA/directory listings",
+"71": "Domain only seen inside a listing's contact text, no own-site result shown",
+"74": "Domain only cited in directory/handbook text, no own-site result shown",
+"76": "Defunct historical college, now heritage site"
+}}

@@ -1,0 +1,92 @@
+{
+ "found": {
+  "92": {
+   "url": "https://tafeqld.edu.au/",
+   "evidence": "TAFE Queensland East Coast region merged into TAFE Queensland (no separate RTO); web search shows tafeqld.edu.au is the official successor site"
+  },
+  "93": {
+   "url": "https://tafeqld.edu.au/",
+   "evidence": "TAFE Queensland North region is part of TAFE Queensland (no separate RTO); search shows tafeqld.edu.au is the official site"
+  },
+  "94": {
+   "url": "https://tafeqld.edu.au/",
+   "evidence": "TAFE Queensland South West region is part of TAFE Queensland; official site tafeqld.edu.au (successor)"
+  },
+  "95": {
+   "url": "https://tafensw.edu.au/locations/south-western-sydney/liverpool",
+   "evidence": "web search: SWSi TAFE Liverpool campus/Education and Training Centre now under TAFE NSW official site, Liverpool location page"
+  },
+  "97": {
+   "url": "https://tauondi.sa.edu.au/",
+   "evidence": "web search: official site of Tauondi Aboriginal College, Port Adelaide, hosts 2026 student handbook and study pages"
+  },
+  "98": {
+   "url": "https://www.texila.edu.au",
+   "evidence": "fetched page: Texila College Australia, Melbourne with Pakenham campus, Bachelor of Business"
+  },
+  "99": {
+   "url": "https://www.acc.sa.edu.au",
+   "evidence": "fetched page: Australian Chiropractic College, Adelaide, Bachelor of Chiropractic"
+  },
+  "100": {
+   "url": "https://www.thefashioninstitute.com.au",
+   "evidence": "fetched page: The Fashion Institute, footer says registered business name of Whitecliffe Institute of Creative Arts and Technology Pty Ltd (Sydney)"
+  },
+  "101": {
+   "url": "https://www.tiis.edu.au",
+   "evidence": "fetched page: TIIS site, Sydney campus listed; LinkedIn mentions tiis.edu.au"
+  },
+  "102": {
+   "url": "https://www.metavision.edu.au",
+   "evidence": "fetched page: Metavision Institute, TEQSA-registered, Brisbane head office"
+  },
+  "103": {
+   "url": "https://www.taxinstitute.com.au/education",
+   "evidence": "web search: The Tax Institute's own site, Higher Education (HEPCO trading as The Tax Institute Higher Education) education page"
+  },
+  "104": {
+   "url": "https://www.think.edu.au/colleges",
+   "evidence": "web search: Think Education's own site lists Think Colleges, ACNT, SSNT as heritage colleges"
+  },
+  "105": {
+   "url": "https://titan.edu.au",
+   "evidence": "fetched page: TITAN Higher Education, IIBIT AHE Pty Ltd, Adelaide Rundle Mall"
+  },
+  "106": {
+   "url": "https://www.tocal.nsw.edu.au",
+   "evidence": "web search: Tocal College's own site (tocal.nsw.edu.au), Paterson campus pages"
+  },
+  "107": {
+   "url": "https://top.edu.au/about-group/group-introduction/higher-education/",
+   "evidence": "web search: Top Education Group site; Top Education Institute is former name of Australian National Institute of Management and Commerce (IMC), per TEQSA trading names"
+  },
+  "108": {
+   "url": "https://tafeqld.edu.au/about/campus-locations/north-queensland/cairns",
+   "evidence": "web search: Tropical North Queensland TAFE merged 2013 into TAFE Queensland North, now TAFE Queensland; Cairns campus page on official site"
+  },
+  "109": {
+   "url": "https://ubss.edu.au",
+   "evidence": "web search: ubss.edu.au about-us page, Universal Business School Sydney, Group Colleges Australia"
+  },
+  "110": {
+   "url": "https://www.uhe.edu.au",
+   "evidence": "web search: uhe.edu.au about page, Universal Higher Education Melbourne, Queen Street"
+  },
+  "111": {
+   "url": "https://www.canberra.edu.au/future-students/study-at-uc/study-areas/health/nursing",
+   "evidence": "web search: University of Canberra's own nursing study area page"
+  },
+  "113": {
+   "url": "https://www.unsw.edu.au/law-justice",
+   "evidence": "web search: UNSW's own Law & Justice faculty site (renamed from UNSW Law School)"
+  },
+  "114": {
+   "url": "https://www.unsw.edu.au/law-justice/our-research/centres-and-institutes/network-interdisciplinary-studies-law",
+   "evidence": "web search: UNSW Law & Justice page for Network for Interdisciplinary Studies of Law"
+  }
+ },
+ "not_found": {
+  "96": "Defunct; only tahleeministries.com (ministry, not college) found, college discontinued",
+  "112": "No official unit/page found; only handbook subject listings, not a distinct unit site"
+ }
+}

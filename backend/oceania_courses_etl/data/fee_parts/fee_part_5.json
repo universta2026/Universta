@@ -1,0 +1,80 @@
+{
+"found": {
+"80": [
+{"level_group":"undergraduate","audience":"domestic","text":"Bachelor of Arts in Liberal Arts, Diploma of Liberal Arts, or Diploma of Classical Languages: \"$2,535 per unit.\" A full-time load is \"$10,140 per semester (4 units of study)\" or \"$20,280 per annum (8 units of study).\" (2027)","url":"https://www.campion.edu.au/admission/fees/","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Arts in Liberal Arts: \"AUD$3,969\" per unit; full-time \"AUD$15,876 per semester (4 units of study)\" or \"AUD$31, 752 per annum (8 units of study)\" (2027)","url":"https://www.campion.edu.au/admission/fees/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"domestic","text":"Graduate Certificate in Religious Education (Primary or Secondary): \"$2,850 per unit.\" (2027)","url":"https://www.campion.edu.au/admission/fees/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Graduate Certificate in Religious Education (Primary) / (Secondary): \"AUD$3,969\" per unit (2027)","url":"https://www.campion.edu.au/admission/fees/","basis":"official"}
+],
+"81": [
+{"level_group":"undergraduate","audience":"not stated","text":"2027 Domestic, Bachelor & Diploma Fees: \"BACHELOR - $77,064.00 (nine trimesters full-time study load, six trimesters accelerated)\"","url":"https://www.collarts.edu.au/study-information/fees/","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"2027 International Onshore: \"BACHELOR - $91,608.00 (six trimesters accelerated or nine trimesters full-time study load)\"","url":"https://www.collarts.edu.au/study-information/fees/","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"2027 International Offshore: \"BACHELOR - $77,064.00 (nine trimesters full-time study load, six trimesters accelerated)\"","url":"https://www.collarts.edu.au/study-information/fees/","basis":"official"},
+{"level_group":"undergraduate","audience":"domestic","text":"Bachelor of Circus Arts (NICA), 2027 domestic: \"BACHELOR - $65,115.00 (six semesters full-time study load)\"; international: \"BACHELOR - $111,909.00 (six semesters full-time study load)\"","url":"https://www.collarts.edu.au/study-information/fees/","basis":"official"}
+],
+"84": [
+{"level_group":"any","audience":"international","text":"\"International student fees are calculated per credit point for the course of study.\" \"Tuition fees are reviewed annually and the cost per credit point of your course may change at the beginning of each year.\" (no amounts on page; refers to 2027 International Commencing Student Tuition Fee Schedule)","url":"https://www.uow.edu.au/study/international/fees","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"International Bachelor's Tuition 24,480 AUD - 33,876 AUD per year","url":"https://studyabroadaide.com/institutions/university-of-wollongong/","basis":"web estimate"}
+],
+"85": [
+{"level_group":"any","audience":"not stated","text":"\"For all coursework degrees, the tuition fee is charged on a per subject basis.\" \"Tuition fees vary depending on your choice of degree and if you are an Australian or international student.\" \"Each subject within a degree has a specific fee which can be found on the information page for the individual subject\" (no amounts on page)","url":"https://bond.edu.au/current-students/study-information/fees-and-other-costs","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"a standard undergraduate subject at around AUD 6,260 for international students (10-credit subject); 24-subject international total AUD 150,240; domestic about AUD 4,600 per subject (AUD 110,400 total)","url":"https://www.pickmyuni.com/university/bond-university-main-10904/fees","basis":"web estimate"}
+],
+"86": [
+{"level_group":"any","audience":"international","text":"\"At Adelaide University, international students are required to pay annual tuition fees for their program of study.\" \"These fees are based on a standard full-time enrolment of 48 units per year\" (no amounts on page; program amounts are on degree pages)","url":"https://www.adelaide.edu.au/student/finance/international-students","basis":"official"},
+{"level_group":"any","audience":"international","text":"2026 study abroad fees of $6,119 for 3 courses (18 units), or $8,158 for 4 courses (24 units) for Discipline Group A","url":"https://adelaide.edu.au/study/global-learning/study-abroad-and-exchange/study-abroad-and-exchange-costs-and-fees/","basis":"official"}
+],
+"87": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Information Technology: AUD$ 39,400 per annum (per 1.0 EFTSL) for students enrolled in 2025","url":"https://study.unisa.edu.au/degrees/bachelor-of-information-technology/int","basis":"official"}
+],
+"88": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Computing Systems (Level 7): fees NZ$26,000 per year (2027 international programme pack, guide only)","url":"https://www.eit.ac.nz/wp-content/uploads/programme-app-packs/int%20BACH%20of%20Computing%20Systems.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Master of Applied Management (180 credits, Napier and Auckland): $42,000, with a net fee of $39,000 (2027 international fees)","url":"https://www.eit.ac.nz/wp-content/uploads/programme-app-packs/int%20Programme%20Matrix.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Postgraduate Certificate in Information Technology (online, 60 credits): $11,200 (2027 international fees)","url":"https://www.eit.ac.nz/wp-content/uploads/programme-app-packs/int%20Master,%20PGDip%20&%20PGCert%20Information%20Technology.pdf","basis":"official"}
+],
+"89": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Traditional Chinese Medicine, 4-year full-time: estimated total cost of AUD 68,800 (Study Australia estimate)","url":"https://search.studyaustralia.gov.au/provider/sydney-institute-of-traditional-chinese-medicine/1e7069ecc078a61ad195bd7a1a5221b6/courses","basis":"web estimate"},
+{"level_group":"undergraduate","audience":"not stated","text":"total tuition of AUD 123,275, or about AUD 30,819 per academic year, over a 4-year course (2025 intake listing)","url":"https://www.oneuedu.com/en-US/courses/bachelor-of-traditional-chinese-medicine-077676G","basis":"web estimate"}
+],
+"90": [
+{"level_group":"postgraduate coursework","audience":"international","text":"On-campus Master of Engineering: \"Domestic Total : AUD $25,300.00 · International Per Year : AUD $28,440 · International Total : AUD $56,880\"","url":"https://www.eit.edu.au/courses/on-campus-master-of-engineering-civil-structural/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Master of Engineering - Applied Research: \"International Per Year : AUD $33,605.00 · International Total : AUD $67,210.00\"","url":"https://www.eit.edu.au/courses/on-campus-master-of-engineering-applied-research-civil-structural/","basis":"official"}
+],
+"91": [
+{"level_group":"undergraduate","audience":"international","text":"JMC page: \"Tuition fees and other charges are subject to annual review and may increase each year.\" (amounts only in the 2026 International Tuition Fee Schedule PDF, not extractable)","url":"https://www.jmcacademy.edu.au/international/international-fees","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Entertainment Business Management: 17,600 AUD / academic year for 2026 over 3 years; Bachelor of Music (Music Production): A$26,400.00 per year (3-year program, start Sep 2026)","url":"https://www.hotcoursesabroad.com/india/course/australia/bachelor-of-music-music-production-standard/59142896/program.html","basis":"web estimate"}
+],
+"92": [
+{"level_group":"any","audience":"international","text":"\"Fees listed are valid for students commencing their studies in the identified academic year\" and include the Student Service and Amenities Fee (SSAF). \"Tuition fees will be subject to an increase each calendar year of study at Flinders University.\" (course amounts in the commencing tuition fee schedule PDF)","url":"https://www.flinders.edu.au/international/apply/fees","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Accounting at $39,000 (first year, 2026 international commencing tuition fee schedule); Master of Arts (Education) at $37,600","url":"https://www.flinders.edu.au/content/dam/documents/study/international/2026-international-commencing-tuition-fee-schedule.pdf","basis":"official"}
+],
+"93": [
+{"level_group":"undergraduate","audience":"international","text":"undergraduate business courses at an indicative 2026 annual fee of AUD $31,600, while several postgraduate business courses list indicative annual fees around AUD $36,000","url":"https://torrens.edu.au/how-to-apply/fees-scholarships/tuition-fees","basis":"web estimate"},
+{"level_group":"any","audience":"international","text":"Torrens page: \"There are no administration or application fees for any domestic or international applications\"; international course fees only in linked 'Download international fees PDF'","url":"https://torrens.edu.au/how-to-apply/fees-scholarships/tuition-fees","basis":"official"}
+],
+"95": [
+{"level_group":"any","audience":"not stated","text":"IPC Tertiary Institute with tuition from about NZ$6,340 per term, and a total of NZ$13,470","url":"https://smapse.com/ipc-tertiary-institute/","basis":"web estimate"}
+],
+"96": [
+{"level_group":"vocational/diploma/certificate","audience":"not stated","text":"2025 fee schedule, per semester (SBD$): Certificate in Environmental Studies 5,700; Diploma of Fisheries 7,200; Certificate in Pharmacy Technology 6,500","url":"https://www.sinu.edu.sb/wp-content/uploads/2025/01/2025-FEE-SCHEDULE.pdf","basis":"official"},
+{"level_group":"undergraduate","audience":"not stated","text":"2025 fee schedule, per semester (SBD$): Bachelor of Fisheries 7,650","url":"https://www.sinu.edu.sb/wp-content/uploads/2025/01/2025-FEE-SCHEDULE.pdf","basis":"official"}
+],
+"97": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Business (International Hotel Management), Full-time - 3 years, \"Total tuition costs\" \"AUD $112,455\"","url":"https://search.studyaustralia.gov.au/course/bachelor-of-business-international-hotel-management/d001292f1f1c81b45c0eea75c9d7d7a4","basis":"web estimate"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Business (International Hotel Management): AUD37485 (2025), 3-year duration","url":"https://www.idp.com/universities-and-colleges/blue-mountains-international-hotel-management-school/bachelor-of-business-international-hotel-management/PRG-AU-00060822","basis":"web estimate"}
+],
+"98": [
+{"level_group":"any","audience":"not stated","text":"\"The exact fee depends on the subject or course, the university, your citizenship or residency status.\"","url":"https://www.open.edu.au/your-studies/financial-options/fees","basis":"official"},
+{"level_group":"undergraduate","audience":"domestic","text":"2026 maximum student contribution per subject (CSP): Law, accounting, administration, economics, commerce, communications, society and culture \"$2,175\"; Allied health, other health, built environment and computing \"$1,192\"; Education, English, mathematics and literature \"$592\" (indicative amounts per subject for new CSP students)","url":"https://www.open.edu.au/your-studies/financial-options/fees","basis":"official"}
+],
+"99": [
+{"level_group":"any","audience":"international","text":"\"The annual tuition fee for each program is linked in the tabs below.\" \"Annual tuition and other fees are subject to change on 1 January each year after commencement of study.\" (Western Sydney University, successor of University of Western Sydney; amounts in PDFs)","url":"https://www.westernsydney.edu.au/international/applying/fees-and-costs/cost-of-tuition","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"2026 undergraduate international fee schedule: Bachelor of Accounting 3 Years Mar/July $35,868; Bachelor of Arts 3 Years Mar/July $32,500","url":"https://www.westernsydney.edu.au/content/dam/digital/pdf/international/ug-intl-fees-2026.pdf","basis":"official"}
+]
+},
+"not_found": {
+"82": "Elder Conservatorium of Music is a school within the University of Adelaide/Adelaide University; no fee figure verifiable from its pages (degree finder fee widget did not load); see University of Adelaide entry 86.",
+"83": "Roseworthy Agricultural College merged into University of Adelaide in 1991 (now Adelaide University Roseworthy campus); no separate fees.",
+"94": "Institute of the Pacific United (IPU NZ): official fees page (ipu.ac.nz/tuition-accommodation-fees-1.html) loaded without extractable fee amounts; no other credible source found."
+}
+}
