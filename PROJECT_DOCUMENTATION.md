@@ -153,7 +153,7 @@ frontend/
 | `study_levels` | name, slug (unique), description (plain text), duration (text like "3-4 years"), status, display_order | Foundation, Pathway, Diploma, Bachelor's, Master's, MBA, PhD |
 | `subject_study_levels` | subject_id, study_level_id | Many-to-many link, unique pair. Study levels belong to subjects (specialization pages reuse their subject's levels) |
 | `popular_searches` | label, target_type (`subject`/`specialization`), subject_id or specialization_id, is_active, display_order | Model exists, **no API endpoint yet** |
-| `page_content` | page_key, section_key, content_key, **content_value (JSONB)**, status | Editable website text. Unique on (page_key, section_key, content_key). Strings must be stored as JSON strings, e.g. `"Find your field"` (with quotes) |
+| `page_content` | page_key, section_key, content_key, **content_value (TEXT)**, status | Editable website text. Unique on (page_key, section_key, content_key). Plain text, edited as a normal text box in Directus (was JSONB until migration `j1f8b6c2e5a9`) |
 | `enquiries` | full_name, email, phone, preferred_country_id (FK countries), planned_intake, source_page, status, assigned_to (FK directus_users), internal_notes | Written by `POST /api/enquiries` |
 | `subject_sections` | subject_id (FK, CASCADE), **section**, title, subtitle, body (rich text HTML), url, is_sponsored, status, display_order | Extra content for the subject page. `section` is one of `why`, `industry`, `company`, `course`, `destination`, `university` |
 
@@ -224,7 +224,7 @@ Per-collection field setup (done in the UI, or by the SQL helper files):
 - `status`: dropdown with the allowed values; default `draft`.
 - `slug`: not required, "Slugify" option on, note "Leave empty - created automatically from the name".
 - `description` on `subjects` and `specializations`: interface **WYSIWYG / rich text (HTML)**, toolbar: bold, italic, underline, h2, h3, bullet list, numbered list, link.
-- `page_content.content_value`: interface "Code" (JSON). Text values must be valid JSON strings (in double quotes).
+- `page_content.content_value`: plain multi-line text (TEXT column). The three key fields lock once a row is saved.
 - `subject_sections`: set up by `directus_subject_sections_setup.sql` (section dropdown, rich text body, Sponsored switch, status, M2O to subjects).
 
 Important lessons:

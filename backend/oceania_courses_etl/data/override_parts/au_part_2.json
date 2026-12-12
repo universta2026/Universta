@@ -1,0 +1,27 @@
+{"found": {
+"24": {"url": "https://www.miecat.org.au", "evidence": "web search: search results for The MIECAT Institute Inc. (formerly Melbourne Institute for Experiential and Creative Arts Therapy) list www.miecat.org.au as its official website (direct fetch failed on DNS error)"},
+"25": {"url": "https://monaro.edu.au", "evidence": "web search/fetch: sister-brand page on ssbt.edu.au (Monaro Education Pty Ltd group) points visitors to monaro.edu.au for Monaro Higher Education; TEQSA lists Monaro Education Pty Limited t/a Monaro Higher Education"},
+"26": {"url": "https://www.monashcollege.edu.au", "evidence": "web search: monashcollege.edu.au pages (Getting to campus, Study with us, Docklands campus news) are Monash College's own site"},
+"27": {"url": "https://www.monash.edu/medicine/translational/about", "evidence": "web search: monash.edu pages state Central Clinical School was renamed School of Translational Medicine on 1 March 2024 (same unit, old URL monash.edu/medicine/ccs/about)"},
+"29": {"url": "https://www.monash.edu/medicine/ehcs", "evidence": "web search: Eastern Health Clinical School home page on monash.edu, school of Monash Faculty of Medicine, Nursing and Health Sciences"},
+"30": {"url": "https://www.monash.edu/medicine/rural-health/locations/gippsland", "evidence": "web search: Monash pages show the Gippsland Medical School graduate-entry program continues as Monash Rural Health (Gippsland/Churchill); successor page on monash.edu"},
+"31": {"url": "https://www.monash.edu/irt", "evidence": "web search: Monash Institute of Railway Technology's own site on monash.edu (about, contact pages, Clayton campus)"},
+"32": {"url": "https://www.monash.edu/medicine/scs", "evidence": "web search: monash.edu pages state Southern Clinical School was renamed School of Clinical Sciences at Monash Health (est. 2002, renamed 2015); same unit"},
+"33": {"url": "https://macc.nsw.edu.au", "evidence": "web search: macc.nsw.edu.au is the college's own site (Headmaster's welcome, annual reports, our distinctives)"},
+"34": {"url": "https://www.kaplan.edu.au/pathways/", "evidence": "web search: Kaplan Australia/NZ site (kaplan.edu.au) pathways page 'Who Are We?' covers Kaplan Pathways incl. Murdoch College; Murdoch University news confirms Murdoch College operated by Kaplan"},
+"35": {"url": "https://www.naps.edu.au", "evidence": "web search: naps.edu.au pages (why choose NAPS, blog, news) are National Academy of Professional Studies' own site; matches TEQSA PRV14303 listing"},
+"36": {"url": "https://www.nida.edu.au", "evidence": "web search: nida.edu.au is NIDA's own site (about us, news)"},
+"37": {"url": "https://www.nioda.org.au", "evidence": "web search: nioda.org.au is the National Institute of Organisation Dynamics Australia's own site (course guide, our history)"},
+"41": {"url": "https://www.cdu.edu.au", "evidence": "web search: Northern Territory University became Charles Darwin University (1 Jan 2004 after merger with Centralian College); cdu.edu.au history page (successor, defunct as NTU)"},
+"44": {"url": "https://about.csu.edu.au/locations/campuses/orange", "evidence": "web search: CSU's own history page says Charles Sturt University's Orange campus began as Orange Agricultural College (1973) and was absorbed via Univ of Sydney into CSU; successor campus page"},
+"45": {"url": "https://www.tafensw.edu.au/digital/why-tafe-digital/about-us", "evidence": "web search: tafensw.edu.au page says TAFE Digital combines OTEN, TAFEnow and TAFE Online; OTEN rebranded TAFE Digital in 2018 (same TAFE NSW service)"}
+},
+"not_found": {
+"23": "Historic teacher-training college merged into University of Melbourne in 1989; no own website",
+"28": "No Monash 'Central Medical School' found; only Central Clinical School (separate entry) and Monash Medical School; ambiguous, not guessed",
+"38": "No official site found; course appears under ACAP (Navitas) but not clearly the same institution; aggregator listings only",
+"39": "Nexus Institute of Higher Education found only on directories (Chatswood, not Gosford); no official site seen",
+"40": "Former women's prison/periodic detention centre closed in 2008, not an education institution; no site",
+"42": "Only TEQSA/directory/aggregator listings found; official website URL not shown in results",
+"43": "Only TEQSA/directory listings found (entity renamed Atlas Higher Education and Development Pty Ltd); official website URL not shown"
+}}

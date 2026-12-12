@@ -1,0 +1,81 @@
+{
+"found": {
+"20": [
+{"level_group":"undergraduate","audience":"not stated","text":"Bachelor of Business (2027): \"Sydney and Newcastle fee: $45,000\" and \"Sydney and Newcastle fee: $48,000\" total course fees; tuition per trimester \"Sydney and Newcastle fee: $7,500 ($1,875 per subject)\" and \"Sydney and Newcastle fee: $8,000 ($2,000 per subject)\"","url":"https://koi.edu.au/courses/course-summary/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Master of Professional Accounting (2027): total \"Sydney and Newcastle fee: $34,000\"; per trimester \"Sydney and Newcastle fee: $8,500 ($2,125 per subject)\"","url":"https://koi.edu.au/courses/course-summary/","basis":"official"}
+],
+"21": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Accounting, 3 year Full-time. Estimated total course cost: AUD $50,400","url":"https://ecommerceguide.com/courses/au/institutions/lyons-college/","basis":"web estimate"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Master of Business Administration (Information Systems): A$39,600 total tuition over two years","url":"https://ecommerceguide.com/courses/au/institutions/lyons-college/master-of-business-administration-information-systems-19720/","basis":"web estimate"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Business: A$12,000 total tuition over one year","url":"https://ecommerceguide.com/courses/au/institutions/lyons-college/diploma-of-business-19713/","basis":"web estimate"}
+],
+"22": [
+{"level_group":"undergraduate","audience":"international","text":"Onshore International Student price list 2026: \"SINGLE UNIT FEE\" AUD $1,417.50; \"TUITION FEE PER TRIMESTER (3 UNITS)\" AUD $4,252.50; Bachelor of Business (3 years) \"Total Tuition Fees\" $34,020","url":"https://www.gca.edu.au/wp-content/uploads/2026/02/UBSS-PRICE-LIST-2026-UNDERGRADUATE-Onshore-3.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"UBSS 2026 postgraduate general offshore price list: tuition fee per trimester (3 units) AUD $5,985","url":"https://www.gca.edu.au/wp-content/uploads/2026/05/UBSS-PRICE-LIST-2026-POSTGRADUATE-General-offshore-1.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"domestic","text":"UBSS 2026 Online MBA price list: Domestic FEE-HELP $1,190 per unit","url":"https://www.gca.edu.au/wp-content/uploads/2025/11/UBSS-PRICE-LIST-2026-ONLINE-MBA-1.pdf","basis":"official"}
+],
+"23": [
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Graduate Certificate in Nursing Online (6 months, full time): \"Fees $8000\"; Graduate Diploma in Nursing Online (12 months, full time): \"Fees $8000\"","url":"https://ihm.edu.au/fees-and-charges/","basis":"official"}
+],
+"24": [
+{"level_group":"undergraduate","audience":"not stated","text":"\"Undergraduate Tuition Fee (per 9cp unit)\" $2,000 - \"Fees effective from 1 January to 31 December 2026\"","url":"https://ntc.edu.au/students/fees-and-finance","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"\"Postgraduate Tuition Fee (per 9cp unit)\" $2,250 - \"Fees effective from 1 January to 31 December 2026\"","url":"https://ntc.edu.au/students/fees-and-finance","basis":"official"}
+],
+"25": [
+{"level_group":"undergraduate","audience":"not stated","text":"Undergraduate tuition per credit, 2026-2027 academic year (Fall 2026 - Summer 2027): Resident $221; Non-resident $442","url":"https://catalog.uog.edu/current/admissions/tuition-fees","basis":"official"}
+],
+"26": [
+{"level_group":"undergraduate","audience":"domestic","text":"ACPE Domestic Fee Schedule 2024: Bachelor of Education (Physical and Health Education) 32 units at an indicative $2,656 per unit, indicative total course tuition fee $85,000","url":"https://acpe.edu.au/uploads/2024/10/ACPE_Domestic-Fee-Schedule_2024_041024.pdf","basis":"official"}
+],
+"27": [
+{"level_group":"undergraduate","audience":"international","text":"2022 annual fees, international undergraduate: Bachelor of Arts (BP001) $34,200; Bachelor of Commerce (BP002) $40,900; Bachelor of Science (BP004) $41,500; Bachelor of Philosophy (Honours) (BH005) $44,300. Postgraduate: \"Please see the Fee Calculator for the annual course charges.\"","url":"https://www.fees.uwa.edu.au/Calculator","basis":"official"}
+],
+"28": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"2027 International Fees: Diploma of Health Science (Chinese Remedial Massage) (13 subjects) \"$1,629- $3,258 each\", total course cost \"$37,722\"","url":"https://www.endeavour.edu.au/fees-dates-schedules","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"2027 International Fees: Bachelor of Health Science (Acupuncture Therapies) (25 subjects) \"$1,629- $3,258 each\", total \"$76,818\"; Bachelor of Health Science (Chinese Medicine) (33 subjects) \"$1,629- $3,258 each\", total \"$102,882\"","url":"https://www.endeavour.edu.au/fees-dates-schedules","basis":"official"},
+{"level_group":"undergraduate","audience":"domestic","text":"2027 Domestic Fees: Bachelor of Health Science (Naturopathy) (31 subjects) \"$2,800 - $4,200 each\", total \"$89,600\"; Bachelor of Health Science (Clinical Nutrition) (23 subjects) total \"$67,200\"","url":"https://www.endeavour.edu.au/fees-dates-schedules","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"domestic","text":"2027 Domestic Fees: Graduate Diploma in Clinical Nutrition \"$3,150\" per subject, total \"$25,200\"; Masters of Naturopathy (13 subjects) \"$3,150 - $6,300 each\", total \"$50,400\"","url":"https://www.endeavour.edu.au/fees-dates-schedules","basis":"official"}
+],
+"30": [
+{"level_group":"undergraduate","audience":"international","text":"2022 annual fees, international undergraduate: Bachelor of Arts (BP001) $34,200; Bachelor of Commerce (BP002) $40,900; Bachelor of Science (BP004) $41,500; Bachelor of Biomedical Science (BP006) $41,500; Bachelor of Philosophy (Honours) (BH005) $44,300. Postgraduate: \"Please see the Fee Calculator for the annual course charges.\"","url":"https://www.fees.uwa.edu.au/Calculator","basis":"official"}
+],
+"31": [
+{"level_group":"any","audience":"not stated","text":"AUT 2026 fee summary (fees set by AUT, the maximum able to be charged by affiliated colleges): standard AQF Level 5-7 rate $245 per credit point","url":"https://aut.edu.au/wp-content/uploads/2025/08/Fee-Summary-2026-Students.pdf","basis":"official"}
+],
+"32": [
+{"level_group":"undergraduate","audience":"not stated","text":"\"Student fees (AUD) for International and Domestic Students\" - \"Tuition fees are based on per Credit Point enrolled\": Bachelor of Information Technology $400 per credit point, 3 Years, total course fee $57,600; Bachelor of Business (Entrepreneurship) $400 per credit point, total $57,600; Bachelor of Social Work $466.66 per credit point, 4 Years, total $89,600","url":"https://sydneymet.pages.dev/future-students/fees-and-costs","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Master of Information Technology $450 per credit point, 2 Years, per term fee $10,800, total course fee $43,200; Master of Business Administration $450 per credit point, total $43,200; Graduate Certificate in Business Administration total $10,800","url":"https://sydneymet.pages.dev/future-students/fees-and-costs","basis":"official"}
+],
+"33": [
+{"level_group":"any","audience":"international","text":"Tuition Fees 2027: \"Re-enrolling students - USD18,000.00\"; \"New enrolments - USD20,000.00\"; Bachelor of Education (International): \"USD18,000.00 (tuition) USD4,000.00 (course related costs) USD22,000.00 (total)\"","url":"https://awanuiarangi.ac.nz/enrolment/fees/","basis":"official"},
+{"level_group":"any","audience":"domestic","text":"\"$7600.00 (2027 year)\"","url":"https://awanuiarangi.ac.nz/enrolment/fees/","basis":"official"}
+],
+"34": [
+{"level_group":"undergraduate","audience":"domestic","text":"AIM 2026 domestic undergraduate fees: each Bachelor of Music stream $12,600 per study period across six 24-credit-point periods, total $75,600","url":"https://aim.edu.au/wp-content/uploads/2025/02/Domestic_Undergraduate_Fees_2026.pdf","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"AIM International Fees 2026: Bachelor of Music Business total $88,704","url":"https://aim.edu.au/wp-content/uploads/2025/02/International_Fees_2026.pdf","basis":"official"}
+],
+"35": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Business (Business Management), (Communication and Public Relations), (Professional Accounting): A$54,000 total tuition for international students over three years (approx 18,067 AUD per academic year)","url":"https://deltaimmigration.com.au/Study-in-Sydney-New-South-Wales-at-Elite-Education-Institute/084217K-1-Bachelor-of-Business-Professional-Accounting.htm","basis":"web estimate"}
+],
+"36": [
+{"level_group":"undergraduate","audience":"international","text":"EQUALS accelerated Bachelor of Human Services, 2 years: Fees AUD37116 (2026)","url":"https://www.idp.com/universities-and-colleges/equals-international-pty-ltd/bachelor-of-human-services-accelerated/prg-au-00418016","basis":"web estimate"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Human Services (3 years): A$27,936.00 (US$ 18,410) per year plus a student services fee of AUD $370 (Adelaide campus listing)","url":"https://www.hotcoursesabroad.com/study/course/australia/bachelor-of-human-services/57646840/program.html","basis":"web estimate"}
+],
+"37": [
+{"level_group":"undergraduate","audience":"domestic","text":"2026 undergraduate fee schedule for Australian citizens: LAW3100 Taxation Law 0.125 $2,000 (per 0.125 unit)","url":"https://ozford.edu.au/documents/438/UNDERGRADUATE_2026_FEE_SCHEDULE_FOR_AUSTRALIAN_CITIZENS.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"domestic","text":"2026 postgraduate fee schedule for Australian citizens: ICT5941 Business Information Systems 0.125 $2,250 (per 0.125 unit)","url":"https://ozford.edu.au/documents/437/POSTGRADUATE_2026_FEE_SCHEDULE_FOR_AUSTRALIAN_CITIZENS_.pdf","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Business: Fees AUD19500 (2025), indicative","url":"https://www.idp.com/universities-and-colleges/ozford-institute-of-higher-education/bachelor-of-business/PRG-AU-00261525/","basis":"web estimate"}
+],
+"38": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Tuition fees NZ$12,000.00 (US$ 7,158) per year (New Zealand Certificate in Digital Media Design Level 4)","url":"https://www.hotcoursesabroad.com/study/course/newzealand/new-zealand-certificate-digital-media-design-level-4/56775898/program.html","basis":"web estimate"},
+{"level_group":"any","audience":"not stated","text":"Student Services Fee: \"$300 per year for an Equivalent Full Time Student\"; \"All fees must be paid in New Zealand Dollars\" (tuition detailed on each programme page)","url":"https://www.whitecliffe.ac.nz/apply/fees/","basis":"official"}
+],
+"39": [
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Global MBA, Sydney term (16 weeks at Onshore Sydney Campus, Feb 2021 intake table): Currency AUD, Tuition Fee 14,667, Total Compulsory Tuition Fees 14,667","url":"https://www.spjain.sg/programs/postgraduate/gmba/fees","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Global MBA, February 2027 intake (Singapore and Dubai): Currency USD, Total Compulsory Tuition Fees 42,120","url":"https://www.spjain.sg/programs/postgraduate/gmba/fees","basis":"official"}
+]
+},
+"not_found": {
+"29": "Rural Clinical School of Western Australia is a UWA school; no separate fee schedule found, fees are published by UWA Fee Calculator (see position 30)"
+}
+}

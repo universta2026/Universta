@@ -1,37 +1,17 @@
 """Sets up the Directus editing screen of the international_student collection (overrides for one home country).
 
-    python setup_directus_international_student.py
-    DIRECTUS_URL=https://cms.example.com DIRECTUS_EMAIL=... DIRECTUS_PASSWORD=... python setup_directus_international_student.py
+    python directus_setup/international_student.py   (credentials: see common.py)
 
 It only changes how the fields look and are grouped in Directus (dropdowns for countries / subject, rich-text editors,
 list editors instead of raw JSON, one collapsible group per page section). It does not touch any row. Safe to re-run.
 Defaults match the local docker-compose Directus.
 """
-import json
-import os
 import sys
-import urllib.error
-import urllib.request
 
-URL = os.environ.get("DIRECTUS_URL", "http://localhost:8055").rstrip("/")
-EMAIL = os.environ.get("DIRECTUS_EMAIL", "admin@example.com")
-PASSWORD = os.environ.get("DIRECTUS_PASSWORD", "123456789")
+from common import call, login
+
 COLLECTION = "international_student"
-EDITOR_POLICY = os.environ.get("DIRECTUS_EDITOR_POLICY", "Content Editing")
-
-
-def call(method: str, path: str, body=None, token: str | None = None):
-    req = urllib.request.Request(
-        URL + path,
-        data=json.dumps(body).encode() if body is not None else None,
-        method=method,
-        headers={"Content-Type": "application/json", **({"Authorization": f"Bearer {token}"} if token else {})},
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r) if r.length != 0 else {}
-    except urllib.error.HTTPError as e:
-        raise SystemExit(f"{method} {path} failed: {e.code} {e.read().decode()[:300]}")
+EDITOR_POLICY = "Content Editing"
 
 
 TOOLBAR = ["undo", "redo", "bold", "italic", "underline", "h2", "h3", "numlist", "bullist", "link", "removeformat", "code"]
@@ -77,7 +57,7 @@ M2O = {"interface": "select-dropdown-m2o", "options": {"template": "{{name}}"}, 
 
 
 def main() -> None:
-    token = call("POST", "/auth/login", {"email": EMAIL, "password": PASSWORD})["data"]["access_token"]
+    token = login()
 
     call("PATCH", f"/collections/{COLLECTION}", {"meta": {
         "icon": "travel_explore",
@@ -135,7 +115,7 @@ def main() -> None:
         missing = [c for c in ("countries", "subjects") if (c, "read") not in have]
         if missing:
             print(f"note: the editor policy cannot read {missing}: the country / subject dropdowns need that")
-    print(f"{COLLECTION}: Directus editing screen configured at {URL}")
+    print(f"{COLLECTION}: Directus editing screen configured")
 
 
 if __name__ == "__main__":

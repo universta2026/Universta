@@ -13,6 +13,10 @@ class Settings(BaseSettings):
     # ALLOWED_ORIGINS=https://my-project.vercel.app,https://www.example.com
     allowed_origins: str = ""
 
+    # Secret that lets the Next.js server ask for unpublished content (draft preview), sent as the X-Preview-Token header.
+    # Empty = preview is switched off. Never send this value to a browser.
+    preview_token: str = ""
+
     @property
     def all_origins(self) -> list[str]:
         extra = [o.strip().rstrip("/") for o in self.allowed_origins.split(",") if o.strip()]

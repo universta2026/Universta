@@ -5,10 +5,10 @@ from sqlalchemy.orm import Session
 from app.db.database import get_db
 from app.models.models import Country, Subject, University, university_subjects
 from app.schemas import schemas
+from app.db.visibility import visible
 
 router = APIRouter(tags=["universities"])
 
-PUBLISHED = "published"
 MAX_PAGE_SIZE = 60
 
 # Columns that make a card, plus the slug of the linked country (null for territories).
@@ -39,6 +39,7 @@ def like_escape(s: str) -> str:
 
 
 def published_filters(
+    db: Session,
     q: str | None = None,
     continent: str | None = None,
     country: str | None = None,
@@ -50,7 +51,7 @@ def published_filters(
     subject: str | None = None,
 ):
     """WHERE conditions shared by the list and the filter counts."""
-    conds = [University.status == PUBLISHED]
+    conds = [visible(db, University.status)]
     if q and q.strip():
         term = f"%{like_escape(q.strip())}%"
         conds.append(
@@ -110,7 +111,7 @@ def list_universities(
     page_size: int = Query(24, ge=1, le=MAX_PAGE_SIZE),
     db: Session = Depends(get_db),
 ):
-    conds = published_filters(q, continent, country, city, type, ownership, exclude_country, international, subject)
+    conds = published_filters(db, q, continent, country, city, type, ownership, exclude_country, international, subject)
     total = db.scalar(university_query(func.count(University.id)).where(*conds)) or 0
 
     if sort == "name":
@@ -146,7 +147,7 @@ def university_filters(
     db: Session = Depends(get_db),
 ):
     """Options for the filter bar. `continent` narrows the country list to that continent."""
-    base = [University.status == PUBLISHED]
+    base = [visible(db, University.status)]
 
     def facet(col, *where):
         rows = db.execute(
@@ -183,7 +184,7 @@ def university_cities(
     db: Session = Depends(get_db),
 ):
     """Cities with published universities, biggest first (for the city filter). Narrowed by country / continent / typed text."""
-    conds = published_filters(continent=continent, country=country)
+    conds = published_filters(db, continent=continent, country=country)
     conds.append(University.city.is_not(None))
     if q and q.strip():
         conds.append(University.city.ilike(f"%{like_escape(q.strip())}%", escape="\\"))
@@ -201,7 +202,7 @@ def university_cities(
 def get_university(slug: str, db: Session = Depends(get_db)):
     row = db.execute(
         university_query(University, Country.slug.label("country_slug"))
-        .where(University.slug == slug, University.status == PUBLISHED)
+        .where(University.slug == slug, visible(db, University.status))
     ).first()
     if row is None:
         raise HTTPException(status_code=404, detail="University not found")

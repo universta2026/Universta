@@ -1,0 +1,1632 @@
+{
+ "run": {
+  "batch": 13,
+  "started": "2026-12-10 14:26:38",
+  "finished": "2026-12-10 14:28:24",
+  "universities": 6,
+  "with_courses": 3,
+  "courses": 170,
+  "no_website": 2,
+  "unreachable_or_blocked": 0,
+  "options": "batch_size=50; include_australia=True"
+ },
+ "universities": [
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "university_name": "Western Sydney University",
+   "country_name": "Australia",
+   "country_code": "AU",
+   "city": "Sydney",
+   "website_db": "https://www.westernsydney.edu.au/",
+   "website_used": "https://www.westernsydney.edu.au/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-10 14:27:41"
+  },
+  {
+   "university_id": "3ff02b8a-b8e8-47f0-a4f5-d6027b873f33",
+   "university_name": "Western Sydney University International College",
+   "country_name": "Australia",
+   "country_code": "AU",
+   "city": "Sydney",
+   "website_db": null,
+   "website_used": null,
+   "website_source": "database",
+   "status": "no_website_in_db",
+   "notes": "DB has no usable website",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-10 14:27:41"
+  },
+  {
+   "university_id": "ab57c3e9-e4ac-42aa-8a55-d708a519aaa6",
+   "university_name": "Whitehouse Institute of Design, Australia",
+   "country_name": "Australia",
+   "country_code": "AU",
+   "city": "Sydney",
+   "website_db": null,
+   "website_used": null,
+   "website_source": "database",
+   "status": "no_website_in_db",
+   "notes": "DB has no usable website",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-10 14:27:41"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "university_name": "William Angliss Institute",
+   "country_name": "Australia",
+   "country_code": "AU",
+   "city": "Melbourne",
+   "website_db": "https://www.angliss.edu.au/",
+   "website_used": "https://www.angliss.edu.au/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-10 14:27:41"
+  },
+  {
+   "university_id": "a3d4bef4-5007-4306-b65d-9644c0c8b01f",
+   "university_name": "Wollongong Conservatorium of Music",
+   "country_name": "Australia",
+   "country_code": "AU",
+   "city": "Wollongong",
+   "website_db": "http://www.wollcon.com.au/",
+   "website_used": "http://www.wollcon.com.au/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 8,
+   "crawled_at": "2026-12-10 14:28:24"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "university_name": "Youthworks College",
+   "country_name": "Australia",
+   "country_code": "AU",
+   "city": "Sydney",
+   "website_db": "https://youthworkscollege.edu.au/",
+   "website_used": "https://youthworkscollege.edu.au/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 9,
+   "crawled_at": "2026-12-10 14:28:24"
+  }
+ ],
+ "courses": [
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Education (Early Childhood) - Diploma to Teaching Pathway",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Education (Early Childhood) - Diploma to Teaching Pathway",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Teaching (Early Childhood)",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway",
+   "method": "heading/list text",
+   "evidence": "Master of Teaching (Early Childhood)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Teaching (Early Childhood and Primary)",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway",
+   "method": "heading/list text",
+   "evidence": "Master of Teaching (Early Childhood and Primary)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Education (Early Childhood)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Education (Early Childhood)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Education (Primary)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Education (Primary)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood-diploma-to-teaching-pathway"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Certificate in Urban Management and Planning",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate in Urban Management and Planning",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Social Science",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Social Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Urban Management and Planning",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning",
+   "method": "heading/list text",
+   "evidence": "Master of Urban Management and Planning",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Planning",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning",
+   "method": "heading/list text",
+   "evidence": "Master of Planning",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-planning-pathway-to-master-of-urban-management-and-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Psychotherapy and Counselling student, Rachel, shares her top 5 reasons to consider postgraduate study",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate",
+   "method": "heading/list text",
+   "evidence": "Master of Psychotherapy and Counselling student, Rachel, shares her top 5 reasons to consider postgraduate study",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Education (Early Childhood)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Education (Early Childhood)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Education (Primary)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Education (Primary)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-education-early-childhood"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma of Health Science.",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/diploma-in-health-science",
+   "method": "link text",
+   "evidence": "Diploma of Health Science.",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Health Science",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "link text",
+   "evidence": "Bachelor of Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "link text",
+   "evidence": "Bachelor of Nursing",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Midwifery",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery",
+   "method": "link text",
+   "evidence": "Bachelor of Midwifery",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma in Health Science",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters",
+   "method": "heading/list text",
+   "evidence": "Diploma in Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Health Science",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma in Health Science",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "heading/list text",
+   "evidence": "Diploma in Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Physiotherapy",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Physiotherapy",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Occupational Therapy",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Occupational Therapy",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Midwifery",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Midwifery",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Nursing",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Nursing (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing Online",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Nursing Online",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing (Enrolled Nurse Pathway)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "link text",
+   "evidence": "Bachelor of Nursing (Enrolled Nurse Pathway)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing (Enrolled Nurse Pathway) here.",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "link text",
+   "evidence": "Bachelor of Nursing (Enrolled Nurse Pathway) here.",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing handbook",
+   "level": "Bachelor",
+   "course_url": "https://studenthandbook.westernsydney.edu.au/course/2026/4691",
+   "method": "link text",
+   "evidence": "Bachelor of Nursing handbook",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Nursing",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Nursing (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing Online",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Nursing Online",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma of Health Science.",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/diploma-in-health-science",
+   "method": "link text",
+   "evidence": "Diploma of Health Science.",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters1"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Health Science",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "link text",
+   "evidence": "Bachelor of Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters1"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Nursing",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-nursing",
+   "method": "link text",
+   "evidence": "Bachelor of Nursing",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters1"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Midwifery",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-midwifery",
+   "method": "link text",
+   "evidence": "Bachelor of Midwifery",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters1"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma in Health Science",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters1",
+   "method": "heading/list text",
+   "evidence": "Diploma in Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/undergraduate-preparation-program-nursing-health-science-2-semesters1"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychological Science (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "link text",
+   "evidence": "Bachelor of Psychological Science (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Arts (Psychology, Testamur Major)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts (Psychology, Testamur Major)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychological and Social Sciences",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychological and Social Sciences",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychology (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychology (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Arts (Psychology) / Bachelor of Laws",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts (Psychology) / Bachelor of Laws",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Arts (Psychology) / Bachelor of Laws (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts (Psychology) / Bachelor of Laws (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts-psychology-major"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Diploma in Psychology.",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/graduate-diploma-in-psychology",
+   "method": "link text",
+   "evidence": "Graduate Diploma in Psychology.",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychological Science (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychological Science (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychological and Social Sciences",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychological and Social Sciences",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Arts",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Clinical Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "heading/list text",
+   "evidence": "Master of Clinical Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Business Analytics and AI Management",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Business Analytics and AI Management",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting / Bachelor of Laws",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting / Bachelor of Laws",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Certificate in Accounting",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate in Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Accounting",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting / Bachelor of Laws",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting / Bachelor of Laws",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Laws",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Laws",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting / Bachelor of Laws (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting / Bachelor of Laws (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-accounting-bachelor-of-laws"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Arts",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma in Arts",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts",
+   "method": "heading/list text",
+   "evidence": "Diploma in Arts",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Arts / Bachelor of Laws (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts / Bachelor of Laws (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Design",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Design",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-arts"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Music",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-music",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Music",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-music"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Creative Music Therapy",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-music",
+   "method": "heading/list text",
+   "evidence": "Master of Creative Music Therapy",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-music"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychological Science (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-science-honours",
+   "method": "link text",
+   "evidence": "Bachelor of Psychological Science (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychological and Social Sciences",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychological and Social Sciences",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychology (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychology (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Clinical Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences",
+   "method": "heading/list text",
+   "evidence": "Master of Clinical Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-psychological-and-social-sciences"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Health Science",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-science",
+   "method": "link text",
+   "evidence": "Bachelor of Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/diploma-in-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Health, Physical Education and Sport",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-health-physical-education-and-sport",
+   "method": "link text",
+   "evidence": "Bachelor of Health, Physical Education and Sport",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/diploma-in-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Diploma in Health Science",
+   "level": "Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/diploma-in-health-science",
+   "method": "heading/list text",
+   "evidence": "Diploma in Health Science",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/the-college/diploma-in-health-science"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Clinical Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology",
+   "method": "heading/list text",
+   "evidence": "Master of Clinical Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychology (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychology (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Psychotherapy and Counselling",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology",
+   "method": "heading/list text",
+   "evidence": "Master of Psychotherapy and Counselling",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Diploma in Psychology",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology",
+   "method": "heading/list text",
+   "evidence": "Graduate Diploma in Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-clinical-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Creative Music Therapy",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy",
+   "method": "heading/list text",
+   "evidence": "Master of Creative Music Therapy",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Creative Music Therapy: our reimagined professional program commencing in 2027.",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy",
+   "method": "heading/list text",
+   "evidence": "Master of Creative Music Therapy: our reimagined professional program commencing in 2027.",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Music",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Music",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Arts in Literature and Creative Writing",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy",
+   "method": "heading/list text",
+   "evidence": "Master of Arts in Literature and Creative Writing",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Planning",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-planning",
+   "method": "heading/list text",
+   "evidence": "Master of Planning",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Certificate in Urban Management and Planning",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-planning",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate in Urban Management and Planning",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Urban Management and Planning",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-planning",
+   "method": "heading/list text",
+   "evidence": "Master of Urban Management and Planning",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-planning"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Accounting",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Accounting / Bachelor of Laws",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Accounting / Bachelor of Laws",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Certificate in Accounting",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate in Accounting",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Accounting (Advanced)",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Accounting (Advanced)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Professional Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology",
+   "method": "heading/list text",
+   "evidence": "Master of Professional Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Bachelor of Psychology (Honours)",
+   "level": "Bachelor",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Psychology (Honours)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Psychotherapy and Counselling",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology",
+   "method": "heading/list text",
+   "evidence": "Master of Psychotherapy and Counselling",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Graduate Diploma in Psychology",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology",
+   "method": "heading/list text",
+   "evidence": "Graduate Diploma in Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Clinical Psychology",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology",
+   "method": "heading/list text",
+   "evidence": "Master of Clinical Psychology",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-psychology"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Teaching (Early Childhood)",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood",
+   "method": "heading/list text",
+   "evidence": "Master of Teaching (Early Childhood)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Teaching (Primary)",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood",
+   "method": "heading/list text",
+   "evidence": "Master of Teaching (Primary)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood"
+  },
+  {
+   "university_id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+   "name": "Master of Teaching (Secondary)",
+   "level": "Master",
+   "course_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood",
+   "method": "heading/list text",
+   "evidence": "Master of Teaching (Secondary)",
+   "source_page_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Graduate Certificate of International Hospitality Entrepreneurship",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate of International Hospitality Entrepreneurship",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Graduate Diploma of International Hospitality Entrepreneurship",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Graduate Diploma of International Hospitality Entrepreneurship",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of International Hospitality Entrepreneurship",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Master of International Hospitality Entrepreneurship",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Graduate Certificate of International Hotel Leadership",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate of International Hotel Leadership",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Graduate Diploma of International Hotel Leadership",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Graduate Diploma of International Hotel Leadership",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of International Hotel Leadership",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Master of International Hotel Leadership",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of Philosophy",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/",
+   "method": "heading/list text",
+   "evidence": "Master of Philosophy",
+   "source_page_url": "https://www.angliss.edu.au/study-level/postgraduate-courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/other/Master-of-Philosophy/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of Philosophy (Major Thesis)",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/other/Master-of-Philosophy/",
+   "method": "heading/list text",
+   "evidence": "Master of Philosophy (Major Thesis)",
+   "source_page_url": "https://www.angliss.edu.au/other/Master-of-Philosophy/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hospitality/hospitality-management/graduate-diploma-of-international-hospitality-entrepreneurship/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Graduate Diploma of International Hospitality Entrepreneurship",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.angliss.edu.au/courses/hospitality/hospitality-management/graduate-diploma-of-international-hospitality-entrepreneurship/",
+   "method": "heading/list text",
+   "evidence": "Graduate Diploma of International Hospitality Entrepreneurship",
+   "source_page_url": "https://www.angliss.edu.au/courses/hospitality/hospitality-management/graduate-diploma-of-international-hospitality-entrepreneurship/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hospitality/hospitality-management/master-of-international-Hospitality-Entrepreneurship/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of International Hospitality Entrepreneurship",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/courses/hospitality/hospitality-management/master-of-international-Hospitality-Entrepreneurship/",
+   "method": "heading/list text",
+   "evidence": "Master of International Hospitality Entrepreneurship",
+   "source_page_url": "https://www.angliss.edu.au/courses/hospitality/hospitality-management/master-of-international-Hospitality-Entrepreneurship/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/Diploma-of-Hospitality-Management-AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of Hospitality Management (SIT50422)",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/Diploma-of-Hospitality-Management-AIHS/",
+   "method": "heading/list text",
+   "evidence": "Diploma of Hospitality Management (SIT50422)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/Diploma-of-Hospitality-Management-AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/hotel-management/graduate-diploma-of-international-hotel-leadership/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Graduate Diploma of International Hotel Leadership",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/hotel-management/graduate-diploma-of-international-hotel-leadership/",
+   "method": "heading/list text",
+   "evidence": "Graduate Diploma of International Hotel Leadership",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/hotel-management/graduate-diploma-of-international-hotel-leadership/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/hotel-management/master-of-international-hotel-leadership/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of International Hotel Leadership (CRS1401161)",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/hotel-management/master-of-international-hotel-leadership/",
+   "method": "heading/list text",
+   "evidence": "Master of International Hotel Leadership (CRS1401161)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/hotel-management/master-of-international-hotel-leadership/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/resort-management/Bachelor-of-Resort-and-Hotel-Management/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Resort and Hotel Management (CRS1400274)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/resort-management/Bachelor-of-Resort-and-Hotel-Management/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Resort and Hotel Management (CRS1400274)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/resort-management/Bachelor-of-Resort-and-Hotel-Management/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/resort-management/bachelor-of-resort-and-hotel-management-international-practice/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Resort and Hotel Management (International Practice)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/resort-management/bachelor-of-resort-and-hotel-management-international-practice/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Resort and Hotel Management (International Practice)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/resort-management/bachelor-of-resort-and-hotel-management-international-practice/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Associate Degree in Tourism",
+   "level": "Associate Degree",
+   "course_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/",
+   "method": "heading/list text",
+   "evidence": "Associate Degree in Tourism",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Tourism",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Tourism",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Tourism (Ecotourism)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Tourism (Ecotourism)",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Tourism (Marketing)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Tourism (Marketing)",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/associate-degree-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/bachelor-of-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Tourism (CRS1400381)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/tourism/tourism/bachelor-of-tourism/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Tourism (CRS1400381)",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/tourism/bachelor-of-tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/study-level/degrees/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/study-with-us/admissions-info-local/how-to-apply-degrees/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/study-with-us/admissions-info-local/fees-and-payments/degree-fees-and-fee-help/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of Hospitality Management (SIT50422)",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/",
+   "method": "heading/list text",
+   "evidence": "Diploma of Hospitality Management (SIT50422)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Resort and Hotel Management (Professional Practice)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Resort and Hotel Management (Professional Practice)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Resort and Hotel Management",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Resort and Hotel Management",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Bachelor of Resort and Hotel Management (International Practice)",
+   "level": "Bachelor",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Resort and Hotel Management (International Practice)",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Master of Philosophy",
+   "level": "Master",
+   "course_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/",
+   "method": "heading/list text",
+   "evidence": "Master of Philosophy",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/AIHS/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/foods/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hospitality/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/hotel-management/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/courses/tourism/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of Vocational Education and Training (Advanced Training and Assessment)",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "heading/list text",
+   "evidence": "Diploma of Vocational Education and Training (Advanced Training and Assessment)",
+   "source_page_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/shortcourses/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/shortcourses/milk-texturing-and-latte-art-master-class/"
+  },
+  {
+   "university_id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+   "name": "Diploma of VET",
+   "level": "Diploma",
+   "course_url": "https://www.angliss.edu.au/other/diploma-of-vocational-education-and-training-advanced-training-and-assessment/",
+   "method": "link text",
+   "evidence": "Diploma of VET",
+   "source_page_url": "https://www.angliss.edu.au/shortcourses/school-activities---food-and-beverage/"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Certificate in Box",
+   "level": "Certificate",
+   "course_url": "https://www.youthworkscollege.edu.au/certificate-in-a-box",
+   "method": "link text",
+   "evidence": "Certificate in Box",
+   "source_page_url": "https://www.youthworkscollege.edu.au/"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Advanced Diploma of",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/courses",
+   "method": "heading/list text",
+   "evidence": "Advanced Diploma of",
+   "source_page_url": "https://www.youthworkscollege.edu.au/courses"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Diploma of",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/courses",
+   "method": "heading/list text",
+   "evidence": "Diploma of",
+   "source_page_url": "https://www.youthworkscollege.edu.au/courses"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/courses",
+   "method": "heading/list text",
+   "evidence": "Associate Degree of",
+   "source_page_url": "https://www.youthworkscollege.edu.au/courses"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Graduate Certificate of",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.youthworkscollege.edu.au/courses",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate of",
+   "source_page_url": "https://www.youthworkscollege.edu.au/courses"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Diploma of Theology /",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/courses",
+   "method": "heading/list text",
+   "evidence": "Diploma of Theology /",
+   "source_page_url": "https://www.youthworkscollege.edu.au/courses"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Diploma of Ministry",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/courses",
+   "method": "heading/list text",
+   "evidence": "Diploma of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/courses"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Advanced Diploma of Theology",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology",
+   "method": "link text",
+   "evidence": "Advanced Diploma of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Ministry",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry",
+   "method": "link text",
+   "evidence": "Associate Degree of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Theology",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology",
+   "method": "link text",
+   "evidence": "Associate Degree of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Advanced Diploma of Ministry",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-ministry",
+   "method": "heading/list text",
+   "evidence": "Advanced Diploma of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Ministry",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry",
+   "method": "link text",
+   "evidence": "Associate Degree of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Theology",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology",
+   "method": "link text",
+   "evidence": "Associate Degree of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Advanced Diploma of Theology",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology",
+   "method": "heading/list text",
+   "evidence": "Advanced Diploma of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Advanced Diploma of Theology",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology",
+   "method": "link text",
+   "evidence": "Advanced Diploma of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Theology",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology",
+   "method": "link text",
+   "evidence": "Associate Degree of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Ministry",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry",
+   "method": "heading/list text",
+   "evidence": "Associate Degree of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Advanced Diploma of Theology",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/advanced-diploma-of-theology",
+   "method": "link text",
+   "evidence": "Advanced Diploma of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Ministry",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-ministry",
+   "method": "link text",
+   "evidence": "Associate Degree of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Associate Degree of Theology",
+   "level": "Associate Degree",
+   "course_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology",
+   "method": "heading/list text",
+   "evidence": "Associate Degree of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/associate-degree-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Diploma of Ministry",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/diploma-of-ministry",
+   "method": "heading/list text",
+   "evidence": "Diploma of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/diploma-of-ministry"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Diploma of Theology",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/diploma-of-theology",
+   "method": "heading/list text",
+   "evidence": "Diploma of Theology",
+   "source_page_url": "https://www.youthworkscollege.edu.au/diploma-of-theology"
+  },
+  {
+   "university_id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+   "name": "Diploma of Theology / Diploma of Ministry",
+   "level": "Diploma",
+   "course_url": "https://www.youthworkscollege.edu.au/double-diploma",
+   "method": "heading/list text",
+   "evidence": "Diploma of Theology / Diploma of Ministry",
+   "source_page_url": "https://www.youthworkscollege.edu.au/double-diploma"
+  }
+ ],
+ "govt_courses": []
+}

@@ -1,0 +1,3999 @@
+[
+ {
+  "id": "a69970cc-5aa6-4c11-bf5d-5091e59ee1bc",
+  "name": "Universidad Internacional de Valencia",
+  "country": "Spain",
+  "website": "https://viu.es/",
+  "rows": 2123
+ },
+ {
+  "id": "5488d932-3294-403d-87ef-bf6aefb18241",
+  "name": "Valencian International University",
+  "country": "Spain",
+  "website": "https://www.universidadviu.es/",
+  "rows": 2123
+ },
+ {
+  "id": "2f0ab861-5b02-47dd-b684-f836fafe41c8",
+  "name": "AKAD University of Applied Sciences Stuttgart",
+  "country": "Germany",
+  "website": "http://www.akad.de",
+  "rows": 2065
+ },
+ {
+  "id": "8bb5c31a-cbcd-4d34-89ec-4d53eb7ab9de",
+  "name": "EAE Business School",
+  "country": "Spain",
+  "website": "https://www.eae.es",
+  "rows": 2031
+ },
+ {
+  "id": "866af4ff-341e-4155-83bf-2af064a5071e",
+  "name": "European University of Madrid",
+  "country": "Spain",
+  "website": "https://universidadeuropea.es/",
+  "rows": 2030
+ },
+ {
+  "id": "d788e064-6193-430b-87cb-5ac4b159c79f",
+  "name": "Alfonso X El Sabio University",
+  "country": "Spain",
+  "website": "http://www.uax.es",
+  "rows": 2029
+ },
+ {
+  "id": "9f933051-62fa-4ce9-bd3e-92bad681aaf9",
+  "name": "Universidad Europea de Andalucía",
+  "country": "Spain",
+  "website": "https://universidadeuropea.com/conocenos/andalucia/",
+  "rows": 2028
+ },
+ {
+  "id": "a0b61827-6658-4487-b220-54a8051e580d",
+  "name": "European University of Canarias",
+  "country": "Spain",
+  "website": "http://canarias.universidadeuropea.es/",
+  "rows": 1958
+ },
+ {
+  "id": "fdecc455-e861-495c-9084-f5a3a105638b",
+  "name": "Fachhochschule Osnabrück",
+  "country": "Germany",
+  "website": "http://www.fh-osnabrueck.de/",
+  "rows": 1726
+ },
+ {
+  "id": "1536bf20-53ea-4fb2-8528-2428660b7a99",
+  "name": "Osnabrück University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hs-osnabrueck.de/",
+  "rows": 1726
+ },
+ {
+  "id": "e3aa4229-e686-46aa-8442-d3fb3456b417",
+  "name": "European University of Valencia",
+  "country": "Spain",
+  "website": "http://valencia.universidadeuropea.es/",
+  "rows": 1710
+ },
+ {
+  "id": "5c22a081-2c1b-480e-8f79-19e8ba1c24de",
+  "name": "International University Isabel I de Castilla",
+  "country": "Spain",
+  "website": "http://www.ui1.es",
+  "rows": 1691
+ },
+ {
+  "id": "0203d3a0-04e3-4144-b0ff-862ffca50223",
+  "name": "Francisco de Vitoria University",
+  "country": "Spain",
+  "website": "http://www.ufv.es",
+  "rows": 1563
+ },
+ {
+  "id": "35d0b70f-740a-4964-8aa7-092b82444453",
+  "name": "Open University of Madrid (UDIMA)",
+  "country": "Spain",
+  "website": "http://www.udima.es",
+  "rows": 1558
+ },
+ {
+  "id": "01f698c4-08bb-465d-bc83-142dd0032046",
+  "name": "DIPLOMA Hochschule",
+  "country": "Germany",
+  "website": "http://diploma.de",
+  "rows": 1493
+ },
+ {
+  "id": "0315fc27-8633-499d-a57d-7fabdc9e37de",
+  "name": "Rheinische Fachhochschule Cologne",
+  "country": "Germany",
+  "website": "http://www.rfh-koeln.de",
+  "rows": 1304
+ },
+ {
+  "id": "98b230ef-ba30-4245-b068-9916e297503c",
+  "name": "Darmstadt University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.h-da.de",
+  "rows": 1058
+ },
+ {
+  "id": "186acf1a-a10e-4b0a-9080-711acbabb7d6",
+  "name": "Fachhochschule Schmalkalden",
+  "country": "Germany",
+  "website": "http://www.fh-schmalkalden.de/",
+  "rows": 971
+ },
+ {
+  "id": "6c5b3353-39a6-43bb-9a99-8259aaa1326e",
+  "name": "Europäische Hochschule für Innovation und Perspektive",
+  "country": "Germany",
+  "website": "https://www.ehip.eu",
+  "rows": 951
+ },
+ {
+  "id": "9f0c125b-770c-4be8-9a21-98b3b160d30d",
+  "name": "University of the Hesperides",
+  "country": "Spain",
+  "website": "https://hesperides.edu.es/en/",
+  "rows": 929
+ },
+ {
+  "id": "101af9c3-f416-4509-aa1e-50061e1c3d5f",
+  "name": "International Business University",
+  "country": "Spain",
+  "website": "http://www.universidadunie.com/",
+  "rows": 922
+ },
+ {
+  "id": "07793218-17e2-4bc4-9f3c-b58aa6664f49",
+  "name": "Fachhochschule des Mittelstandes Bielefeld (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.fh-mittelstand.de",
+  "rows": 809
+ },
+ {
+  "id": "93b846c9-65f6-4209-8c2e-071a59a6ff5b",
+  "name": "Fachhochschule des Mittelstandes (FHM)",
+  "country": "Germany",
+  "website": "http://www.fhm-mittelstand.de/",
+  "rows": 809
+ },
+ {
+  "id": "66ac8a2d-f7e0-410f-9a65-f05666d30247",
+  "name": "CEDEU - Centro de Estudios Universitarios",
+  "country": "Spain",
+  "website": "https://www.cedeu.es",
+  "rows": 762
+ },
+ {
+  "id": "7ae941c1-62d2-40f4-a3ac-167fa4dbf8b1",
+  "name": "University of Applied Sciences Apollon",
+  "country": "Germany",
+  "website": "http://www.apollon-hochschule.de",
+  "rows": 716
+ },
+ {
+  "id": "777c3432-6631-4ee5-af35-f33c3827395c",
+  "name": "Fern-Fachhochschule Hamburg",
+  "country": "Germany",
+  "website": "http://www.fern-fh.de/",
+  "rows": 689
+ },
+ {
+  "id": "1fac36a5-2d36-488c-9ac4-818c0901aefc",
+  "name": "HFH Hamburger Fern-Hochschule (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.hfh-fernstudium.de/",
+  "rows": 689
+ },
+ {
+  "id": "e6378704-3275-4a37-bf1d-ff42fa773d8f",
+  "name": "Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.cbs.de/de/",
+  "rows": 688
+ },
+ {
+  "id": "4ef7b839-770e-42e3-8e18-9806370cf8e3",
+  "name": "European University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.eufh.de",
+  "rows": 688
+ },
+ {
+  "id": "031ab7bc-4eef-4269-b393-9c51c4f95673",
+  "name": "praxisHochschule Köln (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.eufh.de",
+  "rows": 688
+ },
+ {
+  "id": "1124f2fc-6de3-498b-98db-fb7997d6ba53",
+  "name": "Mediadesign University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.mediadesign.de",
+  "rows": 670
+ },
+ {
+  "id": "bbd50f4d-d6bf-41f4-953a-3c1ec27c3edd",
+  "name": "IST-Hochschule für Management Düsseldorf (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.ist-hochschule.de/",
+  "rows": 641
+ },
+ {
+  "id": "08202108-fbe9-48c2-acd0-3f6993d77ad5",
+  "name": "ESERP Business School",
+  "country": "Spain",
+  "website": "http://www.eserp.com/",
+  "rows": 639
+ },
+ {
+  "id": "f281c035-66bb-446c-a427-a3576ec6e411",
+  "name": "University of Applied Sciences Schmalkalden",
+  "country": "Germany",
+  "website": "https://www.hs-schmalkalden.de/en.html",
+  "rows": 622
+ },
+ {
+  "id": "0a90057b-c000-4ce2-8ab1-9588a8871a26",
+  "name": "IU Internationale Hochschule GmbH",
+  "country": "Germany",
+  "website": "https://www.iu-fernstudium.de/",
+  "rows": 620
+ },
+ {
+  "id": "7841d895-c5df-492d-9132-8d4d594cfa80",
+  "name": "Katholische Stiftungsfachhochschule München",
+  "country": "Germany",
+  "website": "http://www.ksh-muenchen.de/",
+  "rows": 582
+ },
+ {
+  "id": "f17a48e9-369e-4b65-b42d-0b4e8c6a5044",
+  "name": "Florida University",
+  "country": "Spain",
+  "website": "http://www.floridauniversitaria.es/",
+  "rows": 575
+ },
+ {
+  "id": "f73f8c4c-fe87-4bcd-8bde-549f2e0c0eb7",
+  "name": "Europäische FernHochschule Hamburg GmbH Hamburg (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.euro-fh.de/",
+  "rows": 556
+ },
+ {
+  "id": "e9a72228-9421-46f0-9dc4-af6cabc73cc5",
+  "name": "EUNCET Business School",
+  "country": "Spain",
+  "website": "https://www.euncet.com",
+  "rows": 545
+ },
+ {
+  "id": "1b49337c-21d3-46e8-993e-1e71792bf759",
+  "name": "Hochschule Geisenheim University (FH)",
+  "country": "Germany",
+  "website": "https://www.hs-geisenheim.de/en/",
+  "rows": 534
+ },
+ {
+  "id": "498a98c0-8e9c-4aaf-91d5-082903e81214",
+  "name": "ESDEN Business School",
+  "country": "Spain",
+  "website": "https://esden.es",
+  "rows": 490
+ },
+ {
+  "id": "245a5a06-5d3e-47f6-acac-8c8e757ffc46",
+  "name": "ESDESIGN",
+  "country": "Spain",
+  "website": "https://www.esdesignbarcelona.com/",
+  "rows": 471
+ },
+ {
+  "id": "05013584-cd8c-42cd-8203-5fba1b39730d",
+  "name": "La Salle Centro Universitario",
+  "country": "Spain",
+  "website": "https://www.lasallecentrouniversitario.es",
+  "rows": 471
+ },
+ {
+  "id": "7caa3738-13c8-4544-9fa6-ce639e14401d",
+  "name": "IEBS",
+  "country": "Spain",
+  "website": "https://www.iebschool.com",
+  "rows": 467
+ },
+ {
+  "id": "3212d45e-b759-4119-be18-cc0da4a608af",
+  "name": "ENAE Business School",
+  "country": "Spain",
+  "website": "https://www.enae.es/",
+  "rows": 465
+ },
+ {
+  "id": "269d4091-81ee-405b-ba3f-422c95d92b61",
+  "name": "IU International University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.iubh.de/",
+  "rows": 456
+ },
+ {
+  "id": "03ec849b-7028-4d1f-9532-f3b27120f00c",
+  "name": "University of Design, Innovation and Technology",
+  "country": "Spain",
+  "website": "https://udit.es/",
+  "rows": 438
+ },
+ {
+  "id": "e1d6b4a3-950e-42e8-b4b3-3638944aee71",
+  "name": "University of Jaén",
+  "country": "Spain",
+  "website": "http://www.ujaen.es",
+  "rows": 430
+ },
+ {
+  "id": "e6a48bf3-2368-42c9-8ba7-b3bfb7838723",
+  "name": "Folkwang University of the Arts",
+  "country": "Germany",
+  "website": "http://www.folkwang-uni.de",
+  "rows": 413
+ },
+ {
+  "id": "1c030a74-8270-46ee-b70c-8e2ebc2262a1",
+  "name": "HSBA Hamburg School of Business Administration (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.hsba.de",
+  "rows": 399
+ },
+ {
+  "id": "402bb370-ba78-4a5d-881e-8aaee3a55430",
+  "name": "Internationale Hochschule Nürnberg",
+  "country": "Germany",
+  "website": "https://www.iu.de/campus/nuernberg/",
+  "rows": 382
+ },
+ {
+  "id": "98e356ee-4f5f-459f-a32d-0fb7fa8c7d85",
+  "name": "Deutsch-Ordens Fachhochschule Riedlingen, Hochschule für Wirtschaft",
+  "country": "Germany",
+  "website": "http://www.fh-riedlingen.de/",
+  "rows": 375
+ },
+ {
+  "id": "4058dc02-ee79-4833-8922-e9b6c47ed64c",
+  "name": "SRH Fernhochschule Riedlingen",
+  "country": "Germany",
+  "website": "https://www.mobile-university.de/",
+  "rows": 375
+ },
+ {
+  "id": "7f94c54c-c6ec-40a8-8df6-cc6886d3831f",
+  "name": "SRH Fernhochschule – The Mobile University",
+  "country": "Germany",
+  "website": "https://www.mobile-university.de",
+  "rows": 375
+ },
+ {
+  "id": "0196cc3f-0308-4625-91f8-7daa37813b4f",
+  "name": "Provadis School of International Management and Technology, Frankfurt a.M. (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.provadis-hochschule.de",
+  "rows": 363
+ },
+ {
+  "id": "4ac643ca-8148-4d3e-84cf-1224b50cd2a2",
+  "name": "Centro De Estudios Superiores De La Industria Farmaceutica",
+  "country": "Spain",
+  "website": "https://www.cesif.es/",
+  "rows": 353
+ },
+ {
+  "id": "829ed395-4601-496a-837d-78b8f1cc5747",
+  "name": "GU - Deutsche Hochschule für angewandte Wissenschaften",
+  "country": "Germany",
+  "website": "https://gu-hochschule.de/",
+  "rows": 351
+ },
+ {
+  "id": "d0bd403f-fff4-4db7-b883-0769c2fb93ef",
+  "name": "Dresden University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.htw-dresden.de",
+  "rows": 347
+ },
+ {
+  "id": "0290a1f2-94cd-4758-b7ef-be5f58e1bed8",
+  "name": "Fachhochschule der Diakonie Bielefeld-Bethel",
+  "country": "Germany",
+  "website": "https://www.fh-diakonie.de/",
+  "rows": 345
+ },
+ {
+  "id": "57d29f2d-7fc5-42bc-b3f2-c4ac08be7bf2",
+  "name": "CODE University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://code.berlin/",
+  "rows": 341
+ },
+ {
+  "id": "f173ae95-29f9-4700-a4b4-932af2f0ddf4",
+  "name": "Magdeburg-Stendal University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-magdeburg.de",
+  "rows": 339
+ },
+ {
+  "id": "a1112b51-a18c-4698-af76-b54fce7d1f29",
+  "name": "Hamburg Media School",
+  "country": "Germany",
+  "website": "https://www.hamburgmediaschool.com",
+  "rows": 333
+ },
+ {
+  "id": "6edaf0eb-3026-4f90-9495-dc3a888a2a08",
+  "name": "Fachhochschule Dresden (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.fh-dresden.eu/",
+  "rows": 330
+ },
+ {
+  "id": "a233bb07-c495-4553-b6d3-30c7514d40c2",
+  "name": "University of Fine Arts of Hamburg",
+  "country": "Germany",
+  "website": "http://www.hfbk-hamburg.de",
+  "rows": 327
+ },
+ {
+  "id": "66fdb074-8761-4bd7-9075-02027b435318",
+  "name": "Stuttgart University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hft-stuttgart.de",
+  "rows": 313
+ },
+ {
+  "id": "c3959060-670a-4372-94c1-9bd2d21aae6e",
+  "name": "Elisava Barcelona School of Design and Engineering",
+  "country": "Spain",
+  "website": "https://www.elisava.net/",
+  "rows": 306
+ },
+ {
+  "id": "bcee5134-c0cc-4a1a-9474-97cbc44d05e6",
+  "name": "Master's Degree in Public Law",
+  "country": "Spain",
+  "website": "https://estudios.unizar.es/estudio/ver?id=708",
+  "rows": 301
+ },
+ {
+  "id": "e6c18bbd-42c1-498b-8c5e-f2032afde96a",
+  "name": "Euneiz University",
+  "country": "Spain",
+  "website": "https://www.euneiz.com/",
+  "rows": 295
+ },
+ {
+  "id": "a882fdb4-35e5-47ab-abb0-9be1492ffba8",
+  "name": "Harz University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-harz.de",
+  "rows": 294
+ },
+ {
+  "id": "7494c060-7db4-4077-9591-4e1f433fb45e",
+  "name": "Universidad Tecnológica Atlántico Mediterráneo – UTAMED",
+  "country": "Spain",
+  "website": "https://www.utamed.es",
+  "rows": 291
+ },
+ {
+  "id": "02681627-b916-4c01-84db-7dd40a790974",
+  "name": "Fachhochschule Worms",
+  "country": "Germany",
+  "website": "http://www.fh-worms.de/",
+  "rows": 286
+ },
+ {
+  "id": "2b1e1a80-da28-470e-ab4a-e412b60565de",
+  "name": "University of Applied Sciences - Public Administration and Finance Ludwigsburg",
+  "country": "Germany",
+  "website": "http://www.hs-ludwigsburg.de",
+  "rows": 279
+ },
+ {
+  "id": "d593b272-5e5b-4d43-95de-df6ba807d68a",
+  "name": "Rheinland-Westfalen-Lippe Protestant University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.evh-bochum.de/welcome.html",
+  "rows": 275
+ },
+ {
+  "id": "08cab21f-75c0-48fe-a0af-2aba8094f9e7",
+  "name": "European University of the Atlantic",
+  "country": "Spain",
+  "website": "https://www.uneatlantico.es/",
+  "rows": 273
+ },
+ {
+  "id": "322068b0-f7b8-4fe8-b762-d9f8f6cd534e",
+  "name": "Iniciativa Universidad del Atlantico",
+  "country": "Spain",
+  "website": "http://www.universidadatlantico.org/",
+  "rows": 273
+ },
+ {
+  "id": "3ad776d3-e46b-4ac4-9fb8-8c72ceecd117",
+  "name": "Fachhochschule Trier, Hochschule für Technik, Wirtschaft und Gestaltung",
+  "country": "Germany",
+  "website": "http://www.fh-trier.de/",
+  "rows": 271
+ },
+ {
+  "id": "232a0e99-85e7-4b15-bf0d-8af563c4a19d",
+  "name": "NORDAKADEMIE University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.nordakademie.de",
+  "rows": 264
+ },
+ {
+  "id": "5b8b19b5-6b30-43d2-99b7-2ba11ea3ea4f",
+  "name": "Fachhochschule Gießen-Friedberg",
+  "country": "Germany",
+  "website": "http://www.fh-giessen.de/",
+  "rows": 259
+ },
+ {
+  "id": "23a7429d-dde4-49ce-a2c6-195b8de77ce0",
+  "name": "NBS Northern Business School",
+  "country": "Germany",
+  "website": "https://www.nbs.de/",
+  "rows": 256
+ },
+ {
+  "id": "4328c15b-b081-415f-8719-ccae836ca6ee",
+  "name": "Protestant Fachhochschule Berlin",
+  "country": "Germany",
+  "website": "https://www.eh-berlin.de/startseite.html",
+  "rows": 256
+ },
+ {
+  "id": "0fee9fae-fbcf-4e26-ab04-64219ff5c092",
+  "name": "Evangelische Fachhochschule Berlin, Fachhochschule für Sozialarbeit und Sozialpädagogik",
+  "country": "Germany",
+  "website": "http://www.evfh-berlin.de/",
+  "rows": 255
+ },
+ {
+  "id": "065ee73e-4d8a-4b61-9916-09aac4756a74",
+  "name": "Freie Kunst-Studienstätte Ottersberg",
+  "country": "Germany",
+  "website": "http://www.fh-ottersberg.de/",
+  "rows": 255
+ },
+ {
+  "id": "c5065630-7a2b-42cf-8e60-909be40dcfe2",
+  "name": "Allensbach University",
+  "country": "Germany",
+  "website": "http://www.allensbach-hochschule.de/",
+  "rows": 252
+ },
+ {
+  "id": "6b9634c7-3bde-4869-9d0c-1c63311bcdd5",
+  "name": "Brand Academy - Hochschule für Design und Kommunikation",
+  "country": "Germany",
+  "website": "https://www.brand-university.de/",
+  "rows": 252
+ },
+ {
+  "id": "04f95782-8491-4f77-b6af-c83edb578cbd",
+  "name": "CEU Fernando III University",
+  "country": "Spain",
+  "website": "https://uf3ceu.es/",
+  "rows": 247
+ },
+ {
+  "id": "7934a316-0ae7-4a39-8225-48f76f7399a9",
+  "name": "University Center Cardenal Cisneros",
+  "country": "Spain",
+  "website": "https://www.cardenalcisneros.es/",
+  "rows": 245
+ },
+ {
+  "id": "6843fede-7635-47bc-8b61-7b9c6ea899e5",
+  "name": "European Open University",
+  "country": "Germany",
+  "website": "https://academyeurope.eu/",
+  "rows": 239
+ },
+ {
+  "id": "543fa806-c389-49e2-8dd0-c4712db18374",
+  "name": "University of Applied Languages Munich",
+  "country": "Germany",
+  "website": "http://www.sdi-muenchen.de/hochschule",
+  "rows": 236
+ },
+ {
+  "id": "6ed2e556-9413-408f-9b2f-7ac4d2e0becb",
+  "name": "College of Philosophy and Theology, Vallendar",
+  "country": "Germany",
+  "website": "https://vp-uni.de/",
+  "rows": 232
+ },
+ {
+  "id": "75e62a31-b4ec-4846-85fb-f570e35749cd",
+  "name": "ESCP-EAP European School of Management",
+  "country": "Germany",
+  "website": "http://www.escpeurope.eu",
+  "rows": 232
+ },
+ {
+  "id": "c4c4e605-fb55-4377-b954-5572281ed246",
+  "name": "Saarland University",
+  "country": "Germany",
+  "website": "http://www.uni-saarland.de",
+  "rows": 232
+ },
+ {
+  "id": "41db5fbb-f846-4668-b7a4-e0c48007c722",
+  "name": "Technical University of Munich",
+  "country": "Germany",
+  "website": "https://www.tum.de/",
+  "rows": 231
+ },
+ {
+  "id": "2db74cb3-1c68-4af8-9d18-82fb9d9b5759",
+  "name": "Catholic University of Avila",
+  "country": "Spain",
+  "website": "http://www.ucavila.es",
+  "rows": 224
+ },
+ {
+  "id": "b3a0167f-34f4-48df-a2fa-c73314055447",
+  "name": "Carlos III University of Madrid",
+  "country": "Spain",
+  "website": "http://www.uc3m.es",
+  "rows": 218
+ },
+ {
+  "id": "ba8d704a-3942-4534-81fe-7748fbb5cec3",
+  "name": "University of Bamberg",
+  "country": "Germany",
+  "website": "http://www.uni-bamberg.de",
+  "rows": 214
+ },
+ {
+  "id": "0bba85b4-3169-46eb-9106-c29268a3c0d7",
+  "name": "Fundació Blanquerna",
+  "country": "Spain",
+  "website": "https://www.blanquerna.edu",
+  "rows": 213
+ },
+ {
+  "id": "3fde9a6c-a43a-4410-96ce-343001f112a3",
+  "name": "Hochschule für internationale Wirtschaft und Logistik",
+  "country": "Germany",
+  "website": "http://www.iubh-dualesstudium.de",
+  "rows": 211
+ },
+ {
+  "id": "622705bd-fdb8-4c54-823f-0e84ee5037d9",
+  "name": "Les Roches Marbella International School of Hotel Management",
+  "country": "Spain",
+  "website": "http://www.lesroches.edu/",
+  "rows": 207
+ },
+ {
+  "id": "ce542cd9-a09a-4fb9-82a3-b4dc2069f960",
+  "name": "Europäische Betriebswirtschafts-Akademie",
+  "country": "Germany",
+  "website": "http://www.eba-muenchen.de/",
+  "rows": 205
+ },
+ {
+  "id": "15c7200c-9c2b-4e5e-9e82-6e86fda9ba57",
+  "name": "Munich Business School München (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.munich-business-school.de",
+  "rows": 205
+ },
+ {
+  "id": "e2036d00-f8cf-456f-9ef2-c5f4ab117a76",
+  "name": "European School of Management and Technology, Berlin",
+  "country": "Germany",
+  "website": "http://www.esmt.org",
+  "rows": 203
+ },
+ {
+  "id": "e94e036e-40dc-4e2c-93db-a5c047cb43e2",
+  "name": "Technische Hochschule Mittelhessen",
+  "country": "Germany",
+  "website": "http://www.thm.de/site/",
+  "rows": 196
+ },
+ {
+  "id": "6f2c84c2-5d7c-4f67-9af8-5d55a0a63113",
+  "name": "Quadriga Hochschule Berlin",
+  "country": "Germany",
+  "website": "http://www.quadriga-hochschule.com",
+  "rows": 193
+ },
+ {
+  "id": "2660723e-2a44-4af2-88ba-fec9b3b20bbf",
+  "name": "CES Cardenal Cisneros",
+  "country": "Spain",
+  "website": "https://www.cescisneros.es/",
+  "rows": 191
+ },
+ {
+  "id": "f1f0619a-70c5-49f8-932c-99d8eaa94f3e",
+  "name": "Ramon Llull University",
+  "country": "Spain",
+  "website": "http://www.url.es",
+  "rows": 191
+ },
+ {
+  "id": "fb6d0a35-35d8-45c1-bb3e-992acc1bd8a0",
+  "name": "Biberach University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hochschule-biberach.de",
+  "rows": 190
+ },
+ {
+  "id": "02f62cdd-f464-49d3-bdbd-c5d04ec9269b",
+  "name": "Fachhochschule Biberach, Hochschule für Bauwesen und Wirtschaft",
+  "country": "Germany",
+  "website": "http://www.fh-biberach.de/",
+  "rows": 190
+ },
+ {
+  "id": "7334e15b-0546-487b-8481-86e5e2ed45d7",
+  "name": "University of Applied Sciences - Bonn",
+  "country": "Germany",
+  "website": "http://www.s-hochschule.de",
+  "rows": 187
+ },
+ {
+  "id": "5b13d848-8c31-4a60-b467-7a402cc0dabc",
+  "name": "Blessed Luis Belda University Center",
+  "country": "Spain",
+  "website": "https://beatoluisbelda.es/",
+  "rows": 183
+ },
+ {
+  "id": "eaba4c14-663f-4570-bde0-e68f82db7721",
+  "name": "Frankfurt School of Finance & Management-HfB (Priv. H)",
+  "country": "Germany",
+  "website": "http://www.frankfurt-school.de",
+  "rows": 183
+ },
+ {
+  "id": "755b6b93-7a2a-4199-93ce-f1036b8019db",
+  "name": "University of Oviedo",
+  "country": "Spain",
+  "website": "http://www.uniovi.es",
+  "rows": 182
+ },
+ {
+  "id": "88e9fa1d-5246-4041-beab-9ff425a27498",
+  "name": "Martin Luther University",
+  "country": "Germany",
+  "website": "http://www.uni-halle.de",
+  "rows": 182
+ },
+ {
+  "id": "ddb40fd6-1e74-4b35-95e0-8fd2e3db334a",
+  "name": "Escuela Internacional de Doctorado CEU",
+  "country": "Spain",
+  "website": "https://www.escueladoctorado.ceu.es/",
+  "rows": 181
+ },
+ {
+  "id": "f594701e-3e80-43ea-8b1f-9a1cdfc173c7",
+  "name": "Technical University of Valencia",
+  "country": "Spain",
+  "website": "http://www.upv.es",
+  "rows": 177
+ },
+ {
+  "id": "d64a7510-d5f2-4c03-9e3c-b5d787cfe497",
+  "name": "AMD Akademie Mode und Design Idstein mit allen Standorten",
+  "country": "Germany",
+  "website": "https://www.amdnet.de/",
+  "rows": 177
+ },
+ {
+  "id": "c24667f1-8ed8-48ff-83bb-5d189aab611e",
+  "name": "accadis Hochschule Bad Homburg (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.accadis.com",
+  "rows": 176
+ },
+ {
+  "id": "8109d334-dd01-4754-bd0a-7f673474cf6e",
+  "name": "ENYD Business and Management School",
+  "country": "Spain",
+  "website": "https://www.escueladenegociosydireccion.com/",
+  "rows": 171
+ },
+ {
+  "id": "ef947ab3-fb90-4e6d-b59f-aec72973a6ef",
+  "name": "Sant Pol Hospitality & Culinary Business School",
+  "country": "Spain",
+  "website": "https://www.santpol.edu.es/",
+  "rows": 167
+ },
+ {
+  "id": "62a4809c-dfb1-49b8-a365-d74e38d9af11",
+  "name": "Centro Internacional de Estudios Históricos Cisneros",
+  "country": "Spain",
+  "website": "https://www.uah.es/es/conoce-la-uah/campus-centros-y-departamentos/facultades-y-escuelas/Centro-Internacional-de-Estudios-Historicos-Cisneros-00002/",
+  "rows": 166
+ },
+ {
+  "id": "7fc5a52d-4433-47ca-8431-6713631fbd3a",
+  "name": "Duale Hochschule Baden-Württemberg Villingen-Schwenningen",
+  "country": "Germany",
+  "website": "https://www.dhbw-vs.de/",
+  "rows": 166
+ },
+ {
+  "id": "f4733845-d8f7-4188-b561-496c8a239c5a",
+  "name": "Conservatorio profesional de música Ángel Arias Maceín",
+  "country": "Spain",
+  "website": "http://www.educaweb.com/centro/conservatorio-profesional-musica-angel-arias-macein-madrid-7168/",
+  "rows": 165
+ },
+ {
+  "id": "a0fa55a0-9667-4075-b058-59a92b6727b7",
+  "name": "Comillas Pontifical University",
+  "country": "Spain",
+  "website": "https://www.comillas.edu/en/",
+  "rows": 164
+ },
+ {
+  "id": "b1b5bdf3-70c8-4160-ab85-e6d4d62491f5",
+  "name": "Instituto Superior de Estudios Psicológicos",
+  "country": "Spain",
+  "website": "http://www.isep.es/",
+  "rows": 162
+ },
+ {
+  "id": "40c4e5d7-e520-406d-9891-4d3daba31c77",
+  "name": "UNED Associated Centre of Pontevedra",
+  "country": "Spain",
+  "website": "https://www.unedpontevedra.com/",
+  "rows": 161
+ },
+ {
+  "id": "e3234368-7567-4326-8f30-23a765a290a8",
+  "name": "Potsdam University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.fh-potsdam.de",
+  "rows": 161
+ },
+ {
+  "id": "4ccf8b61-711f-4ae4-9de7-7e35a0dc141c",
+  "name": "Basque Culinary Center",
+  "country": "Spain",
+  "website": "http://www.bculinary.com/es/home",
+  "rows": 160
+ },
+ {
+  "id": "a9ed2232-4a96-402d-83d3-5cc5dd4e3fe5",
+  "name": "University of Applied Sciences Bonn-Rhein-Sieg",
+  "country": "Germany",
+  "website": "https://www.h-brs.de/en",
+  "rows": 159
+ },
+ {
+  "id": "2ed223c8-5c05-479d-9ff6-514737035508",
+  "name": "University of Education Weingarten",
+  "country": "Germany",
+  "website": "http://www.ph-weingarten.de",
+  "rows": 156
+ },
+ {
+  "id": "42bd6d01-87ee-4174-8601-9d45256d2bd9",
+  "name": "Trier University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hochschule-trier.de/en/",
+  "rows": 154
+ },
+ {
+  "id": "f09787ba-9572-4ed5-a95c-7487260cb0b5",
+  "name": "Berufliche Hochschule Hamburg",
+  "country": "Germany",
+  "website": "https://bhh.hamburg.de/",
+  "rows": 153
+ },
+ {
+  "id": "39cbbc06-f16a-442b-b5db-d0dad3ee9720",
+  "name": "Fachhochschule Rosenheim, Hochschule für Technik und Wirtschaft",
+  "country": "Germany",
+  "website": "http://www.fh-rosenheim.de/",
+  "rows": 153
+ },
+ {
+  "id": "e5edd4be-fc7b-409b-8630-e9b5ba2f8bc7",
+  "name": "Rosenheim University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.th-rosenheim.de/",
+  "rows": 153
+ },
+ {
+  "id": "5becebaa-f915-459a-aae3-0f1a3aad6762",
+  "name": "Centro de Estudios Financieros",
+  "country": "Spain",
+  "website": "https://www.cef.com",
+  "rows": 152
+ },
+ {
+  "id": "1a5d7ff6-6ed6-4d01-a44e-a887e65d825a",
+  "name": "Centro Universitario de la Defensa Zaragoza",
+  "country": "Spain",
+  "website": "https://cud-agm.es",
+  "rows": 152
+ },
+ {
+  "id": "354de4fa-bb2e-41d8-950c-6c9119202b72",
+  "name": "CMI Higher Education",
+  "country": "Spain",
+  "website": "https://cmi.es",
+  "rows": 151
+ },
+ {
+  "id": "dde29cbf-8081-4b55-8990-1a6e50ebd8ea",
+  "name": "Karlshochschule International University",
+  "country": "Germany",
+  "website": "http://www.karlshochschule.de",
+  "rows": 150
+ },
+ {
+  "id": "2f35dfdd-4c01-46a4-baa9-14ee77ee027d",
+  "name": "Centro Asociado UNED de Albacete",
+  "country": "Spain",
+  "website": "http://www.unedalbacete.es/",
+  "rows": 148
+ },
+ {
+  "id": "972f8ca7-6ace-48f1-bff0-7235e41d77a5",
+  "name": "IESE Business School",
+  "country": "Spain",
+  "website": "https://www.iese.edu",
+  "rows": 147
+ },
+ {
+  "id": "e8313b64-1c54-48eb-9ce1-5dce4af96c80",
+  "name": "Essen University of Fine Arts",
+  "country": "Germany",
+  "website": "https://www.hbk-essen.de/de/",
+  "rows": 147
+ },
+ {
+  "id": "acbfcf54-d4e2-4ed8-a4a4-3dd5925e7f6b",
+  "name": "Technische Universität Bergakademie Freiberg",
+  "country": "Germany",
+  "website": "http://www.tu-freiberg.de",
+  "rows": 147
+ },
+ {
+  "id": "cc2e76ea-de42-4dd7-9de5-7031793e437b",
+  "name": "Stralsund University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hochschule-stralsund.de/",
+  "rows": 146
+ },
+ {
+  "id": "91147929-ea7b-48fc-ae02-c7fb67cadb69",
+  "name": "Nordhausen University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hs-nordhausen.de/en/",
+  "rows": 145
+ },
+ {
+  "id": "a17880c1-1002-430a-9ea1-349e2bb4c9ca",
+  "name": "Digital Business University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://dbuas.de/",
+  "rows": 142
+ },
+ {
+  "id": "03aa225c-5a18-40b3-b224-17ef92ff416d",
+  "name": "Centro Universitario de la Defensa en San Javier",
+  "country": "Spain",
+  "website": "https://www.cud.upct.es",
+  "rows": 141
+ },
+ {
+  "id": "9a896d84-6d83-4c93-b667-a0619ba9c611",
+  "name": "Esneca Business School",
+  "country": "Spain",
+  "website": "https://www.esneca.com/",
+  "rows": 140
+ },
+ {
+  "id": "5abe473a-a92e-41aa-81a3-3e78aebbd617",
+  "name": "Real Centro Universitario Escorial-Maria Christina",
+  "country": "Spain",
+  "website": "https://rcumariacristina.es/",
+  "rows": 137
+ },
+ {
+  "id": "327509e6-7370-4318-9da4-0ad93fab9d44",
+  "name": "Bundeswehr University Munich",
+  "country": "Germany",
+  "website": "http://www.unibw.de",
+  "rows": 137
+ },
+ {
+  "id": "294e249a-1bf8-4ad4-8b68-ce9c6a2407f7",
+  "name": "Brandenburg University of Technology (BTU) Cottbus – Senftenberg",
+  "country": "Germany",
+  "website": "http://www.b-tu.de/",
+  "rows": 133
+ },
+ {
+  "id": "d6f6e853-705c-4163-9ae1-5234b25bf681",
+  "name": "Pädagogische Hochschule Erfurt/Mühlhausen",
+  "country": "Germany",
+  "website": "http://www.ph-erfurt.de/",
+  "rows": 131
+ },
+ {
+  "id": "9ec8cb47-77f2-4632-8aa0-2a0f6d2372f5",
+  "name": "University of Erfurt",
+  "country": "Germany",
+  "website": "http://www.uni-erfurt.de",
+  "rows": 131
+ },
+ {
+  "id": "39a25174-50d8-4eb4-8aaf-eab8bf7438f8",
+  "name": "National University of Medical Sciences, Spain",
+  "country": "Spain",
+  "website": "https://www.numss.com/",
+  "rows": 130
+ },
+ {
+  "id": "6e06292e-fd8d-438b-9925-350ac39e8fd7",
+  "name": "Pompeu Fabra University",
+  "country": "Spain",
+  "website": "http://www.upf.edu",
+  "rows": 130
+ },
+ {
+  "id": "1e8ad313-bbbb-4139-a3f8-8ecc40bba0e1",
+  "name": "TU Dortmund University",
+  "country": "Germany",
+  "website": "https://www.tu-dortmund.de/",
+  "rows": 130
+ },
+ {
+  "id": "838303d9-f146-4ec3-9c3c-82b1f425a917",
+  "name": "University of La Laguna",
+  "country": "Spain",
+  "website": "http://www.ull.es",
+  "rows": 129
+ },
+ {
+  "id": "1dfaef78-e027-43ca-a6dd-16ec0689ebb1",
+  "name": "University of Applied Sciences Mittweida",
+  "country": "Germany",
+  "website": "http://www.hs-mittweida.de",
+  "rows": 128
+ },
+ {
+  "id": "05b5f73f-7ad4-427d-9bcc-8d730eeaa111",
+  "name": "Mid Atlantic University",
+  "country": "Spain",
+  "website": "https://www.universidadatlanticomedio.es/",
+  "rows": 126
+ },
+ {
+  "id": "2bc6cabd-802e-42ca-8344-c385aa7c1e4c",
+  "name": "Brandenburg Medical School Theodor Fontane",
+  "country": "Germany",
+  "website": "https://www.mhb-fontane.de/",
+  "rows": 126
+ },
+ {
+  "id": "e6f3b4fe-db0d-4802-8068-bac46a6bc15f",
+  "name": "Muthesius Academy of Fine Arts and Design",
+  "country": "Germany",
+  "website": "http://www.muthesius-kunsthochschule.de",
+  "rows": 125
+ },
+ {
+  "id": "946d18d3-2c9a-4166-9428-6ec4faedae27",
+  "name": "Instituto Superior de Derecho y Economía",
+  "country": "Spain",
+  "website": "https://isde.es",
+  "rows": 123
+ },
+ {
+  "id": "e734e337-d679-4bfc-9e9d-9222e7d74c54",
+  "name": "University of Bremen",
+  "country": "Germany",
+  "website": "http://www.uni-bremen.de",
+  "rows": 123
+ },
+ {
+  "id": "dd8e56c3-9d21-4789-808e-5a35999969e3",
+  "name": "Osnabrück University",
+  "country": "Germany",
+  "website": "http://www.uni-osnabrueck.de",
+  "rows": 120
+ },
+ {
+  "id": "888027f3-1873-45cf-a896-fe5362d3ef7e",
+  "name": "National University of Distance Education",
+  "country": "Spain",
+  "website": "http://www.uned.es",
+  "rows": 118
+ },
+ {
+  "id": "cc25a396-fdff-416e-8947-c0647e7fd0bc",
+  "name": "Fachhochschule Kempten, Hochschule für Technik und Wirtschaft",
+  "country": "Germany",
+  "website": "http://www.fh-Kempten.de/",
+  "rows": 117
+ },
+ {
+  "id": "09d01551-a923-4cf6-ba62-220fbdc34049",
+  "name": "Kempten University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hochschule-kempten.de",
+  "rows": 117
+ },
+ {
+  "id": "0f3af6b8-a6df-4a82-ace2-1f91a9237c2c",
+  "name": "Constructor University Bremen gGmbH (Priv. U)",
+  "country": "Germany",
+  "website": "http://www.jacobs-university.de",
+  "rows": 115
+ },
+ {
+  "id": "044591f9-911e-4b37-89c3-d393ca62f004",
+  "name": "Fachhochschule Jena",
+  "country": "Germany",
+  "website": "http://www.fh-jena.de/",
+  "rows": 115
+ },
+ {
+  "id": "5be0a647-0998-44b7-b4c5-daf19ffc06b2",
+  "name": "Niederrhein University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-niederrhein.de",
+  "rows": 114
+ },
+ {
+  "id": "2e400670-3d19-4092-8ef8-c9858f74abd8",
+  "name": "Opresnik Business School",
+  "country": "Germany",
+  "website": "https://www.obseducation.org",
+  "rows": 109
+ },
+ {
+  "id": "4afbbaa6-c06e-41cc-9292-506f8d90f8a2",
+  "name": "ESB Business School",
+  "country": "Germany",
+  "website": "https://www.esb-business-school.de/",
+  "rows": 107
+ },
+ {
+  "id": "63ebbdd1-d865-42c7-9acc-f9211666caf6",
+  "name": "Public University of Navarra",
+  "country": "Spain",
+  "website": "http://www.unavarra.es",
+  "rows": 103
+ },
+ {
+  "id": "ad03d16e-11d3-4c6d-b253-07cfd792d894",
+  "name": "University of Málaga",
+  "country": "Spain",
+  "website": "http://www.uma.es",
+  "rows": 103
+ },
+ {
+  "id": "4bd6d26a-3fcd-455a-8826-6147d201e27d",
+  "name": "Goethe Business School",
+  "country": "Germany",
+  "website": "http://www.goethe-business-school.de",
+  "rows": 103
+ },
+ {
+  "id": "bd7c7171-6982-4f9c-82b4-35278ae96f56",
+  "name": "EU Business School, Barcelona",
+  "country": "Spain",
+  "website": "https://www.euruni.edu/Discover-EU-Barcelona.html",
+  "rows": 102
+ },
+ {
+  "id": "ed65a4a6-0980-4a9a-b505-27c1e1255dc4",
+  "name": "PFH – Private University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.pfh-university.com/",
+  "rows": 102
+ },
+ {
+  "id": "6e418eb6-318e-43fd-a589-4bfe9fb021d2",
+  "name": "Friedensau Adventist University",
+  "country": "Germany",
+  "website": "https://www.thh-friedensau.de/en/",
+  "rows": 101
+ },
+ {
+  "id": "7a23e858-c874-44ed-bf44-3421289aa1fa",
+  "name": "Ilmenau University of Technology",
+  "country": "Germany",
+  "website": "http://www.tu-ilmenau.de",
+  "rows": 100
+ },
+ {
+  "id": "dc6ab1aa-c874-46f4-a334-da36709e69ab",
+  "name": "Cologne University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.th-koeln.de/",
+  "rows": 99
+ },
+ {
+  "id": "0982f85c-844e-4ae1-815f-e0ab27fd6c66",
+  "name": "Düsseldorf University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hs-duesseldorf.de/en",
+  "rows": 97
+ },
+ {
+  "id": "45f6c6e7-3ffc-46d8-8091-6f2c066e101f",
+  "name": "Leuphana University of Lüneburg",
+  "country": "Germany",
+  "website": "http://www.leuphana.de",
+  "rows": 95
+ },
+ {
+  "id": "8c2d18b1-e47c-4988-be06-27c57d8ff7f7",
+  "name": "Fliedner Fachhochschule Düsseldorf (Priv. )",
+  "country": "Germany",
+  "website": "http://www.fliedner-fachhochschule.de/",
+  "rows": 94
+ },
+ {
+  "id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+  "name": "Academy of Economic Security",
+  "country": "Russia",
+  "website": "https://www.ucheba.ru/",
+  "rows": 94
+ },
+ {
+  "id": "74e4dfbb-5506-4530-bebb-abb337590a2f",
+  "name": "HHL Leipzig Graduate School of Management",
+  "country": "Germany",
+  "website": "http://www.hhl.de",
+  "rows": 93
+ },
+ {
+  "id": "27877b95-1a7f-4bbe-84cd-055bd9f4e5dc",
+  "name": "Technical University of Applied Sciences Wildau",
+  "country": "Germany",
+  "website": "https://en.th-wildau.de/",
+  "rows": 92
+ },
+ {
+  "id": "40070f18-5dd6-430f-a314-6940acfce318",
+  "name": "ECIB",
+  "country": "Spain",
+  "website": "https://ecib.es/",
+  "rows": 91
+ },
+ {
+  "id": "4ab2412b-26bb-4ebc-a7bb-877f01191f0c",
+  "name": "EU Business School, Munich",
+  "country": "Germany",
+  "website": "https://www.euruni.edu/Discover-EU-Munich.html",
+  "rows": 91
+ },
+ {
+  "id": "9e4aee2a-5a3b-43cf-9bec-c3d4aa2fb683",
+  "name": "Institute Burghausen",
+  "country": "Germany",
+  "website": "https://www.campus-burghausen.de",
+  "rows": 91
+ },
+ {
+  "id": "bd89b2d2-895f-47eb-9874-bca04f6bd7d7",
+  "name": "HSD Hochschule Döpfer Köln (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.hs-doepfer.de/",
+  "rows": 90
+ },
+ {
+  "id": "6b101a7a-845a-4cc3-8774-51eec7d1ab74",
+  "name": "Private Fachhochschule der Wirtschaft Paderborn",
+  "country": "Germany",
+  "website": "http://www.fhdw.de",
+  "rows": 90
+ },
+ {
+  "id": "80b03d11-7dc3-4788-90ef-2a5167be35a9",
+  "name": "Augsburg University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-augsburg.de",
+  "rows": 86
+ },
+ {
+  "id": "675f913e-2f3e-45d2-8341-d4ca550b2083",
+  "name": "Bielefeld University",
+  "country": "Germany",
+  "website": "http://www.uni-bielefeld.de",
+  "rows": 85
+ },
+ {
+  "id": "8faee860-6640-467f-aa55-86c614b1ff6e",
+  "name": "Rostock University of Music and Drama",
+  "country": "Germany",
+  "website": "http://www.hmt-rostock.de",
+  "rows": 85
+ },
+ {
+  "id": "208293c7-6ba8-4339-99c1-620820902bea",
+  "name": "Núñez de Balboa University Center",
+  "country": "Spain",
+  "website": "https://nunezbalboa.com/",
+  "rows": 84
+ },
+ {
+  "id": "6515d0a0-84c8-42b1-98a7-520b9a340b2b",
+  "name": "Reutlingen University",
+  "country": "Germany",
+  "website": "http://www.reutlingen-university.de",
+  "rows": 84
+ },
+ {
+  "id": "77ca9e0b-d385-4719-8580-f253f1567296",
+  "name": "Theologische Hochschule Reutlingen",
+  "country": "Germany",
+  "website": "http://www.th-reutlingen.de",
+  "rows": 84
+ },
+ {
+  "id": "1c09ae4d-a4f3-44be-87f5-751aae89a5e2",
+  "name": "EADA Business School",
+  "country": "Spain",
+  "website": "https://www.eada.edu",
+  "rows": 83
+ },
+ {
+  "id": "3038f5df-9558-4505-a82f-df8a3d1cc34a",
+  "name": "Beuth University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.beuth-hochschule.de",
+  "rows": 83
+ },
+ {
+  "id": "c6d5c089-88c7-4f82-baa1-c9afc531189e",
+  "name": "DGUV Hochschule - Hochschule der Gesetzlichen Unfallversicherung (HGU)",
+  "country": "Germany",
+  "website": "https://www.dguv.de/hochschule/index.jsp",
+  "rows": 83
+ },
+ {
+  "id": "960cf747-3347-44de-8cdb-306ba95ad078",
+  "name": "HMU Health and Medical University",
+  "country": "Germany",
+  "website": "https://www.health-and-medical-university.de/",
+  "rows": 83
+ },
+ {
+  "id": "bd4181db-39a1-487f-8366-b01ae9a8e053",
+  "name": "Hochschule der Bildenden Künste Saarbrücken",
+  "country": "Germany",
+  "website": "http://www.hbksaar.de",
+  "rows": 83
+ },
+ {
+  "id": "d6a31f19-33aa-4825-b83e-8be0af3c2e03",
+  "name": "Hochschule der Deutschen Gesetzl. Unfallversicherung, Bad Hersfeld (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.dguv.de/hochschule/index.jsp",
+  "rows": 83
+ },
+ {
+  "id": "3e855c72-b06a-4e4e-8b26-d1f0a88475e0",
+  "name": "University of Zaragoza",
+  "country": "Spain",
+  "website": "http://www.unizar.es/",
+  "rows": 82
+ },
+ {
+  "id": "12e26829-d26e-43ee-9a0f-50ded28695a3",
+  "name": "Munich School of Philosophy",
+  "country": "Germany",
+  "website": "http://www.hfph.de",
+  "rows": 82
+ },
+ {
+  "id": "e7196a17-aa5c-4fbc-b06d-41aadbd04a40",
+  "name": "University of Flensburg",
+  "country": "Germany",
+  "website": "http://www.uni-flensburg.de",
+  "rows": 81
+ },
+ {
+  "id": "211e4ff5-1771-47c2-9bda-4de3d4727afb",
+  "name": "University of Navarra",
+  "country": "Spain",
+  "website": "http://www.unav.edu",
+  "rows": 80
+ },
+ {
+  "id": "1bfba78e-939a-4718-aea6-e35307f5612a",
+  "name": "Charlotte Fresenius Hochschule",
+  "country": "Germany",
+  "website": "https://www.charlotte-fresenius-uni.de/",
+  "rows": 80
+ },
+ {
+  "id": "ce026cd9-0138-4092-bc4b-35bb3e3ca316",
+  "name": "Fresenius University Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-fresenius.de",
+  "rows": 80
+ },
+ {
+  "id": "daf9baa6-a8d6-4b1a-9467-bab7ebd6a365",
+  "name": "Hochschule Fresenius Heidelberg (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.hs-fresenius.de/",
+  "rows": 80
+ },
+ {
+  "id": "b7692e54-8213-4e55-b992-0ec31de091c0",
+  "name": "University of Applied Sciences Esslingen",
+  "country": "Germany",
+  "website": "http://www.hs-esslingen.de",
+  "rows": 80
+ },
+ {
+  "id": "3b1ea6f6-0dbb-4d25-84f2-7d84b15b47fb",
+  "name": "Global Business School Barcelona",
+  "country": "Spain",
+  "website": "http://www.global-business-school.org/",
+  "rows": 79
+ },
+ {
+  "id": "1c59f6ee-6107-4d0f-a0bc-1ef86bf47977",
+  "name": "Barenboim–Said Akademie",
+  "country": "Germany",
+  "website": "https://barenboimsaid.de",
+  "rows": 79
+ },
+ {
+  "id": "0094c79c-3b74-4a49-be66-793b4828b909",
+  "name": "Universidad Americana de Europa",
+  "country": "Spain",
+  "website": "http://www.unade.mx",
+  "rows": 78
+ },
+ {
+  "id": "8fb68716-bba9-4325-97b8-c49ef030fe33",
+  "name": "Universidad Intercontinental de la Empresa",
+  "country": "Spain",
+  "website": "https://uie.edu/",
+  "rows": 78
+ },
+ {
+  "id": "dedecc34-4026-44b7-9278-154a0a64194f",
+  "name": "Universitat Politècnica de Catalunya · BarcelonaTech",
+  "country": "Spain",
+  "website": "http://www.upc.edu",
+  "rows": 78
+ },
+ {
+  "id": "86e21451-47b2-48b1-8c81-a7c231b342c1",
+  "name": "University of León",
+  "country": "Spain",
+  "website": "http://www.unileon.es",
+  "rows": 78
+ },
+ {
+  "id": "6d802a3a-dbb1-494a-88ed-d6f6a4f7c5b0",
+  "name": "Freie Hochschule Stuttgart - Seminar for Waldorf Pedagogy",
+  "country": "Germany",
+  "website": "http://www.freie-hochschule-stuttgart.de",
+  "rows": 78
+ },
+ {
+  "id": "5a8f75b2-cdc4-4955-96f4-fd7e79cae95b",
+  "name": "Medical School Berlin, Hochschule für Gesundheit und Medizin (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.medicalschool-berlin.de/",
+  "rows": 78
+ },
+ {
+  "id": "5b1717f5-7347-4e41-a698-0d806c31f551",
+  "name": "Escuela Universitaria de Fisioterapia de la ONCE",
+  "country": "Spain",
+  "website": "https://euf.once.es",
+  "rows": 77
+ },
+ {
+  "id": "75ed889c-60f3-4f1c-97b9-4779db0598f1",
+  "name": "Technische Fachhochschule Berlin",
+  "country": "Germany",
+  "website": "http://www.tfh-berlin.de/",
+  "rows": 77
+ },
+ {
+  "id": "6c7f6306-0ee1-4f28-917b-3fad6e82eb9a",
+  "name": "Humanistische Hochschule Berlin",
+  "country": "Germany",
+  "website": "https://humanistische-hochschule-berlin.de",
+  "rows": 76
+ },
+ {
+  "id": "7afdc3dd-c607-4432-a450-3ce3ce43bb71",
+  "name": "Karlsruhe University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-karlsruhe.de",
+  "rows": 76
+ },
+ {
+  "id": "c08e79f3-6587-4282-9aa7-2deb721c2273",
+  "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+  "country": "Germany",
+  "website": "https://rptu.de",
+  "rows": 76
+ },
+ {
+  "id": "6c38474e-f369-4730-b4ba-f842bd1af78d",
+  "name": "University of Kaiserslautern",
+  "country": "Germany",
+  "website": "https://www.uni-kl.de/",
+  "rows": 76
+ },
+ {
+  "id": "cff576d8-f0ff-4f29-a7c7-1cf97ee74795",
+  "name": "Centro Universitario de Educación ESCUNI",
+  "country": "Spain",
+  "website": "https://www.escuni.es",
+  "rows": 75
+ },
+ {
+  "id": "4574b6be-1bd8-4412-9b58-dda69c0b22a7",
+  "name": "Euroinnova Business School USA",
+  "country": "Spain",
+  "website": "http://www.euroinnova.us/",
+  "rows": 75
+ },
+ {
+  "id": "50b3cf61-a9ab-466a-8a37-8a511e70a0ab",
+  "name": "German University of Digital Science",
+  "country": "Germany",
+  "website": "https://german-uds.de",
+  "rows": 75
+ },
+ {
+  "id": "46e38dc9-bf1b-4fa2-bf4c-39ff45ef9780",
+  "name": "Nuremberg School of Music",
+  "country": "Germany",
+  "website": "http://www.hfm-nuernberg.de",
+  "rows": 75
+ },
+ {
+  "id": "b718863e-43df-46a8-b822-c00732b53424",
+  "name": "Bucerius Law School",
+  "country": "Germany",
+  "website": "http://www.law-school.de",
+  "rows": 73
+ },
+ {
+  "id": "24f60b77-c79e-43fc-bf8a-472f4688b4f2",
+  "name": "Fachhochschule Gelsenkirchen",
+  "country": "Germany",
+  "website": "http://www.fh-gelsenkirchen.de/",
+  "rows": 72
+ },
+ {
+  "id": "1232b9e2-578b-40a6-8b8b-4c7cf46f0c28",
+  "name": "Graduate School Rhein-Neckar",
+  "country": "Germany",
+  "website": "http://www.gsrn.de",
+  "rows": 70
+ },
+ {
+  "id": "e41eaa70-df65-4abe-b4bf-c83b074ac930",
+  "name": "Hertie School of Governance",
+  "country": "Germany",
+  "website": "http://www.hertie-school.org",
+  "rows": 70
+ },
+ {
+  "id": "959736f4-fe78-43b4-a57a-af47b5c1067b",
+  "name": "Hochschule Weserbergland (HSW), Hameln (Priv.FH)",
+  "country": "Germany",
+  "website": "http://www.hsw-hameln.de/",
+  "rows": 69
+ },
+ {
+  "id": "0014f686-e99b-4ffd-9e45-c077d773e575",
+  "name": "University of Alcalá",
+  "country": "Spain",
+  "website": "http://www.uah.es",
+  "rows": 68
+ },
+ {
+  "id": "0f2bfadb-4d34-4346-87f6-7d51791d0db3",
+  "name": "Evangelische Hochschule für Soziale Arbeit und Diakonie, Hamburg (FH)",
+  "country": "Germany",
+  "website": "https://www.ev-hochschule-hh.de/",
+  "rows": 68
+ },
+ {
+  "id": "6565eb8e-37cd-4109-9de3-c019f41eb4db",
+  "name": "Furtwangen University",
+  "country": "Germany",
+  "website": "http://www.hs-furtwangen.de",
+  "rows": 68
+ },
+ {
+  "id": "f92024ba-f739-493a-8def-67b5d13a76a0",
+  "name": "Georg Agricola University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.thga.de/",
+  "rows": 68
+ },
+ {
+  "id": "416410ed-417f-4637-a94b-4b017444391e",
+  "name": "HKS - University of applied sciences and arts in Ottersberg",
+  "country": "Germany",
+  "website": "https://www.hks-ottersberg.de/EN/",
+  "rows": 68
+ },
+ {
+  "id": "0c938bdb-e511-40b4-9931-b81a807fa151",
+  "name": "Catholic University of Valencia",
+  "country": "Spain",
+  "website": "http://www.ucv.es",
+  "rows": 67
+ },
+ {
+  "id": "04dc65c4-72e2-4a25-a88d-d27d319ad0ce",
+  "name": "University of Education Karlsruhe",
+  "country": "Germany",
+  "website": "http://www.ph-karlsruhe.de",
+  "rows": 67
+ },
+ {
+  "id": "20c55afc-7c7a-43e7-860c-72952355df00",
+  "name": "Academy of Fine Arts in Munich",
+  "country": "Germany",
+  "website": "http://www.adbk.de",
+  "rows": 66
+ },
+ {
+  "id": "231a87f8-3b43-40bd-a173-d5a8cfcdbea9",
+  "name": "Hochschule für Kirchenmusik der Evangelischen Kirche von Westfalen",
+  "country": "Germany",
+  "website": "https://www.hochschule-kirchenmusik.de",
+  "rows": 66
+ },
+ {
+  "id": "2b47b462-b40b-4516-bb58-6a125febb36e",
+  "name": "Open University of Catalonia",
+  "country": "Spain",
+  "website": "http://www.uoc.edu",
+  "rows": 65
+ },
+ {
+  "id": "6d842a67-d072-4cb5-918e-99cacf8c6f2c",
+  "name": "Trossingen School of Music",
+  "country": "Germany",
+  "website": "http://www.mh-trossingen.de",
+  "rows": 65
+ },
+ {
+  "id": "d81423b7-d511-49b0-b83e-ec65e4935219",
+  "name": "Bande à Part",
+  "country": "Spain",
+  "website": "https://www.bandeapart.org/",
+  "rows": 64
+ },
+ {
+  "id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+  "name": "Agrarian State University of Northern Zauralye",
+  "country": "Russia",
+  "website": "http://www.tsaa.ru",
+  "rows": 64
+ },
+ {
+  "id": "5aa916a5-fc56-4872-9c1b-bdc0226cf5ea",
+  "name": "University of La Rioja",
+  "country": "Spain",
+  "website": "http://www.unirioja.es",
+  "rows": 62
+ },
+ {
+  "id": "d39bad24-917f-404b-9417-5c2f113ef4f4",
+  "name": "EUIT Centre Universitari",
+  "country": "Spain",
+  "website": "https://euit.fdsll.cat",
+  "rows": 61
+ },
+ {
+  "id": "2460e1c7-1682-4bde-93b9-8dd81e2eb2ab",
+  "name": "Heilbronn University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-heilbronn.de",
+  "rows": 61
+ },
+ {
+  "id": "ce9c62a3-51ae-41b8-8398-07a106d2be73",
+  "name": "HMU Health and Medical University Erfurt",
+  "country": "Germany",
+  "website": "https://www.health-and-medical-university-erfurt.de",
+  "rows": 61
+ },
+ {
+  "id": "d3b9b8c0-6800-4ae0-9ba8-583abe907188",
+  "name": "SRH Berlin School of Design and Communication",
+  "country": "Germany",
+  "website": "https://www.srh-berlin.de/en/schools/berlin-school-of-design-and-communication-bsdc/",
+  "rows": 61
+ },
+ {
+  "id": "6097bc1f-8e40-4adc-8184-4a6d85982bd6",
+  "name": "SRH Berlin School of Popular Arts",
+  "country": "Germany",
+  "website": "https://www.srh-berlin.de/en/schools/berlin-school-of-popular-arts-sopa/",
+  "rows": 61
+ },
+ {
+  "id": "5ab6a1a6-b27e-45e8-b903-9ed07c87f68f",
+  "name": "Technical University of Cartagena",
+  "country": "Spain",
+  "website": "http://www.upct.es",
+  "rows": 60
+ },
+ {
+  "id": "a93e5584-15ea-47a0-8257-caf060b16ea5",
+  "name": "GISMA Business School",
+  "country": "Germany",
+  "website": "https://www.gisma.com/",
+  "rows": 60
+ },
+ {
+  "id": "c3440649-1773-4180-920a-c6983e2c57a2",
+  "name": "MSH Medical School Hamburg",
+  "country": "Germany",
+  "website": "http://www.medicalschool-hamburg.de/",
+  "rows": 60
+ },
+ {
+  "id": "1fe5203a-5547-463b-a7fe-89f6bad1c049",
+  "name": "University of Education Ludwigsburg",
+  "country": "Germany",
+  "website": "http://www.ph-ludwigsburg.de",
+  "rows": 60
+ },
+ {
+  "id": "8e6055fa-8699-4dba-8693-1afd59f526d5",
+  "name": "Centro Universitario de Tecnología y Arte Digital",
+  "country": "Spain",
+  "website": "https://u-tad.com",
+  "rows": 59
+ },
+ {
+  "id": "28e2d43a-b581-4f40-8116-4500b0f7ce30",
+  "name": "Technical University of Madrid",
+  "country": "Spain",
+  "website": "http://www.upm.es",
+  "rows": 59
+ },
+ {
+  "id": "c39896e6-b580-41d2-a179-6fc8699d9b1a",
+  "name": "EBS University of Business and Law",
+  "country": "Germany",
+  "website": "http://www.ebs.edu",
+  "rows": 59
+ },
+ {
+  "id": "e87461c9-31a6-44a3-8c64-25cb38428157",
+  "name": "European Business School Schloß Reichartshausen",
+  "country": "Germany",
+  "website": "http://www.ebs.de/",
+  "rows": 59
+ },
+ {
+  "id": "631c0d59-7028-407e-8bf9-3595ad052525",
+  "name": "Hamburg University of Music and Theater",
+  "country": "Germany",
+  "website": "https://www.hfmt-hamburg.de/start/",
+  "rows": 59
+ },
+ {
+  "id": "1aa1843e-6a37-4b53-87a0-3a7ee7df68e7",
+  "name": "Hessische Hochschule für öffentliches Management und Sicherheit",
+  "country": "Germany",
+  "website": "https://www.hoems.hessen.de",
+  "rows": 59
+ },
+ {
+  "id": "a2d1e169-522d-46f7-9102-f887142abb26",
+  "name": "Hessische Hochschule für Polizei und Verwaltung",
+  "country": "Germany",
+  "website": "https://www.hfpv.de/",
+  "rows": 59
+ },
+ {
+  "id": "57632e1d-c724-49f4-8bfe-1a1128acf090",
+  "name": "Fachhochschule Heidelberg",
+  "country": "Germany",
+  "website": "http://www.fh-heidelberg.de/",
+  "rows": 58
+ },
+ {
+  "id": "689ec27b-6ade-48b8-b2f2-45ff4e11921a",
+  "name": "SRH Hochschule für Logistik und Wirtschaft Hamm (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.srh-hochschule-nrw.de/",
+  "rows": 58
+ },
+ {
+  "id": "154a4c8e-9170-49a2-955a-1a97c21e8287",
+  "name": "SRH University Berlin",
+  "country": "Germany",
+  "website": "https://www.srh-berlin.de/en/",
+  "rows": 58
+ },
+ {
+  "id": "fa2f6471-51f7-4392-a7f0-0e041be09927",
+  "name": "SRH University of Applied Sciences Gera",
+  "country": "Germany",
+  "website": "http://www.gesundheitshochschule.de",
+  "rows": 58
+ },
+ {
+  "id": "79cfd291-fff3-46b2-ba4c-9194098ed027",
+  "name": "SRH Wilhelm Löhe Hochschule",
+  "country": "Germany",
+  "website": "https://www.srh-hochschule-fuerth.de/",
+  "rows": 58
+ },
+ {
+  "id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+  "name": "Admiral Ushakov State Maritime University",
+  "country": "Russia",
+  "website": "http://www.aumsu.ru",
+  "rows": 58
+ },
+ {
+  "id": "38359e98-ae78-46a6-af70-7d62462be107",
+  "name": "Erfurt University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.fh-erfurt.de/en/",
+  "rows": 57
+ },
+ {
+  "id": "9dc97380-737d-4883-8be1-bdc6af6c6167",
+  "name": "University of Applied Sciences in Hannover",
+  "country": "Germany",
+  "website": "http://www.fhdw-hannover.de",
+  "rows": 57
+ },
+ {
+  "id": "89bd9cea-ebb5-4430-82ca-b391725902cf",
+  "name": "Deggendorf Institute of Technology",
+  "country": "Germany",
+  "website": "https://www.th-deg.de/en/",
+  "rows": 56
+ },
+ {
+  "id": "3c7832b1-9741-4e6f-ad4c-3026d33c3e00",
+  "name": "Philipps University of Marburg",
+  "country": "Germany",
+  "website": "http://www.uni-marburg.de",
+  "rows": 55
+ },
+ {
+  "id": "b67aa90e-0a6b-4ab7-859b-ce7e0ea42f14",
+  "name": "Escuela Superior de Enseñanzas Técnicas",
+  "country": "Spain",
+  "website": "https://www.uchceu.es/facultad/eset",
+  "rows": 54
+ },
+ {
+  "id": "3abbc075-e8c2-4892-9185-2181447292a3",
+  "name": "Musikene",
+  "country": "Spain",
+  "website": "http://musikene.eus/",
+  "rows": 54
+ },
+ {
+  "id": "7472a1d2-6bc7-4afc-815d-4047a3322831",
+  "name": "Hamburg University of Technology",
+  "country": "Germany",
+  "website": "https://www.tuhh.de/tuhh/en/startpage",
+  "rows": 54
+ },
+ {
+  "id": "9c249764-fcfe-487a-a531-d2aa5df42c88",
+  "name": "Ostbayerische Technische Hochschule Amberg-Weiden",
+  "country": "Germany",
+  "website": "http://www.oth-aw.de/",
+  "rows": 54
+ },
+ {
+  "id": "95fb3449-d3a4-489d-8474-cc70b17de1d6",
+  "name": "ESDI, Escola Superior de Disseny",
+  "country": "Spain",
+  "website": "http://www.esdi.es",
+  "rows": 53
+ },
+ {
+  "id": "5bac4111-063c-4495-a355-f5a860fdc949",
+  "name": "Baden-Wuerttemberg Cooperative State University",
+  "country": "Germany",
+  "website": "http://www.dhbw.de/startseite.html",
+  "rows": 53
+ },
+ {
+  "id": "4b35a8cf-1335-426b-bfd0-67cd899c4046",
+  "name": "Fachhochschule Koblenz",
+  "country": "Germany",
+  "website": "http://www.fh-koblenz.de/",
+  "rows": 53
+ },
+ {
+  "id": "6a08d8c7-aab8-4c10-825f-37323e6e697c",
+  "name": "HDBW Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.hdbw-hochschule.de/",
+  "rows": 53
+ },
+ {
+  "id": "dc58b536-efb2-431f-a55f-4134c15c6e8a",
+  "name": "Mannheim Business School",
+  "country": "Germany",
+  "website": "https://www.mannheim-business-school.com/",
+  "rows": 53
+ },
+ {
+  "id": "c20e0682-5f39-40e7-840b-eba5d79a2b8b",
+  "name": "Evangelische Fachhochschule Reutlingen-Ludwigsburg, Hochschule für Soziale Arbeit, Religionspädagogik und Diakonie",
+  "country": "Germany",
+  "website": "http://www.efh-reutlingen-ludwigsburg.de/",
+  "rows": 52
+ },
+ {
+  "id": "4893ffb4-9e9b-4513-898a-ae1c88ee5eb8",
+  "name": "Evangelische Hochschule Ludwigsburg",
+  "country": "Germany",
+  "website": "http://www.efh-ludwigsburg.de",
+  "rows": 52
+ },
+ {
+  "id": "9d148be8-d8a0-41c8-93a5-9a4f27a22450",
+  "name": "Hochschule für Polizei und Öffentliche Verwaltung Nordrhein-Westfalen",
+  "country": "Germany",
+  "website": "https://www.hspv.nrw.de/",
+  "rows": 52
+ },
+ {
+  "id": "4f857d2f-f19e-45dd-8f78-3722dfd027e8",
+  "name": "Reina Sofía School of Music",
+  "country": "Spain",
+  "website": "https://www.escuelasuperiordemusicareinasofia.es/",
+  "rows": 51
+ },
+ {
+  "id": "b34f2f61-78b5-4588-b13b-d0e0c4690844",
+  "name": "Berlin International University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.berlin-international.de/",
+  "rows": 51
+ },
+ {
+  "id": "449a5c2a-fc9c-4e8b-8150-c4037ea7c91c",
+  "name": "Kaiserslautern University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hs-kl-offline.de/",
+  "rows": 51
+ },
+ {
+  "id": "0bf32270-cb8d-4431-9e5c-42bf4f3b99ae",
+  "name": "KMM Hamburg – Institut für Kultur- und Medienmanagement",
+  "country": "Germany",
+  "website": "http://www.kmm-hamburg.de/",
+  "rows": 51
+ },
+ {
+  "id": "9b29900d-ff3f-406f-bb60-242fe8367873",
+  "name": "University of Greifswald",
+  "country": "Germany",
+  "website": "http://www.uni-greifswald.de",
+  "rows": 51
+ },
+ {
+  "id": "31d8a90e-fddd-41af-b242-3442a053f5c9",
+  "name": "Berlin School of Business and Innovation GmbH",
+  "country": "Germany",
+  "website": "https://www.berlinsbi.com",
+  "rows": 50
+ },
+ {
+  "id": "7844c28c-9b1b-48aa-b885-ad2dd41a5168",
+  "name": "TH Bingen University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.th-bingen.de/home/",
+  "rows": 50
+ },
+ {
+  "id": "48a46a0f-b31f-4054-a404-f747180a7903",
+  "name": "University of Applied Sciences for Public Administration and Management of North Rhine-Westphalia",
+  "country": "Germany",
+  "website": "http://www.fhoev.nrw.de",
+  "rows": 50
+ },
+ {
+  "id": "4415677c-f015-41ac-9fbd-3728ffdd5678",
+  "name": "University of Hagen",
+  "country": "Germany",
+  "website": "http://www.fernuni-hagen.de",
+  "rows": 50
+ },
+ {
+  "id": "9a3e2a33-d43a-4ee3-8cd1-2105374599e8",
+  "name": "Pablo de Olavide University",
+  "country": "Spain",
+  "website": "http://www.upo.es",
+  "rows": 49
+ },
+ {
+  "id": "3e3fd009-4522-4bdf-8073-6f1586558df3",
+  "name": "Duale Hochschule Schleswig-Holstein",
+  "country": "Germany",
+  "website": "https://www.dhsh.de/",
+  "rows": 49
+ },
+ {
+  "id": "97b63e0c-3fd9-4b2c-8239-c7031f2dc9a5",
+  "name": "Leibniz - Fachhochschule Hannover (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.leibniz-fh.de/",
+  "rows": 49
+ },
+ {
+  "id": "f68d6982-b78d-435f-9729-951e9a367c9b",
+  "name": "University of Education Freiburg",
+  "country": "Germany",
+  "website": "http://www.ph-freiburg.de",
+  "rows": 49
+ },
+ {
+  "id": "3f9bc06c-cd02-4ad7-b431-269e7dda3cd2",
+  "name": "Higher Institute of Religious Sciences Valencia",
+  "country": "Spain",
+  "website": "https://www.teologiavalencia.es/instituto-superior-de-ciencias-religiosas/",
+  "rows": 48
+ },
+ {
+  "id": "1cd571d1-925e-4b7a-874e-fe7e29aa1459",
+  "name": "Fachhochschule Kaiserslautern",
+  "country": "Germany",
+  "website": "http://www.fh-kl.de/",
+  "rows": 48
+ },
+ {
+  "id": "e93cded1-e212-4e02-9c29-5db824f5e78f",
+  "name": "University of Cádiz",
+  "country": "Spain",
+  "website": "http://www.uca.es",
+  "rows": 45
+ },
+ {
+  "id": "e16226a7-51c8-4f55-bc2d-645bf5d7362c",
+  "name": "Ravensburg University of Cooperative Education",
+  "country": "Germany",
+  "website": "https://www.ravensburg.dhbw.de",
+  "rows": 45
+ },
+ {
+  "id": "def52913-b5a4-43fb-bcbc-2a4d7945faa1",
+  "name": "Fulda University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-fulda.de",
+  "rows": 44
+ },
+ {
+  "id": "3bb3f179-f56e-4e04-832b-f543b7842683",
+  "name": "International University of Andalucía",
+  "country": "Spain",
+  "website": "http://www.unia.es",
+  "rows": 43
+ },
+ {
+  "id": "89158bec-041b-4f90-a6ed-7398623f0d60",
+  "name": "Akademie für Gesundheitsberufe",
+  "country": "Germany",
+  "website": "http://www.afg-heidelberg.de/wir-ueber-uns/",
+  "rows": 43
+ },
+ {
+  "id": "342bb419-4ade-4238-8661-f48a1308b887",
+  "name": "Freie Hochschule für Grafik-Design & Bildende Kunst Freiburg",
+  "country": "Germany",
+  "website": "http://www.freie-hochschule-freiburg.de",
+  "rows": 43
+ },
+ {
+  "id": "b52fefba-425b-4255-a26e-68363581ccaa",
+  "name": "German Police University",
+  "country": "Germany",
+  "website": "http://www.dhpol.de",
+  "rows": 43
+ },
+ {
+  "id": "8ce36d77-5758-4bd7-bd67-3428ffd09b38",
+  "name": "Kommunale Hochschule für Verwaltung in Niedersachsen",
+  "country": "Germany",
+  "website": "https://www.nsi-hsvn.de/index.php",
+  "rows": 43
+ },
+ {
+  "id": "ba33c18b-d10e-4aa7-98f3-c1cd80ee0e0a",
+  "name": "Macromedia University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.macromedia-fachhochschule.de",
+  "rows": 43
+ },
+ {
+  "id": "498c2f52-710e-474d-8791-70b66266c8ea",
+  "name": "Cardenal Herrera-CEU University",
+  "country": "Spain",
+  "website": "http://www.uchceu.es",
+  "rows": 42
+ },
+ {
+  "id": "56b035b9-5878-4fce-b712-9ac4a6a2d2db",
+  "name": "International University of Catalonia",
+  "country": "Spain",
+  "website": "http://www.uic.es",
+  "rows": 42
+ },
+ {
+  "id": "8c6589ec-fe29-489e-badd-e83319cd4957",
+  "name": "Katholische Fachhochschule Mainz",
+  "country": "Germany",
+  "website": "http://www.kfh-mainz.de/",
+  "rows": 41
+ },
+ {
+  "id": "ef6e4348-8a72-4f8b-ac73-96d5a13710a5",
+  "name": "Robert Schumann School of Music and Media",
+  "country": "Germany",
+  "website": "http://www.rsh-duesseldorf.de",
+  "rows": 41
+ },
+ {
+  "id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+  "name": "Academy of Social and Economic Development",
+  "country": "Russia",
+  "website": "http://amp1996.ru/",
+  "rows": 41
+ },
+ {
+  "id": "2ae10ac9-05ab-4a2f-8d5e-49f257dfff33",
+  "name": "Albstadt-Sigmaringen University",
+  "country": "Germany",
+  "website": "http://www.hs-albsig.de",
+  "rows": 40
+ },
+ {
+  "id": "3f657420-abe0-4115-a9df-96098c97d7b5",
+  "name": "Evangelische Hochschule für Soziale Arbeit, Dresden (FH)",
+  "country": "Germany",
+  "website": "http://www.ehs-dresden.de",
+  "rows": 40
+ },
+ {
+  "id": "518e61c3-a20c-4836-948b-e13454457842",
+  "name": "Real Instituto Universitario de Estudios Europeos",
+  "country": "Spain",
+  "website": "https://www.idee.ceu.es/",
+  "rows": 39
+ },
+ {
+  "id": "ebfad0f2-c701-4bfb-b041-6526306dabcc",
+  "name": "Carl von Ossietzky the University of Oldenburg",
+  "country": "Germany",
+  "website": "https://uol.de/",
+  "rows": 39
+ },
+ {
+  "id": "4997e123-2ae2-46a7-918d-a84214a9c240",
+  "name": "University of Applied Labour Studies of the Federal Employment Agency",
+  "country": "Germany",
+  "website": "https://www.hdba.de/",
+  "rows": 39
+ },
+ {
+  "id": "5f83339d-ba9f-4f35-9367-ad7a02ee7d46",
+  "name": "University of Kassel",
+  "country": "Germany",
+  "website": "http://www.uni-kassel.de",
+  "rows": 39
+ },
+ {
+  "id": "0e41b9fd-47d8-4826-9733-4976f1f96d86",
+  "name": "Associated Center of the UNED in Tudela",
+  "country": "Spain",
+  "website": "http://www.unedtudela.es/",
+  "rows": 37
+ },
+ {
+  "id": "69a9002a-942c-42bb-98eb-2c423e28a301",
+  "name": "Escuela Universitaria de Ingeniería Técnica Industrial de Éibar",
+  "country": "Spain",
+  "website": "https://www.ehu.eus/es/web/gipuzkoako-ingeniaritza-eskola/energia-berriztagarrien-ingeniaritzako-gradua",
+  "rows": 37
+ },
+ {
+  "id": "42ce907c-5df5-408f-b6ad-d0228bf4c821",
+  "name": "Bauhaus-Universität Weimar",
+  "country": "Germany",
+  "website": "http://www.uni-weimar.de",
+  "rows": 37
+ },
+ {
+  "id": "3fbeae1d-72dd-4615-8c4c-70e6d7e57255",
+  "name": "Jade University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.jade-hs.de/",
+  "rows": 37
+ },
+ {
+  "id": "894d0563-b757-4dbe-a615-efbd09a07bf1",
+  "name": "Justus Liebig University Giessen",
+  "country": "Germany",
+  "website": "http://www.uni-giessen.de",
+  "rows": 37
+ },
+ {
+  "id": "1efde270-4843-4cfe-a837-1906ddcc9e3f",
+  "name": "Max Planck School Matter to Life",
+  "country": "Germany",
+  "website": "https://mattertolife.maxplanckschools.org",
+  "rows": 37
+ },
+ {
+  "id": "4313405e-6fff-454d-a486-68c44dd33d14",
+  "name": "Private Hochschule für Wirtschaft und Technik Vechta/Diepholz/Oldenburg",
+  "country": "Germany",
+  "website": "https://www.phwt.de/",
+  "rows": 37
+ },
+ {
+  "id": "57989dd9-e743-465c-bdaf-7b0c934c9fd0",
+  "name": "Georg-Simon-Ohm-Fachhochschule Nürnberg",
+  "country": "Germany",
+  "website": "http://www.fh-nuernberg.de/",
+  "rows": 36
+ },
+ {
+  "id": "689054f1-69f1-4b40-88c3-d53b0286e77d",
+  "name": "RheinMain University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-rm.de",
+  "rows": 36
+ },
+ {
+  "id": "0c7b853b-cc04-41a9-96c3-fa0f66db31b5",
+  "name": "Technische Hochschule Nürnberg Georg Simon Ohm",
+  "country": "Germany",
+  "website": "https://www.th-nuernberg.de/",
+  "rows": 36
+ },
+ {
+  "id": "82d2d958-bf84-47b0-8e89-dd65cd8f25c1",
+  "name": "University of Applied Management",
+  "country": "Germany",
+  "website": "https://www.fham.de/",
+  "rows": 36
+ },
+ {
+  "id": "b5571de5-ee48-481c-ae97-1531a79f080f",
+  "name": "University of Bayreuth",
+  "country": "Germany",
+  "website": "http://www.uni-bayreuth.de",
+  "rows": 36
+ },
+ {
+  "id": "5b29a6ff-d2d3-429c-9d33-957db9bbda00",
+  "name": "Hochschule für Kirchenmusik der Diözese Rottenburg-Stuttgart",
+  "country": "Germany",
+  "website": "https://www.kirchenmusik-hochschule.org",
+  "rows": 34
+ },
+ {
+  "id": "1a1f8011-82b0-4a77-9b6c-92005b07e503",
+  "name": "Heidelberg University",
+  "country": "Germany",
+  "website": "http://www.uni-heidelberg.de/",
+  "rows": 33
+ },
+ {
+  "id": "2c648356-ac85-49ef-b320-3c62f6ff1a2a",
+  "name": "Karlsruhe Institute of Technology",
+  "country": "Germany",
+  "website": "http://www.kit.edu/english/index.php",
+  "rows": 33
+ },
+ {
+  "id": "35be75c2-57af-4590-abb3-aca1d11fa273",
+  "name": "Kronberg Academy",
+  "country": "Germany",
+  "website": "https://www.kronbergacademy.de/",
+  "rows": 33
+ },
+ {
+  "id": "db526a59-f0c3-4f37-951b-6cfeed0a233e",
+  "name": "Max Planck School of Photonics",
+  "country": "Germany",
+  "website": "https://photonics.maxplanckschools.org/en/home",
+  "rows": 33
+ },
+ {
+  "id": "6e73a882-b566-42d7-ae1f-c6e97ec8a725",
+  "name": "Cinema and Audiovisual School of Catalonia",
+  "country": "Spain",
+  "website": "https://escac.com/ca",
+  "rows": 32
+ },
+ {
+  "id": "706cb1aa-e14c-4a46-b114-e716b6fde2d9",
+  "name": "Esade",
+  "country": "Spain",
+  "website": "https://www.esade.edu",
+  "rows": 32
+ },
+ {
+  "id": "7cd2f775-2e88-405f-af3e-a36d7a6ce82a",
+  "name": "ESADE Business School",
+  "country": "Spain",
+  "website": "http://www.esade.edu/web/eng",
+  "rows": 32
+ },
+ {
+  "id": "f2cd7d02-8321-48ab-9ada-3083b5337551",
+  "name": "Jazz-Institut Berlin",
+  "country": "Germany",
+  "website": "http://www.jazz-institut-berlin.de",
+  "rows": 32
+ },
+ {
+  "id": "abdbd4bd-8bbc-48a6-88a2-cb4a03028759",
+  "name": "Nuertingen-Geislingen University",
+  "country": "Germany",
+  "website": "http://www.hfwu.de",
+  "rows": 32
+ },
+ {
+  "id": "c0943302-dee6-4260-93a8-af694d792ac1",
+  "name": "Institute of Arts Barcelona",
+  "country": "Spain",
+  "website": "https://www.iabarcelona.com/",
+  "rows": 31
+ },
+ {
+  "id": "86da677f-9b61-4964-8872-db4bae976662",
+  "name": "University of Alicante",
+  "country": "Spain",
+  "website": "http://www.ua.es",
+  "rows": 31
+ },
+ {
+  "id": "950221f2-624d-4cf0-be20-69389850afbd",
+  "name": "Franco-German Legal Centre",
+  "country": "Germany",
+  "website": "https://www.cjfa.eu/",
+  "rows": 31
+ },
+ {
+  "id": "bcc6c813-83bb-4c79-bce5-9979b14d4443",
+  "name": "University of Hannover",
+  "country": "Germany",
+  "website": "http://www.uni-hannover.de",
+  "rows": 31
+ },
+ {
+  "id": "88ea7e0e-b861-431c-b6a5-1116433e3737",
+  "name": "Arhangelsk State Technical University",
+  "country": "Russia",
+  "website": "http://www.agtu.ru/",
+  "rows": 31
+ },
+ {
+  "id": "13ea68e8-f071-4156-9acf-0ed88f3481f2",
+  "name": "Arkhangelsk State Technical University",
+  "country": "Russia",
+  "website": "https://narfu.ru/agtu/www.agtu.ru",
+  "rows": 31
+ },
+ {
+  "id": "7118ef36-242e-4d0d-a806-b10b7c994b17",
+  "name": "Centro Universitario San Isidoro",
+  "country": "Spain",
+  "website": "https://www.centrosanisidoro.es",
+  "rows": 29
+ },
+ {
+  "id": "cd312218-2202-4eb0-9d63-f879daabf2e2",
+  "name": "Merseburg University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-merseburg.de",
+  "rows": 29
+ },
+ {
+  "id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+  "name": "Adyghe State University",
+  "country": "Russia",
+  "website": "http://www.adygnet.ru",
+  "rows": 29
+ },
+ {
+  "id": "fb2032d7-0f29-4644-8b0c-755e50f011e1",
+  "name": "Escuela Universitaria de Magisterio Fray Luis de León",
+  "country": "Spain",
+  "website": "https://frayluis.com",
+  "rows": 28
+ },
+ {
+  "id": "42b4fcb2-4a55-431c-be49-8ddcdfdc1458",
+  "name": "Hochschule für Gesundheit und Sport Berlin (Priv. FH)",
+  "country": "Germany",
+  "website": "https://www.dhgs-hochschule.de/",
+  "rows": 28
+ },
+ {
+  "id": "ac518c7f-aced-4c27-ad79-5b76aafe842f",
+  "name": "University of Hildesheim",
+  "country": "Germany",
+  "website": "http://www.uni-hildesheim.de",
+  "rows": 28
+ },
+ {
+  "id": "a15da2eb-fa36-4ff3-9502-f9d65b303aa2",
+  "name": "San Jorge University",
+  "country": "Spain",
+  "website": "https://www.usj.es/",
+  "rows": 27
+ },
+ {
+  "id": "ff74382e-23f5-49ed-927f-258399566fea",
+  "name": "Barcelona School of Economics",
+  "country": "Spain",
+  "website": "https://bse.eu",
+  "rows": 26
+ },
+ {
+  "id": "7325b8b3-6cb3-4e6d-af24-38f18cdd2395",
+  "name": "CPFP Escuela Superior de Turismo Iriarte",
+  "country": "Spain",
+  "website": "http://www.iriarteuniversidad.es",
+  "rows": 26
+ },
+ {
+  "id": "64613823-449e-44b1-a389-781b2e700bd6",
+  "name": "Fundació Universitat-Empresa de les Illes Balears",
+  "country": "Spain",
+  "website": "https://fueib.org",
+  "rows": 26
+ },
+ {
+  "id": "80f8a42d-15e8-4ca2-b2f7-295ef6a2b730",
+  "name": "Brandenburg University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.th-brandenburg.de/startseite/",
+  "rows": 26
+ },
+ {
+  "id": "f558aca8-6745-40f9-a5ed-c96b4c1ba90a",
+  "name": "Carl Remigius Medical School",
+  "country": "Germany",
+  "website": "https://www.carl-remigius.de",
+  "rows": 26
+ },
+ {
+  "id": "1b2f88c8-34fb-4ab9-8738-03fb51c2975e",
+  "name": "Catholic University of Eichstätt-Ingolstadt",
+  "country": "Germany",
+  "website": "http://www.ku.de/en/",
+  "rows": 26
+ },
+ {
+  "id": "06c680c8-f85d-4736-82d7-d235ecd729c9",
+  "name": "Mannheim University of Music and Performing Arts",
+  "country": "Germany",
+  "website": "http://www.muho-mannheim.de",
+  "rows": 26
+ },
+ {
+  "id": "fafb9f4c-6b20-4e6d-9a08-1224a41b79bc",
+  "name": "Technische Hochschule Ingolstadt",
+  "country": "Germany",
+  "website": "https://www.thi.de/",
+  "rows": 26
+ },
+ {
+  "id": "608c5d45-57ec-4574-9636-7140f793eba6",
+  "name": "University of Applied Sciences Saarbrücken",
+  "country": "Germany",
+  "website": "https://www.htwsaar.de/",
+  "rows": 26
+ },
+ {
+  "id": "e86238e0-3026-4b07-b350-6e8ba605314d",
+  "name": "University of Education Schwäbisch Gmünd",
+  "country": "Germany",
+  "website": "http://www.ph-gmuend.de",
+  "rows": 26
+ },
+ {
+  "id": "7a7c6e45-f934-4f87-939a-5256216ec2c6",
+  "name": "CIPFP Centro Superior de Formación Europa Sur (Cesur-Las Palmas)",
+  "country": "Spain",
+  "website": "http://www.cesurformacion.com",
+  "rows": 25
+ },
+ {
+  "id": "1209e00d-d020-424d-8a3a-36e2190b8d9d",
+  "name": "Saint Louis University",
+  "country": "Spain",
+  "website": "https://www.slu.edu/madrid",
+  "rows": 25
+ },
+ {
+  "id": "205654d7-97ac-424b-b188-7453c82643ec",
+  "name": "San Antonio Catholic University of Murcia",
+  "country": "Spain",
+  "website": "http://www.ucam.edu",
+  "rows": 25
+ },
+ {
+  "id": "4f2c50fe-289c-4d76-9aa8-c0799c5b3ef7",
+  "name": "SUR Escuela de Artes y Profesiones Artísticas",
+  "country": "Spain",
+  "website": "https://surescuela.com",
+  "rows": 25
+ },
+ {
+  "id": "b6509ab8-4c45-4eb4-9eb3-a4006d7ff97d",
+  "name": "Aachen University",
+  "country": "Germany",
+  "website": "http://www.rwth-aachen.de",
+  "rows": 25
+ },
+ {
+  "id": "0125af33-e1c1-47f6-b770-9a2b59d17b61",
+  "name": "Hochschule für den öffentlichen Dienst in Bayern",
+  "country": "Germany",
+  "website": "https://www.fhvr.bayern.de/",
+  "rows": 25
+ },
+ {
+  "id": "4b7fa83d-1bfb-425f-96a5-7c81b61e4743",
+  "name": "Hochschule für jüdische Studien Heidelberg",
+  "country": "Germany",
+  "website": "http://www.hfjs.eu/profile/index.html",
+  "rows": 25
+ },
+ {
+  "id": "071ef86d-d9bf-492d-89d0-49667dc617e4",
+  "name": "Kirchliche Hochschule Wuppertal / Bethel (ev)",
+  "country": "Germany",
+  "website": "https://kiho-wuppertal.de/",
+  "rows": 25
+ },
+ {
+  "id": "9486878b-bd03-4d68-bc5c-38b752ca112d",
+  "name": "University of Augsburg",
+  "country": "Germany",
+  "website": "http://www.uni-augsburg.de",
+  "rows": 25
+ },
+ {
+  "id": "c75ca260-f5dd-41c0-8c32-63de10a621fe",
+  "name": "FedaEDU German Business School",
+  "country": "Spain",
+  "website": "https://fedaedu.com/de/",
+  "rows": 24
+ },
+ {
+  "id": "ff836733-d515-48d2-87df-9549cf0895f8",
+  "name": "Akademie der Universitätsmedizin Mannheim",
+  "country": "Germany",
+  "website": "http://www.akademie-umm.de/",
+  "rows": 24
+ },
+ {
+  "id": "de62daae-1bbd-43d1-8dfc-d67313cfd40b",
+  "name": "German International University",
+  "country": "Germany",
+  "website": "http://www.giu-berlin.de/",
+  "rows": 24
+ },
+ {
+  "id": "111ff31d-2015-4cd6-8765-ba676044eb46",
+  "name": "IE University",
+  "country": "Spain",
+  "website": "http://www.ie.edu",
+  "rows": 23
+ },
+ {
+  "id": "7d6abb46-0cfb-4b0a-af6f-ff6403ab2c60",
+  "name": "HafenCity University Hamburg",
+  "country": "Germany",
+  "website": "http://www.hcu-hamburg.de",
+  "rows": 23
+ },
+ {
+  "id": "64a07fb1-bd43-498b-9941-03adb377548a",
+  "name": "Northern Institute of Technology Management",
+  "country": "Germany",
+  "website": "http://www.nithh.de",
+  "rows": 23
+ },
+ {
+  "id": "3e10db08-82de-44ea-b119-e4a52b5f8098",
+  "name": "Technical University of Darmstadt",
+  "country": "Germany",
+  "website": "http://www.tu-darmstadt.de",
+  "rows": 23
+ },
+ {
+  "id": "84b9c4ae-71e9-4ca7-8d49-31cc018b2d34",
+  "name": "Autonomous University of Barcelona",
+  "country": "Spain",
+  "website": "http://www.uab.es",
+  "rows": 22
+ },
+ {
+  "id": "50f47e37-ba78-4ac1-9df7-7cb19dc77792",
+  "name": "Institute for Waldorf Education",
+  "country": "Germany",
+  "website": "https://waldorfinstitut.de/",
+  "rows": 22
+ },
+ {
+  "id": "17072222-810f-46e2-81d5-65b5f675cdef",
+  "name": "Evangelische Fachhochschule Freiburg, Hochschule für Soziale Arbeit, Diakonie und Religionspädagogik",
+  "country": "Germany",
+  "website": "http://www.efh-freiburg.de/",
+  "rows": 21
+ },
+ {
+  "id": "790f3cfd-c898-45ab-8984-2d5145cecfd0",
+  "name": "Evang. Hochschule Freiburg (FH)",
+  "country": "Germany",
+  "website": "http://www.eh-freiburg.de",
+  "rows": 21
+ },
+ {
+  "id": "146f51a9-69f0-4a47-bfac-b93589f474a4",
+  "name": "Humboldt University of Berlin",
+  "country": "Germany",
+  "website": "http://www.hu-berlin.de",
+  "rows": 21
+ },
+ {
+  "id": "1aef24a8-f22c-4733-831b-727de51b5623",
+  "name": "Complutense University of Madrid",
+  "country": "Spain",
+  "website": "http://www.ucm.es",
+  "rows": 20
+ },
+ {
+  "id": "05a9f889-eebd-4ca8-b5cb-0c9fc133327f",
+  "name": "Suffolk University Madrid",
+  "country": "Spain",
+  "website": "https://www.suffolk.edu/madrid-campus",
+  "rows": 20
+ },
+ {
+  "id": "87bcfdb1-f2ab-4af9-b052-61760cc6d764",
+  "name": "Baden-Wuerttemberg Cooperative State University Loerrach",
+  "country": "Germany",
+  "website": "http://www.dhbw-loerrach.de/",
+  "rows": 20
+ },
+ {
+  "id": "b0ee7e4f-6de4-40b5-92bc-57055e0599f7",
+  "name": "Fachhochschule Mannheim, Hochschule für Sozialwesen",
+  "country": "Germany",
+  "website": "http://www.fhs-mannheim.de/",
+  "rows": 20
+ },
+ {
+  "id": "ecbea101-3627-46dd-93c9-e9438bc181f7",
+  "name": "HWTK University of Applied Sciences in Berlin",
+  "country": "Germany",
+  "website": "https://www.hwtk.de/en/",
+  "rows": 20
+ },
+ {
+  "id": "3d8a084b-c428-4015-b9e4-ee91a54a0be1",
+  "name": "University of Applied Sciences Mannheim",
+  "country": "Germany",
+  "website": "http://www.hs-mannheim.de",
+  "rows": 20
+ },
+ {
+  "id": "ebf6b942-c4de-4d78-8c91-0cc617808e10",
+  "name": "Nebrija University",
+  "country": "Spain",
+  "website": "http://www.nebrija.com",
+  "rows": 19
+ },
+ {
+  "id": "dc08c256-97e0-415a-b764-144e3a0bd7e1",
+  "name": "BiTS - Business and Information Technology School gGmbH",
+  "country": "Germany",
+  "website": "http://www.bits-iserlohn.de/",
+  "rows": 19
+ },
+ {
+  "id": "8729e94a-e38c-42b1-8de5-54d9dafd75ee",
+  "name": "BTK University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.btk-fh.de",
+  "rows": 19
+ },
+ {
+  "id": "471f0db1-6adf-4fd2-a634-570611ad4350",
+  "name": "Fachhochschule für Sport und Management Potsdam (Priv.)",
+  "country": "Germany",
+  "website": "https://www.fhsmp.de/",
+  "rows": 19
+ },
+ {
+  "id": "11a8b774-782c-4f63-81cd-cc94962e2379",
+  "name": "Free University of Berlin",
+  "country": "Germany",
+  "website": "http://www.fu-berlin.de",
+  "rows": 19
+ },
+ {
+  "id": "c94ba562-a81e-4c3f-92f9-159fb2a91def",
+  "name": "University of Europe for Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.ue-germany.com/en",
+  "rows": 19
+ },
+ {
+  "id": "43781de0-30f6-4006-a809-07cdf5769b82",
+  "name": "Conservatori Superior de Música del Liceu",
+  "country": "Spain",
+  "website": "https://www.conservatoriliceu.es",
+  "rows": 18
+ },
+ {
+  "id": "82e95edc-976d-460f-b056-8274e4041121",
+  "name": "Bochum University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hochschule-bochum.de",
+  "rows": 18
+ },
+ {
+  "id": "5b2e71f0-0376-497f-8f74-abb95839d696",
+  "name": "Cologne University of Music and Dance",
+  "country": "Germany",
+  "website": "https://www.hfmt-koeln.de/",
+  "rows": 18
+ },
+ {
+  "id": "ae1cdbd5-ab48-43cf-b201-dbf39dc791f8",
+  "name": "Fachhochschule Landshut, Hochschule für Wirtschaft - Sozialwesen - Technik",
+  "country": "Germany",
+  "website": "http://www.fh-landshut.de/",
+  "rows": 18
+ },
+ {
+  "id": "02a78d76-dc6e-4d59-bc11-bcbcd695d9a6",
+  "name": "Georg August Göttingen University",
+  "country": "Germany",
+  "website": "http://www.uni-goettingen.de",
+  "rows": 18
+ },
+ {
+  "id": "59642b73-4d83-47ac-af92-a24e537a9992",
+  "name": "Hochschule 21, Buxtehude (Priv. FH)",
+  "country": "Germany",
+  "website": "http://www.hs21.de",
+  "rows": 18
+ },
+ {
+  "id": "7948375b-488b-4c07-a361-65faa09db1b0",
+  "name": "Media Akademie – Hochschule Stuttgart",
+  "country": "Germany",
+  "website": "http://www.media-hs.de/",
+  "rows": 18
+ },
+ {
+  "id": "d223114d-9017-46a1-a776-802f0597fa64",
+  "name": "University of Applied Sciences Landshut",
+  "country": "Germany",
+  "website": "https://www.haw-landshut.de/",
+  "rows": 18
+ },
+ {
+  "id": "6d9cf3e4-b7cc-48f7-b8e1-62bb0fadf2e6",
+  "name": "University of Freiburg",
+  "country": "Germany",
+  "website": "http://www.uni-freiburg.de/",
+  "rows": 18
+ },
+ {
+  "id": "f01e5ad0-8256-4245-b8bb-d152e08404ee",
+  "name": "Joaquín Rodrigo Conservatory of Music, Valencia",
+  "country": "Spain",
+  "website": "https://csmvalencia.es/",
+  "rows": 17
+ },
+ {
+  "id": "18464d7e-9854-42ad-8470-0acad529bd9d",
+  "name": "Coburg University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-coburg.de",
+  "rows": 17
+ },
+ {
+  "id": "1ce7001d-aee8-45a1-ba6c-edd35626e1a2",
+  "name": "International Psychoanalytic University Berlin",
+  "country": "Germany",
+  "website": "http://www.ipu-berlin.de/",
+  "rows": 17
+ },
+ {
+  "id": "0a8f4211-763a-4bac-9f37-02cea6a2c037",
+  "name": "Lebensmittelinstitut KIN",
+  "country": "Germany",
+  "website": "https://www.kin.de/",
+  "rows": 17
+ },
+ {
+  "id": "0e2656b5-1ac4-4299-aaf7-5512d0b617d8",
+  "name": "Ludwig Maximilian University of Munich",
+  "country": "Germany",
+  "website": "http://www.uni-muenchen.de/index.html",
+  "rows": 17
+ },
+ {
+  "id": "97129412-5248-4539-b466-77c39b404151",
+  "name": "Ostfalia University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://ostfalia.de",
+  "rows": 17
+ },
+ {
+  "id": "6c8a22b3-337d-4377-a36c-11a6a63821c2",
+  "name": "Philosophisch-Theologische Hochschule Frankfurt a.M. (rk)",
+  "country": "Germany",
+  "website": "http://www.sankt-georgen.de",
+  "rows": 17
+ },
+ {
+  "id": "6baeeb98-5329-4517-aca2-2832816c813b",
+  "name": "Ruhr West University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hochschule-ruhr-west.de/",
+  "rows": 17
+ },
+ {
+  "id": "2e4e9801-601b-40de-8deb-798d2bb36195",
+  "name": "Escuela de Práctica Jurídica de la Universidad Complutense de Madrid",
+  "country": "Spain",
+  "website": "http://www.epj.es/",
+  "rows": 16
+ },
+ {
+  "id": "51c08800-f093-488c-8984-94022d681277",
+  "name": "University of Valencia",
+  "country": "Spain",
+  "website": "http://www.uv.es",
+  "rows": 16
+ },
+ {
+  "id": "345ba102-d02b-47e4-9c60-f923d0999a93",
+  "name": "Duale Hochschule Gera-Eisenach (FH)",
+  "country": "Germany",
+  "website": "https://www.dhge.de/DHGE.html",
+  "rows": 16
+ },
+ {
+  "id": "68c735d3-8207-48d4-9bf4-acb883d3815c",
+  "name": "Hoch Conservatory",
+  "country": "Germany",
+  "website": "http://www.dr-hochs.de/",
+  "rows": 16
+ },
+ {
+  "id": "da4c0180-ffc5-41a4-99ca-e38dcc84f65a",
+  "name": "International Graduate School (IHI) Zittau",
+  "country": "Germany",
+  "website": "http://www.ihi-zittau.de",
+  "rows": 16
+ },
+ {
+  "id": "ddc14e6d-52a6-47c2-9281-bbb5d00a3237",
+  "name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+  "country": "Germany",
+  "website": "https://www.hawk.de/de",
+  "rows": 16
+ },
+ {
+  "id": "0e63447e-a95a-465f-986f-5d648cbf630d",
+  "name": "Akkon University for Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.akkon-hochschule.de/",
+  "rows": 15
+ },
+ {
+  "id": "e491d370-5982-4f8a-a858-74bd81f92a3f",
+  "name": "Fachhochschule Lübeck",
+  "country": "Germany",
+  "website": "http://www.fh-luebeck.de/",
+  "rows": 15
+ },
+ {
+  "id": "f2bb2ace-ad7a-4229-81a9-a8f4a5b2c0fa",
+  "name": "HMKW University of Applied Sciences for Media, Communication and Management",
+  "country": "Germany",
+  "website": "http://www.hmkw.de/",
+  "rows": 15
+ },
+ {
+  "id": "2f96584c-fff8-471b-b496-24faa8511406",
+  "name": "Philosophisch-Theologische Hochschule Münster",
+  "country": "Germany",
+  "website": "http://www.pth-muenster.de/",
+  "rows": 15
+ },
+ {
+  "id": "4f2a936f-d6db-4d42-ba15-a5a73034b5a5",
+  "name": "Technical University Lübeck",
+  "country": "Germany",
+  "website": "https://www.th-luebeck.de/",
+  "rows": 15
+ },
+ {
+  "id": "5025b0a1-ca90-4d23-9f44-5586f430a825",
+  "name": "Escola de la Llotja",
+  "country": "Spain",
+  "website": "https://www.llotja.cat/",
+  "rows": 14
+ },
+ {
+  "id": "c862477a-6a9c-41f8-bb94-df24b78fc2c7",
+  "name": "International Max Planck Research School for Advanced Methods in Process and Systems Engineering",
+  "country": "Germany",
+  "website": "https://www.mpi-magdeburg.mpg.de/1275751/structure",
+  "rows": 14
+ },
+ {
+  "id": "0aeea2f9-1d6f-4ccf-9ccb-83d780047a98",
+  "name": "Kunsthochschule Kassel",
+  "country": "Germany",
+  "website": "https://kunsthochschulekassel.de",
+  "rows": 14
+ },
+ {
+  "id": "c968259c-471b-40e4-821f-873d8911ccdb",
+  "name": "Stuttgart Media University",
+  "country": "Germany",
+  "website": "http://www.hdm-stuttgart.de",
+  "rows": 14
+ },
+ {
+  "id": "3d312afb-b9c8-4763-9bdf-b5a7e2019c71",
+  "name": "Bielefeld University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.fh-bielefeld.de",
+  "rows": 13
+ },
+ {
+  "id": "a43b47eb-b547-4be6-9901-2f8e9386f92a",
+  "name": "COMCAVE",
+  "country": "Germany",
+  "website": "https://www.comcave.de/",
+  "rows": 13
+ },
+ {
+  "id": "32a09a10-2d6f-4320-b9f9-98cc1d2ba2b7",
+  "name": "German Foreign Trade and Transport Academy",
+  "country": "Germany",
+  "website": "https://www.dav-akademie.de/",
+  "rows": 13
+ },
+ {
+  "id": "ae4da031-0747-4e8a-a31b-9c844f20aab6",
+  "name": "Hannover Medical School",
+  "country": "Germany",
+  "website": "https://www.mh-hannover.de/index.php?id=2&L=1",
+  "rows": 13
+ },
+ {
+  "id": "1cda6f72-cab9-406e-99c7-75238cd31ff2",
+  "name": "CIPFP Microsistemas",
+  "country": "Spain",
+  "website": "http://www.microsistemas.es",
+  "rows": 12
+ },
+ {
+  "id": "0d785256-6fac-48bf-ba4d-bd22fe2d3651",
+  "name": "J. H. Newman College International",
+  "country": "Spain",
+  "website": "http://www.colegionewman.org",
+  "rows": 12
+ },
+ {
+  "id": "8704f842-fdfc-4ec8-8f98-55c9eae94450",
+  "name": "National Police University Training Centre",
+  "country": "Spain",
+  "website": "https://www.cufpn.es/_es/",
+  "rows": 12
+ },
+ {
+  "id": "2833965b-5b1a-41c5-a550-bdfcc23173aa",
+  "name": "Bayerische Theaterakademie August Everding",
+  "country": "Germany",
+  "website": "http://www.theaterakademie.de",
+  "rows": 12
+ },
+ {
+  "id": "df365043-fb1c-4fc3-9644-fa98f268a656",
+  "name": "German Sport University Cologne",
+  "country": "Germany",
+  "website": "http://www.dshs-koeln.de",
+  "rows": 12
+ },
+ {
+  "id": "0a2085d9-3f96-4411-8d37-667b3fefc4a2",
+  "name": "Hof University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hof-university.de",
+  "rows": 12
+ },
+ {
+  "id": "1b7c7753-b259-4463-b840-507de105bedb",
+  "name": "Academy of Music Hanns Eisler Berlin",
+  "country": "Germany",
+  "website": "http://www.hfm-berlin.de",
+  "rows": 11
+ },
+ {
+  "id": "e9c8a95c-dd52-4c6e-8d25-d2617d2558bc",
+  "name": "Berlin University of the Arts",
+  "country": "Germany",
+  "website": "http://www.udk-berlin.de",
+  "rows": 11
+ },
+ {
+  "id": "6b4fcf2c-bd88-4c69-ac54-8f4c706a249c",
+  "name": "Fachhochschule München",
+  "country": "Germany",
+  "website": "http://www.fh-muenchen.de/",
+  "rows": 11
+ },
+ {
+  "id": "63cff9e0-02ab-4187-8319-83a667d33cfe",
+  "name": "Fachhochschule Pforzheim, Hochschule für Gestaltung, Technik und Wirtschaft",
+  "country": "Germany",
+  "website": "http://www.fh-pforzheim.de/",
+  "rows": 11
+ },
+ {
+  "id": "0e2fad6b-9a38-4c10-9291-aeb834d42e62",
+  "name": "Institut für Berufliche Bildung",
+  "country": "Germany",
+  "website": "https://www.ibb.com/",
+  "rows": 11
+ },
+ {
+  "id": "8575e1cf-0f6a-4c89-83dc-491a0fb2d7dc",
+  "name": "Katholische Universität Eichstätt",
+  "country": "Germany",
+  "website": "http://www.ku-eichstaett.de/",
+  "rows": 11
+ },
+ {
+  "id": "9ecfcc26-945e-4c93-8011-1e6dd9b653d2",
+  "name": "Munich University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hm.edu",
+  "rows": 11
+ },
+ {
+  "id": "0c3e3213-a1da-4029-9be7-c917da569559",
+  "name": "Cámarabilbao University Business School",
+  "country": "Spain",
+  "website": "https://cubs.camarabilbao.com/",
+  "rows": 10
+ },
+ {
+  "id": "26fe94d5-5afc-453d-acde-58483a881ee7",
+  "name": "Menéndez Pelayo International University",
+  "country": "Spain",
+  "website": "http://www.uimp.es",
+  "rows": 10
+ },
+ {
+  "id": "5f4503e1-7403-489e-8a68-77ac8f52e19b",
+  "name": "University of Salamanca",
+  "country": "Spain",
+  "website": "http://www.usal.es",
+  "rows": 10
+ },
+ {
+  "id": "0c4e6cc0-6d07-4f94-abb0-34f76a828a49",
+  "name": "Hamburg University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.haw-hamburg.de",
+  "rows": 10
+ },
+ {
+  "id": "de4ec691-d25c-4bd1-ba6c-402098f20c32",
+  "name": "Heinrich Heine University Düsseldorf",
+  "country": "Germany",
+  "website": "http://www.uni-duesseldorf.de/",
+  "rows": 10
+ },
+ {
+  "id": "3caaf4be-79ef-415c-b458-1bc66ddaeee7",
+  "name": "Merz Akademie",
+  "country": "Germany",
+  "website": "http://www.merz-akademie.de",
+  "rows": 10
+ },
+ {
+  "id": "372c7931-1bfc-4eeb-9826-972ced8e822d",
+  "name": "Palucca University of Dance Dresden",
+  "country": "Germany",
+  "website": "http://www.palucca.eu",
+  "rows": 10
+ },
+ {
+  "id": "75d6c6bf-73ea-4b06-90ac-f500f51226a4",
+  "name": "Burg Giebichenstein University of Art and Design Halle",
+  "country": "Germany",
+  "website": "http://www.burg-halle.de",
+  "rows": 9
+ },
+ {
+  "id": "677998e5-1902-4cf8-a02b-5a5b42061c7f",
+  "name": "Katholische Fachhochschule Freiburg, Hochschule für Sozialwesen, Religionspädagogik und Pflege",
+  "country": "Germany",
+  "website": "http://www.kfh-Freiburg.de/",
+  "rows": 9
+ },
+ {
+  "id": "1dd6ec3e-5f59-4ad8-8651-8b32077c5e76",
+  "name": "Al-Andalusía Islamic University of Spain",
+  "country": "Spain",
+  "website": "https://alandalusia.es/",
+  "rows": 8
+ },
+ {
+  "id": "aa2c1dbf-748e-4a5a-9b32-55ecab607d53",
+  "name": "Centre d’Estudis Superiors de l’Aviació",
+  "country": "Spain",
+  "website": "https://www.cesda.com",
+  "rows": 8
+ },
+ {
+  "id": "533c8d28-81dc-41f1-a1ab-8278247a268f",
+  "name": "School of Advanced Education, Research and Accreditation",
+  "country": "Spain",
+  "website": "https://saera.eu",
+  "rows": 8
+ },
+ {
+  "id": "911957d8-9f7c-4a8a-a064-c76af99fb3b1",
+  "name": "Alanus Hochschule Alfter (Priv. H)",
+  "country": "Germany",
+  "website": "http://www.alanus.edu",
+  "rows": 8
+ },
+ {
+  "id": "e7a0301c-53ad-4729-bbf3-ef1c6999b206",
+  "name": "bbw University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.bbw-hochschule.de",
+  "rows": 8
+ },
+ {
+  "id": "e5a026fd-0635-4d35-a036-f0c7f619ad6c",
+  "name": "Friedrich-Schiller-University of Jena",
+  "country": "Germany",
+  "website": "http://www.uni-jena.de",
+  "rows": 8
+ },
+ {
+  "id": "ee4e296f-23f7-4344-b4be-0a454e966118",
+  "name": "Institut für Qualitätsentwicklung an Schulen Schleswig-Holstein",
+  "country": "Germany",
+  "website": "http://iqsh.de",
+  "rows": 8
+ },
+ {
+  "id": "dd1d75ac-9ece-4384-a0e9-c4740c26fec1",
+  "name": "Internationale Hochschule Liebenzell",
+  "country": "Germany",
+  "website": "http://www.ihl.eu/",
+  "rows": 8
+ },
+ {
+  "id": "c18251bb-6f72-4459-b70b-d24fa2129228",
+  "name": "Norddeutsche Akademie für Finanzen und Steuerrecht Hamburg",
+  "country": "Germany",
+  "website": "https://www.hamburg.de/fb/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg/",
+  "rows": 8
+ },
+ {
+  "id": "42879104-ea60-4e89-a673-2b17d1add49c",
+  "name": "Pforzheim University",
+  "country": "Germany",
+  "website": "http://www.hs-pforzheim.de",
+  "rows": 8
+ },
+ {
+  "id": "373ad577-31c0-45e9-bf0b-c7345b1b1726",
+  "name": "University of Applied Sciences, Wedel",
+  "country": "Germany",
+  "website": "http://www.fh-wedel.de",
+  "rows": 8
+ },
+ {
+  "id": "7dadab9d-7b61-425b-9b01-5e177f1f99f6",
+  "name": "Escuela Politécnica Superior de Lugo",
+  "country": "Spain",
+  "website": "https://www.usc.gal/gl/centro/escola-politecnica-superior-enxenaria",
+  "rows": 7
+ },
+ {
+  "id": "0e8c06a5-10e6-485e-9eb9-24609d8d6664",
+  "name": "Berlin School of Creative Leadership",
+  "country": "Germany",
+  "website": "https://berlin-school.com/",
+  "rows": 7
+ },
+ {
+  "id": "404aa91b-d340-4706-a781-e47aeea2edb4",
+  "name": "Cluster of Excellence \"Matters of Activity. Image Space Material\"",
+  "country": "Germany",
+  "website": "https://www.matters-of-activity.de/en/",
+  "rows": 7
+ },
+ {
+  "id": "59484b7a-3453-446e-8480-2392d88f9267",
+  "name": "Cologne University of Catholic Theology",
+  "country": "Germany",
+  "website": "https://www.khkt.de/",
+  "rows": 7
+ },
+ {
+  "id": "2284a296-f3aa-4e1f-9a71-956059c75419",
+  "name": "Fachhochschule Neubrandenburg",
+  "country": "Germany",
+  "website": "http://www.fh-nb.de/",
+  "rows": 7
+ },
+ {
+  "id": "1f7558d6-a579-42f2-a22e-ceba711357af",
+  "name": "GrandEdu Research School",
+  "country": "Germany",
+  "website": "https://www.grandedu.info/pages/grandedu-research-school",
+  "rows": 7
+ },
+ {
+  "id": "9cbcf67c-5b5a-4336-a447-8c37451fd0ee",
+  "name": "Mainz University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.hs-mainz.de/",
+  "rows": 7
+ },
+ {
+  "id": "1d401ea1-0261-4e40-992e-9c52e5b830aa",
+  "name": "Neubrandenburg University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-nb.de",
+  "rows": 7
+ },
+ {
+  "id": "f2d18b93-bbb2-486c-a829-711d10e19428",
+  "name": "Paracelsus Medizinische Privatuniversität",
+  "country": "Germany",
+  "website": "https://www.pmu.ac.at/",
+  "rows": 7
+ },
+ {
+  "id": "a18c69c5-8ed5-4afe-9335-917d092f39a7",
+  "name": "Psychologische Hochschule Berlin (Priv. U)",
+  "country": "Germany",
+  "website": "https://www.psychologische-hochschule.de/",
+  "rows": 7
+ },
+ {
+  "id": "357f08ff-cc48-45b9-a20b-7bd69ce2e001",
+  "name": "Staatliche Studienakademie Plauen",
+  "country": "Germany",
+  "website": "https://www.ba-plauen.de/",
+  "rows": 7
+ },
+ {
+  "id": "dad67df5-0231-4f55-8482-ab97312a20c0",
+  "name": "Universität Koblenz",
+  "country": "Germany",
+  "website": "https://www.uni-koblenz.de",
+  "rows": 7
+ },
+ {
+  "id": "85481db8-9ade-4f61-b473-cb576a10f30b",
+  "name": "University of Applied Sciences Bremerhaven",
+  "country": "Germany",
+  "website": "http://www.hs-bremerhaven.de",
+  "rows": 7
+ },
+ {
+  "id": "fbe59a3c-26ac-4125-b040-53ac084d40b7",
+  "name": "University of Cooperative Education",
+  "country": "Germany",
+  "website": "https://ba-nord.de",
+  "rows": 7
+ },
+ {
+  "id": "d81f6226-62a6-4bd3-99ef-0372e310ee2c",
+  "name": "University of Koblenz",
+  "country": "Germany",
+  "website": "https://www.uni-koblenz.de/de",
+  "rows": 7
+ },
+ {
+  "id": "98af1a90-5167-4bb8-8b09-aac343684ff1",
+  "name": "Arctic State Institute of Arts and Culture",
+  "country": "Russia",
+  "website": "https://agiki.ru/",
+  "rows": 7
+ },
+ {
+  "id": "498c89e0-e1ed-4426-a9d7-a5b1c4b9bf4a",
+  "name": "Centro Universitario de la Guardia Civil",
+  "country": "Spain",
+  "website": "https://www.cugc.es/",
+  "rows": 6
+ },
+ {
+  "id": "22654e4a-c5d2-4058-a6cc-8ea4e2e04efe",
+  "name": "Proyecto Español",
+  "country": "Spain",
+  "website": "https://proyecto-es.com",
+  "rows": 6
+ },
+ {
+  "id": "847f99c1-2eb2-4ea5-977a-25f6ab206072",
+  "name": "Berufsakademie Glauchau",
+  "country": "Germany",
+  "website": "http://www.ba-glauchau.de",
+  "rows": 6
+ },
+ {
+  "id": "f61a9ef4-97d2-4b9f-9f5d-21c0f6e244c6",
+  "name": "Braunschweig University of Art",
+  "country": "Germany",
+  "website": "http://www.hbk-bs.de",
+  "rows": 6
+ },
+ {
+  "id": "bdfbeb08-532a-4f88-bcbc-387ed9784f5f",
+  "name": "Fachhochschule für Finanzen NRW",
+  "country": "Germany",
+  "website": "https://www.finanzverwaltung.nrw.de/duales-studium-der-fhf-nrw",
+  "rows": 6
+ },
+ {
+  "id": "b5816490-eff7-4836-bc0a-d549ddec8cce",
+  "name": "Fachhochschule Konstanz, Hochschule für Technik, Wirtschaft und Gestaltung",
+  "country": "Germany",
+  "website": "http://www.fh-konstanz.de/",
+  "rows": 6
+ },
+ {
+  "id": "26f0fbdc-e00c-4f70-b27c-149d8c4862b7",
+  "name": "Hochschule für Gesellschaftsgestaltung",
+  "country": "Germany",
+  "website": "https://hfgg.de",
+  "rows": 6
+ },
+ {
+  "id": "351a93b8-caff-4ceb-bc1c-8f4b13e0879a",
+  "name": "Konstanz University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.htwg-konstanz.de",
+  "rows": 6
+ },
+ {
+  "id": "ede927a6-7b4a-4cd1-bed8-ccb8dba86728",
+  "name": "Leipzig University",
+  "country": "Germany",
+  "website": "http://www.uni-leipzig.de",
+  "rows": 6
+ },
+ {
+  "id": "05611a0d-4223-403d-a62f-166601ca86c2",
+  "name": "Rhine-Waal University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hochschule-rhein-waal.de/en/",
+  "rows": 6
+ },
+ {
+  "id": "b570f8cd-cd03-4c29-a519-748df7642c04",
+  "name": "Ruhr-University Bochum",
+  "country": "Germany",
+  "website": "https://www.ruhr-uni-bochum.de/de",
+  "rows": 6
+ },
+ {
+  "id": "6257eb7d-d2be-45f3-81c9-57c07ceb4de3",
+  "name": "Staatliche Studienakademie Bautzen",
+  "country": "Germany",
+  "website": "http://www.ba-bautzen.de",
+  "rows": 6
+ },
+ {
+  "id": "d2700fcf-3bfe-4345-8bbe-50dd5f5043ad",
+  "name": "Staatliche Studienakademie Leipzig",
+  "country": "Germany",
+  "website": "https://www.ba-leipzig.de",
+  "rows": 6
+ },
+ {
+  "id": "d7ddbdcc-93a7-4439-a3cf-3e8e7de0c3c8",
+  "name": "University of Applied Education",
+  "country": "Germany",
+  "website": "https://www.hsap.de/",
+  "rows": 6
+ },
+ {
+  "id": "1653e2c3-fcc8-449c-8418-4ebc2d843a62",
+  "name": "Higher Institute of Religious Sciences “San Jerónimo”",
+  "country": "Spain",
+  "website": "https://teologiaburgos.com/instituto-superior-de-ciencias-religiosas-san-jeronimo",
+  "rows": 5
+ },
+ {
+  "id": "6dbf23ef-1050-4fdd-a5ac-b793f6bcd456",
+  "name": "Institut Metròpoli",
+  "country": "Spain",
+  "website": "https://www.institutmetropoli.cat",
+  "rows": 5
+ },
+ {
+  "id": "b01c5afc-cdd4-421d-a1e8-32d302fb341f",
+  "name": "Miguel Hernández University of Elche",
+  "country": "Spain",
+  "website": "http://www.umh.es",
+  "rows": 5
+ },
+ {
+  "id": "958cd455-7e86-49ed-9342-0ca5d0834932",
+  "name": "Ansbach University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hs-ansbach.de",
+  "rows": 5
+ },
+ {
+  "id": "fd94eee3-0ea5-4984-8e61-a20ed3306221",
+  "name": "ASW – Berufsakademie Saarland",
+  "country": "Germany",
+  "website": "https://www.asw-berufsakademie.de/",
+  "rows": 5
+ },
+ {
+  "id": "54d51589-c01e-43ae-89af-bd7b26a3f148",
+  "name": "Bard College Berlin",
+  "country": "Germany",
+  "website": "https://berlin.bard.edu/",
+  "rows": 5
+ },
+ {
+  "id": "4293228e-bc29-482b-b82c-a176f00ef3e6",
+  "name": "German Graduate School of Management and Law",
+  "country": "Germany",
+  "website": "https://www.ggs.de/",
+  "rows": 5
+ },
+ {
+  "id": "d4dd18e0-0f8b-4d34-aa86-bee305aa6d27",
+  "name": "Theologische Hochschule Elstal",
+  "country": "Germany",
+  "website": "https://www.th-elstal.de",
+  "rows": 5
+ },
+ {
+  "id": "92d1e00d-29e0-439f-a6c8-5b61425174ac",
+  "name": "University of Cooperative Education Fulda",
+  "country": "Germany",
+  "website": "https://www.ba-fulda.de/",
+  "rows": 5
+ },
+ {
+  "id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+  "name": "Admiral Makarov State University of Maritime and Inland Shipping",
+  "country": "Russia",
+  "website": "https://gumrf.ru",
+  "rows": 5
+ },
+ {
+  "id": "e7d8f284-8da3-48bb-bff3-4f18158d1c2f",
+  "name": "CIPFP Instituto Canario Superior de Estudios Icse-Las Palmas",
+  "country": "Spain",
+  "website": "http://www.icse.es",
+  "rows": 4
+ },
+ {
+  "id": "e8672565-c795-42a3-8b69-ead875f22120",
+  "name": "Escola Superior de Música de Catalunya",
+  "country": "Spain",
+  "website": "https://www.esmuc.cat",
+  "rows": 4
+ },
+ {
+  "id": "bfbd1a87-3601-4de8-bd0c-b15a5733ee16",
+  "name": "Instituto Franklin de la Universidad de Alcalá",
+  "country": "Spain",
+  "website": "https://www.institutofranklin.net",
+  "rows": 4
+ },
+ {
+  "id": "fa6372db-62a5-4837-a257-3fe8275e7158",
+  "name": "Superior Singing School of Madrid",
+  "country": "Spain",
+  "website": "http://escm.es/",
+  "rows": 4
+ },
+ {
+  "id": "8dd7457a-2b24-43f9-a63e-7cdf20f7d41f",
+  "name": "Berlin University of Applied Sciences",
+  "country": "Germany",
+  "website": "https://www.htw-berlin.de/en/",
+  "rows": 4
+ },
+ {
+  "id": "20be24da-bc5f-427a-99f8-730f112270f6",
+  "name": "BIC Berlin International College GmbH",
+  "country": "Germany",
+  "website": "https://www.berlin-international-college.de",
+  "rows": 4
+ },
+ {
+  "id": "d0eda674-db27-4c70-86c3-b71c922f5d98",
+  "name": "Centre de Coopération Universitaire Franco-Bavarois",
+  "country": "Germany",
+  "website": "http://www.bayern-france.org/",
+  "rows": 4
+ },
+ {
+  "id": "8885ee6d-2d58-4a23-9a19-692e84de5b2e",
+  "name": "Duale Hochschule Sachsen",
+  "country": "Germany",
+  "website": "https://www.dhsn.de",
+  "rows": 4
+ },
+ {
+  "id": "1ab09e83-a6ec-4256-a90c-a173d1fbc5bc",
+  "name": "Offenbach Academy of Art and Design",
+  "country": "Germany",
+  "website": "http://www.hfg-offenbach.de",
+  "rows": 4
+ },
+ {
+  "id": "83de375b-a7e6-4126-bf64-c7868677fe6a",
+  "name": "South Westphalia University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.fh-swf.de",
+  "rows": 4
+ },
+ {
+  "id": "23460378-30fb-4d69-812b-ae669b0ea3cc",
+  "name": "Staatliche Studienakademie Breitenbrunn",
+  "country": "Germany",
+  "website": "http://www.ba-breitenbrunn.de/",
+  "rows": 4
+ },
+ {
+  "id": "ffae55ff-a520-44e7-9770-21d305ee4ba5",
+  "name": "Steinbeis University",
+  "country": "Germany",
+  "website": "http://www.steinbeis-hochschule.de/",
+  "rows": 4
+ },
+ {
+  "id": "87cfe79a-3cf1-401d-a385-4a70a30eb04c",
+  "name": "Transform Schauspielschule",
+  "country": "Germany",
+  "website": "http://www.transform-schauspielschule.de",
+  "rows": 4
+ },
+ {
+  "id": "b20df52a-3315-41b3-80fb-0acff904791a",
+  "name": "Academy of Public Administration",
+  "country": "Russia",
+  "website": "https://kuro-mo.ru/",
+  "rows": 4
+ },
+ {
+  "id": "545d9a8b-8be1-4b71-8734-75424a2768b0",
+  "name": "Escuela Universitaria de Turismo de Zaragoza",
+  "country": "Spain",
+  "website": "https://etuz.es/",
+  "rows": 3
+ },
+ {
+  "id": "feff5e68-3b4b-492d-b581-01945ce19d7c",
+  "name": "Higher Institute of Religious Sciences of Barcelona",
+  "country": "Spain",
+  "website": "https://www.iscreb.org/es",
+  "rows": 3
+ },
+ {
+  "id": "29dd0c6f-1782-47c3-9369-8e774b3dd91f",
+  "name": "Pontevedra School of Nursing",
+  "country": "Spain",
+  "website": "https://enfermeria.depo.gal/",
+  "rows": 3
+ },
+ {
+  "id": "62b98ede-30d5-489c-bacb-05cec302bcc5",
+  "name": "Alice-Salomon-Fachhochschule für Sozialarbeit und Sozialpädagogik Berlin",
+  "country": "Germany",
+  "website": "http://www.asfh-berlin.de/",
+  "rows": 3
+ },
+ {
+  "id": "bd2f999f-e424-4f44-a8ef-ca459629db61",
+  "name": "City University of Applied Sciences Bremen",
+  "country": "Germany",
+  "website": "http://www.hs-bremen.de",
+  "rows": 3
+ },
+ {
+  "id": "7c837fd0-d68e-4087-bdbc-51a158df5c58",
+  "name": "Evangelische Fachhochschule Nürnberg",
+  "country": "Germany",
+  "website": "http://www.evfh-nuernberg.de/",
+  "rows": 3
+ },
+ {
+  "id": "f387d040-5492-4b56-b9ea-b56a7a62887d",
+  "name": "Evangelische Hochschule Nürnberg (FH)",
+  "country": "Germany",
+  "website": "http://www.evhn.de/",
+  "rows": 3
+ },
+ {
+  "id": "6b99edc4-edfa-40ee-9034-9f92ad886fda",
+  "name": "International Business School, Germany",
+  "country": "Germany",
+  "website": "http://www.international-business-school.de/",
+  "rows": 3
+ },
+ {
+  "id": "466f4fa5-e4cc-483e-a0ce-b8adcd929dde",
+  "name": "Internationale Filmschule Köln",
+  "country": "Germany",
+  "website": "http://www.filmschule.de/",
+  "rows": 3
+ },
+ {
+  "id": "19761959-6f98-42ad-8885-b2c25cbfe46d",
+  "name": "Medizincampus Wolfsburg (MCW)",
+  "country": "Germany",
+  "website": "https://www.umg.eu/studium-lehre/medizincampus-wolfsburg-mcw/",
+  "rows": 3
+ },
+ {
+  "id": "2ed7a8bf-117b-4ccd-9af1-13370eedbb15",
+  "name": "University of Applied Forest Sciences Rottenburg",
+  "country": "Germany",
+  "website": "http://www.hs-rottenburg.net",
+  "rows": 3
+ },
+ {
+  "id": "8d263c75-1de9-4208-8808-db91bdd62d80",
+  "name": "University of Applied Sciences Europe (Campus Hamburg)",
+  "country": "Germany",
+  "website": "https://www.eso.de/marken/unsere-hochschulen/ebc-hochschule/",
+  "rows": 3
+ },
+ {
+  "id": "bc235c01-c884-4027-a07c-2b57f656edc2",
+  "name": "IMF Business School",
+  "country": "Spain",
+  "website": "http://www.imf-formacion.com/",
+  "rows": 2
+ },
+ {
+  "id": "07ed4d87-2c13-42e8-b616-b9d223937c91",
+  "name": "Institut d'Estudis Financers",
+  "country": "Spain",
+  "website": "https://www.iefweb.org",
+  "rows": 2
+ },
+ {
+  "id": "491e610d-5ab8-4488-8cc4-49346e6f62cb",
+  "name": "TecnoCampus",
+  "country": "Spain",
+  "website": "https://www.tecnocampus.cat",
+  "rows": 2
+ },
+ {
+  "id": "9d7305a6-31a6-45f0-96ac-8baa19ad9f0f",
+  "name": "Academy of Fine Arts Münster",
+  "country": "Germany",
+  "website": "http://www.kunstakademie-muenster.de",
+  "rows": 2
+ },
+ {
+  "id": "ad3780c3-523a-4c34-b0a4-7e6d19cf34d0",
+  "name": "Brunswick University of Technology",
+  "country": "Germany",
+  "website": "http://www.tu-braunschweig.de",
+  "rows": 2
+ },
+ {
+  "id": "f5a53266-90b7-4eaf-8b0a-ef81952f0126",
+  "name": "College of Church Music Dresden",
+  "country": "Germany",
+  "website": "http://www.kirchenmusik-dresden.de/",
+  "rows": 2
+ },
+ {
+  "id": "ba3addc9-367e-4479-8f2d-6b497ae3cbe3",
+  "name": "Film University Babelsberg Konrad Wolf",
+  "country": "Germany",
+  "website": "https://www.filmuniversitaet.de/",
+  "rows": 2
+ },
+ {
+  "id": "461dc1ea-2004-43a2-a232-1c04001c6fba",
+  "name": "Fundraising Akademie",
+  "country": "Germany",
+  "website": "https://www.fundraisingakademie.de",
+  "rows": 2
+ },
+ {
+  "id": "aa538783-e828-47da-b798-7cedc4efa06f",
+  "name": "Hamm-Lippstadt University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.hshl.de/en/",
+  "rows": 2
+ },
+ {
+  "id": "514d0ecd-c5ce-4035-b9af-0ad1cbdd2299",
+  "name": "Popakademie Baden-Württemberg",
+  "country": "Germany",
+  "website": "https://www.popakademie.de",
+  "rows": 2
+ },
+ {
+  "id": "4fae9d2b-570c-48e5-923e-4555b784cacc",
+  "name": "State Academy of Fine Arts Karlsruhe",
+  "country": "Germany",
+  "website": "http://www.kunstakademie-karlsruhe.de",
+  "rows": 2
+ },
+ {
+  "id": "ee867fa3-255e-4df8-b8d6-329fedd76913",
+  "name": "University of Applied Sciences in Hachenburg",
+  "country": "Germany",
+  "website": "http://www.hochschule-bundesbank.de",
+  "rows": 2
+ },
+ {
+  "id": "ba44e15e-f2c3-458c-bd0a-68ae96974e38",
+  "name": "University of Applied Sciences Zwickau",
+  "country": "Germany",
+  "website": "http://www.fh-zwickau.de",
+  "rows": 2
+ },
+ {
+  "id": "3d7c1d96-209b-44bf-923d-cc510013d40a",
+  "name": "University of Bonn",
+  "country": "Germany",
+  "website": "http://www.uni-bonn.de",
+  "rows": 2
+ },
+ {
+  "id": "09762e49-35ab-48ef-9c0e-5a7ed977bae2",
+  "name": "Admiral Nevelskoy Maritime State University",
+  "country": "Russia",
+  "website": "https://msun.ru",
+  "rows": 2
+ },
+ {
+  "id": "ac9414f6-040a-42c7-8475-9056ae297b82",
+  "name": "Altai State Agricultural University",
+  "country": "Russia",
+  "website": "https://asau.ru",
+  "rows": 2
+ },
+ {
+  "id": "52562f90-7e36-434b-b0b1-506864f2cf1a",
+  "name": "CI Con. Pam. Cuatrovientos",
+  "country": "Spain",
+  "website": "http://www.cuatrovientos.org",
+  "rows": 1
+ },
+ {
+  "id": "c5da883a-ac6d-44a1-9345-426a85353323",
+  "name": "Conservatorio Superior de Música de Alicante",
+  "country": "Spain",
+  "website": "http://www.csmalicante.com/",
+  "rows": 1
+ },
+ {
+  "id": "1bca16b1-e103-4b93-a72d-36307ff40ffe",
+  "name": "Instituto Superior de Ciencias Religiosas de Vic",
+  "country": "Spain",
+  "website": "https://www.iscrvic.org",
+  "rows": 1
+ },
+ {
+  "id": "76a98d05-6562-4dbf-add9-da703498b7f4",
+  "name": "LABASAD",
+  "country": "Spain",
+  "website": "https://www.labasad.com",
+  "rows": 1
+ },
+ {
+  "id": "45b0537f-fac7-4bc9-ba8a-a8bfc56f5ff6",
+  "name": "University of Granada",
+  "country": "Spain",
+  "website": "http://www.ugr.es",
+  "rows": 1
+ },
+ {
+  "id": "704f6655-52e8-46ba-b740-cb2e29d243cb",
+  "name": "University of Murcia",
+  "country": "Spain",
+  "website": "http://www.um.es",
+  "rows": 1
+ },
+ {
+  "id": "9ebdc075-3e87-492a-84b1-e78617f02d32",
+  "name": "University of Santiago de Compostela",
+  "country": "Spain",
+  "website": "http://www.usc.es",
+  "rows": 1
+ },
+ {
+  "id": "f61a22b2-3e73-4e10-b813-d28b75f0b5db",
+  "name": "University of Vic - Central University of Catalonia",
+  "country": "Spain",
+  "website": "http://www.uvic.es",
+  "rows": 1
+ },
+ {
+  "id": "91427d2e-b2a8-4892-a5b7-184e1af5e363",
+  "name": "Akademie für Bildende Künste (Mainz, Germany)",
+  "country": "Germany",
+  "website": "http://www.kunsthochschule-mainz.de",
+  "rows": 1
+ },
+ {
+  "id": "5c4751be-8138-49ca-92b6-01203b79f173",
+  "name": "Catholic University of Applied Sciences Freiburg",
+  "country": "Germany",
+  "website": "https://www.kh-freiburg.de/en",
+  "rows": 1
+ },
+ {
+  "id": "dc073d05-2d30-4081-aa5e-92b575064d54",
+  "name": "Chemnitz University of Technology",
+  "country": "Germany",
+  "website": "http://www.tu-chemnitz.de",
+  "rows": 1
+ },
+ {
+  "id": "5e1e99af-66d1-41ca-be70-9d8dd431363e",
+  "name": "Clausthal University of Technology",
+  "country": "Germany",
+  "website": "http://www.tu-clausthal.de",
+  "rows": 1
+ },
+ {
+  "id": "59a7fafb-a710-4296-b46a-6257d86d7a34",
+  "name": "Dresden Academy of Fine Arts",
+  "country": "Germany",
+  "website": "http://www.hfbk-dresden.de",
+  "rows": 1
+ },
+ {
+  "id": "1d3fc930-e24e-4427-a489-bcf5fb41dcce",
+  "name": "Ernst Busch Academy of Dramatic Art",
+  "country": "Germany",
+  "website": "http://www.hfs-berlin.de",
+  "rows": 1
+ },
+ {
+  "id": "d6fd78f6-3cac-4199-8eee-0b60d37ee867",
+  "name": "FOM University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.fom.de",
+  "rows": 1
+ },
+ {
+  "id": "a36fbbc7-642f-4513-8f67-673fd21876ed",
+  "name": "Frankfurt University",
+  "country": "Germany",
+  "website": "http://www.goethe-university-frankfurt.de/en?locale=en",
+  "rows": 1
+ },
+ {
+  "id": "242c63f5-69d2-42b3-b9b2-ccaf504cf7bb",
+  "name": "Hochschule der Polizei Rheinland-Pfalz in Büchenbeuren",
+  "country": "Germany",
+  "website": "https://www.polizei.rlp.de/de/startseite/",
+  "rows": 1
+ },
+ {
+  "id": "d9fcf5c9-e30f-4f46-94d2-fcaa05bfef07",
+  "name": "Kiel University of Applied Sciences",
+  "country": "Germany",
+  "website": "http://www.fh-kiel.de",
+  "rows": 1
+ },
+ {
+  "id": "729dbd9d-06fd-46d9-925b-0de0a8e34edd",
+  "name": "Kolping Hochschule",
+  "country": "Germany",
+  "website": "https://www.kolping-hochschule.de",
+  "rows": 1
+ },
+ {
+  "id": "d744f782-7b52-4542-b69a-6c92c2bcb2e9",
+  "name": "Modeschule Kehrer Design Academy",
+  "country": "Germany",
+  "website": "https://kehrer-design-academy.de/",
+  "rows": 1
+ },
+ {
+  "id": "676ed389-7572-4b46-8d0f-5ce741e208cc",
+  "name": "Permakultur Institut",
+  "country": "Germany",
+  "website": "https://permakultur.de",
+  "rows": 1
+ },
+ {
+  "id": "b45db65c-62ad-4b9d-b440-23d9900ce9fc",
+  "name": "Steuerakademie Niedersachsen",
+  "country": "Germany",
+  "website": "http://www.steuerakademie.niedersachsen.de/",
+  "rows": 1
+ },
+ {
+  "id": "e96f3944-94ed-48f0-ad9a-f3b11116d8f5",
+  "name": "University of Design Schwäbisch-Gmünd",
+  "country": "Germany",
+  "website": "http://www.hfg-gmuend.de",
+  "rows": 1
+ },
+ {
+  "id": "3c70da62-d356-48ff-8599-589046d02d5d",
+  "name": "Angarsk State Technical Academy",
+  "country": "Russia",
+  "website": "https://angtu.ru",
+  "rows": 1
+ }
+]

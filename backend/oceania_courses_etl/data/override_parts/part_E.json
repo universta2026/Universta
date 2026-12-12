@@ -1,0 +1,21 @@
+{"found": {
+"100": {"url": "https://harveyag.wa.edu.au/", "evidence": "web search: harveyag.wa.edu.au homepage and college history/handbook pages are the college's own site."},
+"106": {"url": "https://ichm.edu.au/", "evidence": "web search: ichm.edu.au was the top result and is the International College of Hotel Management's own site."},
+"107": {"url": "https://ihm.edu.au/", "evidence": "web search: ihm.edu.au pages (Melbourne campuses, about us) are the Institute of Health & Management (IHM Australia) own site."},
+"108": {"url": "https://iia.org.au/", "evidence": "web search: iia.org.au is the Institute of Internal Auditors Australia (IIA-Australia) own site."},
+"115": {"url": "https://icb.qld.edu.au/", "evidence": "web search: icb.qld.edu.au is the Islamic College of Brisbane's own site (Karawatha, Logan area)."},
+"116": {"url": "https://isn.edu.au/", "evidence": "web search: isn.edu.au is the ISN Psychology own site with Melbourne campuses and courses."}
+},
+"not_found": {
+"101": "Historical college (closed 1989, now Western Sydney University); no own site",
+"102": "Only TEQSA/directory listings found; no own site in results",
+"103": "Only directory listings found; no own site in results",
+"104": "Only directories/TEQSA; domain seen only in an email text, not a confirmed site result",
+"105": "Only a third-party mention of a domain; not confirmed in results",
+"109": "Domain mentioned only in text by a directory; no own-site result shown",
+"110": "Renamed to CG Spectrum Institute; no own site confirmed",
+"111": "Only TEQSA listing (PBL Education Pty Ltd); no own site in results",
+"112": "Only directory mention of a domain; no own-site result shown",
+"113": "Only a suspicious third-party domain and directories; not confirmed",
+"114": "Only directory listings; no own site in results"
+}}

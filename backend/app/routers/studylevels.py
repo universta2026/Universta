@@ -5,6 +5,7 @@ from sqlalchemy.orm import Session
 from app.db.database import get_db
 from app.models.models import StudyLevel
 from app.schemas import schemas
+from app.db.visibility import visible
 
 router = APIRouter(tags=["study levels"])
 
@@ -13,6 +14,6 @@ router = APIRouter(tags=["study levels"])
 def list_study_levels(db: Session = Depends(get_db)):
     return db.scalars(
         select(StudyLevel)
-        .where(StudyLevel.status == "published")
+        .where(visible(db, StudyLevel.status))
         .order_by(StudyLevel.display_order, StudyLevel.name)
     ).all()

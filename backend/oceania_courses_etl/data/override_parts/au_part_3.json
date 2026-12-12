@@ -1,0 +1,74 @@
+{
+ "found": {
+  "46": {
+   "url": "https://www.ozford.edu.au",
+   "evidence": "web search: site's own pages (ozford.edu.au/about, pre-enrolment guide) list Website https://www.ozford.edu.au for Ozford Institute of Higher Education, 333 Queen St Melbourne"
+  },
+  "48": {
+   "url": "https://saibt.sa.edu.au",
+   "evidence": "web search: TEQSA lists Online Institute of Higher Education Pty Ltd (formerly South Australian Institute of Business and Technology) with trading names Path Forward and SAIBT; saibt.sa.edu.au is SAIBT's own site"
+  },
+  "51": {
+   "url": "https://psc.edu.au",
+   "evidence": "web search: psc.edu.au is the college's own site, states PSC Creative College (formerly Photography Studies College), South Melbourne"
+  },
+  "52": {
+   "url": "https://pia.edu.au",
+   "evidence": "web search: pia.edu.au own site (about-pia, courses) for Polytechnic Institute Australia, 233 Castlereagh St Sydney, info@pia.edu.au; TEQSA lists trading name Australian Polytechnic Institute"
+  },
+  "53": {
+   "url": "https://psc.edu.au",
+   "evidence": "web search: psc.edu.au is own site of PSC Creative College (formerly Photography Studies College), Melbourne"
+  },
+  "55": {
+   "url": "https://www.griffith.edu.au/arts-education-law/queensland-college-art-design",
+   "evidence": "web search: Griffith University's own QCAD page (college renamed from Queensland College of Art, part of Griffith)"
+  },
+  "56": {
+   "url": "https://www.griffith.edu.au/arts-education-law/queensland-conservatorium",
+   "evidence": "web search: Griffith University's own Queensland Conservatorium page"
+  },
+  "57": {
+   "url": "https://qut.edu.au/about/faculty-of-engineering/school-of-civil-and-environmental-engineering",
+   "evidence": "web search: QUT's own School of Civil and Environmental Engineering page; eprints.qut.edu.au lists the earlier School of Civil Engineering & Built Environment as past school, successor accepted"
+  },
+  "58": {
+   "url": "https://research.qut.edu.au/medrad",
+   "evidence": "web search: QUT's own Medical Radiation Sciences research group page (also QUT courses in medical imaging/radiation therapy)"
+  },
+  "59": {
+   "url": "https://www.rmit.edu.au/about/schools-colleges/college-of-business-and-law",
+   "evidence": "web search: RMIT's own College of Business and Law page (College of Business renamed/merged with law)"
+  },
+  "60": {
+   "url": "https://www.rmit.edu.au/study-with-us/health-science/dental-studies",
+   "evidence": "web search: RMIT's own Dental studies page"
+  },
+  "61": {
+   "url": "https://www.rmit.edu.au/about/schools-colleges/college-of-business-and-law/research",
+   "evidence": "web search: RMIT's own College of Business and Law research page"
+  },
+  "62": {
+   "url": "https://www.adelaide.edu.au/campuses/roseworthy",
+   "evidence": "web search: University of Adelaide page; Roseworthy Agricultural College merged into University of Adelaide in 1991 and is now its Roseworthy Campus (university archives lists it as related institution)"
+  },
+  "63": {
+   "url": "https://www.navy.gov.au/about-navy/recruit-school-naval-college/royal-australian-naval-college",
+   "evidence": "web search: official Royal Australian Navy (navy.gov.au) page for the Royal Australian Naval College at HMAS Creswell"
+  },
+  "64": {
+   "url": "https://www.uwa.edu.au/rcswa",
+   "evidence": "web search: UWA's own Rural Clinical School of Western Australia site, with Busselton site page"
+  }
+ },
+ "not_found": {
+  "47": "no search result for a Parkes College in Geelong; likely defunct or tiny",
+  "49": "no institution by this name found; only current TAFE NSW Nepean-Penrith campus, not clearly the same",
+  "50": "defunct; merged into RMIT in 1992, no own site",
+  "54": "trading name of Rara Edu Pty Ltd (Parramatta) per TEQSA, but no own website found in search",
+  "65": "Russo Business School (Russo Institute of Higher Education) found only on TEQSA/aggregators; official site not confirmed",
+  "66": "found only on TEQSA/aggregator listings; official site not confirmed",
+  "67": "ceased 2014, amalgamated into TAFE Queensland; successor not clearly same institution",
+  "68": "found only on TEQSA/aggregator listings; official site not confirmed"
+ }
+}

@@ -46,7 +46,28 @@ field names. No content or secrets.
 | Subject, level, specialization pages: "about" and "why" blocks, and all cards (`SubjectBlocks.tsx`) | `subject_sections` | title, subtitle, body, url |
 | Country pages: every block and card (`StudyAbroadCountryView.tsx`) | `country_sections` | title, subtitle, body, url |
 | `/studyabroad` hero title and intro | `page_content` | content_value |
-| "Study <subject> in <country> for students from <home>" pages (`StudyAbroadFromView.tsx`): overview, eligibility, application, visa, cost, exams, scholarships, intakes, courses, universities, FAQ | `international_student` | the block's own fields, e.g. `visa_title,visa_body`. **Only blocks an editor has written (an override row) are clickable.** Text built from templates has no row. Inside the editor a yellow strip says so and links to "add an item" in Directus (`OverrideHint.tsx`). `backend/setup_directus_international_student.py` sets up the form and the editor permissions. |
+| "Study <subject> in <country> for students from <home>" pages (`StudyAbroadFromView.tsx`): overview, eligibility, application, visa, cost, exams, scholarships, intakes, courses, universities, FAQ | `international_student` | the block's own fields, e.g. `visa_title,visa_body`. **Only blocks an editor has written (an override row) are clickable.** Text built from templates has no row. Inside the editor a yellow strip says so and links to "add an item" in Directus (`OverrideHint.tsx`). `backend/directus_setup/international_student.py` sets up the form and the editor permissions. |
+
+### What is clickable automatically (preview mode, step 5)
+In preview mode (the Visual Editor opens `/api/draft`) `lib/api.ts` appends an invisible marker (`lib/stega.ts`, 74 zero-width
+characters at the END of the string) to every editable text it receives from FastAPI, and `components/VisualEditingInit.tsx`
+turns each marker into `data-directus` on the element that shows the text. So without any change in a page component these
+are clickable:
+
+| What | Collection / field |
+|---|---|
+| every `text(content, ...)` text whose `page_content` row exists | `page_content.content_value` |
+| names and descriptions of subjects and specializations | `subjects` / `specializations`: `name`, `description` |
+| university names | `universities.name` |
+| country descriptions (country NAMES are not marked: the code compares them with literals) | `countries.description` |
+
+Visitors never receive a marker. A text is only clickable when its `page_content` row exists:
+`python backend/directus_setup/05_seed_page_text.py` creates the missing rows from the defaults written in the code (it never touches
+an existing row and skips keys whose default differs between pages). Texts whose default is built at run time
+(`` `Where to study ${short}` ``) have no row yet. The defaults in the code are only used while a row is missing, so once
+seeded, change a text in Directus (not in the code).
+Blocks that are columns of a parent row (a subject's "about", a country's "visa") carry `edit` in the API response (preview only) so the
+editor opens the real row. Use `blockEdit(item, ...)` for items from the API and `itemEdit(...)` for ids you know.
 
 ### How to make another element editable
 - Text from `page_content` (`text(content, "section", "key", fallback)`): add the spread to the element
@@ -131,10 +152,10 @@ Then open http://localhost:8055 -> Visual Editor.
 
 ## 6. Known limitations / next steps
 
-- Only the elements in section 1 are wired. The other `text()` calls need `pageEdit(...)` added one by one.
-- `page_content.content_value` uses the JSON code interface (`input-code`). That is awkward for non-technical editors. Switching it to a plain text or WYSIWYG interface is a Directus metadata change, not done yet.
-- Names and descriptions of subjects, specializations and countries are not wired.
-- No draft preview: the site only shows `status = 'published'` content, so drafts are not visible in the editor.
+- ~~Only the elements in section 1 are wired~~ done (step 5): see "What is clickable automatically". Not wired: country and study-level names, text defaults built at run time, `international_student` blocks that have no override row.
+- ~~`page_content.content_value` JSON code editor~~ done: the column is TEXT (migration `j1f8b6c2e5a9`) and edited as plain text.
+- ~~Names and descriptions not wired~~ done (step 5), except country / level names.
+- ~~No draft preview~~ done (step 4): the Visual Editor opens `{SITE_URL}/api/draft`, which turns on Next.js draft mode for logged-in CMS users; the site then also shows `draft` and `pending_review` items (never `archived`). See `backend/directus_setup/04_preview.py`. Needs `PREVIEW_TOKEN` (backend/.env) = `API_PREVIEW_TOKEN` (frontend/.env.local).
 - `data-directus` attributes are always present in the public HTML (only ids and field names). The docs suggest rendering them only inside the editor; that would make pages dynamic, so it was not done.
 
 Reference: https://directus.com/docs/guides/content/visual-editor/frontend-library ,

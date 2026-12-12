@@ -1,7 +1,7 @@
 import Link from "next/link";
 import CostsTable from "@/components/CostsTable";
 import RichText from "@/components/RichText";
-import { itemEdit } from "@/lib/visual-editing";
+import { blockEdit, itemEdit } from "@/lib/visual-editing";
 import type { SectionItem } from "@/lib/api";
 import { withUtm } from "@/lib/utm";
 
@@ -14,7 +14,7 @@ export type EditTarget = { collection: "country_sections" | "international_stude
 
 export default function CountryItems({ items, sponsored, from, asTable, home, edit }: { items: SectionItem[]; sponsored: string; from: string; asTable?: boolean; home?: string; edit?: EditTarget }) {
   const editAttrs = (it: SectionItem) =>
-    edit === undefined ? itemEdit("country_sections", it.id, ["title", "subtitle", "body", "url"]) : edit?.id ? itemEdit(edit.collection, edit.id, edit.fields) : {};
+    edit === undefined ? blockEdit(it, "country_sections", ["title", "subtitle", "body", "url"]) : edit?.id ? itemEdit(edit.collection, edit.id, edit.fields) : {};
   // Subject links (/subjects/engineering/...) open the country's own page (/study-abroad/<country>/engineering/...).
   // Other internal links carry ?from=<country> so the target page can say "in <country>".
   const withFrom = (url: string) => {

@@ -99,6 +99,10 @@ class Country(Base):
         Boolean, nullable=False, default=False, server_default="false"
     )
 
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
     )
@@ -180,6 +184,10 @@ class CountrySection(Base):
         Integer, nullable=False, default=0, server_default="0"
     )
 
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
     )
@@ -248,6 +256,10 @@ class Subject(PageBlocksMixin, Base):
         Uuid(as_uuid=True),
         ForeignKey("directus_users.id", ondelete="SET NULL"),
     )
+
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
 
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
@@ -318,6 +330,10 @@ class Specialization(Base):
     reviewed_by: Mapped[Optional[uuid.UUID]] = mapped_column(
         Uuid(as_uuid=True), ForeignKey("directus_users.id", ondelete="SET NULL")
     )
+
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
 
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
@@ -482,6 +498,10 @@ class SubjectSection(Base):
         Integer, nullable=False, default=0, server_default="0"
     )
 
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
     )
@@ -589,7 +609,7 @@ class PageContent(Base):
     section_key: Mapped[str] = mapped_column(String(100), nullable=False)
     content_key: Mapped[str] = mapped_column(String(100), nullable=False)
 
-    content_value: Mapped[Optional[dict]] = mapped_column(JSONB)
+    content_value: Mapped[Optional[str]] = mapped_column(Text)  # plain text (was JSONB; see migration j1f8b6c2e5a9)
 
     status: Mapped[str] = mapped_column(
         String(30), nullable=False, default="draft", server_default="draft"
@@ -694,6 +714,10 @@ class University(Base):
     status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
     display_order: Mapped[int] = mapped_column(Integer, nullable=False, default=0, server_default="0")
     is_popular: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default="false")
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
     updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
 
@@ -733,6 +757,11 @@ class Enquiry(Base):
         Uuid(as_uuid=True), ForeignKey("directus_users.id", ondelete="SET NULL")
     )
     internal_notes: Mapped[Optional[str]] = mapped_column(Text)
+
+    # Set by the scheduled Directus flow once the team was told about this enquiry (see migration k2a9c7d3f6b1).
+    notified_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    # Set once the team was reminded that this enquiry stayed "new" for too long (flow "Stale enquiries").
+    sla_alerted_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
 
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
@@ -815,6 +844,10 @@ class InternationalStudent(Base):
     is_reviewed: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default="false")
     status: Mapped[str] = mapped_column(String(30), nullable=False, default="published", server_default="published")
 
+    # Scheduling (set by reviewers; a Directus flow publishes / archives when due, see migration l3b8d4e1a7c2)
+    publish_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    expire_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
     updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
 
@@ -833,3 +866,24 @@ class InternationalStudent(Base):
         ),
         Index("ix_international_student_home", "home_country_id"),
     )
+
+
+class Redirect(Base):
+    """Old path -> new path. Created by a Directus flow when a slug changes, or by a reviewer. Applied by the site's middleware."""
+
+    __tablename__ = "redirects"
+    __table_args__ = (
+        UniqueConstraint("from_path", name="uq_redirects_from_path"),
+        CheckConstraint("source IN ('manual', 'auto')", name="ck_redirects_source"),
+    )
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    from_path: Mapped[str] = mapped_column(String(500), nullable=False)
+    to_path: Mapped[str] = mapped_column(String(500), nullable=False)
+    permanent: Mapped[bool] = mapped_column(Boolean, nullable=False, default=True, server_default=text("true"))
+    # also redirect everything below from_path: /subjects/old/bachelors -> /subjects/new/bachelors
+    match_children: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default=text("false"))
+    is_active: Mapped[bool] = mapped_column(Boolean, nullable=False, default=True, server_default=text("true"))
+    source: Mapped[str] = mapped_column(String(20), nullable=False, default="manual", server_default="manual")
+    note: Mapped[Optional[str]] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())

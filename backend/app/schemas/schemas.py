@@ -7,6 +7,7 @@ from pydantic import (
     EmailStr,
     Field,
     field_validator,
+    model_serializer,
     model_validator,
 )
 
@@ -62,6 +63,14 @@ class SubjectListItem(SubjectOut):
     specializations: list[SpecializationOut]
 
 
+class EditTarget(BaseModel):
+    """Where a block really lives in the CMS, for the Visual Editor (preview requests only)."""
+
+    collection: str
+    id: uuid.UUID
+    fields: list[str]
+
+
 class SectionItem(ORMModel):
     """One content item of the Subject Detail page (from subject_sections)."""
 
@@ -71,6 +80,17 @@ class SectionItem(ORMModel):
     body: str | None = None  # rich text HTML: the frontend must render it with <RichText>
     url: str | None = None
     is_sponsored: bool = False
+    # Blocks built from columns of a parent row (a subject's "about", a country's "visa") have no subject_sections /
+    # country_sections row: their `id` is made up. In a preview request `edit` names the real row and fields.
+    # Never in the public response: the key is dropped when empty.
+    edit: EditTarget | None = None
+
+    @model_serializer(mode="wrap")
+    def _omit_empty_edit(self, handler):
+        data = handler(self)
+        if data.get("edit") is None:
+            data.pop("edit", None)
+        return data
 
     @field_validator("url")
     @classmethod
@@ -273,3 +293,12 @@ class InternationalStudentOut(ORMModel):
     # field name -> id of the international_student row that supplied it (only overridden blocks). Lets the Directus
     # Visual Editor open the right row; a block built from templates has no row and is not listed.
     override_ids: dict[str, str] = Field(default_factory=dict)
+
+
+# ---------- Redirects (applied by the website's middleware) ----------
+
+class RedirectOut(ORMModel):
+    from_path: str
+    to_path: str
+    permanent: bool
+    match_children: bool

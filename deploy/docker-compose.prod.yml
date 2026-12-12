@@ -1,0 +1,207 @@
+# Universta production stack (one DigitalOcean Droplet). Run from this folder:
+#   docker compose -f docker-compose.prod.yml up -d --build
+# Everything is configured by deploy/.env (copy .env.example). Only Caddy publishes ports (80 / 443): the database, Redis,
+# the API, the website and Directus are reachable only inside the Docker network (Caddy forwards the two public hostnames).
+name: universta
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: abroad
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in deploy/.env}
+      POSTGRES_DB: abroad
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U abroad -d abroad"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    logging: *logging
+
+  redis:
+    # cache and rate limiting of Directus only: losing it loses nothing
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    logging: *logging
+
+  # one-shot: brings the application tables up to date on every deploy (alembic), then exits
+  migrate:
+    build: ../backend
+    restart: "no"
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://abroad:${POSTGRES_PASSWORD}@db:5432/abroad
+    depends_on:
+      db: { condition: service_healthy }
+    logging: *logging
+
+  api:
+    build: ../backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg://abroad:${POSTGRES_PASSWORD}@db:5432/abroad
+      ALLOWED_ORIGINS: https://${DOMAIN}
+      # secret the website sends to see drafts while an editor previews (never leaves the server side)
+      PREVIEW_TOKEN: ${PREVIEW_TOKEN:?set PREVIEW_TOKEN in deploy/.env}
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    logging: *logging
+
+  directus:
+    image: directus/directus:11.17.4
+    restart: unless-stopped
+    environment:
+      KEY: ${DIRECTUS_KEY:?set DIRECTUS_KEY in deploy/.env}
+      SECRET: ${DIRECTUS_SECRET:?set DIRECTUS_SECRET in deploy/.env}
+      PUBLIC_URL: https://cms.${DOMAIN}
+      DB_CLIENT: pg
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_DATABASE: abroad
+      DB_USER: abroad
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      # the first administrator, created ONLY when the database has no Directus tables yet (a restored dump already has users)
+      ADMIN_EMAIL: ${DIRECTUS_ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${DIRECTUS_ADMIN_PASSWORD:-}
+      TELEMETRY: "false"
+      LOG_LEVEL: info
+
+      # the login cookie must reach the website too (it checks it before showing drafts): same registrable domain, https only
+      SESSION_COOKIE_DOMAIN: ${DOMAIN}
+      SESSION_COOKIE_SECURE: "true"
+      SESSION_COOKIE_SAME_SITE: lax
+      REFRESH_TOKEN_COOKIE_DOMAIN: ${DOMAIN}
+      REFRESH_TOKEN_COOKIE_SECURE: "true"
+      REFRESH_TOKEN_COOKIE_SAME_SITE: lax
+      # the website is shown inside Directus (Visual Editor) and may call it
+      CORS_ENABLED: "true"
+      CORS_ORIGIN: https://${DOMAIN}
+      CONTENT_SECURITY_POLICY_DIRECTIVES__FRAME_SRC: https://${DOMAIN}
+
+      # cache + rate limiting in Redis
+      REDIS: redis://redis:6379
+      CACHE_ENABLED: "true"
+      CACHE_STORE: redis
+      CACHE_AUTO_PURGE: "true"
+      RATE_LIMITER_ENABLED: "true"
+      RATE_LIMITER_STORE: redis
+      RATE_LIMITER_POINTS: "50"
+      RATE_LIMITER_DURATION: "1"
+      WEBSOCKETS_ENABLED: "true"
+
+      # email (invitations, password reset, and every notification is also sent as an email)
+      EMAIL_FROM: ${EMAIL_FROM:-no-reply@${DOMAIN}}
+      EMAIL_TRANSPORT: smtp
+      EMAIL_SMTP_HOST: ${SMTP_HOST:-localhost}
+      EMAIL_SMTP_PORT: ${SMTP_PORT:-587}
+      EMAIL_SMTP_USER: ${SMTP_USER:-}
+      EMAIL_SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      EMAIL_SMTP_SECURE: ${SMTP_SECURE:-false}
+
+      # uploaded files: the Droplet's disk ("local") or a DigitalOcean Space ("spaces"), see .env.example
+      STORAGE_LOCATIONS: ${STORAGE_LOCATIONS:-local}
+      STORAGE_LOCAL_ROOT: /directus/uploads
+      STORAGE_SPACES_DRIVER: s3
+      STORAGE_SPACES_KEY: ${SPACES_KEY:-}
+      STORAGE_SPACES_SECRET: ${SPACES_SECRET:-}
+      STORAGE_SPACES_BUCKET: ${SPACES_BUCKET:-}
+      STORAGE_SPACES_REGION: ${SPACES_REGION:-}
+      STORAGE_SPACES_ENDPOINT: ${SPACES_ENDPOINT:-}
+      FILES_MAX_UPLOAD_SIZE: 25mb
+
+      # flows (directus_setup/06_flows.py) call the website to clear its cache; the secret stays out of the database
+      FLOWS_ENV_ALLOW_LIST: REVALIDATE_SECRET,SITE_INTERNAL_URL
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET:?set REVALIDATE_SECRET in deploy/.env}
+      SITE_INTERNAL_URL: http://web:3000
+    volumes:
+      - uploads:/directus/uploads
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8055/server/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 40s
+    logging: *logging
+
+  web:
+    build:
+      context: ../frontend
+      args:
+        # written into the browser code at build time: rebuild the image when the CMS address changes
+        NEXT_PUBLIC_DIRECTUS_URL: https://cms.${DOMAIN}
+        API_URL: http://api:8000/api
+    restart: unless-stopped
+    environment:
+      API_URL: http://api:8000/api
+      DIRECTUS_URL: http://directus:8055
+      API_PREVIEW_TOKEN: ${PREVIEW_TOKEN}
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET}
+    depends_on:
+      api: { condition: service_started }
+      directus: { condition: service_healthy }
+    logging: *logging
+
+  caddy:
+    # the only service that is reachable from the internet; gets and renews the HTTPS certificates by itself
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      # production uses the defaults; HTTP_PORT / HTTPS_PORT exist so a test run can live next to other software on a laptop
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN in deploy/.env}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL in deploy/.env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - web
+      - directus
+    logging: *logging
+
+  # not started by default: one-off administration with the same image as the API
+  #   docker compose -f docker-compose.prod.yml run --rm tools python directus_setup/06_flows.py
+  tools:
+    build: ../backend
+    profiles: ["tools"]
+    restart: "no"
+    environment:
+      DIRECTUS_URL: http://directus:8055
+      DIRECTUS_EMAIL: ${DIRECTUS_ADMIN_EMAIL:-}
+      DIRECTUS_PASSWORD: ${DIRECTUS_ADMIN_PASSWORD:-}
+      DIRECTUS_ADMIN_EMAIL: ${DIRECTUS_ADMIN_EMAIL:-}
+      SITE_URL: https://${DOMAIN}
+      CREDENTIALS_FILE: /secrets/credentials.txt
+      DATABASE_URL: postgresql+psycopg://abroad:${POSTGRES_PASSWORD}@db:5432/abroad
+    volumes:
+      # the setup scripts read the logos and the page texts from the website's source
+      - ../frontend:/frontend:ro
+      - secrets:/secrets
+    depends_on:
+      directus: { condition: service_healthy }
+
+volumes:
+  pgdata:
+  uploads:
+  secrets:
+  caddy_data:
+  caddy_config:

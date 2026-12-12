@@ -13,6 +13,7 @@ from app.models.models import (
 )
 from app.schemas import schemas
 from app.services.international_pages import compose
+from app.db.visibility import visible
 
 router = APIRouter(tags=["international-student"])
 
@@ -29,7 +30,7 @@ LIST_SECTIONS = ("course", "university", "exam", "scholarship", "intake")
 
 
 def published_country(db: Session, slug: str) -> Country:
-    country = db.scalar(select(Country).where(Country.slug == slug, Country.status == "published"))
+    country = db.scalar(select(Country).where(Country.slug == slug, visible(db, Country.status)))
     if country is None:
         raise HTTPException(status_code=404, detail="Country not found")
     return country
@@ -54,7 +55,7 @@ def get_international_student(
     frm = published_country(db, home)
     if dest.id == frm.id:
         raise HTTPException(status_code=404, detail="Home and destination are the same country")
-    subj = db.scalar(select(Subject).where(Subject.slug == subject, Subject.status == "published"))
+    subj = db.scalar(select(Subject).where(Subject.slug == subject, visible(db, Subject.status)))
     if subj is None:
         raise HTTPException(status_code=404, detail="Subject not found")
 
@@ -63,7 +64,7 @@ def get_international_student(
     if spec:
         spec_row = db.scalar(
             select(Specialization).where(
-                Specialization.subject_id == subj.id, Specialization.slug == spec, Specialization.status == "published"
+                Specialization.subject_id == subj.id, Specialization.slug == spec, visible(db, Specialization.status)
             )
         )
         if spec_row is None:
@@ -78,7 +79,7 @@ def get_international_student(
         select(CountrySection)
         .where(
             CountrySection.country_id == dest.id,
-            CountrySection.status == "published",
+            visible(db, CountrySection.status),
             CountrySection.section.in_(LIST_SECTIONS),
         )
         .order_by(CountrySection.display_order, CountrySection.title)
@@ -92,7 +93,7 @@ def get_international_student(
     spec_names = [] if spec_row else list(
         db.scalars(
             select(Specialization.name)
-            .where(Specialization.subject_id == subj.id, Specialization.status == "published")
+            .where(Specialization.subject_id == subj.id, visible(db, Specialization.status))
             .order_by(Specialization.display_order, Specialization.name)
         )
     )
@@ -115,7 +116,7 @@ def get_international_student(
         select(InternationalStudent).where(
             InternationalStudent.destination_country_id == dest.id,
             InternationalStudent.home_country_id == frm.id,
-            InternationalStudent.status == "published",
+            visible(db, InternationalStudent.status),
             or_(InternationalStudent.subject_id.is_(None), InternationalStudent.subject_id == subj.id),
         )
     ).all()

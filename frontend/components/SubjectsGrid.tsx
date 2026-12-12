@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Search } from "lucide-react";
 import type { Subject } from "@/lib/api";
 import { plainText } from "@/lib/plain-text";
-import { subjectHref, type Place } from "@/lib/place";
+import { subjectHref, type Place } from "@/lib/place-links";
 import { internationalHref } from "@/lib/eligibility";
 import SubjectIcon from "./SubjectIcon";
 

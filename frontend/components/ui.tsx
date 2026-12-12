@@ -13,18 +13,7 @@ import { NAV, navHref, TABLE_COUNTRIES, upcomingIntakes } from "./site-config";
 
 export { Ph };
 
-// "Start with what you {love} to learn" -> the word in { } gets the blue highlight block.
-export function withHighlight(text: string): ReactNode {
-  return text.split(/\{([^{}]+)\}/g).map((part, i) =>
-    i % 2 === 1 ? (
-      <span key={i} className="hl">
-        {part}
-      </span>
-    ) : (
-      part
-    ),
-  );
-}
+export { withHighlight } from "./highlight"; // lives in its own file so client components can use it without pulling in lib/api
 
 export const hrefFor = (key: string) => {
   const item = NAV.find((n) => n.key === key);

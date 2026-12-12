@@ -17,15 +17,15 @@ from app.models.models import (
     university_subjects,
 )
 from app.schemas import schemas
+from app.db.visibility import visible
 
 router = APIRouter(tags=["subjects"])
 
-PUBLISHED = "published"
 
 
 def get_published_subject(db: Session, slug: str) -> Subject:
     subject = db.scalar(
-        select(Subject).where(Subject.slug == slug, Subject.status == PUBLISHED)
+        select(Subject).where(Subject.slug == slug, visible(db, Subject.status))
     )
     if subject is None:
         raise HTTPException(status_code=404, detail="Subject not found")
@@ -39,7 +39,7 @@ def country_filter(db: Session, country: str | None):
     """
     if country:
         country_id = db.scalar(
-            select(Country.id).where(Country.slug == country, Country.status == PUBLISHED)
+            select(Country.id).where(Country.slug == country, visible(db, Country.status))
         )
         if country_id is not None:
             return (SubjectSection.country_id == country_id) | SubjectSection.country_id.is_(None), country_id
@@ -58,7 +58,7 @@ def prefer_country(rows, country_id):
     return [r for r in rows if (r.country_id == country_id) == (r.section in specific)]
 
 
-def owner_blocks(owner) -> dict[str, schemas.SectionItem | None]:
+def owner_blocks(owner, preview: bool = False) -> dict[str, schemas.SectionItem | None]:
     """about / why / advertisement / cta stored as columns on a Subject or SubjectStudyLevel row.
 
     A block with an empty title is not shown. The id is derived from the owner row,
@@ -68,12 +68,17 @@ def owner_blocks(owner) -> dict[str, schemas.SectionItem | None]:
         title = (getattr(owner, f"{prefix}_title") or "").strip()
         if not title:
             return None
+        edit = None
+        if preview:  # the Visual Editor must open the owner row and its columns, not a row that does not exist
+            fields = [f"{prefix}_{x}" for x in ("title", "subtitle", "body", "url") if hasattr(owner, f"{prefix}_{x}")]
+            edit = schemas.EditTarget(collection=owner.__tablename__, id=owner.id, fields=fields)
         return schemas.SectionItem(
             id=uuid.uuid5(owner.id, name),
             title=title,
             subtitle=getattr(owner, f"{prefix}_subtitle", None),
             body=getattr(owner, f"{prefix}_body", None),
             url=getattr(owner, f"{prefix}_url", None),
+            edit=edit,
         )
 
     return {
@@ -84,7 +89,7 @@ def owner_blocks(owner) -> dict[str, schemas.SectionItem | None]:
     }
 
 
-def build_page_sections(rows, owner=None, country_id=None) -> schemas.LevelPageSections:
+def build_page_sections(rows, owner=None, country_id=None, preview: bool = False) -> schemas.LevelPageSections:
     """Group published subject_sections rows into the blocks of a page.
 
     `owner` (Subject / SubjectStudyLevel row) supplies about / why / advertisement / cta
@@ -102,7 +107,7 @@ def build_page_sections(rows, owner=None, country_id=None) -> schemas.LevelPageS
         items = by_section.get(name, [])
         return items[0] if items else None
 
-    blocks = owner_blocks(owner) if owner is not None else {
+    blocks = owner_blocks(owner, preview) if owner is not None else {
         name: first(name)
         for name in ("about", "why", "advertisement", "cta")
     }
@@ -130,19 +135,19 @@ def list_subjects(country: str | None = None, university: str | None = None, db:
     ?university=<slug> keeps only the subjects that university offers (university_subjects). Unlike a country,
     a university with none linked returns an empty list: showing every subject would be wrong for it.
     """
-    query = select(Subject).where(Subject.status == PUBLISHED)
+    query = select(Subject).where(visible(db, Subject.status))
     if university:
         query = query.where(
             Subject.id.in_(
                 select(university_subjects.c.subject_id)
                 .join(University, University.id == university_subjects.c.university_id)
-                .where(University.slug == university, University.status == PUBLISHED)
+                .where(University.slug == university, visible(db, University.status))
             )
         )
     if country:
         allowed = select(CountrySection.subject_id).where(
             CountrySection.section == "subject",
-            CountrySection.status == PUBLISHED,
+            visible(db, CountrySection.status),
             CountrySection.subject_id.is_not(None),
             CountrySection.country_id == select(Country.id).where(Country.slug == country).scalar_subquery(),
         )
@@ -153,7 +158,7 @@ def list_subjects(country: str | None = None, university: str | None = None, db:
     specs = db.scalars(
         select(Specialization)
         .where(
-            Specialization.status == PUBLISHED,
+            visible(db, Specialization.status),
             Specialization.subject_id.in_([s.id for s in subjects]),
         )
         .order_by(Specialization.display_order, Specialization.name)
@@ -182,7 +187,7 @@ def get_subject(slug: str, country: str | None = None, db: Session = Depends(get
         select(Specialization)
         .where(
             Specialization.subject_id == subject.id,
-            Specialization.status == PUBLISHED,
+            visible(db, Specialization.status),
         )
         .order_by(Specialization.display_order, Specialization.name)
     ).all()
@@ -192,7 +197,7 @@ def get_subject(slug: str, country: str | None = None, db: Session = Depends(get
         .join(SubjectStudyLevel, SubjectStudyLevel.study_level_id == StudyLevel.id)
         .where(
             SubjectStudyLevel.subject_id == subject.id,
-            StudyLevel.status == PUBLISHED,
+            visible(db, StudyLevel.status),
         )
         .order_by(StudyLevel.display_order, StudyLevel.name)
     ).all()
@@ -206,7 +211,7 @@ def get_subject(slug: str, country: str | None = None, db: Session = Depends(get
             # level / specialization rows belong to their own pages, not this one
             SubjectSection.study_level_id.is_(None),
             SubjectSection.specialization_id.is_(None),
-            SubjectSection.status == PUBLISHED,
+            visible(db, SubjectSection.status),
             where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
@@ -219,7 +224,7 @@ def get_subject(slug: str, country: str | None = None, db: Session = Depends(get
         by_section.setdefault(row.section, []).append(
             schemas.SectionItem.model_validate(row)
         )
-    blocks = owner_blocks(subject)
+    blocks = owner_blocks(subject, bool(db.info.get("preview")))
     for name in country_blocks & {"about", "why", "advertisement", "cta"}:  # country row replaces the subject's block
         blocks[name] = by_section[name][0]
 
@@ -271,12 +276,12 @@ def get_subject_level_sections(
             SubjectSection.subject_id == subject.id,
             SubjectSection.study_level_id == level.id,
             SubjectSection.specialization_id.is_(None),
-            SubjectSection.status == PUBLISHED,
+            visible(db, SubjectSection.status),
             where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
     ).all()
-    return build_page_sections(rows, owner=link, country_id=country_id)
+    return build_page_sections(rows, owner=link, country_id=country_id, preview=bool(db.info.get("preview")))
 
 
 @router.get(
@@ -293,7 +298,7 @@ def get_specialization_level_sections(
         select(Specialization).where(
             Specialization.subject_id == subject.id,
             Specialization.slug == spec_slug,
-            Specialization.status == PUBLISHED,
+            visible(db, Specialization.status),
         )
     )
     if spec is None:
@@ -309,7 +314,7 @@ def get_specialization_level_sections(
             SubjectSection.subject_id == subject.id,
             SubjectSection.specialization_id == spec.id,
             SubjectSection.study_level_id == level.id,
-            SubjectSection.status == PUBLISHED,
+            visible(db, SubjectSection.status),
             where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
@@ -330,7 +335,7 @@ def get_specialization_sections(
         select(Specialization).where(
             Specialization.subject_id == subject.id,
             Specialization.slug == spec_slug,
-            Specialization.status == PUBLISHED,
+            visible(db, Specialization.status),
         )
     )
     if spec is None:
@@ -343,7 +348,7 @@ def get_specialization_sections(
             SubjectSection.subject_id == subject.id,
             SubjectSection.specialization_id == spec.id,
             SubjectSection.study_level_id.is_(None),
-            SubjectSection.status == PUBLISHED,
+            visible(db, SubjectSection.status),
             where_country,
         )
         .order_by(SubjectSection.display_order, SubjectSection.title)
@@ -361,7 +366,7 @@ def list_subject_specializations(slug: str, db: Session = Depends(get_db)):
         select(Specialization)
         .where(
             Specialization.subject_id == subject.id,
-            Specialization.status == PUBLISHED,
+            visible(db, Specialization.status),
         )
         .order_by(Specialization.display_order, Specialization.name)
     ).all()

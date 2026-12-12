@@ -1,7 +1,13 @@
 // All calls to FastAPI live here. Pages and components never use fetch directly.
 // The one place the backend address is read. Set API_URL (e.g. https://<host>/api) in .env.local and in Vercel;
 // see frontend/.env.example. It is only used on the server (pages and API helpers run server-side), so it needs no NEXT_PUBLIC_ prefix.
+import { draftMode } from "next/headers";
+import { encodeMarker, type MarkedCollection, type MarkedField } from "@/lib/stega";
+
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000/api";
+// Server-to-server secret that lets FastAPI return draft / pending_review items (must equal PREVIEW_TOKEN of the backend).
+// Only used while Next.js draft mode is on, i.e. for a logged-in editor (see app/api/draft/route.ts). Never prefix with NEXT_PUBLIC_.
+const PREVIEW_TOKEN = process.env.API_PREVIEW_TOKEN;
 
 // ngrok shows a browser warning page to unknown clients; this header makes it pass the request straight through.
 const HEADERS: Record<string, string> = API_URL.includes("ngrok") ? { "ngrok-skip-browser-warning": "true" } : {};
@@ -26,10 +32,72 @@ export type Subject = {
 // { section_key: { content_key: value } }, built from the page_content table
 export type PageSections = Record<string, Record<string, unknown>>;
 
+// ---------- Preview only: mark editable texts so the Visual Editor can find their database field ----------
+type Row = Record<string, unknown>;
+
+function mark(row: unknown, collection: MarkedCollection, fields: MarkedField[]) {
+  if (!row || typeof row !== "object") return;
+  const r = row as Row;
+  if (typeof r.id !== "string") return;
+  for (const f of fields) if (typeof r[f] === "string" && r[f]) r[f] = `${r[f]}${encodeMarker(collection, r.id, f)}`;
+}
+
+function markSubject(s: unknown) {
+  mark(s, "subjects", ["name", "description"]);
+  const specs = (s as Row | null)?.specializations;
+  if (Array.isArray(specs)) specs.forEach((sp) => mark(sp, "specializations", ["name", "description"]));
+}
+
+// Which collection an endpoint returns. Names of countries and study levels are NOT marked: the code compares them with
+// literals (flags, globes), so only their descriptions are. Block rows (subject_sections, ...) are wired with itemEdit().
+function markPayload(path: string, data: unknown): unknown {
+  const p = path.split("?")[0];
+  if (!data || typeof data !== "object") return data;
+  if (p.startsWith("/pages/")) {
+    const d = data as { sections?: Record<string, Record<string, unknown>>; ids?: Record<string, Record<string, string>> };
+    for (const [section, keys] of Object.entries(d.sections ?? {}))
+      for (const [key, value] of Object.entries(keys))
+        if (typeof value === "string" && value && d.ids?.[section]?.[key]) keys[key] = value + encodeMarker("page_content", d.ids[section][key], "content_value");
+  } else if (p === "/subjects") {
+    (data as unknown[]).forEach(markSubject);
+  } else if (/^\/subjects\/[^/]+$/.test(p)) {
+    markSubject(data);
+  } else if (/^\/subjects\/[^/]+\/specializations$/.test(p) || p === "/specializations") {
+    (data as unknown[]).forEach((sp) => mark(sp, "specializations", ["name", "description"]));
+  } else if (/^\/specializations\/[^/]+$/.test(p)) {
+    mark(data, "specializations", ["name", "description"]);
+  } else if (p === "/countries") {
+    (data as unknown[]).forEach((c) => mark(c, "countries", ["description"]));
+  } else if (/^\/countries\/[^/]+$/.test(p)) {
+    mark(data, "countries", ["description"]);
+  } else if (p === "/universities") {
+    ((data as { items?: unknown[] }).items ?? []).forEach((u) => mark(u, "universities", ["name"]));
+  } else if (/^\/universities\/[^/]+$/.test(p)) {
+    mark(data, "universities", ["name"]);
+  }
+  return data;
+}
+
+async function previewing(): Promise<boolean> {
+  if (!PREVIEW_TOKEN) return false;
+  try {
+    return (await draftMode()).isEnabled;
+  } catch {
+    return false; // called outside a request (build time)
+  }
+}
+
 async function get(path: string) {
-  // revalidate: 30 -> changes published in Directus appear within ~30 seconds
+  if (await previewing()) {
+    // preview: unpublished content, never cached, and every editable text carries an invisible marker (lib/stega.ts)
+    const res = await fetch(`${API_URL}${path}`, { headers: { ...HEADERS, "X-Preview-Token": PREVIEW_TOKEN! }, cache: "no-store", signal: AbortSignal.timeout(8000) });
+    if (!res.ok) return res;
+    const body = markPayload(path, await res.json());
+    return new Response(JSON.stringify(body), { status: res.status, headers: { "content-type": "application/json" } });
+  }
+  // revalidate: 30 -> changes published in Directus appear within ~30 seconds (at once when the Directus flow calls /api/revalidate)
   // timeout: if the API (or its tunnel) hangs, give up after 8s instead of leaving the page loading forever
-  return fetch(`${API_URL}${path}`, { headers: HEADERS, next: { revalidate: 30 }, signal: AbortSignal.timeout(8000) });
+  return fetch(`${API_URL}${path}`, { headers: HEADERS, next: { revalidate: 30, tags: ["content"] }, signal: AbortSignal.timeout(8000) });
 }
 
 // `country` (slug) limits the list to the subjects that country offers.
@@ -100,6 +168,8 @@ export type SectionItem = {
   body: string | null;
   url: string | null;
   is_sponsored: boolean;
+  // Preview only: blocks built from columns of a parent row (a subject's "about", a country's "visa") name their real row here.
+  edit?: { collection: string; id: string; fields: string[] } | null;
 };
 
 export type SubjectDetail = Omit<Subject, "specializations"> & {

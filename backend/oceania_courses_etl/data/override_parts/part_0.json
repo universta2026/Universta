@@ -1,0 +1,21 @@
+{
+ "found": {
+  "4": {"url": "https://www.aut.ac.nz/business", "evidence": "web search: official AUT Business School pages on aut.ac.nz"},
+  "5": {"url": "https://aut.ac.nz/law", "evidence": "web search: official AUT Law School pages on aut.ac.nz"},
+  "6": {"url": "https://www.otago.ac.nz/dunedin-school-of-medicine", "evidence": "web search: official page on otago.ac.nz (school now Faculty of Medicine - Dunedin)"},
+  "9": {"url": "https://www.ipu.ac.nz", "evidence": "web search: IPC (International Pacific College) renamed Institute of the Pacific United in 2015; official site ipu.ac.nz"},
+  "10": {"url": "https://www.massey.ac.nz/about/colleges-schools-and-institutes/massey-business-school/", "evidence": "web search: official Massey page (College of Business now Massey Business School)"},
+  "13": {"url": "https://www.cicc.net.ck/index.php/takamoa-theological-college", "evidence": "web search: Takamoa page on Cook Islands Christian Church site (the church that owns the college)"},
+  "15": {"url": "https://tekupenga.ac.nz/", "evidence": "web search: official Te Kupenga site"}
+ },
+ "not_found": {
+  "0": "no official site found (only an unverified email domain araura.edu.ck)",
+  "1": "no official site found",
+  "2": "only a usp.ac.fj news listing, no campus page found",
+  "3": "defunct (merged into University of Auckland 2004)",
+  "7": "defunct Christchurch seminary (1947-1978)",
+  "8": "no official school page URL found",
+  "11": "historical school closed 1924",
+  "12": "no dedicated site found; part of University of Otago"
+ }
+}

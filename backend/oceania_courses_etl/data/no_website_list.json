@@ -1,0 +1,821 @@
+[
+ {
+  "id": "40b0f77e-eff6-45e6-a977-1994fd4c62d5",
+  "name": "Araura College",
+  "country": "Cook Islands",
+  "city": "Aitutaki",
+  "db_website": null
+ },
+ {
+  "id": "0b7bc449-5a69-4c09-a844-c2f3d198a0fc",
+  "name": "Marine Training Centre",
+  "country": "Kiribati",
+  "city": "Tarawa",
+  "db_website": null
+ },
+ {
+  "id": "28a0ee2d-3fca-4a8e-aa52-f9af7597f755",
+  "name": "University of the South Pacific Center",
+  "country": "Kiribati",
+  "city": "Teaoraereke Village",
+  "db_website": null
+ },
+ {
+  "id": "fb0eb029-31d6-4432-ada7-f15777cb7a97",
+  "name": "Auckland College of Education",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "db_website": null
+ },
+ {
+  "id": "925d0f6f-547c-4b0c-9d5a-453db2ad862f",
+  "name": "AUT Business School",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "db_website": null
+ },
+ {
+  "id": "fcf1d7c1-a0ad-4f2c-9df5-5568aad268ce",
+  "name": "AUT Law School",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "db_website": null
+ },
+ {
+  "id": "db490457-aac9-4285-919b-729b5767bd86",
+  "name": "Dunedin School of Medicine",
+  "country": "New Zealand",
+  "city": "Dunedin",
+  "db_website": null
+ },
+ {
+  "id": "f20d3605-6658-40ad-a315-5c4c6e2efd9c",
+  "name": "Holy Name Seminary",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "db_website": null
+ },
+ {
+  "id": "9bfd08db-a897-4422-bc87-43627abf632e",
+  "name": "Ilam School of Fine Arts",
+  "country": "New Zealand",
+  "city": "Christchurch",
+  "db_website": null
+ },
+ {
+  "id": "e09686e4-b3de-48ca-a11e-1186524f9115",
+  "name": "IPC Tertiary Institute",
+  "country": "New Zealand",
+  "city": "Palmerston North",
+  "db_website": null
+ },
+ {
+  "id": "d6fd7e49-ba6b-480b-8c50-e097c226e501",
+  "name": "Massey University College of Business",
+  "country": "New Zealand",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "f5ac98d5-6ef0-4fe0-8250-d0c244958909",
+  "name": "New Zealand Flying School",
+  "country": "New Zealand",
+  "city": "Mission Bay",
+  "db_website": null
+ },
+ {
+  "id": "1239fcdd-c0c1-4a71-bf6f-3c33b5553a7d",
+  "name": "School of Physiotherapy Clinics Christchurch",
+  "country": "New Zealand",
+  "city": "Christchurch",
+  "db_website": null
+ },
+ {
+  "id": "94c74c65-42f3-40ed-ab8e-761fc8da28a9",
+  "name": "Takamoa Theological College",
+  "country": "New Zealand",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "40482ec9-b34c-4833-be98-0bf62a0cabff",
+  "name": "Teachers' College, Hamilton",
+  "country": "New Zealand",
+  "city": "Hamilton",
+  "db_website": null
+ },
+ {
+  "id": "00899b4b-918b-4733-8c69-e1eab5e44449",
+  "name": "Te Kupenga",
+  "country": "New Zealand",
+  "city": "Wellington",
+  "db_website": null
+ },
+ {
+  "id": "d4bf57a1-5a27-4082-bd31-bca8fa0db7cd",
+  "name": "University of Otago, Christchurch",
+  "country": "New Zealand",
+  "city": "Christchurch",
+  "db_website": null
+ },
+ {
+  "id": "beb603f3-c6ef-42d7-aea8-5214104c85b4",
+  "name": "University of Waikato Waikato Management School",
+  "country": "New Zealand",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "a3c444a4-a26f-442b-b906-d201231951cd",
+  "name": "Victoria University of Wellington Victoria Management School",
+  "country": "New Zealand",
+  "city": "Wellington",
+  "db_website": null
+ },
+ {
+  "id": "d17e883a-126f-4234-adc9-091d56c685a2",
+  "name": "Wai-Ora",
+  "country": "New Zealand",
+  "city": "Christchurch",
+  "db_website": null
+ },
+ {
+  "id": "bb5563c2-a16d-43f6-bf8f-4a747c86ddca",
+  "name": "Wanganui School of Design",
+  "country": "New Zealand",
+  "city": "Whanganui",
+  "db_website": null
+ },
+ {
+  "id": "5fe5a3ba-af62-466a-916a-ac80b2a13d0d",
+  "name": "Yoobee Colleges",
+  "country": "New Zealand",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "0f71f586-e35e-44a2-aa40-e453610b482c",
+  "name": "Bulolo Forestry College",
+  "country": "Papua New Guinea",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "e0f1762c-f993-4001-a996-588286c5c1d2",
+  "name": "Catholic Theological Institute",
+  "country": "Papua New Guinea",
+  "city": "Boroko",
+  "db_website": null
+ },
+ {
+  "id": "0e6fb0dd-9a7e-4c37-9674-26a986132f99",
+  "name": "Kolisi o Sagata Maria",
+  "country": "Samoa",
+  "city": "Apia",
+  "db_website": null
+ },
+ {
+  "id": "ef154f83-c9e8-4b07-a214-604abd842ad6",
+  "name": "Queen Salote School of Nursing",
+  "country": "Tonga",
+  "city": "Nuku‘alofa",
+  "db_website": null
+ },
+ {
+  "id": "bf352aa8-4cae-4615-8844-a4ec92b8138e",
+  "name": "Tuvalu Atoll Science Technology Training Institute",
+  "country": "Tuvalu",
+  "city": "Funafuti",
+  "db_website": null
+ },
+ {
+  "id": "881e937e-9fbd-47aa-8e84-19571b2f476d",
+  "name": "Tuvalu Maritime Training Institute",
+  "country": "Tuvalu",
+  "city": "Funafuti",
+  "db_website": null
+ },
+ {
+  "id": "c5f18dc6-6cc7-4e00-a371-b5dccf68ac74",
+  "name": "Vanuatu College of Nursing Education",
+  "country": "Vanuatu",
+  "city": "Port-Vila",
+  "db_website": null
+ },
+ {
+  "id": "30d1edd1-ff76-4ad5-8c17-5b3b306fd857",
+  "name": "Academies Australasia Polytechnic, AMI Education, AAPoly",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "dab7c310-3082-4b07-a62f-da686c16b644",
+  "name": "Adelaide Institute of Higher Education Pty Ltd",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "ec6edf1a-faad-4a0f-85dc-9f0c15cafcb7",
+  "name": "AIBI Higher Education, AIBI HE",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "0b3e63c4-4c5c-438e-b33d-d5ea1fbd5d58",
+  "name": "AIE Institute Limited",
+  "country": "Australia",
+  "city": "Canberra",
+  "db_website": null
+ },
+ {
+  "id": "99f9f15e-0bfb-4be0-8bf6-cd3c4a714ff9",
+  "name": "AIH Higher Education",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "a86f1960-a0a1-4d9a-b32e-5e0cf2fa8416",
+  "name": "AIM Business School, Australian Institute of Management",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "a24cff4e-ba48-4afc-bd34-3ac6d681d585",
+  "name": "AIPC Professional, Australian Institute of Professional Counsellors, Australian Institute of Psychology, College of Leadership and Business",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "88ac9e29-b500-4070-a544-c366c02cf6f8",
+  "name": "Albury Technical College",
+  "country": "Australia",
+  "city": "Albury",
+  "db_website": null
+ },
+ {
+  "id": "4273780b-a3ca-4726-8af5-ef16bf9d4e19",
+  "name": "Amtech Institute",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "88f62585-f478-4c60-9fa0-62238271dfce",
+  "name": "Analytics Institute of Australia",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "63d33e84-b2ff-4135-b592-3ff77cd8b8ff",
+  "name": "Anton Breinl Centre",
+  "country": "Australia",
+  "city": "Townsville",
+  "db_website": null
+ },
+ {
+  "id": "228adf19-60aa-47cb-9372-13d535278351",
+  "name": "ANU College of Law, Governance and Policy",
+  "country": "Australia",
+  "city": "Canberra",
+  "db_website": null
+ },
+ {
+  "id": "01ea082c-612b-42a8-91c8-1f52047fc51e",
+  "name": "APEX Australia Higher Education",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "3d479d35-5406-4b10-bfa9-20a59066682b",
+  "name": "APM College of Business and Communication",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "eb6b03ea-dcba-4050-bf3c-ff55b9b3a0c4",
+  "name": "ASA Institute of Higher Education, Australian School of Accounting",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "017f2144-7022-461c-aa84-ee7b092dadf9",
+  "name": "Asia Pacific International College",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "5017003d-fed3-4b49-85ff-b18cee5578f4",
+  "name": "Astra Institute of Higher Education",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "2a719418-e58e-47c8-bb1d-e572a4af671e",
+  "name": "Austin College UNE",
+  "country": "Australia",
+  "city": "Armidale",
+  "db_website": null
+ },
+ {
+  "id": "c864e80c-8df0-4b20-8f14-8385127b9a11",
+  "name": "Australasian College of Health and Wellness",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "0b847cce-3518-4cc6-9804-39673c485ca0",
+  "name": "Australia Institute of Future Education",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "bf5fdf8e-b7d1-4d8e-8ff2-1a9e98adf89c",
+  "name": "Australian Agribusiness Institute, Australian Business Institute, Leaders Institute",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "2b632cb2-0d9f-4a8f-a1ba-34aa77260ebd",
+  "name": "Australian Cricket Academy",
+  "country": "Australia",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "27e1551d-90a6-4a29-9f5e-a08793fe35bd",
+  "name": "Australian Data and Cyber Institute",
+  "country": "Australia",
+  "city": "Perth",
+  "db_website": null
+ },
+ {
+  "id": "f045d2db-97a6-4875-b8ec-02194a08d4ec",
+  "name": "Australian Defence Force Basic Flying Training School",
+  "country": "Australia",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "b2b159fc-e0ef-4544-b354-25a9061fd94c",
+  "name": "Australian Guild of Music Education Inc.",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "62dc2a98-203a-485f-8000-e7bf69e30f43",
+  "name": "Australian Institute of Advanced Technologies",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "efd3de2d-8654-4f22-bed1-f78187d53185",
+  "name": "Australian Institute of Police Management",
+  "country": "Australia",
+  "city": "Manly",
+  "db_website": null
+ },
+ {
+  "id": "99ea2b3f-7c66-4cc7-b536-0b15ecd64279",
+  "name": "Australian Institute of Technology and Commerce",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "8f56e580-9bc5-47b6-987e-a933d761fbfb",
+  "name": "Australian International Institute of Higher Education",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "410a66d7-c89f-47bc-854d-f31c790fa265",
+  "name": "Australian National University College of Business and Economics",
+  "country": "Australia",
+  "city": "Canberra",
+  "db_website": null
+ },
+ {
+  "id": "d23ed9b5-8c33-4ebc-a5a5-9fcba2dcd5ee",
+  "name": "Australian Performing Arts Conservatory",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "4f949ae4-ff14-4655-a8f9-26dcc64e4bf3",
+  "name": "Australian School of Business Pty Ltd, Australis Business School, Australis Research School, Australis Education School, Australis Health School",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "b02964f6-a71d-43b9-a4cb-8ffb9c75ee61",
+  "name": "Barrier Reef Institute of TAFE",
+  "country": "Australia",
+  "city": "Queensland",
+  "db_website": null
+ },
+ {
+  "id": "eceea14c-79be-4134-8204-cd842b8b1517",
+  "name": "Barton Business School, Barton Health School, Barton Nursing School, Barton School of Education",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "bd977e30-c5b6-4312-bffa-e56d292f2be0",
+  "name": "Bedford College",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "f90e52a4-482c-4a86-868f-704b1f5b4975",
+  "name": "BPP Institute Pty Ltd",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "3279d77d-bc12-490a-bd53-3d7da8db0376",
+  "name": "Brisbane Central Technical College",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "41dd4c18-7fc8-4d95-9afc-02e97198985d",
+  "name": "Bureau of Meteorology Training Centre",
+  "country": "Australia",
+  "city": null,
+  "db_website": null
+ },
+ {
+  "id": "0a8bd99f-0e20-4d67-a6b1-83c5f950e60d",
+  "name": "Butler College",
+  "country": "Australia",
+  "city": "Clarkson",
+  "db_website": null
+ },
+ {
+  "id": "f5cce6fd-3a61-4e67-ae93-04cc296176fd",
+  "name": "Campion College Australia",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "abb6b4a7-8161-486b-b367-e02f3b50845c",
+  "name": "Canberra School of Art",
+  "country": "Australia",
+  "city": "Canberra",
+  "db_website": null
+ },
+ {
+  "id": "255e80ca-6fc4-4526-ab87-cf34e3af58dd",
+  "name": "Central Institute of Technology and Innovation",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "1240e019-0f1b-45de-97a4-50dbf2ac7d4a",
+  "name": "Centre for Pavement Engineering Education",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "5becf0c2-47bb-4331-9297-3929f08a7270",
+  "name": "Chartered Accountants Australia and New Zealand, Institute of Chartered Accountants in Australia",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "ff9aa708-8a48-4971-8bca-b86f2e90085e",
+  "name": "Chifley Business School",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "11bc216c-f811-4410-99f0-39a18246a140",
+  "name": "Churchill Institute of Higher Education",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "63ad21fd-8215-4259-8f28-35c4819bb57e",
+  "name": "CIHE Australia, Crown Institute of Higher Education",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "d17a41eb-4144-4869-95f3-d3bb96d8392e",
+  "name": "Claremont Teachers College",
+  "country": "Australia",
+  "city": "Mosman Park",
+  "db_website": null
+ },
+ {
+  "id": "106f28f2-4075-4d16-8c31-43e1f3583a22",
+  "name": "Collarts",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "7afa9ab0-6e55-4291-9edc-6ce7187a29fe",
+  "name": "Curtin College",
+  "country": "Australia",
+  "city": "Perth",
+  "db_website": null
+ },
+ {
+  "id": "fd1c8527-8b32-4e48-981f-8feac47ca6c4",
+  "name": "Danford Higher Education",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "bde1eace-d698-4ce6-a862-7dddcab91272",
+  "name": "Darling Downs Institute of Advanced Education",
+  "country": "Australia",
+  "city": "Toowoomba",
+  "db_website": null
+ },
+ {
+  "id": "e75acf90-9ccc-430f-9fec-46432f95c661",
+  "name": "Darwin Community College",
+  "country": "Australia",
+  "city": "Darwin",
+  "db_website": null
+ },
+ {
+  "id": "fcccef34-c7d2-44fe-84f8-968e492f0208",
+  "name": "Deakin Business School",
+  "country": "Australia",
+  "city": "Burwood",
+  "db_website": null
+ },
+ {
+  "id": "d0e91e59-079b-47fa-bfa6-adf9fb1db84c",
+  "name": "Eastern College Australia Limited (formerly Eastern College Australia Incorporated)",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "3508cf12-bb10-481b-8780-fa8b4dbeef2a",
+  "name": "ECA College of Health Sciences",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "66b3e3f0-88be-4286-ac70-bb45286cc3e8",
+  "name": "Edvantage Institute Australia Pty Ltd (formerly Global Higher Education Australia Pty Ltd)",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "fcccf39a-aea7-484d-a98f-04f9e7df743c",
+  "name": "Elite Education Institute",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "f15ac3db-2211-41de-be29-749699cd1643",
+  "name": "EQUALS International",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "3ba64369-5b4f-4ef6-b504-78812c62912c",
+  "name": "Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "091d822b-368d-4562-8ffe-078c98c945d5",
+  "name": "Fairmont College Australia",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "8a856533-18be-4bdd-8c4f-d3b748a3a6cd",
+  "name": "Federation University Australia Business School Ballarat",
+  "country": "Australia",
+  "city": "Ballarat",
+  "db_website": null
+ },
+ {
+  "id": "74944f3e-5644-4482-8bc8-f7395bfac481",
+  "name": "Gateway Business College",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "cbda7001-dc11-4233-916a-b29c014cd6fd",
+  "name": "Gestalt Therapy Brisbane Pty Ltd",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "2bd81d53-7208-4fd0-b3f2-df7aebcff57f",
+  "name": "Global Academy of Technology (GAT), Australasian Academy of Higher Education (AAHE)",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "33450ac0-99a8-4e96-8e03-46a2a9ee5040",
+  "name": "Global Leadership Institute, Australian Cybersecurity Institute",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "40ac655e-dcd3-4ef7-9da2-30e70e9afb13",
+  "name": "Governance Institute of Australia, Chartered Secretaries Australia Ltd",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "23eccdf6-647d-4fbd-86a4-b7a94580bf8d",
+  "name": "Greystone Institute",
+  "country": "Australia",
+  "city": "Brisbane",
+  "db_website": null
+ },
+ {
+  "id": "31afa14a-5352-4cc8-8fbc-088615b0a321",
+  "name": "Griffith Business School",
+  "country": "Australia",
+  "city": "Gold Coast",
+  "db_website": null
+ },
+ {
+  "id": "49d4d1e4-ce62-4694-86fb-e4aae16916b7",
+  "name": "Griffith College, QIBT",
+  "country": "Australia",
+  "city": "Gold Coast",
+  "db_website": null
+ },
+ {
+  "id": "fa92e54f-e4f5-4bf7-880d-2e5bb8f5e696",
+  "name": "Griffith University Centre of Research Excellence in Nursing",
+  "country": "Australia",
+  "city": "Southport",
+  "db_website": null
+ },
+ {
+  "id": "eeb7ed3d-15ab-46c1-889b-c626f8ef7417",
+  "name": "Harvey Agricultural College (former)",
+  "country": "Australia",
+  "city": "Harvey",
+  "db_website": null
+ },
+ {
+  "id": "89835eac-08b4-45cf-b63f-748a402dc5a1",
+  "name": "Hawkesbury Agricultural College",
+  "country": "Australia",
+  "city": "Richmond",
+  "db_website": null
+ },
+ {
+  "id": "aacdf89e-f798-4347-bffb-03fa34e2ac2b",
+  "name": "HIGHER EDUCATION AUSTRALIA PTY LTD",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "336d41e2-6ecb-471b-91ca-da43a8505300",
+  "name": "Higher Education Institute",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "ca802e02-6377-4cea-8266-e31b37525bb0",
+  "name": "Higher Education Leadership Institute",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "494d4808-1d2f-405b-93cd-ab5988cf4016",
+  "name": "IBC Education, IBC Higher Education",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "40fd47c3-ae33-432d-8c7e-0b36fef5603a",
+  "name": "ICHM",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "c2b3f7d3-f1fe-47b7-b331-05cc49368596",
+  "name": "IHM Australia",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "33c927ed-84d1-4409-ad7f-d5a282fe10bd",
+  "name": "IIA-Australia",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "dbf651e4-2e1d-4a6c-a4d1-cb7dc67af0a6",
+  "name": "Imperial Engineering Education",
+  "country": "Australia",
+  "city": "Adelaide",
+  "db_website": null
+ },
+ {
+  "id": "af6cae21-0552-4629-8dc8-54688bceca6b",
+  "name": "Institute for Emotion Focused Therapy, Banksia Institute Australia",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ },
+ {
+  "id": "8466015b-def9-4b8f-80bc-0d1f272f3052",
+  "name": "Institute of Innovation, Entrepreneurship and Technology (IIET), International Graduate Institute",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "b91f4a86-5162-4496-a715-cb0a2a09b265",
+  "name": "International Health &amp; Science Institute",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "7724bcee-81e4-42e4-a738-49b40c7cd2f9",
+  "name": "International School of Global Leaders",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "a56df104-5c7e-4540-939b-95fefce0102d",
+  "name": "Iona Trinity College",
+  "country": "Australia",
+  "city": "Sydney",
+  "db_website": null
+ },
+ {
+  "id": "6d883ba0-50b9-4808-bb52-5dc7a81d56a3",
+  "name": "Islamic College of Brisbane",
+  "country": "Australia",
+  "city": "Logan City",
+  "db_website": null
+ },
+ {
+  "id": "deb15a6a-67b8-4a29-9739-6dc8d2d602d5",
+  "name": "ISN Psychology Pty Ltd",
+  "country": "Australia",
+  "city": "Melbourne",
+  "db_website": null
+ }
+]
