@@ -1,0 +1,90 @@
+{
+"found": {
+"50": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma Programs (Stage 1), AUD - All Streams: $16,450 per study period; $32,900 total course fees (International Student Indicative Course Fees 2027)","url":"https://www.curtincollege.edu.au/how-apply/international/fees-payment/","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma Programs (Stage 2), AUD - Diploma of Commerce (Stage 2): $18,450 per study period; $36,900 total; Diploma of Engineering (Stage 2): $21,950 per study period; $43,900 total","url":"https://www.curtincollege.edu.au/how-apply/international/fees-payment/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Pre-Masters Level, AUD - Master Qualifying Program (MQP): $19,900 per study period; $19,900 total","url":"https://www.curtincollege.edu.au/how-apply/international/fees-payment/","basis":"official"}
+],
+"51": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Commerce majoring in Banking and Finance BCOMM 115684M AC 3 Feb, Jul $54,300 (column: 2027 indicative annual fees^; ^Indicative annual fees: Published fees are for international students starting in 2027 ... Fees are based on the total number of units studied in this program on a full-time annual basis.)","url":"https://adelaide.edu.au/content/dam/adelaideuniversity/documents/about/pdfs/adelaide-university-2027-international-student-guide-condensed.pdf","basis":"official"}
+],
+"52": [
+{"level_group":"any","audience":"international","text":"$34,500 per 1 EFTSL for international undergraduate non-award students in 2025 (UniSA Campus Central non-award fee page; as shown in search snippet)","url":"https://i.unisa.edu.au/Campus-Central/Fees-and-Finance/Non-award-audit-and-cross-institutional-students","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Science at UniSA, Full Time (3 Years): A$39,400.00 per year (July 2026 start; aggregator listing, fee year not stated)","url":"https://www.hotcoursesabroad.com/india/course/australia/bachelor-of-science/55074434/program.html","basis":"web estimate"}
+],
+"53": [
+{"level_group":"undergraduate","audience":"international","text":"2027 International Student Tuition Fee Schedule: 'All fees are quoted in Australian Dollars (AUD$)'; 'Course annual fees are based on a full-time study load (1 EFTSL / 120 credit points)'. Undergraduate row (Bachelor of Community and Human Services etc., 3 years): $35,000 annual fee 1 EFTSL; $17,500 semester fee 0.5 EFTSL","url":"https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_commencing_international_student_tuition_fee_schedule.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"2027 International Student Tuition Fee Schedule (AUD): Graduate Certificate in Social & Community Services: $17,500 per certificate; Master of Social Work (Qualifying), 2 years: $35,000 annual fee, $17,500 semester fee","url":"https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_commencing_international_student_tuition_fee_schedule.pdf","basis":"official"}
+],
+"54": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"All fees are indicative for 2027: Diploma in Business, 3 Terms, A$38,450; Diploma in Business Accelerated, 2 Terms, A$28,000; Diploma in Arts, 3 Terms, A$34,650; Diploma in Engineering, 3 Terms, A$42,900; Diploma in ICT, 3 Terms, A$38,250; Diploma in ICT Accelerated, 2 terms, A$32,200","url":"https://internationalcollege.westernsydney.edu.au/admissions/how-apply/fees/","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Foundation Studies Programs, 2 Terms, A$28,350; Foundation Studies Programs Extended, 3 Terms, A$42,300 (indicative for 2027)","url":"https://internationalcollege.westernsydney.edu.au/admissions/how-apply/fees/","basis":"official"}
+],
+"55": [
+{"level_group":"vocational/diploma/certificate","audience":"not stated","text":"Diploma in Business Administration (Level 5), 1 Year: NZD 16800; New Zealand Diploma in Business, 2 Year: NZD 16800 (under heading 'Tution Fees'; Level 6 diploma listed as AUD 16800; no year or per-year/total label)","url":"https://www.jeduka.com/new-zealand/universities/new-zealand-college-of-business","basis":"web estimate"}
+],
+"56": [
+{"level_group":"any","audience":"international","text":"For locals, it starts from 613 USD, and for foreigners — a minimum of 2,500 USD. (fee table: 613 USD/year locals, 2,500 USD/year foreigners, Bachelor and Master; undated third-party listing)","url":"https://www.unipage.net/en/23722/divine_word_university","basis":"web estimate"}
+],
+"57": [
+{"level_group":"undergraduate","audience":"international","text":"All prices quoted are in Australian Dollars (A$). 2027 Indicative Annual Tuition Fee - Undergraduate: $10,500 (6-month certificates) to $39,900 (e.g. Bachelor of Engineering (Honours)); most degrees between $30,500 and $35,500; diplomas $21,000 (page summary, paraphrased range)","url":"https://www.unisc.edu.au/learn/international-students/what-are-the-fees","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"2027 Indicative Annual Tuition Fee (A$) - Postgraduate coursework: $15,750 (graduate certificates) to $39,900 (e.g. Master of Engineering (Professional)); most master's programs between $31,500 and $35,500 (page summary, paraphrased range)","url":"https://www.unisc.edu.au/learn/international-students/what-are-the-fees","basis":"official"}
+],
+"58": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"TAFE NSW Higher Education subject fees schedule, columns '2026 - Domestic' / '2026 - International': Diploma of Fashion, Indicative Course Tuition Fees: 18,480 (domestic) 24,240 (international)","url":"https://cd.tafensw.edu.au/api/-/media/Files/PDFs/About/Fees/TAFE-NSW-HE-FEES-2026.pdf","basis":"official"}
+],
+"59": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Psychological Sciences and Counselling, ACAP Melbourne campus: Tuition Fee AUD 29176 (average tuition fee per year 29176 AUD; 36-month program; fee year not stated)","url":"https://www.canamgroup.com/program/australia/navitas-group-acap-university-college-melbourne-campus/bachelor-of-psychological-sciences-and-counselling","basis":"web estimate"}
+],
+"61": [
+{"level_group":"undergraduate","audience":"international","text":"2026 Fees Structure, Undergraduate courses, columns 'Fiji Citizens & Citizens of Pacific Islands Forum Countries' / 'Citizens of Other Countries - 2026': Accounting 517.00 | 1034.00; Language, Literature & Communication 462.00 | 924.00 (currency and unit, per course/unit, not printed in extracted text)","url":"https://www.unifiji.ac.fj/wp-content/uploads/2026/01/2026-Fee-Structure.pdf","basis":"official"}
+],
+"62": [
+{"level_group":"undergraduate","audience":"not stated","text":"Bachelors of Business | Sydney, Melbourne | 3 Years | 24 subjects | Price per Subject 1850 | Total 44,400 (Total Course Tuition Fees $AUD; undated third-party page)","url":"https://globalassistant.info/the-institute-of-international-studies-tiis-fees-intake-admission/","basis":"web estimate"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Master of Business Administration | Sydney, Melbourne | 2 years | 16 subjects | Price per Subject 2050 | Total 32,800 (Total Course Tuition Fees $AUD)","url":"https://globalassistant.info/the-institute-of-international-studies-tiis-fees-intake-admission/","basis":"web estimate"}
+],
+"63": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"HLT54121 Diploma of Nursing - International: Total tuition fee: $44,505; Total approx. non tuition fees: $1,480; Fee $45,985. Fees are based on current year and are subject to change for future years. (currency not stated)","url":"https://www.thegordon.edu.au/international/international-courses/hlt54121-diploma-of-nursing","basis":"official"}
+],
+"64": [
+{"level_group":"undergraduate","audience":"international","text":"2027 TUITION FEES MELBOURNE CAMPUS For International Students: Bachelor of Resort and Hotel Management, 3 years, Semester Fee $11,800, Total Course Tuition Fees $70,800","url":"https://www.angliss.edu.au/siteassets/pdf-files/fees/2027_international_course_fee_list.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"2027 TUITION FEES For International Students: Master of International Hospitality Entrepreneurship, 2 years, Semester Fee $15,600, Industry Placement $3,900, Total Course Tuition Fees $50,700","url":"https://www.angliss.edu.au/siteassets/pdf-files/fees/2027_international_course_fee_list.pdf","basis":"official"}
+],
+"65": [
+{"level_group":"undergraduate","audience":"international","text":"2026 Overseas (full-time, Student Visa) Undergraduate (Level 5-7): $3,387 per unit (12cps); 2027: $3,507 per unit (12cps)","url":"https://www.ridley.edu.au/study-with-us/fees-and-scholarships/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"2026 Overseas (full-time, Student Visa) Graduate/postgraduate coursework (Level 8-9): $3,786 per unit (12cps); 2027: $3,954 per unit (12cps)","url":"https://www.ridley.edu.au/study-with-us/fees-and-scholarships/","basis":"official"}
+],
+"66": [
+{"level_group":"undergraduate","audience":"international","text":"2027 Academic Year, International (undergraduate, per year), Kina: Natural and Physical Sciences and all STEM programs: K13,795.00 (South Pacific students), K27,465.00 (Other international students); Accounting, Business, Law, other Humanities and Social Sciences: K10,235.00 / K21,850.00; Other programs: K12,200.00 / K26,500.00","url":"https://www.upng.ac.pg/admissions/undergraduate-admissions/undergraduate-fees-costs","basis":"official"}
+],
+"67": [
+{"level_group":"undergraduate","audience":"not stated","text":"2027: $2,316 per standard coursework unit (Undergraduate, Degree/Diploma); Postgraduate: $3,588 per standard coursework unit (constituent college Whitley College fees page; no international statement)","url":"https://www.whitley.edu.au/study/fees/","basis":"web estimate"}
+],
+"68": [
+{"level_group":"undergraduate","audience":"international","text":"BDES INTERNATIONAL SUBJECT FEES 2027: Trimester 1 study period total (0.3334 EFTSL, 48 credits) $21,086.00; Trimester 2 study period total $21,086.00; Design Contexts 1 (6 credits) $2,635.75. Applies as of 1 January 2027 for International students enrolled in the Bachelor of Design","url":"https://e.whitehouse-design.edu.au/hubfs/Documents/2027-INT-BDES-FEES-ACADEMIC%20DATES.pdf","basis":"official"}
+],
+"70": [
+{"level_group":"postgraduate coursework","audience":"international","text":"The Chifley/Torrens University MBA costs $31,350 for domestic students and $35,250 for international students. (undated article citing rankings to 2014)","url":"https://mbanews.com.au/?p=2421","basis":"web estimate"}
+],
+"71": [
+{"level_group":"undergraduate","audience":"international","text":"HI AUS Offshore Higher Education Tuition Fees 2026: Bachelor of Business: $8,800 per semester; total $52,800 (6 semesters); Bachelor of Information Systems: $8,800 per semester; Diploma of Business Management: $8,300 per semester; total $16,600 (2 semesters)","url":"https://holmes.edu.au/admissions/fees","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"2026: Master of Business Administration: $9,200 per Semester; total $27,600 (3 semesters); Master of Information Systems: $12,000 per Semester; total $48,000 (4 semesters); Graduate Diploma in Business: $9,200 per Semester; total $18,400","url":"https://holmes.edu.au/admissions/fees","basis":"official"}
+],
+"72": [
+{"level_group":"undergraduate","audience":"not stated","text":"Course fees: Bachelor of Business: $60,000","url":"https://monaro.edu.au/future-students/fees-and-ancillary-charges/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Course fees: Master of Professional Accounting (Advanced): $54,000","url":"https://monaro.edu.au/future-students/fees-and-ancillary-charges/","basis":"official"}
+],
+"73": [
+{"level_group":"undergraduate","audience":"international","text":"Full-time fees per year, 48 credit points (1 EFTSL), first-year entry 2026, A$: Arts and social sciences A$49,200 - A$56,300; Business A$56,300 - A$60,600; Engineering and computer science A$60,600; Nursing A$49,200","url":"https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Full-time fees per year, 48 credit points (1 EFTSL), first-year entry 2026, A$: Arts and social sciences A$49,700 - A$57,300; Business A$54,100 - A$61,700; Engineering and computer science A$57,900 - A$63,400","url":"https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html","basis":"official"}
+],
+"74": [
+{"level_group":"undergraduate","audience":"international","text":"FEE SCHEDULE INTERNATIONAL STUDENTS (Updated March 2026): Bachelor of Music TRIMESTER FEE A$13,100, TOTAL COURSE FEE A$78,600; Associate Degree of Music A$13,100 per trimester, A$52,400 total","url":"https://ampa.edu.au/wp-content/uploads/2026/03/AMPA-Tuition-Fees-International-Students.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"FEE SCHEDULE INTERNATIONAL STUDENTS (Updated March 2026): Master of Music TRIMESTER FEE A$13,100; Graduate Diploma of Music A$13,100; Graduate Certificate in Music A$13,100 (layout-extracted; totals A$52,400 / A$26,200 / A$13,100 appear in the table)","url":"https://ampa.edu.au/wp-content/uploads/2026/03/AMPA-Tuition-Fees-International-Students.pdf","basis":"official"}
+]
+},
+"not_found": {
+"60": "OTEN is now TAFE Digital (TAFE NSW); no international fee schedule specific to it found (international students must study full-time CRICOS courses via TAFE NSW International)",
+"69": "South West Institute of Technology no longer exists (merged into South Regional TAFE); its site lists no international tuition fees, only domestic concession caps and a pointer to TAFE International WA"
+}
+}

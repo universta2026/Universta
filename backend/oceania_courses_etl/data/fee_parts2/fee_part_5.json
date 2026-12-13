@@ -1,0 +1,86 @@
+{
+"found": {
+"100": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Accountancy: $39,230; Bachelor of Arts: $35,250 - $43,570 (NZD, per year of 120 credits, including GST; 2027 estimates)","url":"https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-international-students/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Master of Arts: $40,010 - $47,990 per year (120 credits); Master of Business Administration: $65,160 (180 credits) (NZD, 2027 estimates)","url":"https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-international-students/","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma (Business), undergraduate: $36,000 per year (120 credits); Graduate Diploma in Science and Technology: $47,990 (NZD, 2027 estimates)","url":"https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-international-students/","basis":"official"}
+],
+"102": [
+{"level_group":"any","audience":"international","text":"2026 international fees, Art & Design (ADAD): $1,000 per unit of credit (AUD). 'The amounts displayed are the cost, per unit of credit (UOC).' 'In addition to tuition fees, UNSW will charge a Student Services & Amenities Fee.' (page also shows $1,015 and $985 rows for ADAD in other tables; level of each table not labelled)","url":"https://www.unsw.edu.au/student/managing-your-studies/fees/international","basis":"official"}
+],
+"103": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"2026: Diploma (Business) NZ$33,888 per programme; Graduate Diplomas NZ$35,488 per programme; Pre-Master's Pathway - Certificate of Proficiency (Undergraduate) NZ$17,744 per programme. 2027: Diploma (Business) NZ$36,000; Graduate Diplomas NZ$37,800; Pre-Master's Pathway NZ$18,900 (fees include GST)","url":"https://college.massey.ac.nz/fees-key-dates","basis":"official"}
+],
+"104": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"CUA51020 Diploma of Screen and Media: $25,000 (AUD); CUA60620 Advanced Diploma of Screen and Media: $25,000 (AUD) (international students)","url":"https://sydneyfilmschool.edu.au/fees/","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"domestic","text":"CUA51020 Diploma of Screen and Media: $19,290 (AUD) total tuition fee (page also shows $18,825 in intro); CUA60620 Advanced Diploma of Screen and Media: $19,290 (AUD)","url":"https://sydneyfilmschool.edu.au/fees/","basis":"official"}
+],
+"105": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma in Business (Level 5): about NZD $26,415 per 120 credits, 2026 indicative international fee (search-result summary of programme page; page text itself not retrievable)","url":"https://www.manukau.ac.nz/programme/new-zealand-diploma-in-business-level-5-with-strands-in-accounting-leadership-and-management/","basis":"official"},
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Business (Management): about NZD $26,913 per 120 credits; Bachelor of Digital Technologies about NZD $26,780 per 120 credits (2026 indicative international fees, excluding compulsory student services fee; search-result summary)","url":"https://www.manukau.ac.nz/programme/bachelor-of-business-management-level-7/","basis":"official"}
+],
+"106": [
+{"level_group":"any","audience":"international","text":"AUT tuition 2026, cost per unit (12cp): AQF Level 5-7 'AUD $3 387 (12cp)' for student visa holders ($2 940 for Australian/PR and non-student-visa international); AQF Level 8-9 'AUD $3 786 (12cp)' for student visa holders ($3 288 otherwise). SMBC is an affiliated college of AUT; fees set by AUT.","url":"https://www.smbc.edu.au/wp-content/uploads/2025/09/2026-Study-Costs-v1.1.pdf","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"not stated","text":"SMBC Certificate in Bible and Mission: '$ 4 585 annual fee' (2026 Study Costs; not covered by FEE-HELP). 2027 sheet: SMBC Certificate in Christian Formation '$ 4,770 annual fee ($2,385 per semester)'","url":"https://www.smbc.edu.au/wp-content/uploads/2025/09/2026-Study-Costs-v1.1.pdf","basis":"official"}
+],
+"107": [
+{"level_group":"undergraduate","audience":"international","text":"International undergraduate tuition (AUD): 2027 Semester 1 $14,900, Semester 2 $14,900, Total Tuition Fee $29,800; 2028 total $31,290; 2029 total $33,170; 2030 total $34,900. 'Costs vary depending on your course and study load.'","url":"https://moore.edu.au/undergraduate-fees-and-census-dates","basis":"official"}
+],
+"108": [
+{"level_group":"any","audience":"international","text":"UNSW international fee table, UNSW Canberra at ADFA rows (AUD per unit of credit): ZBUS Business $1,105; ZEIT Engineering & Information Technology $1,105; ZHSS Humanities & Social Sciences $1,105; ZPEM Physical, Environmental & Mathematical Sciences $1,105 (a second listing on the page shows $1,035 for the same codes; year/level headings not clearly shown)","url":"https://www.unsw.edu.au/student/managing-your-studies/fees/international","basis":"official"}
+],
+"109": [
+{"level_group":"undergraduate","audience":"international","text":"INTERNATIONAL OFFSHORE BACHELOR - $77,064.00 (six trimesters full-time study load) (AUD; page links to 2027 fee schedules)","url":"https://www.collarts.edu.au/study-information/international-students/","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"INTERNATIONAL OFFSHORE DIPLOMA - $25,688.00 (two trimesters full-time study load) (AUD)","url":"https://www.collarts.edu.au/study-information/international-students/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"MASTER DEGREE - $71,568.00 (16 units, two years full-time study load) (AUD)","url":"https://www.collarts.edu.au/study-information/international-students/","basis":"official"}
+],
+"110": [
+{"level_group":"undergraduate","audience":"not stated","text":"Bachelor of Information Technology: A$60,000 (Tuition Fee), 3 years / 6 terms at $10,000.00 each","url":"https://www.uhe.edu.au/bachelor-of-information-technology","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Master of Information Technology: A$50,000 (Tuition Fee), four term instalments of $12,500.00","url":"https://www.uhe.edu.au/master-information-technology","basis":"official"}
+],
+"111": [
+{"level_group":"undergraduate","audience":"not stated","text":"KOI Subject Tuition Fees 2026 (AUD, 'Fees are indicative'): Cost per 1 EFTSL (=8 Units/Year) $14,500.00; Unit of Study Tuition Fee $1,812.50 (All Students, All Courses), Sydney and Newcastle campuses, undergraduate units","url":"https://koi.edu.au/wp-content/uploads/2026/01/Tuition-Fees-for-all-subjects_%2029January2026.pdf","basis":"official"}
+],
+"112": [
+{"level_group":"postgraduate coursework","audience":"not stated","text":"2027 Postgraduate Fees: Graduate Certificate of Applied Corporate Governance & Risk Management Course Non-Member $10,840, Member $9,580; Graduate Diploma of Applied Corporate Governance & Risk Management Course Non-Member $16,260, Member $14,370; Subject Non-Member $2,710, Member $2,395 (currency not named, '$')","url":"https://www.governanceinstitute.com.au/?p=8786","basis":"official"}
+],
+"113": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Business: AUD $48,000 estimated total course cost (3-year full-time), Study Australia (Australian Government) provider listing; also Master of Business Administration AUD $42,000, Graduate Diploma of Business AUD $21,000","url":"https://search.studyaustralia.gov.au/provider/canterbury-institute-of-management/27b98804d33bb547b92cab6de93944f8/courses","basis":"web estimate"}
+],
+"114": [
+{"level_group":"any","audience":"international","text":"UNSW international fee table, UNSW Canberra rows (AUD per unit of credit): ZBUS/ZEIT/ZHSS/ZPEM at ADFA $1,105; ZSPS Professional Studies Canberra $1330; ZCSY Systems & Comp Canberra City $1330 (second listing: $1,035). Year/level headings not clearly shown.","url":"https://www.unsw.edu.au/student/managing-your-studies/fees/international","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"not stated","text":"Master of Security and Defence Management (UNSW Canberra): 2026 Indicative first year full fee $38,500* (48 UOC footnote, likely domestic); 2026 Indicative first year fee $50,500*, Indicative fee to complete degree $51,500* (likely international; page does not label the two sets)","url":"https://www.unsw.edu.au/canberra/study-with-us/postgraduate-coursework/master-security-and-defence-management","basis":"official"}
+],
+"115": [
+{"level_group":"undergraduate","audience":"international","text":"Overseas Higher Education: Diploma, Bachelor Degree - $591.67 Fee per credit point; $3,550 Fee per unit; $28,400 Fee for 1 year studying full time (8 units). (Page titled Fees 2025.)","url":"https://www.eastern.edu.au/fees2025/","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"Overseas Higher Education: Master of Teaching (Primary/Secondary) - $708.33 Fee per credit point; $4,250 Fee per unit; $34,000 Fee for 1 year studying full time (8 units).","url":"https://www.eastern.edu.au/fees2025/","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Overseas VET: Cert IV in Christian Ministry & Theology 11237NAT $4,550 fee to complete the course; Diploma of Christian Ministry & Theology 11238NAT $5,400 fee to complete the course.","url":"https://www.eastern.edu.au/fees2025/","basis":"official"}
+],
+"116": [
+{"level_group":"undergraduate","audience":"international","text":"Australian Performing Arts Conservatory (APAC): Total tuition costs AUD $70,000 (Study Australia listing for Bachelor of Musical Theatre; not described as an estimate on page)","url":"https://search.studyaustralia.gov.au/course/bachelor-of-musical-theatre/f832e5dd91b1fde441ef8f2935de1cba","basis":"web estimate"}
+],
+"117": [
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Business: Estimated total course cost: AUD $18,000; Graduate Diploma of Business: Estimated total course cost: AUD $20,000 (Study Australia listing)","url":"https://search.studyaustralia.gov.au/provider/elite-education-institute/88949711ce938f6de10fba05b267236a/courses","basis":"web estimate"}
+],
+"119": [
+{"level_group":"undergraduate","audience":"international","text":"International Student Tuition Fees 2026 (AUD): Diploma / Bachelor Degree / Double Degree - Fee per trimester $14,120","url":"https://www.jmcacademy.edu.au/media/p35n2mcl/2026-fee-schedule_international_0326.pdf","basis":"official"},
+{"level_group":"postgraduate coursework","audience":"international","text":"International Student Tuition Fees 2026 (AUD): Graduate Diploma / Masters Degree - Fee per semester $13,380","url":"https://www.jmcacademy.edu.au/media/p35n2mcl/2026-fee-schedule_international_0326.pdf","basis":"official"}
+],
+"120": [
+{"level_group":"undergraduate","audience":"international","text":"Bachelor of Music in Jazz Performance (2025 entry, runs to 2027): Tuition Fees for semester: $17,500; Total course cost: $105,000 AUD (6 semesters, 240 credit points)","url":"https://jmi.edu.au/wp-content/uploads/2024/05/International-Fees.pdf","basis":"official"},
+{"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Music in Jazz Performance (2025 entry): Tuition Fees for semester: $17,500; Total course cost: $35,000 AUD (2 semesters)","url":"https://jmi.edu.au/wp-content/uploads/2024/05/International-Fees.pdf","basis":"official"}
+],
+"122": [
+{"level_group":"any","audience":"not stated","text":"2027 per-unit tuition: Diploma, Advanced Diploma, Associate Degree, Bachelor Degree (AQF Levels 5, 6, & 7): $3,000 per unit; Graduate Certificate (AQF Level 8): $3,300 per unit. 'tuition fees are set by AUT on an annual basis' (page does not separate domestic/international)","url":"https://www.youthworkscollege.edu.au/fees","basis":"official"}
+],
+"124": [
+{"level_group":"vocational/diploma/certificate","audience":"not stated","text":"Diploma of Applied Agronomy AHC51920, 2026 VSL fee table totals: Funded Tuition Fee $2,580.00 (Skills First funded, Victoria only); FFS Tuition Fee $10,320.00 (fee-for-service, students not eligible for Skills First); Amenities Fees $250.00; LOAN CAP: $19,290.00","url":"https://www.longy.com.au/wp-content/uploads/2026/05/2026-VSL-Loan-Debt-Information-V2.pdf","basis":"official"}
+]
+},
+"not_found": {
+"101": "Official TWoA pages only describe fee-free programmes and fees from Semester A 2027 with no amounts; no international fee schedule found (only an unreliable aggregator)",
+"118": "Official IUE site shows no fee information; no credible third-party fee figure found",
+"121": "UCOL official pages state international fees appear only on programme listings (NZD, indicative); no amount retrievable, only conflicting aggregator figures",
+"123": "AIBI official site lists no tuition amounts; Study Australia shows blank costs; only inconsistent aggregator figures"
+}
+}

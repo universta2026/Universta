@@ -32,7 +32,7 @@ STATUS_CHOICES = [
     {"text": "Archived", "value": "archived", "foreground": "#991B1B", "background": "#FECACA"},
 ]
 STATUS_COLLECTIONS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-                      "study_levels", "subjects", "subject_sections", "universities"]
+                      "study_levels", "subjects", "subject_sections", "universities", "courses"]
 
 # folder id -> (label, icon, note)
 FOLDERS = {
@@ -52,12 +52,14 @@ COLLECTIONS = {
     "study_levels": ("grp_subjects", "Study level", "Study levels", "layers", "Foundation, Bachelor's, Master's ... Fixed list: ask an administrator to add one.", "{{name}}"),
     "subject_sections": ("grp_subjects", "Subject page block", "Subject page blocks", "view_agenda", "Blocks and cards on subject, level and specialization pages.", "{{section}} - {{title}}"),
     "universities": ("grp_universities", "University", "Universities", "school", "University profiles. Use the bookmarks to find the ones that need checking.", "{{name}} ({{city}}, {{country_name}})"),
+    "courses": ("grp_universities", "Course", "Courses", "menu_book", "Courses crawled from official university sites. Draft until a reviewer checks the name, level, subjects and fees against the source page.", "{{name}} ({{level}})"),
     "page_content": ("grp_site", "Page text", "Page text", "article", "Texts on the pages (headings, buttons, intros). The three key fields only say WHERE a text appears: do not change them.", "{{page_key}} / {{section_key}} / {{content_key}}"),
     "popular_searches": ("grp_site", "Popular search", "Popular searches", "trending_up", "Suggested searches shown on the site.", "{{label}}"),
     "redirects": ("grp_site", "Redirect", "Redirects", "alt_route", "Old address to new address. Created automatically when a slug changes; reviewers can add more (for example for a campaign link).", "{{from_path}} → {{to_path}}"),
     "enquiries": ("grp_leads", "Enquiry", "Enquiries", "mail", "Messages from visitors. Personal data: handle with care.", "{{full_name}} · {{email}}"),
 }
-HIDDEN = ["alembic_version", "subject_study_levels", "university_specializations", "university_study_levels", "university_subjects"]
+HIDDEN = ["alembic_version", "subject_study_levels", "university_specializations", "university_study_levels", "university_subjects",
+          "course_subjects", "course_specializations"]
 
 SLUG_NOTE = "Part of the page address. Changing it breaks existing links to the page: ask a reviewer."
 
@@ -303,7 +305,8 @@ def main() -> None:
             "page_content": ["page_key", "section_key", "content_key", "content_value", "status"],
             "specializations": ["name", "subject_id.name", "status"], "study_levels": ["name", "status"],
             "subjects": ["name", "status"], "subject_sections": ["section", "title", "subject_id.name", "status"],
-            "universities": ["name", "country_name", "city", "qs_rank", "status"]}
+            "universities": ["name", "country_name", "city", "qs_rank", "status"],
+            "courses": ["name", "level", "university_id.name", "fee_status", "status"]}
     for c in STATUS_COLLECTIONS:
         bookmark(c, "Pending review", {"_and": [{"status": {"_eq": "pending_review"}}]}, "rate_review", "#F59E0B", cols[c])
         bookmark(c, "Drafts", {"_and": [{"status": {"_eq": "draft"}}]}, "edit_note", "#6B7280", cols[c])
@@ -375,7 +378,7 @@ def main() -> None:
 
     queue = [("Subjects", "subjects"), ("Subject blocks", "subject_sections"), ("Specializations", "specializations"),
              ("Country blocks", "country_sections"), ("Home to destination", "international_student"),
-             ("Page text", "page_content"), ("Universities", "universities"), ("Countries", "countries")]
+             ("Page text", "page_content"), ("Universities", "universities"), ("Courses", "courses"), ("Countries", "countries")]
     dashboard("Review queue", "rate_review", "#F59E0B", "Content waiting for a reviewer.",
               [{"name": f"{label}: pending review", "collection": c, "filter": {"status": {"_eq": "pending_review"}}} for label, c in queue])
 

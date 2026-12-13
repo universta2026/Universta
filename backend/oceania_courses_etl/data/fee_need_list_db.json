@@ -1,0 +1,1549 @@
+[
+ {
+  "id": "3ba64369-5b4f-4ef6-b504-78812c62912c",
+  "name": "Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 376
+ },
+ {
+  "id": "b83d08fc-58fb-4085-af71-0763177fc1f9",
+  "name": "Rural Clinical School of Western Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 305
+ },
+ {
+  "id": "30832486-3436-416c-9f67-1f4477cdf06f",
+  "name": "Melbourne Institute of Business and Technology, MIBT, Deakin College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 212
+ },
+ {
+  "id": "73496280-74aa-4ba8-987f-e9478a15f6b8",
+  "name": "Charles Darwin University",
+  "country": "Australia",
+  "website": "https://www.cdu.edu.au/",
+  "courses_without_fee": 124
+ },
+ {
+  "id": "49d4d1e4-ce62-4694-86fb-e4aae16916b7",
+  "name": "Griffith College, QIBT",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 114
+ },
+ {
+  "id": "c4bab98f-ad29-494e-a837-d9a99b8c7214",
+  "name": "Australian Institute of Music",
+  "country": "Australia",
+  "website": "https://aim.edu.au",
+  "courses_without_fee": 105
+ },
+ {
+  "id": "fcb571f3-c718-418d-b9b9-b1f041934f29",
+  "name": "Curtin University",
+  "country": "Australia",
+  "website": "https://www.curtin.edu.au",
+  "courses_without_fee": 105
+ },
+ {
+  "id": "8086fc3f-5175-4b11-bc85-6cd876beb349",
+  "name": "Bendigo TAFE",
+  "country": "Australia",
+  "website": "http://www.bendigotafe.edu.au",
+  "courses_without_fee": 97
+ },
+ {
+  "id": "d98629e0-5735-42cd-83ae-e029af40f0ae",
+  "name": "SAE University College",
+  "country": "Australia",
+  "website": "https://sae.edu.au",
+  "courses_without_fee": 90
+ },
+ {
+  "id": "615d3f7d-885c-4557-aa9b-13f8680ddb87",
+  "name": "Roseworthy Agricultural College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 88
+ },
+ {
+  "id": "46c93fdf-4fce-4cc6-af0f-60f882b9be44",
+  "name": "Elder Conservatorium of Music",
+  "country": "Australia",
+  "website": "https://adelaide.edu.au/about/school/elder-conservatorium-of-music-and-school-of-performing-arts/",
+  "courses_without_fee": 88
+ },
+ {
+  "id": "caaf981f-25a0-4f82-9ae3-af7aefdcccab",
+  "name": "Tonga National University",
+  "country": "Tonga",
+  "website": "https://tnu.edu.to/",
+  "courses_without_fee": 83
+ },
+ {
+  "id": "8cb596fc-9ecc-4476-bf11-a7f03ad19b3c",
+  "name": "Western Sydney University",
+  "country": "Australia",
+  "website": "https://www.westernsydney.edu.au/",
+  "courses_without_fee": 82
+ },
+ {
+  "id": "0a396595-2304-4eef-aa78-99e34dc65f65",
+  "name": "Reformed Theological College",
+  "country": "Australia",
+  "website": "http://www.rtc.edu.au/",
+  "courses_without_fee": 76
+ },
+ {
+  "id": "3fcd27fd-4ce2-4341-a8be-76b46c930054",
+  "name": "Tropical North Queensland TAFE",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 75
+ },
+ {
+  "id": "a593b19f-489a-449f-a434-6e2efc59d9b5",
+  "name": "Waikato Institute of Technology",
+  "country": "New Zealand",
+  "website": "https://www.wintec.ac.nz/",
+  "courses_without_fee": 73
+ },
+ {
+  "id": "1b7dd5d2-4d3c-4c8d-86c8-e9f0b2626ea9",
+  "name": "Australian College of Physical Education",
+  "country": "Australia",
+  "website": "https://www.acpe.edu.au/",
+  "courses_without_fee": 71
+ },
+ {
+  "id": "ecead934-9f96-4413-b1e8-7dd3cf2931e0",
+  "name": "Wentworth Institute of Higher Education",
+  "country": "Australia",
+  "website": "https://www.win.edu.au",
+  "courses_without_fee": 69
+ },
+ {
+  "id": "f63b3da5-1c49-4717-865e-7e0b65118aae",
+  "name": "TAFE Queensland",
+  "country": "Australia",
+  "website": "https://tafeqld.edu.au/",
+  "courses_without_fee": 68
+ },
+ {
+  "id": "4a90b73b-c478-4df3-a573-3492719b0e67",
+  "name": "Northern Territory University",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 68
+ },
+ {
+  "id": "43f8b397-88dc-4e84-807f-2ec72401fde1",
+  "name": "Media Design School",
+  "country": "New Zealand",
+  "website": "https://www.mediadesignschool.com",
+  "courses_without_fee": 67
+ },
+ {
+  "id": "67a2d25e-8e83-4d65-a790-1f0f3404fc94",
+  "name": "Christian Heritage College",
+  "country": "Australia",
+  "website": "http://www.chc.edu.au/",
+  "courses_without_fee": 66
+ },
+ {
+  "id": "a24cff4e-ba48-4afc-bd34-3ac6d681d585",
+  "name": "AIPC Professional, Australian Institute of Professional Counsellors, Australian Institute of Psychology, College of Leadership and Business",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 65
+ },
+ {
+  "id": "a375da84-c20f-4a36-ad93-2e92e016d6a9",
+  "name": "Helpmann Academy",
+  "country": "Australia",
+  "website": "http://www.helpmannacademy.com.au/",
+  "courses_without_fee": 65
+ },
+ {
+  "id": "c032280e-00b9-473e-a5a0-1a8c25cc2cca",
+  "name": "TAFE Queensland South West",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 60
+ },
+ {
+  "id": "1fd5ebd9-8bcb-49c7-8d3e-566a120fa74f",
+  "name": "TAFE Queensland North",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 60
+ },
+ {
+  "id": "425259ae-9f07-42f2-9997-bd8931e6771c",
+  "name": "Alphacrucis University College",
+  "country": "Australia",
+  "website": "https://www.ac.edu.au/",
+  "courses_without_fee": 60
+ },
+ {
+  "id": "2c378188-46ac-44d7-8d6a-9ce8f11ce94a",
+  "name": "TAFE Queensland Brisbane",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 60
+ },
+ {
+  "id": "bf08d23d-1678-494a-a9ea-54e95cce9199",
+  "name": "International College of Management, Sydney",
+  "country": "Australia",
+  "website": "https://www.icms.edu.au",
+  "courses_without_fee": 60
+ },
+ {
+  "id": "c921ae95-bc87-421d-a372-1370c462e3b5",
+  "name": "TAFE Gold Coast",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 60
+ },
+ {
+  "id": "bb7b9ee9-6da3-421b-bd39-09410e98ae54",
+  "name": "TAFE Queensland East Coast",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 60
+ },
+ {
+  "id": "d99bf0ef-c503-4696-987b-4d658972847f",
+  "name": "University of Guam",
+  "country": "Guam",
+  "website": "http://www.uog.edu/",
+  "courses_without_fee": 58
+ },
+ {
+  "id": "a5ccada0-4ba2-46f2-8e5b-8d76f3a25c5b",
+  "name": "IBSUniversity",
+  "country": "Papua New Guinea",
+  "website": "https://ibsu.ac.pg",
+  "courses_without_fee": 57
+ },
+ {
+  "id": "bae65aa2-da73-49cc-9f24-27a2dadb3408",
+  "name": "University of Western Australia Discipline of Accounting and Finance",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 53
+ },
+ {
+  "id": "167b7599-fd3b-4004-9deb-7a0379876fe1",
+  "name": "Le Cordon Bleu Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 52
+ },
+ {
+  "id": "f202788b-90a4-40e2-bde6-68261ccbe6e0",
+  "name": "North Metropolitan TAFE Leederville",
+  "country": "Australia",
+  "website": "https://www.northmetrotafe.wa.edu.au/campuses/leederville",
+  "courses_without_fee": 50
+ },
+ {
+  "id": "72bbab4e-4d42-41b4-885c-3cdf9810ee9b",
+  "name": "South Metropolitan Technical and Further Education",
+  "country": "Australia",
+  "website": "http://www.southmetrotafe.wa.edu.au/",
+  "courses_without_fee": 49
+ },
+ {
+  "id": "63ad21fd-8215-4259-8f28-35c4819bb57e",
+  "name": "CIHE Australia, Crown Institute of Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 48
+ },
+ {
+  "id": "e248f786-f13a-4ec5-aeb8-c5f5f034b2a1",
+  "name": "Australian Institute of Business",
+  "country": "Australia",
+  "website": "https://www.aib.edu.au/",
+  "courses_without_fee": 48
+ },
+ {
+  "id": "dde62687-d718-4b20-9e73-572d72886297",
+  "name": "Blue Mountains International Hotel Management School",
+  "country": "Australia",
+  "website": "http://www.bluemountains.edu.au",
+  "courses_without_fee": 47
+ },
+ {
+  "id": "74944f3e-5644-4482-8bc8-f7395bfac481",
+  "name": "Gateway Business College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 47
+ },
+ {
+  "id": "e0bc2afa-678e-47e5-86d9-0b885923725c",
+  "name": "Ara Institute of Canterbury",
+  "country": "New Zealand",
+  "website": "http://www.ara.ac.nz/",
+  "courses_without_fee": 46
+ },
+ {
+  "id": "4771228d-4f0e-460e-85e4-d4e0f0355f85",
+  "name": "North Metropolitan TAFE",
+  "country": "Australia",
+  "website": "https://www.northmetrotafe.wa.edu.au/",
+  "courses_without_fee": 46
+ },
+ {
+  "id": "410a66d7-c89f-47bc-854d-f31c790fa265",
+  "name": "Australian National University College of Business and Economics",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 45
+ },
+ {
+  "id": "185efb24-108d-4c76-a5a5-c01cd6aa1bd0",
+  "name": "Avondale University",
+  "country": "Australia",
+  "website": "https://www.avondale.edu.au/",
+  "courses_without_fee": 45
+ },
+ {
+  "id": "c9437770-2bd7-46b3-b9c4-7d25c254aafb",
+  "name": "Goulburn Ovens Institute of TAFE",
+  "country": "Australia",
+  "website": "http://www.gotafe.vic.edu.au",
+  "courses_without_fee": 43
+ },
+ {
+  "id": "cc16465d-761e-4bec-a881-4b86a356b5c4",
+  "name": "University of Canterbury",
+  "country": "New Zealand",
+  "website": "https://www.canterbury.ac.nz",
+  "courses_without_fee": 42
+ },
+ {
+  "id": "179e4c74-8f7b-41cd-a4b0-d6e69cbaf8dc",
+  "name": "RMIT University Discipline of Dental Studies",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 41
+ },
+ {
+  "id": "7efc4367-8c98-4c65-b13d-65376a4384d8",
+  "name": "Southern Cross Institute",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 41
+ },
+ {
+  "id": "dab7c310-3082-4b07-a62f-da686c16b644",
+  "name": "Adelaide Institute of Higher Education Pty Ltd",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 41
+ },
+ {
+  "id": "7afa9ab0-6e55-4291-9edc-6ce7187a29fe",
+  "name": "Curtin College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 40
+ },
+ {
+  "id": "ade71625-e2b8-4c72-9235-37720bf25cae",
+  "name": "Adelaide University",
+  "country": "Australia",
+  "website": "https://adelaide.edu.au",
+  "courses_without_fee": 40
+ },
+ {
+  "id": "510eb541-61a3-478e-8393-4c0d3cb644b7",
+  "name": "University of South Australia",
+  "country": "Australia",
+  "website": "http://www.unisa.edu.au/",
+  "courses_without_fee": 40
+ },
+ {
+  "id": "6416cb3b-45de-4c14-ade8-7a48835b40cb",
+  "name": "Federation University",
+  "country": "Australia",
+  "website": "https://www.federation.edu.au",
+  "courses_without_fee": 40
+ },
+ {
+  "id": "3ff02b8a-b8e8-47f0-a4f5-d6027b873f33",
+  "name": "Western Sydney University International College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 39
+ },
+ {
+  "id": "10f6feb1-4fb0-49e1-a9ae-ec84fd8d672e",
+  "name": "New Zealand College of Business",
+  "country": "New Zealand",
+  "website": "http://www.nzcb.ac.nz/",
+  "courses_without_fee": 38
+ },
+ {
+  "id": "c7559da8-637a-413c-a252-219c0092833d",
+  "name": "Divine Word University",
+  "country": "Papua New Guinea",
+  "website": "https://www.dwu.ac.pg/",
+  "courses_without_fee": 38
+ },
+ {
+  "id": "a9399bfe-4889-41ed-b4c5-d78ec9dd0f58",
+  "name": "University of the Sunshine Coast",
+  "country": "Australia",
+  "website": "https://www.unisc.edu.au",
+  "courses_without_fee": 36
+ },
+ {
+  "id": "123fd2e4-e200-4ed4-bf87-f069a7f0a1c3",
+  "name": "TAFE NSW",
+  "country": "Australia",
+  "website": "https://www.tafensw.edu.au/",
+  "courses_without_fee": 35
+ },
+ {
+  "id": "c07176df-d382-4aae-9d1b-f54687db5458",
+  "name": "ACAP University College",
+  "country": "Australia",
+  "website": "https://www.acap.edu.au/",
+  "courses_without_fee": 35
+ },
+ {
+  "id": "33f8d163-9b75-41ff-a36e-0c4ed2363f58",
+  "name": "OTEN",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 35
+ },
+ {
+  "id": "e3006bbf-04e1-44c0-9fbc-ec9415afe2da",
+  "name": "University of Fiji",
+  "country": "Fiji",
+  "website": "https://www.unifiji.ac.fj/",
+  "courses_without_fee": 34
+ },
+ {
+  "id": "61dc6a69-203f-4b6b-bca9-61dc876b6523",
+  "name": "The Institute of International Studies (TIIS)",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 34
+ },
+ {
+  "id": "c24cb495-d4e5-4804-85f0-26dea2589ed4",
+  "name": "Gordon TAFE",
+  "country": "Australia",
+  "website": "https://www.thegordon.edu.au/",
+  "courses_without_fee": 33
+ },
+ {
+  "id": "ac8eb3ee-e500-479e-a4e5-a18c8d31d08d",
+  "name": "Angliss International Hotel School",
+  "country": "Australia",
+  "website": "http://www.anglisshotelschool.edu.au/",
+  "courses_without_fee": 32
+ },
+ {
+  "id": "c3d439f4-9268-48bd-a3c0-237585d0493a",
+  "name": "Ridley College",
+  "country": "Australia",
+  "website": "https://www.ridley.edu.au/",
+  "courses_without_fee": 32
+ },
+ {
+  "id": "0427a5dd-c5b1-4b5c-afe1-48ac04e111a9",
+  "name": "University of Papua New Guinea",
+  "country": "Papua New Guinea",
+  "website": "https://www.upng.ac.pg/",
+  "courses_without_fee": 31
+ },
+ {
+  "id": "44e89126-22cd-43ad-9517-2df4e503b637",
+  "name": "University of Divinity",
+  "country": "Australia",
+  "website": "https://divinity.edu.au",
+  "courses_without_fee": 31
+ },
+ {
+  "id": "ab57c3e9-e4ac-42aa-8a55-d708a519aaa6",
+  "name": "Whitehouse Institute of Design, Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 31
+ },
+ {
+  "id": "7d8fe54e-5b5d-4fd8-abf5-fdb70f486f48",
+  "name": "South West Institute of Technology",
+  "country": "Australia",
+  "website": "http://www.southregionaltafe.wa.edu.au/",
+  "courses_without_fee": 31
+ },
+ {
+  "id": "ff9aa708-8a48-4971-8bca-b86f2e90085e",
+  "name": "Chifley Business School",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 31
+ },
+ {
+  "id": "861461ac-3613-4f71-9b9c-03b2d3c50d7f",
+  "name": "Holmes Institute",
+  "country": "Australia",
+  "website": "http://www.holmes.edu.au/",
+  "courses_without_fee": 31
+ },
+ {
+  "id": "e94d91b9-43cd-4f1a-85b8-73ac207e9507",
+  "name": "Monaro Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 30
+ },
+ {
+  "id": "9bc090e5-1169-4e4f-9deb-d05e83863de2",
+  "name": "The University of Sydney",
+  "country": "Australia",
+  "website": "https://www.sydney.edu.au",
+  "courses_without_fee": 29
+ },
+ {
+  "id": "203c2cc6-5c7c-4ca4-ad2c-f96e291f036e",
+  "name": "Academy of Music and Performing Arts",
+  "country": "Australia",
+  "website": "https://www.ampa.edu.au/",
+  "courses_without_fee": 28
+ },
+ {
+  "id": "ab77f1a1-4110-4fa0-b692-2f31d97a0dcf",
+  "name": "Swinburne University of Technology",
+  "country": "Australia",
+  "website": "https://www.swinburne.edu.au/",
+  "courses_without_fee": 28
+ },
+ {
+  "id": "07590bbe-b93f-4d76-8162-cda8783c0d7a",
+  "name": "University of Sydney Discipline of Finance",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 27
+ },
+ {
+  "id": "39c02d61-4a63-4d94-99fb-83b128ce30b5",
+  "name": "University of Sydney China Studies Centre",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 27
+ },
+ {
+  "id": "909f09ea-24a9-4778-98c2-12a9f79909a3",
+  "name": "University of Sydney Discipline of Work and Organisational Studies",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 27
+ },
+ {
+  "id": "170210de-d989-4872-855e-d3df2a67b5c3",
+  "name": "Southern Institute of Technology",
+  "country": "New Zealand",
+  "website": "https://www.sit.ac.nz/",
+  "courses_without_fee": 27
+ },
+ {
+  "id": "7b97fc19-4967-4d95-a6e8-f030aee97c26",
+  "name": "University of Sydney Veterinary Centre Camden",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 27
+ },
+ {
+  "id": "b68fa5cf-d1ce-497c-ae4a-0d92f22676b0",
+  "name": "Academy of Information Technology",
+  "country": "Australia",
+  "website": "http://www.ait.nsw.edu.au/",
+  "courses_without_fee": 26
+ },
+ {
+  "id": "f4b248c5-cc78-4621-8f64-01f8003b9f9e",
+  "name": "Catholic Theological College",
+  "country": "Australia",
+  "website": "https://ctc.edu.au/",
+  "courses_without_fee": 26
+ },
+ {
+  "id": "91a38bdb-8be2-4557-b5a6-e13adba71a30",
+  "name": "La Trobe Melbourne, La Trobe College Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 24
+ },
+ {
+  "id": "228adf19-60aa-47cb-9372-13d535278351",
+  "name": "ANU College of Law, Governance and Policy",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 24
+ },
+ {
+  "id": "2120ff1b-a133-4f56-8029-15405156e0c1",
+  "name": "Pacific Adventist University",
+  "country": "Papua New Guinea",
+  "website": "https://www.pau.ac.pg",
+  "courses_without_fee": 24
+ },
+ {
+  "id": "566d3cd4-e8be-4ff6-91fc-25cd38dd645d",
+  "name": "Victoria University College of Law and Justice",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 24
+ },
+ {
+  "id": "e5b5bedf-7939-4dac-b077-0bdb42059e35",
+  "name": "The University of Western Australia",
+  "country": "Australia",
+  "website": "https://www.uwa.edu.au",
+  "courses_without_fee": 23
+ },
+ {
+  "id": "7ea12964-b23b-42e1-9ce9-03d580e248e0",
+  "name": "William Angliss Institute",
+  "country": "Australia",
+  "website": "https://www.angliss.edu.au/",
+  "courses_without_fee": 23
+ },
+ {
+  "id": "52a3a551-3cbc-405c-accd-664d205be005",
+  "name": "Papua New Guinea University of Natural Resources and Environment",
+  "country": "Papua New Guinea",
+  "website": "http://www.unre.ac.pg/",
+  "courses_without_fee": 22
+ },
+ {
+  "id": "78918dde-894a-4c92-ac36-3673fa9f555d",
+  "name": "Trinity Theological College",
+  "country": "Australia",
+  "website": "http://www.ttc.wa.edu.au/",
+  "courses_without_fee": 22
+ },
+ {
+  "id": "cb2367bf-1247-45f5-bf84-aa8399fa8720",
+  "name": "Te Wānanga o Raukawa",
+  "country": "New Zealand",
+  "website": "https://www.wananga.com",
+  "courses_without_fee": 21
+ },
+ {
+  "id": "83662d49-343d-44e7-9996-c7d603114b5a",
+  "name": "Sheridan Institute of Higher Education",
+  "country": "Australia",
+  "website": "https://sheridan.edu.au/",
+  "courses_without_fee": 21
+ },
+ {
+  "id": "f15ac3db-2211-41de-be29-749699cd1643",
+  "name": "EQUALS International",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 21
+ },
+ {
+  "id": "67aefe2e-b6a2-4f8d-ba51-5e5128bb2dcd",
+  "name": "academyEX",
+  "country": "New Zealand",
+  "website": "https://academyex.com",
+  "courses_without_fee": 21
+ },
+ {
+  "id": "4c279990-c3ce-4919-9080-5a2f50c00995",
+  "name": "Institute of the Pacific United",
+  "country": "New Zealand",
+  "website": "http://www.ipu.ac.nz/",
+  "courses_without_fee": 21
+ },
+ {
+  "id": "40fd47c3-ae33-432d-8c7e-0b36fef5603a",
+  "name": "ICHM",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 20
+ },
+ {
+  "id": "bf46f916-809a-48c4-b717-f4cad1d03a9e",
+  "name": "UNSW College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 20
+ },
+ {
+  "id": "05efb6d0-dc2f-45df-91c0-6e3dcb6f46c1",
+  "name": "Universal Business School Brisbane, Universal Business School Adelaide, Universal Business School Sydney (UBSS), Group Colleges Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 20
+ },
+ {
+  "id": "3cdb4c69-041e-46c6-82f1-47de92167db7",
+  "name": "The Fashion Institute, Whitecliffe Institute of Creative Arts and Technology, Whitecliffe",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 19
+ },
+ {
+  "id": "22ba6c10-10c4-4d0f-9c30-950f13d2b18a",
+  "name": "Massey University",
+  "country": "New Zealand",
+  "website": "https://www.massey.ac.nz",
+  "courses_without_fee": 19
+ },
+ {
+  "id": "4f81b78e-2076-4476-a8a8-bff4873f9c92",
+  "name": "Te Wānanga o Aotearoa",
+  "country": "New Zealand",
+  "website": "https://www.twoa.ac.nz",
+  "courses_without_fee": 19
+ },
+ {
+  "id": "26def607-3c04-44f1-9e29-9436cebdf3be",
+  "name": "UNSW Art & Design",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 19
+ },
+ {
+  "id": "d6fd7e49-ba6b-480b-8c50-e097c226e501",
+  "name": "Massey University College of Business",
+  "country": "New Zealand",
+  "website": null,
+  "courses_without_fee": 19
+ },
+ {
+  "id": "5a2de7fb-1f38-40dc-a9f3-a6def3f8351b",
+  "name": "Sydney Film School",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 18
+ },
+ {
+  "id": "ccdd2023-0445-4819-a1ff-52bc825558e3",
+  "name": "Manukau Institute of Technology",
+  "country": "New Zealand",
+  "website": "https://www.manukau.ac.nz/",
+  "courses_without_fee": 18
+ },
+ {
+  "id": "f8234d33-6bc1-442c-be2e-23f3e26e1dcb",
+  "name": "Sydney Missionary and Bible College",
+  "country": "Australia",
+  "website": "https://www.smbc.com.au/",
+  "courses_without_fee": 18
+ },
+ {
+  "id": "add6b45c-6b29-4073-8fe1-66ceb48a25b5",
+  "name": "Moore College",
+  "country": "Australia",
+  "website": "https://www.moore.edu.au/",
+  "courses_without_fee": 18
+ },
+ {
+  "id": "2ef9992d-4bff-4c42-b032-dd35d5fff1d3",
+  "name": "Australian Defence Force Academy",
+  "country": "Australia",
+  "website": "https://www.unsw.edu.au/canberra/about-us/our-campuses/unsw-adfa",
+  "courses_without_fee": 17
+ },
+ {
+  "id": "106f28f2-4075-4d16-8c31-43e1f3583a22",
+  "name": "Collarts",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 17
+ },
+ {
+  "id": "31524a07-c7f8-438b-91d7-aa4b08882e81",
+  "name": "Universal Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 17
+ },
+ {
+  "id": "e01d2b8e-51ce-463c-b189-be7d6e6d2b76",
+  "name": "King's Own Institute",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 17
+ },
+ {
+  "id": "40ac655e-dcd3-4ef7-9da2-30e70e9afb13",
+  "name": "Governance Institute of Australia, Chartered Secretaries Australia Ltd",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 17
+ },
+ {
+  "id": "f19a8d74-40ba-4934-98c3-d58f6a3a0137",
+  "name": "Canterbury Institute of Management",
+  "country": "Australia",
+  "website": "https://www.ciom.edu.au",
+  "courses_without_fee": 16
+ },
+ {
+  "id": "92f75769-4628-489e-94ab-c44ef8bb1bca",
+  "name": "UNSW Canberra",
+  "country": "Australia",
+  "website": "https://www.unsw.edu.au/canberra",
+  "courses_without_fee": 15
+ },
+ {
+  "id": "d0e91e59-079b-47fa-bfa6-adf9fb1db84c",
+  "name": "Eastern College Australia Limited (formerly Eastern College Australia Incorporated)",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 15
+ },
+ {
+  "id": "d23ed9b5-8c33-4ebc-a5a5-9fcba2dcd5ee",
+  "name": "Australian Performing Arts Conservatory",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 15
+ },
+ {
+  "id": "fcccf39a-aea7-484d-a98f-04f9e7df743c",
+  "name": "Elite Education Institute",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 15
+ },
+ {
+  "id": "69443897-b617-4407-b819-3bf9788f37f9",
+  "name": "Innovative University of Enga",
+  "country": "Papua New Guinea",
+  "website": "https://www.iue.ac.pg",
+  "courses_without_fee": 14
+ },
+ {
+  "id": "c79eda5b-b4a6-4747-b06b-ecf9e8df9ade",
+  "name": "JMC Academy",
+  "country": "Australia",
+  "website": "https://www.jmcacademy.edu.au/",
+  "courses_without_fee": 14
+ },
+ {
+  "id": "e2dc2743-d6e3-4192-b555-1e9f424f3bbd",
+  "name": "Jazz Music Institute",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 14
+ },
+ {
+  "id": "ac075b6f-63f7-4c43-909e-cbf2b7098b1b",
+  "name": "Universal College of Learning",
+  "country": "New Zealand",
+  "website": "https://www.ucol.ac.nz/",
+  "courses_without_fee": 14
+ },
+ {
+  "id": "19647b61-8dba-4e39-9cf6-2f6b1a8c84ce",
+  "name": "Youthworks College",
+  "country": "Australia",
+  "website": "https://youthworkscollege.edu.au/",
+  "courses_without_fee": 13
+ },
+ {
+  "id": "ec6edf1a-faad-4a0f-85dc-9f0c15cafcb7",
+  "name": "AIBI Higher Education, AIBI HE",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 13
+ },
+ {
+  "id": "3ca761a4-0d28-4cba-bdfa-9403bb4fdc1f",
+  "name": "Longerenong College",
+  "country": "Australia",
+  "website": "https://www.longy.com.au/",
+  "courses_without_fee": 13
+ },
+ {
+  "id": "6b1a5f9b-fea1-4c9e-905d-9ecb07db0c84",
+  "name": "Te Kupenga – Catholic Theological College",
+  "country": "New Zealand",
+  "website": "http://www.tekupenga.ac.nz",
+  "courses_without_fee": 12
+ },
+ {
+  "id": "fd1c8527-8b32-4e48-981f-8feac47ca6c4",
+  "name": "Danford Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 12
+ },
+ {
+  "id": "e0b9d1bc-ee08-4772-9182-4e5946a1d5fb",
+  "name": "Engineering Institute of Technology",
+  "country": "Australia",
+  "website": "https://www.eit.edu.au/",
+  "courses_without_fee": 12
+ },
+ {
+  "id": "b1fd4f14-0431-4e0d-a40f-f0f5069b83f4",
+  "name": "College of the Marshall Islands",
+  "country": "Marshall Islands",
+  "website": "http://www.cmi.edu",
+  "courses_without_fee": 12
+ },
+ {
+  "id": "00899b4b-918b-4733-8c69-e1eab5e44449",
+  "name": "Te Kupenga",
+  "country": "New Zealand",
+  "website": null,
+  "courses_without_fee": 12
+ },
+ {
+  "id": "b73dbbf9-9932-43ca-9377-4c404b1d9a2c",
+  "name": "Lincoln Education Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 12
+ },
+ {
+  "id": "a739f129-2766-46bd-bc4d-924fe25770ee",
+  "name": "St Andrew's Greek Orthodox Theological College",
+  "country": "Australia",
+  "website": "http://www.sagotc.edu.au/",
+  "courses_without_fee": 12
+ },
+ {
+  "id": "74ae47fa-3ec4-46df-a370-68892e96b284",
+  "name": "Good Shepherd College",
+  "country": "New Zealand",
+  "website": "http://www.gsc.ac.nz/",
+  "courses_without_fee": 12
+ },
+ {
+  "id": "bd8b17a2-edd6-41dd-b1cb-978f819a7dea",
+  "name": "SP Jain School of Global Management",
+  "country": "Australia",
+  "website": "https://www.spjain.org/",
+  "courses_without_fee": 12
+ },
+ {
+  "id": "71d1f6c5-215e-497e-b52c-a5399e86152c",
+  "name": "Lead Institute of Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 11
+ },
+ {
+  "id": "c2b3f7d3-f1fe-47b7-b331-05cc49368596",
+  "name": "IHM Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 11
+ },
+ {
+  "id": "ff868e5d-02d5-4b86-91cb-810dcf6f91e8",
+  "name": "National Institute of Organisation Dynamics Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 11
+ },
+ {
+  "id": "deb15a6a-67b8-4a29-9739-6dc8d2d602d5",
+  "name": "ISN Psychology Pty Ltd",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 10
+ },
+ {
+  "id": "d1d5dd4a-1471-4c82-8373-1a293eab9218",
+  "name": "Australian Lutheran College",
+  "country": "Australia",
+  "website": "http://www.alc.edu.au/",
+  "courses_without_fee": 10
+ },
+ {
+  "id": "8f2a5b2f-81c7-4af3-8c97-d15488389d0c",
+  "name": "Murdoch University",
+  "country": "Australia",
+  "website": "https://www.murdoch.edu.au",
+  "courses_without_fee": 10
+ },
+ {
+  "id": "f7308864-dea3-45af-920b-f2dc64b64f53",
+  "name": "Sydney Institute of Traditional Chinese Medicine",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 9
+ },
+ {
+  "id": "30d1edd1-ff76-4ad5-8c17-5b3b306fd857",
+  "name": "Academies Australasia Polytechnic, AMI Education, AAPoly",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 9
+ },
+ {
+  "id": "b09cb0b3-373f-45e7-9c38-ebbdc72e339a",
+  "name": "Sunraysia Institute of TAFE",
+  "country": "Australia",
+  "website": "https://www.sunitafe.edu.au/",
+  "courses_without_fee": 9
+ },
+ {
+  "id": "697d6a85-5b0f-4ebd-a2d4-dcafc27bc94d",
+  "name": "University of Technology Sydney",
+  "country": "Australia",
+  "website": "https://www.uts.edu.au",
+  "courses_without_fee": 9
+ },
+ {
+  "id": "bd63028d-232a-42b9-8564-e0c1f5127013",
+  "name": "PSC Creative College, Photography Studies College (Melbourne), Photography Studies College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 9
+ },
+ {
+  "id": "a0ddd315-7968-40a6-8c0a-ac179d82e58f",
+  "name": "Melbourne Polytechnic",
+  "country": "Australia",
+  "website": "http://www.melbournepolytechnic.edu.au",
+  "courses_without_fee": 9
+ },
+ {
+  "id": "2426cb00-76ed-4bae-905b-67c8b1726b3f",
+  "name": "Queensland Theological College",
+  "country": "Australia",
+  "website": "http://www.qtc.edu.au/",
+  "courses_without_fee": 9
+ },
+ {
+  "id": "aa776203-20c4-4574-bcc5-2d9a186498a8",
+  "name": "Photography Studies College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 9
+ },
+ {
+  "id": "99d322b9-7c71-4b42-ba0c-13a6049d147a",
+  "name": "Open Polytechnic",
+  "country": "New Zealand",
+  "website": "https://www.openpolytechnic.ac.nz/",
+  "courses_without_fee": 8
+ },
+ {
+  "id": "63062428-eadf-4687-9c51-444963cdf9a3",
+  "name": "Mary Andrews College",
+  "country": "Australia",
+  "website": "http://www.mac.edu.au/",
+  "courses_without_fee": 8
+ },
+ {
+  "id": "3802cf2e-687b-4acb-915e-13c277cec608",
+  "name": "Think: Colleges, The Practice Wellbeing Centre, Think Education, Australasian College of Natural Therapies, Southern School of Natural Therapies",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 8
+ },
+ {
+  "id": "beb603f3-c6ef-42d7-aea8-5214104c85b4",
+  "name": "University of Waikato Waikato Management School",
+  "country": "New Zealand",
+  "website": null,
+  "courses_without_fee": 8
+ },
+ {
+  "id": "35b77ff8-f18b-49ef-a512-b07cdacdb3ea",
+  "name": "Sports Medicine Australia",
+  "country": "Australia",
+  "website": "http://sma.org.au/",
+  "courses_without_fee": 8
+ },
+ {
+  "id": "cd43297d-b24c-4ce4-a3d8-49fa6357283c",
+  "name": "Solomon Islands National University",
+  "country": "Solomon Islands",
+  "website": "https://www.sinu.edu.sb",
+  "courses_without_fee": 7
+ },
+ {
+  "id": "d661453d-d90b-445d-9a50-5d17316dae33",
+  "name": "Queensland University of Technology Medical Radiation Sciences",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 7
+ },
+ {
+  "id": "f5cce6fd-3a61-4e67-ae93-04cc296176fd",
+  "name": "Campion College Australia",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 7
+ },
+ {
+  "id": "dc9081cf-95f6-4536-ae5f-52c54e4dd638",
+  "name": "John Curtin School of Medical Research",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 6
+ },
+ {
+  "id": "53bc7c01-bf8c-45d4-9fba-5507d0a1c146",
+  "name": "Acknowledge Education",
+  "country": "Australia",
+  "website": "https://www.acknowledgeeducation.edu.au",
+  "courses_without_fee": 6
+ },
+ {
+  "id": "aa820608-3690-43f7-b26d-4c86112ff2ee",
+  "name": "Australian University of Theology",
+  "country": "Australia",
+  "website": "https://aut.edu.au",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "9007104c-d6d7-49a9-bc09-7606e6780b9e",
+  "name": "National Institute of Dramatic Art, NIDA",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 5
+ },
+ {
+  "id": "9ec0cc90-df58-42e1-99da-a43c35718dce",
+  "name": "Pacific Islands University",
+  "country": "Guam",
+  "website": "https://piu.edu",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "abb6b4a7-8161-486b-b367-e02f3b50845c",
+  "name": "Canberra School of Art",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 5
+ },
+ {
+  "id": "872e02ff-ab3b-4536-ae52-5cf39065ac6e",
+  "name": "UTS College, INSEARCH Limited",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 5
+ },
+ {
+  "id": "7f74b6b2-4ef6-4fb7-9636-35bb446caba9",
+  "name": "College of Micronesia-FSM",
+  "country": "Micronesia",
+  "website": "http://www.comfsm.fm/",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "7a86f266-7b2d-4b0a-817a-03794368611e",
+  "name": "The Learning Connexion",
+  "country": "New Zealand",
+  "website": "https://www.tlc.ac.nz",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "77daeb82-06ed-4e74-a82a-6f11f4ab4406",
+  "name": "Northland Polytechnic",
+  "country": "New Zealand",
+  "website": "https://www.northtec.ac.nz",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "bddcc9f6-5c3a-4b3d-97e2-f3673ffa40a6",
+  "name": "Presbyterian Ladies' College, Perth",
+  "country": "Australia",
+  "website": "https://www.plc.wa.edu.au/",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "617c2294-501c-4095-9415-a14d23a1579c",
+  "name": "Australian Correspondence Schools",
+  "country": "Australia",
+  "website": "http://www.acs.edu.au/",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "5156dfdd-87a6-4ddb-a927-7850dae9e762",
+  "name": "Nazarene Theological College",
+  "country": "Australia",
+  "website": "http://ntc.edu.au/",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "3e985f0b-3de7-4553-9fe3-6c91caf9395b",
+  "name": "S P Jain School of Global Management",
+  "country": "Australia",
+  "website": "https://www.spjain.edu.au",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "f2073102-ffb7-4420-8695-02e6099a9b60",
+  "name": "Auckland Institute of Studies",
+  "country": "New Zealand",
+  "website": "https://www.ais.ac.nz/",
+  "courses_without_fee": 5
+ },
+ {
+  "id": "ad11c481-25f3-4093-a8f5-172833a63eae",
+  "name": "The Australian Chiropractic College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 4
+ },
+ {
+  "id": "c8a21a4c-8b0d-44cb-85e1-e09746718fb3",
+  "name": "Sydney Community College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 4
+ },
+ {
+  "id": "b96265a8-c02f-4bbe-b0a7-28465dd88cda",
+  "name": "Wellington Institute of Technology",
+  "country": "New Zealand",
+  "website": "https://www.weltec.ac.nz/",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "9c24c5b7-46cf-451e-942c-dc0ebd9eb597",
+  "name": "College of Intensive Care Medicine",
+  "country": "Australia",
+  "website": "http://www.cicm.org.au/",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "12157389-20a0-474d-a4cf-8f9ccd3fbd50",
+  "name": "Whitireia New Zealand",
+  "country": "New Zealand",
+  "website": "http://www.whitireia.ac.nz",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "cd4fc22c-bd40-4df0-b888-55f08614ef58",
+  "name": "Johnston Institute",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 4
+ },
+ {
+  "id": "c5ed2939-5f7e-46df-8582-c2a833c73667",
+  "name": "Tabor College",
+  "country": "Australia",
+  "website": "http://tabor.edu.au/",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "737be3ea-cd90-4bf3-8585-e6c0f9ed0f14",
+  "name": "Central Regional TAFE",
+  "country": "Australia",
+  "website": "https://www.centralregionaltafe.wa.edu.au",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "f8059315-e38d-467e-8b97-b46bac97869d",
+  "name": "Tabor, Tabor Adelaide",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 4
+ },
+ {
+  "id": "a86f1960-a0a1-4d9a-b32e-5e0cf2fa8416",
+  "name": "AIM Business School, Australian Institute of Management",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 4
+ },
+ {
+  "id": "aa1d5626-b219-4aa2-b3bc-f91080f71516",
+  "name": "Chisholm Institute",
+  "country": "Australia",
+  "website": "https://www.chisholm.edu.au/",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "26b5b6d8-c329-4320-8001-f09f97029bda",
+  "name": "National Art School",
+  "country": "Australia",
+  "website": "https://nas.edu.au",
+  "courses_without_fee": 4
+ },
+ {
+  "id": "ba29b9be-78ee-4027-a7e7-dd6a708a1a87",
+  "name": "TAFE Victoria",
+  "country": "Australia",
+  "website": "https://www.vic.gov.au/tafe",
+  "courses_without_fee": 3
+ },
+ {
+  "id": "c134616a-bdf8-41d1-bf27-63f23367821d",
+  "name": "Victoria Police Academy",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 3
+ },
+ {
+  "id": "bf73dc7e-ffce-4983-b571-16051f5ae141",
+  "name": "Royal Australian and New Zealand College of Psychiatrists",
+  "country": "Australia",
+  "website": "https://www.ranzcp.org/",
+  "courses_without_fee": 3
+ },
+ {
+  "id": "726843ad-dbf7-4499-b63f-9a027ab9ec6c",
+  "name": "Melbourne School of Theology",
+  "country": "Australia",
+  "website": "http://www.mst.edu.au/",
+  "courses_without_fee": 3
+ },
+ {
+  "id": "2f84edc6-6351-4f6f-8c69-c79abb2f4136",
+  "name": "Australia and New Zealand School of Government",
+  "country": "Australia",
+  "website": "https://www.anzsog.edu.au/",
+  "courses_without_fee": 3
+ },
+ {
+  "id": "cc804b57-de4d-4f11-960d-2882413426e1",
+  "name": "Stanley College",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 3
+ },
+ {
+  "id": "9ae441e6-dd14-4fc8-95fe-e0a7ddcd7588",
+  "name": "Nelson Marlborough Institute of Technology",
+  "country": "New Zealand",
+  "website": "https://www.nmit.ac.nz/",
+  "courses_without_fee": 3
+ },
+ {
+  "id": "c69eae17-d920-4696-9c97-1306ef6ee96c",
+  "name": "Titan Higher Education, IIBIT Australian Higher Education, IIBIT Australian Graduate School, Global Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 2
+ },
+ {
+  "id": "577f02a1-8bb6-4c43-9788-7527cfe62558",
+  "name": "Unitec Institute of Technology",
+  "country": "New Zealand",
+  "website": "https://www.unitec.ac.nz/",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "31654838-44f3-4020-978b-c9f5183ebc9c",
+  "name": "UQ Business School",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 2
+ },
+ {
+  "id": "8144b4c7-08a5-4157-99d2-ef61226d1cc0",
+  "name": "University of New South Wales Network for Interdisciplinary Studies of Law",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 2
+ },
+ {
+  "id": "744ed649-6d13-40de-ba6a-d7be62568533",
+  "name": "Holmesglen Institute of TAFE",
+  "country": "Australia",
+  "website": "http://www.holmesglen.edu.au/",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "f679a23b-ef51-4d0c-9933-cdb2acaa1518",
+  "name": "RMIT University Research at Business",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 2
+ },
+ {
+  "id": "89e998a4-838d-4f62-8f1f-538365dc59e7",
+  "name": "Royal Australian College of General Practitioners",
+  "country": "Australia",
+  "website": "https://www.racgp.org.au/",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "1deeed6a-c7d8-41e9-94eb-96233f40596b",
+  "name": "Royal Australian and New Zealand College of Obstetricians and Gynaecologists",
+  "country": "Australia",
+  "website": "https://www.ranzcog.edu.au/",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "0a3f0868-fc69-4f32-aa99-bf251bbeac0b",
+  "name": "University of New South Wales Law School",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 2
+ },
+ {
+  "id": "be025a54-08c6-4771-8d20-323573a56826",
+  "name": "Melbourne Institute of Technology",
+  "country": "Australia",
+  "website": "https://www.mit.edu.au",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "51c37a65-3e5c-4a1a-b6d7-e064093b5079",
+  "name": "RMIT University College of Business",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 2
+ },
+ {
+  "id": "3cb0f40d-7ad5-486b-97ad-d808e38d7799",
+  "name": "Canning College",
+  "country": "Australia",
+  "website": "https://www.canningcollege.wa.edu.au/",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "cb5d697f-6867-442c-8930-82ad40cb767c",
+  "name": "Actors Centre Australia",
+  "country": "Australia",
+  "website": "http://www.actorscentreaustralia.com.au/",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "c5dcbacf-7eda-4690-821f-12a58721959e",
+  "name": "RMIT School of Art",
+  "country": "Australia",
+  "website": "https://www.rmit.edu.au/about/schools-colleges/art",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "dcc4d4ed-691d-42cf-b2f5-85b495489a1c",
+  "name": "Australian College of Environmental Studies",
+  "country": "Australia",
+  "website": "https://aces.edu.au",
+  "courses_without_fee": 2
+ },
+ {
+  "id": "0c3b7334-faaa-41cf-ad1f-f6eea053341b",
+  "name": "Fiji National University",
+  "country": "Fiji",
+  "website": "http://www.fnu.ac.fj/new/",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "3cebbdc3-3860-45db-bcf1-0af7a2aa9e2c",
+  "name": "Royal Australian and New Zealand College of Radiologists",
+  "country": "Australia",
+  "website": "http://www.ranzcr.edu.au/",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "db7c22d2-53fc-4e25-ab8e-7784d0172c52",
+  "name": "Kollel Beth HaTalmud Yehuda Fishman Institute",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 1
+ },
+ {
+  "id": "33accd2d-c4d8-403b-94df-124554a20171",
+  "name": "University of Canberra Discipline of Nursing",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 1
+ },
+ {
+  "id": "29756f67-b336-4ac7-a42b-26aa2810c3a8",
+  "name": "Australian College of Ministries",
+  "country": "Australia",
+  "website": "http://www.acom.edu.au/",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "1fbacdc2-e864-4371-8d6b-9075793ea3a2",
+  "name": "University of New South Wales Water Research Laboratory",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 1
+ },
+ {
+  "id": "eeb7ed3d-15ab-46c1-889b-c626f8ef7417",
+  "name": "Harvey Agricultural College (former)",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 1
+ },
+ {
+  "id": "937cbefd-984e-4a99-81d5-803526f7d26a",
+  "name": "UNSW Sydney",
+  "country": "Australia",
+  "website": "https://www.unsw.edu.au/",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "16e92d68-d18c-4976-9a53-924fd56fbd65",
+  "name": "Western Institute of Technology at Taranaki",
+  "country": "New Zealand",
+  "website": "http://www.witt.ac.nz",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "9e8fe360-b227-4198-bbfc-b01624ead485",
+  "name": "Leo Cussen Centre for Law",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 1
+ },
+ {
+  "id": "f4ef7be9-3a59-4efc-9a9a-615be3100e4e",
+  "name": "New Zealand College of Chiropractic",
+  "country": "New Zealand",
+  "website": "http://chiropractic.ac.nz/",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "a5606b43-a3df-4e1d-93dc-b245139547af",
+  "name": "Batchelor Institute of Indigenous Tertiary Education",
+  "country": "Australia",
+  "website": "https://www.batchelor.edu.au/",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "0d6890b4-46c4-4c14-9427-924f14a6b12f",
+  "name": "University of Canberra",
+  "country": "Australia",
+  "website": "https://www.canberra.edu.au",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "9605fe25-1d1a-463b-a5bb-1b95d2ad515c",
+  "name": "Ozford Institute of Higher Education",
+  "country": "Australia",
+  "website": null,
+  "courses_without_fee": 1
+ },
+ {
+  "id": "fcae6abc-671f-44c2-b027-15ceaed9ab70",
+  "name": "University of Auckland",
+  "country": "New Zealand",
+  "website": "https://www.auckland.ac.nz/en.html",
+  "courses_without_fee": 1
+ },
+ {
+  "id": "04441a87-0795-4bb9-a8dd-b387f566f81b",
+  "name": "Elam School of Fine Arts",
+  "country": "New Zealand",
+  "website": "http://www.creative.auckland.ac.nz/en/about/our-faculty/schools-programmes-and-centres/fine-arts.html",
+  "courses_without_fee": 1
+ }
+]
