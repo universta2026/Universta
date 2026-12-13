@@ -302,3 +302,28 @@ class RedirectOut(ORMModel):
     to_path: str
     permanent: bool
     match_children: bool
+
+
+class CourseCard(BaseModel):
+    """One card of /courses: a course of one university at one study level."""
+
+    id: uuid.UUID
+    name: str
+    duration: str | None = None
+    intake: list[str] = []  # month names read from start_dates
+    course_url: str | None = None
+    study_level: str
+    study_level_slug: str
+    university_name: str
+    university_slug: str
+    country_name: str
+    country_code: str
+    city: str | None = None
+
+
+class CoursePage(BaseModel):
+    items: list[CourseCard]
+    total: int
+    page: int
+    page_size: int
+    pages: int

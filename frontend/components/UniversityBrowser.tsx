@@ -318,7 +318,7 @@ function Select({
   );
 }
 
-function Pager({ page, pages, onPage }: { page: number; pages: number; onPage: (n: number) => void }) {
+export function Pager({ page, pages, onPage }: { page: number; pages: number; onPage: (n: number) => void }) {
   // 1 ... 4 5 [6] 7 8 ... 40
   const nums = new Set([1, pages, page - 2, page - 1, page, page + 1, page + 2].filter((n) => n >= 1 && n <= pages));
   const sorted = [...nums].sort((a, b) => a - b);
