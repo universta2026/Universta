@@ -9,7 +9,7 @@ import SubNav from "@/components/SubNav";
 import { CtaChip, EligibilityCard, ExpertCard, GuideCard, IntakeStrip, SideTab, StickyAsk } from "@/components/UniversityCtas";
 import { UniversityListCard } from "@/components/UniversityCards";
 import { Band, DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, Section, Ticks, withHighlight } from "@/components/ui";
-import { getSubjects, getUniversities, getUniversity, type University } from "@/lib/api";
+import { getSubjects, getUniversities, getUniversity, getUniversityCourses, type University, type UniversityCourse } from "@/lib/api";
 import { upcomingIntakes } from "@/components/site-config";
 import { withUtm } from "@/lib/utm";
 
@@ -43,6 +43,18 @@ export default async function UniversityPage({ params }: Props) {
 
   // Subjects this university offers (university_subjects); each opens /universities/<slug>/<subject>. [] if none or the API fails.
   const subjects = await getSubjects(undefined, u.slug).catch(() => []);
+
+  // Courses table of this university and the courses matched to each subject (courses + course_subjects). Empty if none or the API fails.
+  const uc = await getUniversityCourses(u.slug, 10, 5);
+  const courseName = (c: UniversityCourse) =>
+    c.course_url ? (
+      <a key={c.id} href={withUtm(c.course_url)} target="_blank" rel="noopener noreferrer">
+        {c.name}
+      </a>
+    ) : (
+      c.name
+    );
+  const allCoursesHref = `/courses?university=${encodeURIComponent(u.name)}`;
 
   const flag = u.country_code.length === 2 ? u.country_code : null;
   const real = (rows: [string, React.ReactNode][]) => rows.filter(([, v]) => v);
@@ -183,23 +195,66 @@ export default async function UniversityPage({ params }: Props) {
                 </Link>
               </div>
             )}
+            {uc.subjects.length > 0 && (
+              <div className="mt-8">
+                <h3 className="card-title">Courses by subject</h3>
+                {uc.subjects.map((s) => (
+                  <div className="mt-6" key={s.subject.id}>
+                    <h4>
+                      <Link href={`/universities/${u.slug}/${s.subject.slug}`}>{s.subject.name}</Link>{" "}
+                      <span className="muted small">
+                        ({s.total} course{s.total === 1 ? "" : "s"})
+                      </span>
+                    </h4>
+                    <DataTable
+                      head={["Course", "Level", "Duration"]}
+                      rows={s.courses.map((c) => [courseName(c), c.level ?? "-", c.duration ?? "-"])}
+                    />
+                    {s.total > s.courses.length && (
+                      <p className="small muted mt-2">
+                        +{s.total - s.courses.length} more in {s.subject.name}. <Link href={allCoursesHref}>See all courses</Link>
+                      </p>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
           </Section>
         </Band>
 
         <Band>
           <Section id="courses" title={`Courses at ${u.name}`} intro="Programmes by level, with duration and fee.">
-            <DataTable
-              head={["Course", "Level", "Duration", "Tuition / year"]}
-              rows={[1, 2, 3].map((n) => [
-                <Ph key="a">COURSE NAME {n}</Ph>,
-                <Ph key="b">BACHELOR / MASTER</Ph>,
-                <Ph key="c">DURATION</Ph>,
-                <Ph key="d">FEE</Ph>,
-              ])}
-            />
-            <p className="mt-4">
-              <Ph>LINK: view all courses of this university</Ph>
-            </p>
+            {uc.courses.length > 0 ? (
+              <>
+                <DataTable
+                  head={["Course", "Level", "Duration", "Intake", "Tuition / year"]}
+                  rows={uc.courses.map((c) => [courseName(c), c.level ?? "-", c.duration ?? "-", c.intake.length ? c.intake.join(", ") : "-", c.fee ?? "-"])}
+                />
+                {uc.total > uc.courses.length && (
+                  <div className="band-foot">
+                    <Link className="btn-flow" href={allCoursesHref}>
+                      View all {number(uc.total)} courses
+                      <ArrowRight className="ico" aria-hidden />
+                    </Link>
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                <DataTable
+                  head={["Course", "Level", "Duration", "Tuition / year"]}
+                  rows={[1, 2, 3].map((n) => [
+                    <Ph key="a">COURSE NAME {n}</Ph>,
+                    <Ph key="b">BACHELOR / MASTER</Ph>,
+                    <Ph key="c">DURATION</Ph>,
+                    <Ph key="d">FEE</Ph>,
+                  ])}
+                />
+                <p className="mt-4">
+                  <Ph>LINK: view all courses of this university</Ph>
+                </p>
+              </>
+            )}
             <GuideCard uni={u.name} />
           </Section>
         </Band>

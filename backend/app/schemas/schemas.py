@@ -321,6 +321,32 @@ class CourseCard(BaseModel):
     city: str | None = None
 
 
+class UniversityCourse(BaseModel):
+    """One row of the courses table on a university page."""
+
+    id: uuid.UUID
+    name: str
+    level: str | None = None
+    duration: str | None = None
+    intake: list[str] = []
+    fee: str | None = None  # text as published: the course's own fee, else the university's fee for that level
+    course_url: str | None = None
+
+
+class UniversitySubjectCourses(BaseModel):
+    """A subject matched to this university's courses, with the first courses that matched it."""
+
+    subject: SubjectOut
+    total: int
+    courses: list[UniversityCourse]
+
+
+class UniversityCourses(BaseModel):
+    total: int
+    courses: list[UniversityCourse]  # first rows of the courses table
+    subjects: list[UniversitySubjectCourses]  # matched subjects, each with its courses
+
+
 class CoursePage(BaseModel):
     items: list[CourseCard]
     total: int
