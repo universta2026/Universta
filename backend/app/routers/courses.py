@@ -6,7 +6,7 @@ from sqlalchemy.orm import Session
 
 from app.db.database import get_db
 from app.db.visibility import visible
-from app.models.models import Country, Course, Specialization, StudyLevel, University, course_specializations
+from app.models.models import Country, Course, Specialization, StudyLevel, Subject, University, course_specializations, course_subjects
 from app.routers.universities import like_escape
 from app.schemas import schemas
 
@@ -22,6 +22,59 @@ def intake_months(start_dates: str | None) -> list[str]:
         return []
     words = {w.lower() for w in re.findall(r"[A-Za-z]+", start_dates)}
     return [m for m in MONTHS if m.lower() in words or m[:3].lower() in words]
+
+
+def _fee(c: Course) -> str | None:
+    text = (c.course_fee_text or c.university_fee_text or "").strip()
+    return (text[:117] + "...") if len(text) > 120 else (text or None)
+
+
+def _row(c: Course) -> schemas.UniversityCourse:
+    return schemas.UniversityCourse(
+        id=c.id, name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
+        fee=_fee(c), course_url=c.course_url,
+    )
+
+
+@router.get("/universities/{slug}/courses", response_model=schemas.UniversityCourses)
+def university_courses(
+    slug: str,
+    limit: int = Query(10, ge=1, le=60),  # rows of the courses table
+    per_subject: int = Query(5, ge=1, le=30),  # courses listed under each matched subject
+    db: Session = Depends(get_db),
+):
+    """Courses of one university (courses table) and, per matched subject, the courses linked to it (course_subjects)."""
+    uni_id = db.scalar(select(University.id).where(University.slug == slug, visible(db, University.status)))
+    if uni_id is None:
+        return schemas.UniversityCourses(total=0, courses=[], subjects=[])
+
+    where = [Course.university_id == uni_id, visible(db, Course.status)]
+    order = [Course.level, Course.name, Course.id]
+    total = db.scalar(select(func.count()).select_from(Course).where(*where)) or 0
+    top = db.scalars(select(Course).where(*where).order_by(*order).limit(limit)).all()
+
+    # subject -> its courses at this university (published subjects only)
+    pairs = db.execute(
+        select(Subject, Course)
+        .join(course_subjects, course_subjects.c.subject_id == Subject.id)
+        .join(Course, Course.id == course_subjects.c.course_id)
+        .where(*where, visible(db, Subject.status))
+        .order_by(Subject.display_order, Subject.name, *order)
+    ).all()
+    grouped: dict = {}
+    for subject, course in pairs:
+        grouped.setdefault(subject.id, (subject, []))[1].append(course)
+
+    return schemas.UniversityCourses(
+        total=total,
+        courses=[_row(c) for c in top],
+        subjects=[
+            schemas.UniversitySubjectCourses(
+                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c) for c in cs[:per_subject]]
+            )
+            for s, cs in grouped.values()
+        ],
+    )
 
 
 @router.get("/courses", response_model=schemas.CoursePage)
