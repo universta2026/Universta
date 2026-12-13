@@ -437,6 +437,30 @@ export type CourseQuery = {
   page_size?: number;
 };
 
+// Courses of one university page: the table rows and, per matched subject, its courses (GET /universities/<slug>/courses).
+export type UniversityCourse = {
+  id: string;
+  name: string;
+  level: string | null;
+  duration: string | null;
+  intake: string[];
+  fee: string | null;
+  course_url: string | null;
+};
+export type UniversitySubjectCourses = { subject: Omit<Subject, "specializations">; total: number; courses: UniversityCourse[] };
+export type UniversityCourses = { total: number; courses: UniversityCourse[]; subjects: UniversitySubjectCourses[] };
+
+// Never throws: with no data or the API down the page keeps its empty state.
+export async function getUniversityCourses(slug: string, limit = 10, perSubject = 5): Promise<UniversityCourses> {
+  const empty: UniversityCourses = { total: 0, courses: [], subjects: [] };
+  try {
+    const res = await get(`/universities/${encodeURIComponent(slug)}/courses?limit=${limit}&per_subject=${perSubject}`);
+    return res.ok ? await res.json() : empty;
+  } catch {
+    return empty;
+  }
+}
+
 const EMPTY_COURSES: CoursePage = { items: [], total: 0, page: 1, page_size: 24, pages: 1 };
 
 // Never throws: if the API is down the page shows its empty state.
