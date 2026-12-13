@@ -1,11 +1,12 @@
 import re
+import uuid
 
-from fastapi import APIRouter, Depends, Query
-from sqlalchemy import func, or_, select
-from sqlalchemy.orm import Session
+from fastapi import APIRouter, Depends, HTTPException, Query
+from sqlalchemy import case, func, or_, select
+from sqlalchemy.orm import Session, selectinload
 
 from app.db.database import get_db
-from app.db.visibility import visible
+from app.db.visibility import is_visible, visible
 from app.models.models import Country, Course, Specialization, StudyLevel, University, course_specializations
 from app.routers.universities import like_escape
 from app.schemas import schemas
@@ -22,6 +23,33 @@ def intake_months(start_dates: str | None) -> list[str]:
         return []
     words = {w.lower() for w in re.findall(r"[A-Za-z]+", start_dates)}
     return [m for m in MONTHS if m.lower() in words or m[:3].lower() in words]
+
+
+# Every course belongs to one of the site's study levels (study_levels.slug). The university's own wording (courses.level)
+# decides, except that the course name can make it an MBA, a Foundation or a Pathway programme.
+WORD = r"\m(?:{})\M"
+LEVEL_RULES = (  # (study level slug, regex on the course NAME) - checked first, in this order
+    ("mba", WORD.format("MBA|Master of Business Administration")),
+    ("foundation", r"^foundation (?:program|programme|studies|year|course|certificate|diploma)|\mfoundation (?:program|programme|studies|year)\M"),
+    ("pathway", r"^pathway|\mpathway (?:program|programme|diploma|course)"),
+)
+LEVEL_WORDING = {  # courses.level (lower case) -> study level slug; "Not classified" has none
+    "bachelor": "bachelors", "master": "masters", "doctorate": "phd", "diploma": "diploma",
+    "graduate certificate": "pg", "graduate diploma": "pg", "certificate": "diploma", "associate degree": "diploma",
+}
+
+
+def level_slug_expr():
+    """SQL expression: the study level slug of a course (NULL when it has none)."""
+    return case(
+        *[(Course.name.op("~*")(rx), slug) for slug, rx in LEVEL_RULES],
+        *[(func.lower(Course.level) == w, slug) for w, slug in LEVEL_WORDING.items()],
+        else_=None,
+    )
+
+
+def level_names(db: Session) -> dict[str, str]:
+    return {slug: name for slug, name in db.execute(select(StudyLevel.slug, StudyLevel.name))}
 
 
 @router.get("/courses", response_model=schemas.CoursePage)
@@ -45,11 +73,7 @@ def list_courses(
     if city:
         conds.append(func.lower(University.city) == city.strip().lower())
     if level:
-        # courses.level is the wording of the course ("Bachelor", "Master" ...); match on the first word of the study level name.
-        name = db.scalar(select(StudyLevel.name).where(StudyLevel.slug == level))
-        if not name:
-            return schemas.CoursePage(items=[], total=0, page=page, page_size=page_size, pages=1)
-        conds.append(Course.level.ilike(f"{like_escape(name.split()[0].rstrip(chr(39) + 's'))}%", escape="\\"))
+        conds.append(level_slug_expr() == level)
     if specialization:
         conds.append(
             Course.id.in_(
@@ -66,7 +90,7 @@ def list_courses(
     order = [University.name, Course.name] if sort == "university" else [Course.name, University.name]
     rows = db.execute(
         select(
-            Course.id, Course.name, Course.duration, Course.start_dates, Course.course_url, Course.level,
+            Course.id, Course.name, Course.duration, Course.start_dates, Course.course_url, Course.level, level_slug_expr().label("level_slug"),
             University.name.label("university_name"), University.slug.label("university_slug"),
             University.country_name, University.country_code, University.city,
         )
@@ -79,16 +103,47 @@ def list_courses(
         .offset((page - 1) * page_size)
     ).mappings().all()
 
-    levels = {s.name.split()[0].rstrip("'s").lower(): s for s in db.scalars(select(StudyLevel))}
+    names = level_names(db)
     items = []
     for r in rows:
-        lv = levels.get((r["level"] or "").split(" ")[0].rstrip("'s").lower())
+        lslug = r["level_slug"] or ""
         items.append(
             schemas.CourseCard(
                 id=r["id"], name=r["name"], duration=r["duration"], intake=intake_months(r["start_dates"]),
-                course_url=r["course_url"], study_level=lv.name if lv else (r["level"] or ""), study_level_slug=lv.slug if lv else "",
+                course_url=r["course_url"], study_level=names.get(lslug) or (r["level"] or ""), study_level_slug=lslug,
                 university_name=r["university_name"], university_slug=r["university_slug"],
                 country_name=r["country_name"], country_code=r["country_code"], city=r["city"],
             )
         )
     return schemas.CoursePage(items=items, total=total, page=page, page_size=page_size, pages=max(1, -(-total // page_size)))
+
+
+@router.get("/courses/{course_id}", response_model=schemas.CourseOut)
+def get_course(course_id: uuid.UUID, db: Session = Depends(get_db)):
+    c = db.scalar(
+        select(Course)
+        .where(Course.id == course_id, visible(db, Course.status))
+        .options(selectinload(Course.university), selectinload(Course.specializations).selectinload(Specialization.subject))
+    )
+    if not c or not is_visible(db, c.university.status):
+        raise HTTPException(status_code=404, detail="Course not found")
+    u = c.university
+    lslug = db.scalar(select(level_slug_expr()).where(Course.id == c.id)) or ""
+    lname = level_names(db).get(lslug) or (c.level or "")
+    country_slug = db.scalar(select(Country.slug).where(Country.id == u.country_id)) if u.country_id else None
+    return schemas.CourseOut(
+        id=c.id, name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
+        study_level=lname, study_level_slug=lslug,
+        university_name=u.name, university_slug=u.slug, country_name=u.country_name, country_code=u.country_code, city=u.city,
+        name_en=c.name_en, study_mode=c.study_mode, language_of_instruction=c.language_of_instruction, start_dates=c.start_dates,
+        credits=c.credits, entry_requirements=c.entry_requirements, application_deadline=c.application_deadline,
+        source_page_url=c.source_page_url, fee_status=c.fee_status, course_fee_text=c.course_fee_text,
+        course_fee_audience=c.course_fee_audience, course_fee_source_url=c.course_fee_source_url,
+        university_fee_text=c.university_fee_text, university_fee_audience=c.university_fee_audience,
+        university_fee_basis=c.university_fee_basis, university_fee_source_url=c.university_fee_source_url,
+        needs_verification=c.needs_verification, university_website=u.website, country_slug=country_slug,
+        specializations=[
+            schemas.CourseSpecialization(name=sp.name, slug=sp.slug, subject_name=sp.subject.name, subject_slug=sp.subject.slug)
+            for sp in sorted(c.specializations, key=lambda x: x.name)
+        ],
+    )

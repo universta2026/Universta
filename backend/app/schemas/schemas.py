@@ -327,3 +327,35 @@ class CoursePage(BaseModel):
     page: int
     page_size: int
     pages: int
+
+
+class CourseSpecialization(BaseModel):
+    name: str
+    slug: str
+    subject_name: str
+    subject_slug: str
+
+
+class CourseOut(CourseCard):
+    """The page of one course: the card plus everything known about it. Fee texts are exactly as published."""
+
+    name_en: str | None = None
+    study_mode: str | None = None
+    language_of_instruction: str | None = None
+    start_dates: str | None = None
+    credits: str | None = None
+    entry_requirements: str | None = None
+    application_deadline: str | None = None
+    source_page_url: str | None = None
+    fee_status: str | None = None
+    course_fee_text: str | None = None
+    course_fee_audience: str | None = None
+    course_fee_source_url: str | None = None
+    university_fee_text: str | None = None
+    university_fee_audience: str | None = None
+    university_fee_basis: str | None = None
+    university_fee_source_url: str | None = None
+    needs_verification: bool = True
+    university_website: str | None = None
+    country_slug: str | None = None
+    specializations: list[CourseSpecialization] = []
