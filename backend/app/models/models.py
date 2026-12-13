@@ -728,6 +728,93 @@ class University(Base):
 
 
 # -------------------------------------------------------------------
+# COURSES (crawled from official university sites; see oceania_courses_etl / europe_courses_etl)
+# -------------------------------------------------------------------
+
+course_subjects = Table(
+    "course_subjects", Base.metadata,
+    Column("id", Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid()),
+    Column("course_id", Uuid(as_uuid=True), ForeignKey("courses.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("subject_id", Uuid(as_uuid=True), ForeignKey("subjects.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
+    UniqueConstraint("course_id", "subject_id", name="uq_course_subjects_pair"),
+)
+course_specializations = Table(
+    "course_specializations", Base.metadata,
+    Column("id", Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid()),
+    Column("course_id", Uuid(as_uuid=True), ForeignKey("courses.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("specialization_id", Uuid(as_uuid=True), ForeignKey("specializations.id", ondelete="CASCADE"), nullable=False, index=True),
+    Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
+    UniqueConstraint("course_id", "specialization_id", name="uq_course_specializations_pair"),
+)
+
+
+class Course(Base):
+    __tablename__ = "courses"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    university_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("universities.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    country_code: Mapped[str] = mapped_column(String(3), nullable=False, index=True)   # copied from the university
+
+    # --- identity -------------------------------------------------
+    name: Mapped[str] = mapped_column(String(500), nullable=False, index=True)          # exactly as printed by the university
+    name_en: Mapped[Optional[str]] = mapped_column(String(500))                          # English translation when the original is not English
+    level: Mapped[Optional[str]] = mapped_column(String(40), index=True)                 # Bachelor / Master / Doctorate / Diploma ... (read from the wording)
+    course_url: Mapped[Optional[str]] = mapped_column(Text)                              # official course page
+    source_page_url: Mapped[Optional[str]] = mapped_column(Text)                         # page the name was read from
+
+    # --- details not collected yet (kept nullable so a later crawl can fill them) ----
+    duration: Mapped[Optional[str]] = mapped_column(String(100))
+    study_mode: Mapped[Optional[str]] = mapped_column(String(60))                        # full-time / part-time / online
+    language_of_instruction: Mapped[Optional[str]] = mapped_column(String(100))
+    start_dates: Mapped[Optional[str]] = mapped_column(String(300))
+    credits: Mapped[Optional[str]] = mapped_column(String(60))
+    entry_requirements: Mapped[Optional[str]] = mapped_column(Text)
+    application_deadline: Mapped[Optional[str]] = mapped_column(String(200))
+
+    # --- subject matching (links are in course_subjects / course_specializations) ----
+    matched_subjects_text: Mapped[Optional[str]] = mapped_column(Text)
+    matched_specializations_text: Mapped[Optional[str]] = mapped_column(Text)            # "Subject > Specialization; ..."
+    match_count: Mapped[int] = mapped_column(Integer, nullable=False, default=0, server_default="0")
+    match_basis: Mapped[Optional[str]] = mapped_column(String(300))
+    match_note: Mapped[Optional[str]] = mapped_column(String(300))
+
+    # --- fees (text exactly as published; nothing converted or averaged) ----
+    fee_status: Mapped[Optional[str]] = mapped_column(String(120), index=True)
+    course_fee_text: Mapped[Optional[str]] = mapped_column(Text)                         # printed on the course's own official page
+    course_fee_audience: Mapped[Optional[str]] = mapped_column(String(120))
+    course_fee_source_url: Mapped[Optional[str]] = mapped_column(Text)
+    university_fee_text: Mapped[Optional[str]] = mapped_column(Text)                     # university-level fee info for this level
+    university_fee_audience: Mapped[Optional[str]] = mapped_column(String(120))
+    university_fee_basis: Mapped[Optional[str]] = mapped_column(String(300))             # official / web estimate (+ evidence caveat)
+    university_fee_source_url: Mapped[Optional[str]] = mapped_column(Text)
+
+    # --- provenance / quality ----------------------------------------
+    extraction_method: Mapped[Optional[str]] = mapped_column(String(60))
+    source_evidence: Mapped[Optional[str]] = mapped_column(Text)                         # raw page text the name was taken from
+    website_crawled: Mapped[Optional[str]] = mapped_column(String(500))
+    website_source: Mapped[Optional[str]] = mapped_column(Text)                          # "database" or "web search: <evidence>"
+    crawl_batch: Mapped[Optional[int]] = mapped_column(Integer)
+    crawled_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True))
+    data_confidence: Mapped[Optional[str]] = mapped_column(String(20))
+    needs_verification: Mapped[bool] = mapped_column(Boolean, nullable=False, default=True, server_default="true")
+    dedupe_key: Mapped[str] = mapped_column(String(64), unique=True, nullable=False)    # sha1(university_id|name|level|course_url)
+
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    display_order: Mapped[int] = mapped_column(Integer, nullable=False, default=0, server_default="0")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    university: Mapped["University"] = relationship()
+    subjects: Mapped[list["Subject"]] = relationship(secondary=course_subjects)
+    specializations: Mapped[list["Specialization"]] = relationship(secondary=course_specializations)
+
+    __table_args__ = (Index("ix_courses_university_level", "university_id", "level"),)
+
+
+# -------------------------------------------------------------------
 # ENQUIRIES
 # -------------------------------------------------------------------
 

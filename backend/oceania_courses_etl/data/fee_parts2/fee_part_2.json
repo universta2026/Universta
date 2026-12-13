@@ -1,0 +1,102 @@
+{
+  "found": {
+    "25": [
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Certificate III in Accounts Administration (6 months): $6,600 (under heading 'Cost (annual indicative)'; page says prices are subject to change without notice)","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Information Technology (Advanced Networking and Cloud Engineering) (1 year): $23,000","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Nursing: $32,000 (Cost (annual indicative))","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"postgraduate coursework","audience":"international","text":"Graduate Certificate in Cyber Security (6 months): $16,000 (total)","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"}
+    ],
+    "26": [
+      {"level_group":"any","audience":"domestic","text":"Full fee (no CSP or scholarship): $2,579 per subject; with a CSP: $592 per subject (2026 CSP availability for Education/teaching courses)","url":"https://www.ac.edu.au/?p=32384","basis":"official"},
+      {"level_group":"any","audience":"domestic","text":"Bachelor of Education (32 subjects): $18,944 with a CSP, versus $82,528 at full fee; Master of Teaching (16 subjects): about $9,472 with a CSP, versus $41,264 at full fee","url":"https://www.ac.edu.au/?p=32384","basis":"official"}
+    ],
+    "27": [
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Certificate III in Accounts Administration (6 months): $6,600 (under heading 'Cost (annual indicative)'; page says prices are subject to change without notice)","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Information Technology (Advanced Networking and Cloud Engineering) (1 year): $23,000","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Nursing: $32,000 (Cost (annual indicative))","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"postgraduate coursework","audience":"international","text":"Graduate Certificate in Cyber Security (6 months): $16,000 (total)","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"}
+    ],
+    "28": [
+      {"level_group":"postgraduate coursework","audience":"international","text":"Master of Business Administration (full-time): A$29,220 per year; Master of Management: A$26,700 per year","url":"https://www.hotcoursesabroad.com/india/course/australia/master-of-business-administration/58430380/program.html","basis":"web estimate"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Hospitality Management: A$35,200 per year","url":"https://www.hotcoursesabroad.com/india/course/australia/bachelor-of-hospitality-management/55625808/program.html","basis":"web estimate"}
+    ],
+    "29": [
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Certificate III in Accounts Administration (6 months): $6,600 (under heading 'Cost (annual indicative)'; page says prices are subject to change without notice)","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Information Technology (Advanced Networking and Cloud Engineering) (1 year): $23,000","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Nursing: $32,000 (Cost (annual indicative))","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"}
+    ],
+    "30": [
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Certificate III in Accounts Administration (6 months): $6,600 (under heading 'Cost (annual indicative)'; page says prices are subject to change without notice)","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma of Information Technology (Advanced Networking and Cloud Engineering) (1 year): $23,000","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Nursing: $32,000 (Cost (annual indicative))","url":"https://tafeqld.edu.au/information-for/international-students/international-price-list.html","basis":"official"}
+    ],
+    "31": [
+      {"level_group":"undergraduate","audience":"domestic","text":"Cost Per Credit (Undergraduate): Resident $221 (Academic Year 2026-2027)","url":"https://catalog.uog.edu/current/admissions/tuition-fees","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Cost Per Credit (Undergraduate): Non-Resident $442 (Academic Year 2026-2027)","url":"https://catalog.uog.edu/current/admissions/tuition-fees","basis":"official"},
+      {"level_group":"postgraduate coursework","audience":"not stated","text":"Resident, Graduate $299; Non-Resident, Graduate $598 per credit (2026-27, from search snippet of the financial aid cost-to-attend page)","url":"https://uog.edu/financial-aid/cost-to-attend","basis":"official"}
+    ],
+    "33": [
+      {"level_group":"postgraduate coursework","audience":"domestic","text":"Master of Professional Accounting (Chartered Accounting): domestic annual course fee for 2026 is listed as Full-Fee Paying Place $36,000.00","url":"https://uwa.edu.au/study/Courses/Master-of-Professional-Accounting-Chartered-Accounting","basis":"official"}
+    ],
+    "34": [
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Certificate III in Commercial Cookery (Melbourne, 15 months): A$33,588 per year, plus A$250 non-refundable administration fee","url":"https://www.hotcoursesabroad.com/study/course/australia/certificate-iii-commercial-cookery-melbourne/59070667/program.html","basis":"web estimate"},
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Certificate IV in Kitchen Management (Brisbane): A$13,081 per year, plus A$250 non-refundable administration fee","url":"https://www.hotcoursesabroad.com/india/course/australia/sit40521-certificate-iv-kitchen-management-brisbane/57673028/program.html","basis":"web estimate"}
+    ],
+    "35": [
+      {"level_group":"vocational/diploma/certificate","audience":"domestic","text":"Tuition fees for Diploma and Advanced Diploma courses will not exceed $7,860 per course in a calendar year.","url":"https://www.northmetrotafe.wa.edu.au/apply-and-enrol/how-pay","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"domestic","text":"Fee Free and Low Fee training: Tuition fees capped at $1200 per course in a calendar year; concession holders capped at $400 per course in a calendar year.","url":"https://www.northmetrotafe.wa.edu.au/apply-and-enrol/how-pay","basis":"official"},
+      {"level_group":"any","audience":"international","text":"Tuition fees start from AUD$6,496 per semester (TAFE International Western Australia, state-wide international fees page)","url":"https://www.tafeinternational.wa.edu.au/tafe-courses/tafe-fees-charges","basis":"official"}
+    ],
+    "36": [
+      {"level_group":"vocational/diploma/certificate","audience":"domestic","text":"Existing worker traineeships: the $5.79 fee rate (Category 1 rate of $5.79 per nominal hour); Category 5 rate $1.62 per nominal hour in select targeted fee relief courses","url":"https://www.southmetrotafe.wa.edu.au/fees","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"domestic","text":"For secondary school-aged students: the maximum tuition fee chargeable in 2026 is $420 plus the resource and discretionary fees.","url":"https://www.southmetrotafe.wa.edu.au/fees","basis":"official"},
+      {"level_group":"any","audience":"international","text":"Tuition fees start from AUD$6,496 per semester (TAFE International Western Australia, state-wide international fees page)","url":"https://www.tafeinternational.wa.edu.au/tafe-courses/tafe-fees-charges","basis":"official"}
+    ],
+    "37": [
+      {"level_group":"postgraduate coursework","audience":"international","text":"Master of Business Administration (Advanced): A$22,000 a year over two years (aggregator listing)","url":"https://www.oneuedu.com/en-US/courses/master-of-business-administration-advanced-118495C","basis":"web estimate"}
+    ],
+    "38": [
+      {"level_group":"postgraduate coursework","audience":"international","text":"AIB MBA, 12 subjects: about $38,700 (international); about $53,820 (domestic) (Lerna, updated May 2024)","url":"https://lerna.courses/australia/how-much-does-an-mba-cost-in-australia/","basis":"web estimate"}
+    ],
+    "39": [
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Business (International Hotel and Resort Management): AUD 26,760 /Yr","url":"https://s4.collegedunia.com/australia/college/2372-blue-mountains-international-hotel-management-school-sydney/programs?stream=43","basis":"web estimate"},
+      {"level_group":"undergraduate","audience":"international","text":"IDP lists a 2.5-year version at AUD35700 (2025); IDP notes course fees are indicative","url":"https://idp.com/universities-and-colleges/blue-mountains-international-hotel-management-school/bachelor-of-business-international-hotel-and-resort-management/PRG-AU-00060822","basis":"web estimate"}
+    ],
+    "40": [
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Business (Accounting), 3 years full-time: Total tuition costs AUD $54,000","url":"https://search.studyaustralia.gov.au/course/bachelor-of-business-accounting/eb15aee3d37a2fa80779303c5c6a3ec6","basis":"web estimate"},
+      {"level_group":"vocational/diploma/certificate","audience":"not stated","text":"Diploma of Business AUD 12,000 over 52 weeks; Advanced Diploma of Marketing and Communication AUD 18,000 over 78 weeks (GBC enrolment form; enrolment fee $300, material fee $400)","url":"https://vocational.gatewaycollege.edu.au/gc-cms/upload/f6f12c0109525dbba538056f85a4b6e871.pdf","basis":"official"}
+    ],
+    "41": [
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"New Zealand Diploma in Beauty Therapy: NZ$26,572.00 per year (Feb 2027 start)","url":"https://www.hotcoursesabroad.com/india/course/newzealand/new-zealand-diploma-beauty-therapy/57674076/program.html","basis":"web estimate"}
+    ],
+    "42": [
+      {"level_group":"vocational/diploma/certificate","audience":"domestic","text":"Tuition fees for Diploma and Advanced Diploma courses will not exceed $7,860 per course in a calendar year.","url":"https://www.northmetrotafe.wa.edu.au/apply-and-enrol/how-pay","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"domestic","text":"Fee Free and Low Fee training: Tuition fees capped at $1200 per course in a calendar year; concession holders capped at $400 per course in a calendar year.","url":"https://www.northmetrotafe.wa.edu.au/apply-and-enrol/how-pay","basis":"official"},
+      {"level_group":"any","audience":"international","text":"Tuition fees start from AUD$6,496 per semester (TAFE International Western Australia, state-wide international fees page)","url":"https://www.tafeinternational.wa.edu.au/tafe-courses/tafe-fees-charges","basis":"official"}
+    ],
+    "43": [
+      {"level_group":"postgraduate coursework","audience":"international","text":"Academic Year 2027: Annual indicative fee for international students $57,640.00 (Master of Applied Finance program page)","url":"https://programsandcourses.anu.edu.au/program/7421xmapfn","basis":"official"}
+    ],
+    "44": [
+      {"level_group":"undergraduate","audience":"domestic","text":"A$555* student contribution per unit applies to domestic Nursing and Education students (2024 undergraduate fee sheet, dated)","url":"https://www.avondale.edu.au/wp-content/uploads/2024/03/FeeSheet_Undergraduate.pdf","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Avondale University's bachelor's tuition fees range ... from 26,056 AUD to 34,736 AUD per year for international students","url":"https://studyabroadaide.com/institutions/avondale-university","basis":"web estimate"}
+    ],
+    "46": [
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Arts (BA): 2026 tuition fee estimate: $34,880 per 120 points","url":"https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Laws (LLB): 2026 tuition fee estimate: $38,570 per 120 points","url":"https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug","basis":"official"},
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Engineering with Honours (BE(Hons)), First Year: 2026 tuition fee estimate: $47,450 per 120 points","url":"https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug","basis":"official"},
+      {"level_group":"vocational/diploma/certificate","audience":"international","text":"Diploma in Commerce (DipCom): 2026 tuition fee estimate: $36,300 (120 points)","url":"https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug","basis":"official"}
+    ],
+    "47": [
+      {"level_group":"any","audience":"international","text":"Annual estimate (AUD) for 2027: AU$36,000-56,000 (RMIT-wide average indicative range; varies depending on course and study level; not specific to Dental Studies)","url":"https://www.rmit.edu.au/study-with-us/international-students/study/cost-of-studying-in-australia","basis":"official"}
+    ],
+    "49": [
+      {"level_group":"undergraduate","audience":"international","text":"Bachelor of Business, Full Time (3 Years): Tuition fees A$22,050.00 per year","url":"https://www.hotcoursesabroad.com/study/course/australia/bachelor-of-business/58137384/program.html","basis":"web estimate"}
+    ]
+  },
+  "not_found": {
+    "32": "Official site (ibsu.ac.pg) lists no fee figures on fetched pages; no credible third-party figure found",
+    "45": "GOTAFE fees page blocked (403) and no international or course fee figures found in search",
+    "48": "No official fee page found for Southern Cross Institute; search returned only Southern Cross University (different institution) and unverified aggregator"
+  }
+}
