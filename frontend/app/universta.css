@@ -4750,3 +4750,7 @@ a.ucta-pill:hover {
     transition: none;
   }
 }
+
+/* /courses filters: six fields + actions instead of the five of /universities */
+.uni-filters.course-filters { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.course-filters .field:first-child { grid-column: auto; }

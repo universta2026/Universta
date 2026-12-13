@@ -26,7 +26,7 @@ export function toUniversity(it: SectionItem): University {
   return { id: it.id, name: it.title, mainCampus: rank ? campus.trim() : null, rank: rank || (it.subtitle ?? null), url: it.url };
 }
 
-const initials = (name: string) =>
+export const initials = (name: string) =>
   name
     .replace(/\b(the|of|and|university|college)\b/gi, " ")
     .split(/\s+/)

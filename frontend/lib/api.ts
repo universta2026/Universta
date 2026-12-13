@@ -406,6 +406,51 @@ export async function getUniversities(query: UniversityQuery = {}): Promise<Univ
   }
 }
 
+// ---------- Courses (the /courses directory): one card = one course of one university at one study level ----------
+
+export type CourseCard = {
+  id: string;
+  name: string;
+  duration: string | null;
+  intake: string[]; // month names
+  course_url: string | null;
+  study_level: string;
+  study_level_slug: string;
+  university_name: string;
+  university_slug: string;
+  country_name: string;
+  country_code: string;
+  city: string | null;
+};
+export type CoursePage = { items: CourseCard[]; total: number; page: number; page_size: number; pages: number };
+
+// Filters of the list, the same names as the query string of /courses and of the API.
+export type CourseQuery = {
+  country?: string; // country slug or code
+  university?: string; // part of the name
+  city?: string;
+  level?: string; // study level slug
+  specialization?: string; // specialization slug
+  intake?: string; // month name
+  sort?: string;
+  page?: number;
+  page_size?: number;
+};
+
+const EMPTY_COURSES: CoursePage = { items: [], total: 0, page: 1, page_size: 24, pages: 1 };
+
+// Never throws: if the API is down the page shows its empty state.
+export async function getCourses(query: CourseQuery = {}): Promise<CoursePage> {
+  const params = new URLSearchParams();
+  for (const [k, v] of Object.entries(query)) if (v !== undefined && v !== "") params.set(k, String(v));
+  try {
+    const res = await get(`/courses?${params}`);
+    return res.ok ? await res.json() : EMPTY_COURSES;
+  } catch {
+    return EMPTY_COURSES;
+  }
+}
+
 export async function getUniversityFilters(continent?: string): Promise<UniversityFacets | null> {
   try {
     const res = await get(`/universities/filters${continent ? `?continent=${encodeURIComponent(continent)}` : ""}`);
