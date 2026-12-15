@@ -4,6 +4,7 @@ import SiteFooter from "@/components/SiteFooter";
 import PageMap from "@/components/PageMap";
 import PreviewBanner from "@/components/PreviewBanner";
 import ScrollReveal from "@/components/ScrollReveal";
+import { SideTab } from "@/components/UniversityCtas";
 import SiteHeader from "@/components/SiteHeader";
 import VisualEditingInit from "@/components/VisualEditingInit";
 import { Analytics } from "@vercel/analytics/next";
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         {children}
         <SiteFooter />
+        <SideTab />
         <ScrollReveal />
         <VisualEditingInit />
         <PreviewBanner />

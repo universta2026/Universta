@@ -6,7 +6,7 @@ import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubjectsGrid from "@/components/SubjectsGrid";
 import SubNav from "@/components/SubNav";
 import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
-import { getPageContent, getSubjects, getUniversity, text } from "@/lib/api";
+import { getPageContent, getSubjects, getUniversity, getUniversityCourses, text } from "@/lib/api";
 import { fill } from "@/lib/eligibility";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,7 +26,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function UniversitySubjectsPage({ params }: Props) {
   const u = await getUniversity((await params).slug);
   if (!u) notFound();
-  const [subjects, content] = await Promise.all([getSubjects(undefined, u.slug).catch(() => []), getPageContent("university-subjects").catch(() => ({}))]);
+  const [linked, content, uc] = await Promise.all([
+    getSubjects(undefined, u.slug).catch(() => []),
+    getPageContent("university-subjects").catch(() => ({})),
+    getUniversityCourses(u.slug, 1, 1),
+  ]);
+  // Subjects linked to the university; when none are linked yet, the subjects its own courses are matched to.
+  const subjects = linked.length > 0 ? linked : uc.subjects.map((x) => ({ ...x.subject, specializations: [] }));
   const v = { university: u.name };
   const t = (section: string, key: string, fallback: string) => fill(text(content, section, key, fallback), v);
 
@@ -67,7 +73,7 @@ export default async function UniversitySubjectsPage({ params }: Props) {
         facts={[
           { icon: BookOpen, label: "Subjects", value: String(subjects.length) },
           { icon: GraduationCap, label: "Specializations", value: String(specCount) },
-          { icon: Landmark, label: "Courses", value: <Ph>NUMBER</Ph> },
+          { icon: Landmark, label: "Courses", value: uc.total ? String(uc.total) : "-" },
           { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
         ]}
       />

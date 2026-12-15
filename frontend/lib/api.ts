@@ -157,6 +157,8 @@ export type StudyLevel = {
   slug: string;
   description: string | null;
   duration: string | null;
+  entry_label?: string | null;
+  requirements?: string[] | null;
 };
 
 // One item of the extra content on the subject page (rows of subject_sections in Directus).
@@ -428,6 +430,8 @@ export type CoursePage = { items: CourseCard[]; total: number; page: number; pag
 export type CourseQuery = {
   country?: string; // country slug or code
   university?: string; // part of the name
+  university_slug?: string; // exactly one university
+  subject?: string; // subject slug
   city?: string;
   level?: string; // study level slug
   specialization?: string; // specialization slug
@@ -496,6 +500,7 @@ export type CourseDetail = CourseCard & {
   university_website: string | null;
   country_slug: string | null;
   specializations: { name: string; slug: string; subject_name: string; subject_slug: string }[];
+  subjects?: { id: string; name: string; slug: string; icon_key: string | null }[]; // optional: older API versions do not send it
 };
 
 // One course for /courses/<id>. null = not found (or not published).

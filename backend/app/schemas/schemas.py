@@ -385,3 +385,4 @@ class CourseOut(CourseCard):
     university_website: str | None = None
     country_slug: str | None = None
     specializations: list[CourseSpecialization] = []
+    subjects: list[SubjectOut] = []  # subjects the course is matched to (course_subjects)

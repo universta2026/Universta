@@ -1,7 +1,4 @@
-"use client";
-
-import { useEffect, useState } from "react";
-import { ArrowRight, BookOpen, CalendarClock, FileText, GraduationCap, MessageCircle, Sparkles, Target, UserRound, X } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarClock, FileText, MessageCircle, Sparkles, Target, UserRound } from "lucide-react";
 
 // Call-to-action designs for the university page. Every one is a link to "#advice", which opens the enquiry pop-up
 // (LeadBanner), so no new form is needed. Written as soft, helpful offers (check, get, ask), not as adverts.
@@ -122,52 +119,7 @@ export function ExpertCard({ uni }: { uni: string }) {
   );
 }
 
-// F. Bar that slides up after the reader has scrolled a while; can be closed (stays closed for the visit).
-export function StickyAsk({ uni }: { uni: string }) {
-  const [show, setShow] = useState(false);
-  const [closed, setClosed] = useState(true); // true until sessionStorage has been read: no flash
-  useEffect(() => {
-    try {
-      setClosed(sessionStorage.getItem("universta.ask-closed") === "1");
-    } catch {
-      setClosed(false);
-    }
-    const onScroll = () => setShow(window.scrollY > 700);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-  if (closed) return null;
-  return (
-    <div className={`ucta-sticky${show ? " is-on" : ""}`} role="region" aria-label="Free advice">
-      <Tag id="F" />
-      <GraduationCap className="ico ucta-sticky-ico" aria-hidden />
-      <p>
-        <b>Shortlisting universities?</b> <span className="ucta-sticky-sub">Get a free plan for {bare(uni)}.</span>
-      </p>
-      <a className="btn btn-primary btn-sm" href="#advice">
-        Talk to an expert
-      </a>
-      <button
-        type="button"
-        className="ucta-sticky-x"
-        aria-label="Close"
-        onClick={() => {
-          setClosed(true);
-          try {
-            sessionStorage.setItem("universta.ask-closed", "1");
-          } catch {
-            /* storage blocked: it just closes for now */
-          }
-        }}
-      >
-        <X className="ico" aria-hidden />
-      </button>
-    </div>
-  );
-}
-
-// G. Small tab on the right edge, always there, never covers content.
+// Small tab on the right edge, always there, never covers content.
 export function SideTab() {
   return (
     <>

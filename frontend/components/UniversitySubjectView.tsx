@@ -9,8 +9,8 @@ import SpecializationGrid from "@/components/SpecializationGrid";
 import SubjectIcon from "@/components/SubjectIcon";
 import SubNav from "@/components/SubNav";
 import { focusName, type Focus } from "@/components/StudyAbroadFromView";
-import { DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
-import { getSubjects } from "@/lib/api";
+import { DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/ui";
+import { getCourses, getSubjects } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import { plainText } from "@/lib/plain-text";
 import { focusPath, loadUniversityPage, universityCrumbs, uniBase } from "@/lib/university-page";
@@ -38,6 +38,8 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
   const { u, focus: { subject, spec, level } } = d;
   const levels = getLevels(subject.study_levels);
   const allSubjects = await getSubjects().catch(() => []);
+  // The university's real courses for this subject [/ specialization] [/ level], from the courses table.
+  const courses = await getCourses({ university_slug: u.slug, subject: subject.slug, specialization: spec?.slug, level: level?.slug, page_size: 12 });
   const short = shortName(subject.name);
   const label = focusName(d.focus);
   const focus = level ? label : spec ? spec.name : short;
@@ -113,12 +115,32 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
       id: "courses",
       title: `${focus} courses`,
       intro: `Programmes at ${u.name}, with duration and fee.`,
-      children: (
-        <DataTable
-          head={["Course", "Level", "Duration", "Tuition / year"]}
-          rows={[1, 2, 3].map((n) => [<Ph key="a">COURSE NAME {n}</Ph>, <Ph key="b">{level ? level.name.toUpperCase() : "LEVEL"}</Ph>, <Ph key="c">DURATION</Ph>, <Ph key="d">FEE</Ph>])}
-        />
-      ),
+      children:
+        courses.items.length > 0 ? (
+          <>
+            <DataTable
+              head={["Course", "Level", "Duration", "Intake"]}
+              rows={courses.items.map((c) => [
+                <Link key={c.id} href={`/courses/${c.id}`}>
+                  {c.name}
+                </Link>,
+                c.study_level || "-",
+                c.duration ?? "-",
+                c.intake.length ? c.intake.join(", ") : "-",
+              ])}
+            />
+            {courses.total > courses.items.length && (
+              <div className="band-foot">
+                <Link className="btn-flow" href={`/courses?university=${encodeURIComponent(u.name)}`}>
+                  View all {courses.total.toLocaleString("en")} courses
+                  <ArrowRight className="ico" aria-hidden />
+                </Link>
+              </div>
+            )}
+          </>
+        ) : (
+          <Note>We have not listed {focus} courses for {u.name} yet. Talk to our experts to find the right programme.</Note>
+        ),
     },
     {
       id: "fees",
@@ -204,7 +226,7 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
           { icon: Building2, label: "University", value: u.name },
           { icon: BookOpen, label: "Specializations", value: subject.specializations.length },
           { icon: Layers, label: "Levels", value: levels.length },
-          { icon: GraduationCap, label: "Courses", value: <Ph>NUMBER</Ph> },
+          { icon: GraduationCap, label: "Courses", value: courses.total ? String(courses.total) : "-" },
           { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
           { icon: Calendar, label: "Next intake", value: <Ph>MONTH</Ph> },
         ]}

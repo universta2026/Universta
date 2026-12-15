@@ -109,6 +109,8 @@ def university_courses(
 def list_courses(
     country: str | None = Query(None, max_length=150),
     university: str | None = Query(None, max_length=200),
+    university_slug: str | None = Query(None, max_length=200),  # exactly one university (its page), instead of a name search
+    subject: str | None = Query(None, max_length=200),  # subject slug: courses matched to it (course_subjects)
     city: str | None = Query(None, max_length=200),
     level: str | None = Query(None, max_length=180),  # study level slug
     specialization: str | None = Query(None, max_length=200),  # specialization slug
@@ -123,6 +125,16 @@ def list_courses(
         conds.append(or_(Country.slug == country, Course.country_code == country.upper()))
     if university and university.strip():
         conds.append(University.name.ilike(f"%{like_escape(university.strip())}%", escape="\\"))
+    if university_slug:
+        conds.append(University.slug == university_slug)
+    if subject:
+        conds.append(
+            Course.id.in_(
+                select(course_subjects.c.course_id)
+                .join(Subject, Subject.id == course_subjects.c.subject_id)
+                .where(Subject.slug == subject)
+            )
+        )
     if city:
         conds.append(func.lower(University.city) == city.strip().lower())
     if level:
@@ -184,6 +196,12 @@ def get_course(course_id: uuid.UUID, db: Session = Depends(get_db)):
     lslug = db.scalar(select(level_slug_expr()).where(Course.id == c.id)) or ""
     lname = level_names(db).get(lslug) or (c.level or "")
     country_slug = db.scalar(select(Country.slug).where(Country.id == u.country_id)) if u.country_id else None
+    matched = db.scalars(
+        select(Subject)
+        .join(course_subjects, course_subjects.c.subject_id == Subject.id)
+        .where(course_subjects.c.course_id == c.id, visible(db, Subject.status))
+        .order_by(Subject.display_order, Subject.name)
+    ).all()
     return schemas.CourseOut(
         id=c.id, name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
         study_level=lname, study_level_slug=lslug,
@@ -195,6 +213,7 @@ def get_course(course_id: uuid.UUID, db: Session = Depends(get_db)):
         university_fee_text=c.university_fee_text, university_fee_audience=c.university_fee_audience,
         university_fee_basis=c.university_fee_basis, university_fee_source_url=c.university_fee_source_url,
         needs_verification=c.needs_verification, university_website=u.website, country_slug=country_slug,
+        subjects=[schemas.SubjectOut.model_validate(s) for s in matched],
         specializations=[
             schemas.CourseSpecialization(name=sp.name, slug=sp.slug, subject_name=sp.subject.name, subject_slug=sp.subject.slug)
             for sp in sorted(c.specializations, key=lambda x: x.name)

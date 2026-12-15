@@ -1,5 +1,6 @@
 "use client";
 
+import FlagSelect from "./FlagSelect";
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { ArrowLeft, Search } from "lucide-react";
 import { Flag } from "./Flag";
@@ -172,14 +173,14 @@ export default function HeroQuiz({
                   onChange={(e) => setAnswers((a) => ({ ...a, name: e.target.value }))}
                 />
                 <div className="phone-row">
-                  <select className="select" aria-label="Country code" value={iso} onChange={(e) => setIso(e.target.value)}>
-                    <option value="">Code</option>
-                    {DIAL_CODES.map((d) => (
-                      <option key={d.iso} value={d.iso} title={d.name}>
-                        {d.iso} +{d.code}
-                      </option>
-                    ))}
-                  </select>
+                  <FlagSelect
+                    compact
+                    ariaLabel="Country code"
+                    value={iso}
+                    placeholder="Code"
+                    onChange={(v) => setIso(v ?? "")}
+                    options={DIAL_CODES.map((d) => ({ value: d.iso, label: d.name, code: d.iso, hint: `+${d.code}` }))}
+                  />
                   <input className="input" type="tel" inputMode="tel" required autoComplete="tel-national" placeholder="Phone number" aria-label="Phone number" />
                 </div>
                 <input className="input" type="email" required autoComplete="email" placeholder="you@example.com" aria-label="Email address" />
