@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { realType } from "@/lib/university-type";
 import { ArrowUpRight, Award, BookOpen, MapPin, Trophy } from "lucide-react";
 import { Flag } from "./Flag";
 import Ph from "./Ph";
@@ -137,8 +138,8 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
       </div>
 
       <div className="uni-tags">
-        {u.institution_type && <span className="tag tag-cloud">{u.institution_type}</span>}
-        {u.ownership && <span className="tag tag-blue">{u.ownership}</span>}
+        {realType(u.institution_type) && <span className="tag tag-cloud">{realType(u.institution_type)}</span>}
+        {realType(u.ownership) && <span className="tag tag-blue">{realType(u.ownership)}</span>}
       </div>
 
       {/* Not in the dataset yet: placeholders until course and scholarship data are added (see DUMMY_DATA_LOG.md). */}

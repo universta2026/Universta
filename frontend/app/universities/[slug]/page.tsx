@@ -6,10 +6,11 @@ import { CountryTile } from "@/components/PlaceTile";
 import LocationRoadmap from "@/components/LocationRoadmap";
 import SubjectsGrid from "@/components/SubjectsGrid";
 import SubNav from "@/components/SubNav";
-import { CtaChip, EligibilityCard, ExpertCard, GuideCard, IntakeStrip, SideTab, StickyAsk } from "@/components/UniversityCtas";
+import { realType } from "@/lib/university-type";
+import { CtaChip, EligibilityCard, ExpertCard, GuideCard, IntakeStrip } from "@/components/UniversityCtas";
 import { UniversityListCard } from "@/components/UniversityCards";
 import { Band, DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, Section, Ticks, withHighlight } from "@/components/ui";
-import { getSubjects, getUniversities, getUniversity, getUniversityCourses, type University, type UniversityCourse } from "@/lib/api";
+import { getSubjects, getUniversities, getUniversity, getUniversityCourses, type Subject, type University, type UniversityCourse } from "@/lib/api";
 import { upcomingIntakes } from "@/components/site-config";
 import { withUtm } from "@/lib/utm";
 
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!u) return { title: "University not found | Universta" };
   return {
     title: `${u.name}${u.city ? `, ${u.city}` : ""} - ${u.country_name} | Universta`,
-    description: `${u.name} in ${placeOf(u)}.${u.institution_type ? ` ${u.institution_type}.` : ""} Location, type, students and official website.`,
+    description: `${u.name} in ${placeOf(u)}.${realType(u.institution_type) ? ` ${realType(u.institution_type)}.` : ""} Location, type, students and official website.`,
     alternates: { canonical: `/universities/${u.slug}` },
   };
 }
@@ -42,18 +43,20 @@ export default async function UniversityPage({ params }: Props) {
     : [];
 
   // Subjects this university offers (university_subjects); each opens /universities/<slug>/<subject>. [] if none or the API fails.
-  const subjects = await getSubjects(undefined, u.slug).catch(() => []);
+  const linkedSubjects = await getSubjects(undefined, u.slug).catch(() => []);
 
   // Courses table of this university and the courses matched to each subject (courses + course_subjects). Empty if none or the API fails.
   const uc = await getUniversityCourses(u.slug, 10, 5);
-  const courseName = (c: UniversityCourse) =>
-    c.course_url ? (
-      <a key={c.id} href={withUtm(c.course_url)} target="_blank" rel="noopener noreferrer">
-        {c.name}
-      </a>
-    ) : (
-      c.name
-    );
+  // Each course opens its own page (/courses/<id>); the university's official page is linked from there.
+  const courseName = (c: UniversityCourse) => (
+    <Link key={c.id} href={`/courses/${c.id}`}>
+      {c.name}
+    </Link>
+  );
+  // Subjects: the ones linked to the university; when none are linked yet, the subjects its own courses are matched to.
+  const subjects: Subject[] =
+    linkedSubjects.length > 0 ? linkedSubjects : uc.subjects.map((x) => ({ ...x.subject, specializations: [] }));
+  const courseCounts = Object.fromEntries(uc.subjects.map((x) => [x.subject.slug, x.total]));
   const allCoursesHref = `/courses?university=${encodeURIComponent(u.name)}`;
 
   const flag = u.country_code.length === 2 ? u.country_code : null;
@@ -63,9 +66,9 @@ export default async function UniversityPage({ params }: Props) {
     ["Full name", u.name],
     ["Name in local language", u.name_local],
     ["Also known as", u.acronym],
-    ["Type", u.institution_type],
+    ["Type", realType(u.institution_type)],
     ["Category / level", u.official_category],
-    ["Public / private", u.ownership],
+    ["Public / private", realType(u.ownership)],
     ["Founded", u.founded_year],
   ]);
 
@@ -81,13 +84,13 @@ export default async function UniversityPage({ params }: Props) {
       q: `Where is ${u.name}?`,
       a: `${u.name} is in ${placeOf(u)}.${u.other_campus_cities ? ` It also has campuses in ${u.other_campus_cities}.` : ""}`,
     },
-    ...(u.institution_type || u.ownership
+    ...(realType(u.institution_type) || realType(u.ownership)
       ? [
           {
             q: `Is ${u.name} a public or private university?`,
-            a: u.ownership
-              ? `${u.name} is a ${u.ownership.toLowerCase()} ${(u.institution_type ?? "institution").toLowerCase()}.`
-              : `${u.name} is classed as: ${u.institution_type}.`,
+            a: realType(u.ownership)
+              ? `${u.name} is a ${realType(u.ownership)!.toLowerCase()} ${(realType(u.institution_type) ?? "institution").toLowerCase()}.`
+              : `${u.name} is classed as: ${realType(u.institution_type)}.`,
           },
         ]
       : []),
@@ -148,7 +151,7 @@ export default async function UniversityPage({ params }: Props) {
         lead={placeOf(u)}
         destination={u.country_slug ? u.country_name : undefined}
         facts={[
-          { icon: Building2, label: "Type", value: u.ownership ?? u.institution_type ?? "-" },
+          { icon: Building2, label: "Type", value: realType(u.ownership) ?? realType(u.institution_type) ?? "-" },
           { icon: Award, label: "Scholarships", value: <Ph>N</Ph> },
           { icon: Trophy, label: "World rank", value: <Ph>RANK</Ph> },
           { icon: Medal, label: "QS rank", value: <Ph>RANK</Ph> },
@@ -178,10 +181,13 @@ export default async function UniversityPage({ params }: Props) {
           </Section>
         </Band>
 
+        {/* The "we are still adding subjects" note shows only for a university with no subjects AND no courses. */}
+        {(subjects.length > 0 || uc.total === 0) && (
         <Band>
           <Section id="subjects" title={`Subjects at ${u.name}`}>
             <SubjectsGrid
               subjects={subjects}
+              counts={courseCounts}
               limit={6}
               hrefBase={`/universities/${u.slug}`}
               searchPlaceholder="Search a subject or specialization"
@@ -190,7 +196,7 @@ export default async function UniversityPage({ params }: Props) {
             {subjects.length > 6 && (
               <div className="band-foot">
                 <Link className="btn-flow" href={`/universities/${u.slug}/subjects`}>
-                  View all
+                  View all subjects
                   <ArrowRight className="ico" aria-hidden />
                 </Link>
               </div>
@@ -221,6 +227,7 @@ export default async function UniversityPage({ params }: Props) {
             )}
           </Section>
         </Band>
+        )}
 
         <Band>
           <Section id="courses" title={`Courses at ${u.name}`} intro="Programmes by level, with duration and fee.">
@@ -384,8 +391,6 @@ export default async function UniversityPage({ params }: Props) {
       />
 
       <LeadBand about={u.name} />
-      <StickyAsk uni={u.name} />
-      <SideTab />
     </main>
   );
 }

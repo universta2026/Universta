@@ -16,6 +16,7 @@ from app.models.models import (
     University,
     university_subjects,
 )
+from app.routers.universities import offered_subjects
 from app.schemas import schemas
 from app.db.visibility import visible
 
@@ -137,10 +138,11 @@ def list_subjects(country: str | None = None, university: str | None = None, db:
     """
     query = select(Subject).where(visible(db, Subject.status))
     if university:
+        off = offered_subjects()
         query = query.where(
             Subject.id.in_(
-                select(university_subjects.c.subject_id)
-                .join(University, University.id == university_subjects.c.university_id)
+                select(off.c.subject_id)
+                .join(University, University.id == off.c.university_id)
                 .where(University.slug == university, visible(db, University.status))
             )
         )

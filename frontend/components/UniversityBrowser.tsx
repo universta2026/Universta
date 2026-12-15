@@ -5,6 +5,7 @@ import { Search } from "lucide-react";
 import { searchUniversities, type UniversitySearch } from "@/app/universities/actions";
 import type { UniversityCard, UniversityFacets, UniversityQuery } from "@/lib/api";
 import { BandSection } from "./CountryBlocks";
+import FlagSelect from "./FlagSelect";
 import { UniversityListCard } from "./UniversityCards";
 
 export type BrowserCopy = {
@@ -151,7 +152,16 @@ export default function UniversityBrowser({
                 {!fixed && (
                   <>
                     <Select id="uf-continent" label="Continent" value={query.continent} all="All continents" options={facets?.continents} onChange={(v) => update({ continent: v })} />
-                    <Select id="uf-country" label="Country" value={query.country} all="All countries" options={facets?.countries} onChange={(v) => update({ country: v })} />
+                    <div className="field">
+                      <label htmlFor="uf-country">Country</label>
+                      <FlagSelect
+                        id="uf-country"
+                        value={query.country}
+                        allLabel="All countries"
+                        options={(facets?.countries ?? []).map((o) => ({ value: o.value, label: o.label, code: o.code, count: o.count }))}
+                        onChange={(v) => update({ country: v })}
+                      />
+                    </div>
                   </>
                 )}
                 <div className="field">

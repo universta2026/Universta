@@ -3,7 +3,7 @@ from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from app.db.database import get_db
-from app.models.models import Country, Subject, University, university_subjects
+from app.models.models import Country, Course, Subject, University, course_subjects, university_subjects
 from app.schemas import schemas
 from app.db.visibility import visible
 
@@ -81,14 +81,27 @@ def published_filters(
     if international:  # the dataset lists international students for it
         conds.append(University.international_students > 0)
     if subject:  # a subject slug: universities linked to it in university_subjects
+        off = offered_subjects()
         conds.append(
             University.id.in_(
-                select(university_subjects.c.university_id)
-                .join(Subject, Subject.id == university_subjects.c.subject_id)
-                .where(Subject.slug == subject)
+                select(off.c.university_id).join(Subject, Subject.id == off.c.subject_id).where(Subject.slug == subject)
             )
         )
     return conds
+
+
+def offered_subjects():
+    """(university_id, subject_id) pairs a university offers: the ones linked in university_subjects PLUS every subject
+    one of its courses is matched to (course_subjects). A university whose courses were loaded but never linked by hand
+    therefore still shows its subjects, and the subject pages of it open."""
+    linked = select(university_subjects.c.university_id.label("university_id"), university_subjects.c.subject_id.label("subject_id"))
+    from_courses = (
+        select(Course.university_id.label("university_id"), course_subjects.c.subject_id.label("subject_id"))
+        .select_from(course_subjects)
+        .join(Course, Course.id == course_subjects.c.course_id)
+        .where(Course.status == "published")
+    )
+    return linked.union(from_courses).subquery("offered_subjects")
 
 
 def university_query(*columns):

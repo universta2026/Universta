@@ -157,6 +157,8 @@ export type StudyLevel = {
   slug: string;
   description: string | null;
   duration: string | null;
+  entry_label?: string | null;
+  requirements?: string[] | null;
 };
 
 // One item of the extra content on the subject page (rows of subject_sections in Directus).
@@ -428,6 +430,8 @@ export type CoursePage = { items: CourseCard[]; total: number; page: number; pag
 export type CourseQuery = {
   country?: string; // country slug or code
   university?: string; // part of the name
+  university_slug?: string; // exactly one university
+  subject?: string; // subject slug
   city?: string;
   level?: string; // study level slug
   specialization?: string; // specialization slug
@@ -473,6 +477,38 @@ export async function getCourses(query: CourseQuery = {}): Promise<CoursePage> {
   } catch {
     return EMPTY_COURSES;
   }
+}
+
+export type CourseDetail = CourseCard & {
+  name_en: string | null;
+  study_mode: string | null;
+  language_of_instruction: string | null;
+  start_dates: string | null;
+  credits: string | null;
+  entry_requirements: string | null;
+  application_deadline: string | null;
+  source_page_url: string | null;
+  fee_status: string | null;
+  course_fee_text: string | null;
+  course_fee_audience: string | null;
+  course_fee_source_url: string | null;
+  university_fee_text: string | null;
+  university_fee_audience: string | null;
+  university_fee_basis: string | null;
+  university_fee_source_url: string | null;
+  needs_verification: boolean;
+  university_website: string | null;
+  country_slug: string | null;
+  specializations: { name: string; slug: string; subject_name: string; subject_slug: string }[];
+  subjects?: { id: string; name: string; slug: string; icon_key: string | null }[]; // optional: older API versions do not send it
+};
+
+// One course for /courses/<id>. null = not found (or not published).
+export async function getCourse(id: string): Promise<CourseDetail | null> {
+  const res = await get(`/courses/${encodeURIComponent(id)}`);
+  if (res.status === 404 || res.status === 422) return null;
+  if (!res.ok) throw new Error(`GET /courses/${id} failed with status ${res.status}`);
+  return res.json();
 }
 
 export async function getUniversityFilters(continent?: string): Promise<UniversityFacets | null> {

@@ -5,6 +5,7 @@ import { searchCourses, type CourseSearch } from "@/app/courses/actions";
 import type { CourseQuery, FacetCount, StudyLevel, Subject } from "@/lib/api";
 import { INTAKE_MONTHS } from "@/lib/intakes";
 import { BandSection } from "./CountryBlocks";
+import FlagSelect from "./FlagSelect";
 import { CourseListCard } from "./CourseCards";
 import { Pager } from "./UniversityBrowser";
 
@@ -100,13 +101,16 @@ export default function CourseBrowser({
                   scrollToResults();
                 }}
               >
-                <Pick id="cf-country" label="Country" value={query.country} all="All countries" onChange={(v) => update({ country: v })}>
-                  {countries.map((c) => (
-                    <option key={c.value} value={c.value}>
-                      {c.label}
-                    </option>
-                  ))}
-                </Pick>
+                <div className="field">
+                  <label htmlFor="cf-country">Country</label>
+                  <FlagSelect
+                    id="cf-country"
+                    value={query.country}
+                    allLabel="All countries"
+                    options={countries.map((c) => ({ value: c.value, label: c.label, code: c.code }))}
+                    onChange={(v) => update({ country: v })}
+                  />
+                </div>
                 <div className="field">
                   <label htmlFor="cf-university">University</label>
                   <input

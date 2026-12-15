@@ -3,6 +3,8 @@
 import { useEffect, useId, useState, type FormEvent } from "react";
 import { Check } from "lucide-react";
 import Ph from "./Ph";
+import FlagSelect from "./FlagSelect";
+import { codeForName } from "@/lib/flags";
 import SubjectPicker, { type SubjectGroup } from "./SubjectPicker";
 import { DIAL_CODES, detectCountry } from "./phone-codes";
 import { FORM_LEVELS, LEAD_DESTINATIONS } from "./site-config";
@@ -24,6 +26,7 @@ export default function LeadForm({ context, cta = "Get free advice" }: { context
   const uid = useId();
   const [done, setDone] = useState(false);
   const [iso, setIso] = useState("");
+  const [dest, setDest] = useState("");
 
   // Pick the country code from the visitor's location (time zone / browser language).
   useEffect(() => {
@@ -65,14 +68,14 @@ export default function LeadForm({ context, cta = "Get free advice" }: { context
       <div className="field">
         <label htmlFor={`${uid}-phone`}>Phone number</label>
         <div className="phone-row">
-          <select className="select" aria-label="Country code" value={iso} onChange={(e) => setIso(e.target.value)}>
-            <option value="">Code</option>
-            {DIAL_CODES.map((d) => (
-              <option key={d.iso} value={d.iso} title={d.name}>
-                {d.iso} +{d.code}
-              </option>
-            ))}
-          </select>
+          <FlagSelect
+            compact
+            ariaLabel="Country code"
+            value={iso}
+            placeholder="Code"
+            onChange={(v) => setIso(v ?? "")}
+            options={DIAL_CODES.map((d) => ({ value: d.iso, label: d.name, code: d.iso, hint: `+${d.code}` }))}
+          />
           <input
             id={`${uid}-phone`}
             className="input"
@@ -92,13 +95,16 @@ export default function LeadForm({ context, cta = "Get free advice" }: { context
 
       <div className="field">
         <label htmlFor={`${uid}-dest`}>Desired study destination</label>
-        <select id={`${uid}-dest`} className="select" defaultValue="">
-          <option value="">Select destination</option>
-          <option>Not sure yet</option>
-          {destinationOptions.map((c) => (
-            <option key={c}>{c}</option>
-          ))}
-        </select>
+        <FlagSelect
+          id={`${uid}-dest`}
+          value={dest}
+          allLabel="Select destination"
+          onChange={(v) => setDest(v ?? "")}
+          options={[
+            { value: "Not sure yet", label: "Not sure yet" },
+            ...destinationOptions.map((c) => ({ value: c, label: c, code: codeForName(c) })),
+          ]}
+        />
       </div>
 
       <div className="field">

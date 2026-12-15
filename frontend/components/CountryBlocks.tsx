@@ -73,6 +73,17 @@ const VIEW_ALL: Record<string, string> = {
   destinations: "study-abroad",
 };
 
+// What the "View all" button lists, so it reads "View all universities", "View all subjects" ...
+const VIEW_ALL_NOUN: Record<string, string> = {
+  subjects: "subjects",
+  courses: "courses",
+  universities: "universities",
+  scholarships: "scholarships",
+  exams: "exams",
+  visa: "visa guides",
+  destinations: "destinations",
+};
+
 function viewAllHref(id: string): string | null {
   const key = VIEW_ALL[id];
   const item = key ? NAV.find((n) => n.key === key) : undefined;
@@ -117,7 +128,7 @@ export function BandSection({
       {all && (
         <div className="band-foot">
           <Link className="btn-flow" href={all}>
-            View all
+            {`View all ${VIEW_ALL_NOUN[id] ?? title.toLowerCase()}`}
             <ArrowRight className="ico" aria-hidden />
           </Link>
         </div>
