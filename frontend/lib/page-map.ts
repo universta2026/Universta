@@ -3,13 +3,14 @@
 export const SAMPLE = {
   country: "australia",
   home: "india",
-  university: "the-university-of-melbourne",
-  subject: "engineering",
-  spec: "civil-engineering",
-  level: "bachelors",
+  university: "vit-victorian-institute-of-technology", // fully mapped to live data (598 courses)
+  subject: "business-management",
+  spec: "finance-business-management",
+  level: "mba",
+  course: "bachelor-of-business-vit-victorian-institute-of-technology", // a VIT course
 };
 
-const { country: c, home: h, university: u, subject: s, spec: sp, level: l } = SAMPLE;
+const { country: c, home: h, university: u, subject: s, spec: sp, level: l, course: co } = SAMPLE;
 const uni = `/universities/${u}`;
 const cUni = `/study-abroad/${c}/universities/${u}`;
 
@@ -45,6 +46,14 @@ export const PAGE_MAP: MapGroup[] = [
     ],
   },
   {
+    group: "Courses",
+    pages: [
+      { name: "Courses", path: "/courses" },
+      { name: "Courses of one university", path: `/courses?university=VIT` },
+      { name: "Course", path: `/courses/${co}` },
+    ],
+  },
+  {
     group: "Subjects",
     pages: [
       { name: "Subjects", path: "/subjects" },
@@ -68,6 +77,8 @@ export const PAGE_MAP: MapGroup[] = [
     pages: [
       { name: "Universities", path: "/universities" },
       { name: "University", path: uni },
+      { name: "University + Courses", path: `${uni}/courses` },
+      { name: "University + Courses + Study level", path: `${uni}/courses/${l}` },
       { name: "University + Subjects", path: `${uni}/subjects` },
       { name: "University + Subject", path: `${uni}/${s}` },
       { name: "University + Subject + Level", path: `${uni}/${s}/${l}` },
@@ -93,6 +104,8 @@ export const PAGE_MAP: MapGroup[] = [
       { name: "Country + University + Subjects + Home country", path: `${cUni}/subjects/international-students/${h}` },
       { name: "Country + University + Subject + International students", path: `${cUni}/${s}/international-students` },
       { name: "Country + University + Subject + Home country", path: `${cUni}/${s}/international-students/${h}` },
+      { name: "Country + University + Courses", path: `${cUni}/courses` },
+      { name: "Country + University + Courses + Study level", path: `${cUni}/courses/${l}` },
       { name: "Country + University + Specialization or Level", path: `${cUni}/${s}/${sp}` },
       { name: "Country + University + Specialization or Level + International students", path: `${cUni}/${s}/${sp}/international-students` },
       { name: "Country + University + Specialization or Level + Home country", path: `${cUni}/${s}/${sp}/international-students/${h}` },

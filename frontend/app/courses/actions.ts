@@ -11,8 +11,10 @@ const clean = (v: unknown, max = 120) => (typeof v === "string" ? v.trim().slice
 // A server action, so the browser never needs the API address.
 export async function searchCourses(input: CourseQuery): Promise<CourseSearch> {
   const q: CourseQuery = {
+    q: clean(input?.q, 200),
     country: clean(input?.country, 150),
     university: clean(input?.university),
+    university_slug: clean(input?.university_slug, 200),
     city: clean(input?.city, 200),
     level: clean(input?.level, 180),
     specialization: clean(input?.specialization, 200),

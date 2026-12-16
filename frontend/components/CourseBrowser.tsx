@@ -10,8 +10,8 @@ import { CourseListCard } from "./CourseCards";
 import { Pager } from "./UniversityBrowser";
 
 const PAGE_SIZE = 24;
-const FILTER_KEYS = ["country", "university", "city", "level", "specialization", "intake"] as const;
-const NO_FILTERS: CourseQuery = { country: undefined, university: undefined, city: undefined, level: undefined, specialization: undefined, intake: undefined };
+const FILTER_KEYS = ["q", "country", "university", "city", "level", "specialization", "intake"] as const;
+const NO_FILTERS: CourseQuery = { q: undefined, country: undefined, university: undefined, city: undefined, level: undefined, specialization: undefined, intake: undefined };
 const num = (n: number) => n.toLocaleString("en-US");
 
 export type CourseCopy = { searchTitle: string; searchIntro: string; listTitle: string; filteredTitle: string; empty: string; emptyFiltered: string };
@@ -101,6 +101,18 @@ export default function CourseBrowser({
                   scrollToResults();
                 }}
               >
+                <div className="field" style={{ gridColumn: "1 / -1" }}>
+                  <label htmlFor="cf-q">Course name</label>
+                  <input
+                    id="cf-q"
+                    className="input"
+                    type="search"
+                    value={query.q ?? ""}
+                    onChange={(e) => update({ q: e.target.value }, { wait: true })}
+                    placeholder="Search a course, e.g. Bachelor of Business, Diploma of IT"
+                    autoComplete="off"
+                  />
+                </div>
                 <div className="field">
                   <label htmlFor="cf-country">Country</label>
                   <FlagSelect

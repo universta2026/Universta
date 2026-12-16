@@ -7,7 +7,7 @@ import { CountryTile } from "@/components/PlaceTile";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
 import CountryItems from "@/components/CountryItems";
-import { CheckCards, FactGrid, FeeCard, MonthCards, NumberedCards, Panel } from "@/components/CoursePanels";
+import { CheckCards, FactGrid, FeeCard, FeeCta, MonthCards, NumberedCards, Panel } from "@/components/CoursePanels";
 import { courseHref } from "@/lib/course-link";
 import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import { getCourse, getCourses, getCountrySections, getStudyLevels, getSubjects, type CountrySections, type CourseDetail, type SectionItem } from "@/lib/api";
@@ -181,6 +181,7 @@ export default async function CourseView({ id, country }: { id: string; country?
                   source={link(c.university_fee_source_url, "University fee page")}
                 />
               )}
+              {!(c.course_fee_text && c.university_fee_text) && <FeeCta course={c.name} university={c.university_name} />}
             </div>
           ) : (
             nothing(`The university has not published a fee for this course yet. Ask our experts for the current ${c.country_name} figure.`)
@@ -224,43 +225,21 @@ export default async function CourseView({ id, country }: { id: string; country?
         </>
       ),
     },
-    {
-      id: "levels",
-      title: "Study levels",
-      intro: main ? `${main.name} at ${c.university_name}: the level of this course and the other courses on offer.` : undefined,
-      children: (
-        <>
-          {level ? (
-            <div className="card fact-card">
-              <span className="ico-tile">
-                <GraduationCap className="ico" aria-hidden />
-              </span>
-              <div className="fact-card-body">
-                {level.duration && <span className="caption">Usual length: {level.duration}</span>}
-                <strong>{level.name}</strong>
-                {level.description && <span className="muted small">{level.description.replace(/<[^>]+>/g, "")}</span>}
-                {main && (
-                  <Link className="link-arrow mt-2" href={`${uni}/${main.slug}/${level.slug}`}>
-                    All {level.name} options in {main.name}
-                  </Link>
-                )}
-              </div>
-            </div>
-          ) : (
-            nothing(`This course has no standard study level yet${c.study_level ? ` (the university calls it "${c.study_level}")` : ""}.`)
-          )}
-          {others.length > 0 && (
-            <div className="mt-8">
-              <h3 className="card-title course-block-title">More {main?.name} courses at {c.university_name}</h3>
+    ...(others.length > 0
+      ? [
+          {
+            id: "more-courses",
+            title: `More ${main?.name ?? ""} courses at ${c.university_name}`.replace("  ", " "),
+            intro: undefined,
+            children: (
               <DataTable
                 head={["Course", "Level", "Duration", "Intake"]}
                 rows={others.slice(0, 8).map((o) => [<Link key={o.id} href={courseHref(o, country)}>{o.name}</Link>, o.study_level || "-", o.duration ?? "-", o.intake.length ? o.intake.join(", ") : "-"])}
               />
-            </div>
-          )}
-        </>
-      ),
-    },
+            ),
+          },
+        ]
+      : []),
     {
       id: "intakes",
       title: "Intakes and deadlines",
@@ -346,7 +325,7 @@ export default async function CourseView({ id, country }: { id: string; country?
     { id: "about", label: "About" },
     { id: "fees", label: "Fees" },
     { id: "eligibility", label: "Eligibility" },
-    { id: "levels", label: "Levels" },
+    ...(others.length > 0 ? [{ id: "more-courses", label: "More courses" }] : []),
     { id: "intakes", label: "Intakes" },
     { id: "scholarships", label: "Scholarships" },
     { id: "documents", label: "Documents" },
@@ -359,10 +338,10 @@ export default async function CourseView({ id, country }: { id: string; country?
       <DetailHero
         crumbs={[
           { label: "Home", href: "/" },
-          ...(country && c.country_slug
-            ? [{ label: "Study abroad", href: "/study-abroad" }, { label: c.country_name, href: `/study-abroad/${c.country_slug}` }]
+          { label: c.university_name, href: `/universities/${c.university_slug}` },
+          ...(c.study_level
+            ? [{ label: c.study_level, href: `/courses?university=${encodeURIComponent(c.university_name)}${c.study_level_slug ? `&level=${c.study_level_slug}` : ""}` }]
             : []),
-          { label: "Courses", href: "/courses" },
           { label: c.name },
         ]}
         tile={<CountryTile code={flag} />}

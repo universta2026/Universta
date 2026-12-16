@@ -13,6 +13,7 @@ const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v)?
 function parse(sp: Record<string, string | string[] | undefined>): CourseQuery {
   const page = Number(one(sp.page));
   return {
+    q: one(sp.q),
     country: one(sp.country),
     university: one(sp.university),
     city: one(sp.city),
