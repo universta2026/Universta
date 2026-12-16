@@ -11,7 +11,7 @@ import SubjectIcon from "@/components/SubjectIcon";
 import SubNav from "@/components/SubNav";
 import { focusName, type Focus } from "@/components/StudyAbroadFromView";
 import { DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/ui";
-import { getCourses, getSubjects } from "@/lib/api";
+import { getCourses, getCourseTotals, getStudyLevels, getSubjects } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import { plainText } from "@/lib/plain-text";
 import { focusPath, loadUniversityPage, universityCrumbs, uniBase } from "@/lib/university-page";
@@ -50,7 +50,18 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
   const about = !spec && !level && subject.about?.body ? subject.about : null;
   const description = plainText(spec?.description ?? level?.description ?? subject.description);
   const showSpecs = !spec && subject.specializations.length > 0;
-  const showLevels = !level && levels.length > 0;
+  const showLevels = !level;
+
+  // Only what this university really has courses in (courses + course_subjects / course_specializations + study level):
+  // the subject's own specializations and the study levels (including ones the subject does not list, e.g. Graduate Certificate / Diploma).
+  // When nothing is counted (university with no courses loaded) or the API did not answer, the full generic list stays.
+  const scope = { university_slug: u.slug, subject: subject.slug };
+  const candidateLevels = [...levels, ...(await getStudyLevels()).filter((l) => !levels.some((o) => o.slug === l.slug))];
+  const levelTotals = showLevels ? await getCourseTotals(candidateLevels.map((l) => ({ ...scope, specialization: spec?.slug, level: l.slug }))) : [];
+  const levelHits = candidateLevels.map((l, i) => ({ l, n: levelTotals[i] ?? null })).filter((x) => x.n === null || x.n > 0);
+  const shownLevels = levelTotals.some((n) => n) ? levelHits : candidateLevels.map((l) => ({ l, n: null as number | null }));
+  const specTotals = showSpecs ? await getCourseTotals(subject.specializations.map((sp) => ({ ...scope, specialization: sp.slug, level: level?.slug }))) : [];
+  const shownSpecs = specTotals.some((n) => n) ? subject.specializations.filter((_, i) => specTotals[i] === null || specTotals[i]! > 0) : subject.specializations;
 
   const items: BandItem[] = [
     {
@@ -77,7 +88,7 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
             intro: `Narrow your focus. Each specialization has its own modules and career paths at ${u.name}.`,
             children: (
               <SpecializationGrid
-                items={subject.specializations.map((sp) => ({
+                items={shownSpecs.map((sp) => ({
                   id: sp.id,
                   name: sp.name,
                   description: sp.description ? plainText(sp.description) : undefined,
@@ -96,10 +107,11 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
             intro: `Choose a level to see the ${short} programmes at ${u.name}.`,
             children: (
               <div className="grid g-4">
-                {levels.map((lvl) => (
+                {shownLevels.map(({ l: lvl, n }) => (
                   <Link className="card" href={`${subjectBase}/${spec ? `${spec.slug}/` : ""}${lvl.slug}`} key={lvl.id}>
                     {lvl.duration && <span className="tag">{lvl.duration}</span>}
                     <h3 className="card-title mt-4">{lvl.name} in {short}</h3>
+                    {n ? <p className="small mt-2"><strong>{n.toLocaleString("en")}</strong> course{n === 1 ? "" : "s"} at {u.name}</p> : null}
                     {lvl.description && <p className="muted small mt-2">{plainText(lvl.description)}</p>}
                     <span className="link-arrow mt-4">
                       See {lvl.name} options
@@ -225,8 +237,8 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
         lead={description || `${focus} at ${u.name}${u.city ? `, ${u.city}` : ""}: courses, fees, entry requirements and scholarships.`}
         facts={[
           { icon: Building2, label: "University", value: u.name },
-          { icon: BookOpen, label: "Specializations", value: subject.specializations.length },
-          { icon: Layers, label: "Levels", value: levels.length },
+          { icon: BookOpen, label: "Specializations", value: showSpecs ? shownSpecs.length : subject.specializations.length },
+          { icon: Layers, label: "Levels", value: showLevels ? shownLevels.length : levels.length },
           { icon: GraduationCap, label: "Courses", value: courses.total ? String(courses.total) : "-" },
           { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
           { icon: Calendar, label: "Next intake", value: <Ph>MONTH</Ph> },

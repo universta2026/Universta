@@ -14,7 +14,7 @@ import UniversityCards, { toUniversity } from "@/components/UniversityCards";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import type { CountrySections } from "@/lib/api";
 import type { LevelPageSections, SectionItem } from "@/lib/api";
-import { getCountries, getCountrySections, getInternationalStudent, getLevelSections, getSpecializationLevelSections, getSpecializationSections, getStudyAbroadContent, getSubject, getSubjects, text } from "@/lib/api";
+import { getCountries, getCountrySections, getInternationalStudent, getLevelSections, getSpecializationLevelSections, getSpecializationSections, getStudyAbroadContent, getStudyLevels, getSubject, getSubjects, text } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import SubjectIcon from "@/components/SubjectIcon";
 import { continentSlug, groupByContinent } from "@/lib/continents";
@@ -52,10 +52,13 @@ const BLOCKS: { id: keyof CountrySections; title: string; subjectTitle?: string;
 // (looked up in the subject's own data; a specialization wins on a shared slug); `level` is only set after a specialization.
 export type Focus = { subject: string; segment?: string; level?: string };
 
-export async function resolveFocus(f: Focus) {
+// `allLevels`: also accept every level of the study_levels table (university pages: a university can have courses at a level,
+// such as Graduate Certificate / Diploma, that the subject itself does not list).
+export async function resolveFocus(f: Focus, opts: { allLevels?: boolean } = {}) {
   const subject = await getSubject(f.subject);
   if (!subject) return null;
-  const levels = getLevels(subject.study_levels);
+  const own = getLevels(subject.study_levels);
+  const levels = opts.allLevels ? [...own, ...(await getStudyLevels()).filter((l) => !own.some((o) => o.slug === l.slug))] : own;
   let spec = undefined;
   let level = undefined;
   if (f.segment && f.level) {

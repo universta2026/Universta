@@ -16,7 +16,7 @@ export async function loadUniversityPage(slug: string, opts: { country?: string;
   let focus = null;
   if (opts.focus) {
     if (!offered.some((s) => s.slug === opts.focus!.subject)) return null;
-    focus = await resolveFocus(opts.focus);
+    focus = await resolveFocus(opts.focus, { allLevels: true });
     if (!focus) return null;
   }
   return { u, dest, countries, home, focus, offered };

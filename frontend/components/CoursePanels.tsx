@@ -71,6 +71,26 @@ export function FeeCard({ title, text, meta, source }: { title: string; text: st
   );
 }
 
+// Fills the empty half next to a single fee card: an offer to get the exact fee. Opens the enquiry pop-up (#advice) like every CTA.
+export function FeeCta({ course, university }: { course: string; university: string }) {
+  return (
+    <div className="card fee-card" style={{ display: "flex", flexDirection: "column", gap: 12, justifyContent: "space-between", background: "var(--blue-50, #eef4ff)" }}>
+      <div>
+        <span className="tag tag-blue">Free fee check</span>
+        <h3 className="card-title mt-4">Get the exact fee for {course}</h3>
+        <ul className="small muted mt-2" style={{ paddingLeft: 18, listStyle: "disc" }}>
+          <li>Tuition for your intake and nationality</li>
+          <li>Scholarships and fee discounts at {university}</li>
+          <li>Living costs for your city</li>
+        </ul>
+      </div>
+      <a className="btn btn-primary" href="#advice">
+        Get my fee estimate
+      </a>
+    </div>
+  );
+}
+
 // Intake months as chips-in-cards.
 export function MonthCards({ months }: { months: string[] }) {
   return (

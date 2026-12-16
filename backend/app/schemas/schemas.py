@@ -312,6 +312,7 @@ class CourseCard(BaseModel):
     name: str
     duration: str | None = None
     intake: list[str] = []  # month names read from start_dates
+    fee: str | None = None  # short fee text of the card (course fee, else the university's fee statement)
     course_url: str | None = None
     study_level: str
     study_level_slug: str

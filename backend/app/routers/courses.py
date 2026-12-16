@@ -3,7 +3,7 @@ import unicodedata
 import uuid
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import case, func, literal, or_, select
+from sqlalchemy import case, func, literal, or_, select, tuple_
 from sqlalchemy.orm import Session, selectinload
 
 from app.db.database import get_db
@@ -58,17 +58,48 @@ def _fee(c: Course) -> str | None:
     return (text[:117] + "...") if len(text) > 120 else (text or None)
 
 
-def course_slug(name: str, university_slug: str) -> str:
+def _card_fee(course_text: str | None, uni_text: str | None, uni_audience: str | None) -> str | None:
+    """Short fee for a course card: the course's own fee, else the university's international-student statement, else its first one."""
+    if (course_text or "").strip():
+        parts, aud = [p.strip() for p in course_text.split("||")], []
+    else:
+        parts, aud = [p.strip() for p in (uni_text or "").split("||")], [a.strip().lower() for a in (uni_audience or "").split("||")]
+    parts = [p for p in parts if p]
+    if not parts:
+        return None
+    pick = next((p for i, p in enumerate(parts) if i < len(aud) and "international" in aud[i]), parts[0])
+    return (pick[:87].rstrip() + "...") if len(pick) > 90 else pick
+
+
+def course_slug(name: str, university_slug: str, course_id: uuid.UUID | None = None) -> str:
     """Address of a course page: the course name, then the university ("bachelor-of-nursing-southern-cross-university").
-    Course names repeat across universities, so the university slug is part of it. Computed, not stored: nothing to migrate."""
+    Course names repeat across universities, so the university slug is part of it. Computed, not stored: nothing to migrate.
+    When one university lists the same name more than once (other level / page), pass course_id: the first 8 characters of
+    the id go after the name so every course keeps its own address."""
     ascii_name = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode()
     words = re.sub(r"[^a-z0-9]+", "-", ascii_name.lower()).strip("-")[:120].strip("-")
+    if course_id is not None:
+        words = f"{words}-{str(course_id)[:8]}" if words else str(course_id)[:8]
     return f"{words}-{university_slug}" if words else university_slug
 
 
-def _row(c: Course, university_slug: str = "") -> schemas.UniversityCourse:
+def repeated_names(db: Session, pairs) -> set[tuple]:
+    """Of these (university_id, course name) pairs, the ones that more than one course row has."""
+    pairs = list(set(pairs))
+    if not pairs:
+        return set()
+    return {(r[0], r[1]) for r in db.execute(
+        select(Course.university_id, Course.name).where(tuple_(Course.university_id, Course.name).in_(pairs))
+        .group_by(Course.university_id, Course.name).having(func.count() > 1))}
+
+
+def slug_of(c: Course, university_slug: str, repeated: set[tuple]) -> str:
+    return course_slug(c.name, university_slug, c.id if (c.university_id, c.name) in repeated else None)
+
+
+def _row(c: Course, university_slug: str = "", repeated: set[tuple] = frozenset()) -> schemas.UniversityCourse:
     return schemas.UniversityCourse(
-        id=c.id, slug=course_slug(c.name, university_slug) if university_slug else "", name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
+        id=c.id, slug=slug_of(c, university_slug, repeated) if university_slug else "", name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
         fee=_fee(c), course_url=c.course_url,
     )
 
@@ -102,12 +133,14 @@ def university_courses(
     for subject, course in pairs:
         grouped.setdefault(subject.id, (subject, []))[1].append(course)
 
+    shown = list(top) + [c for _, cs in grouped.values() for c in cs[:per_subject]]
+    rep_names = repeated_names(db, ((c.university_id, c.name) for c in shown))
     return schemas.UniversityCourses(
         total=total,
-        courses=[_row(c, slug) for c in top],
+        courses=[_row(c, slug, rep_names) for c in top],
         subjects=[
             schemas.UniversitySubjectCourses(
-                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c, slug) for c in cs[:per_subject]]
+                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c, slug, rep_names) for c in cs[:per_subject]]
             )
             for s, cs in grouped.values()
         ],
@@ -116,6 +149,7 @@ def university_courses(
 
 @router.get("/courses", response_model=schemas.CoursePage)
 def list_courses(
+    q: str | None = Query(None, max_length=200),  # course name search: every word must appear in the name
     country: str | None = Query(None, max_length=150),
     university: str | None = Query(None, max_length=200),
     university_slug: str | None = Query(None, max_length=200),  # exactly one university (its page), instead of a name search
@@ -130,6 +164,8 @@ def list_courses(
     db: Session = Depends(get_db),
 ):
     conds = [visible(db, Course.status), visible(db, University.status)]
+    for word in (q or "").split()[:8]:
+        conds.append(Course.name.ilike(f"%{like_escape(word)}%", escape="\\"))
     if country:
         conds.append(or_(Country.slug == country, Course.country_code == country.upper()))
     if university and university.strip():
@@ -164,7 +200,8 @@ def list_courses(
     order = [University.name, Course.name] if sort == "university" else [Course.name, University.name]
     rows = db.execute(
         select(
-            Course.id, Course.name, Course.duration, Course.start_dates, Course.course_url, Course.level, level_slug_expr().label("level_slug"),
+            Course.id, Course.university_id, Course.name, Course.duration, Course.start_dates, Course.course_url, Course.level, level_slug_expr().label("level_slug"),
+            Course.course_fee_text, Course.university_fee_text, Course.university_fee_audience,
             University.name.label("university_name"), University.slug.label("university_slug"),
             University.country_name, University.country_code, University.city,
         )
@@ -178,13 +215,14 @@ def list_courses(
     ).mappings().all()
 
     names = level_names(db)
+    rep_names = repeated_names(db, ((r["university_id"], r["name"]) for r in rows))
     items = []
     for r in rows:
         lslug = r["level_slug"] or ""
         items.append(
             schemas.CourseCard(
-                id=r["id"], slug=course_slug(r["name"], r["university_slug"]), name=r["name"], duration=r["duration"], intake=intake_months(r["start_dates"]),
-                course_url=r["course_url"], study_level=names.get(lslug) or (r["level"] or ""), study_level_slug=lslug,
+                id=r["id"], slug=course_slug(r["name"], r["university_slug"], r["id"] if (r["university_id"], r["name"]) in rep_names else None), name=r["name"], duration=r["duration"], intake=intake_months(r["start_dates"]),
+                fee=_card_fee(r["course_fee_text"], r["university_fee_text"], r["university_fee_audience"]), course_url=r["course_url"], study_level=names.get(lslug) or (r["level"] or ""), study_level_slug=lslug,
                 university_name=r["university_name"], university_slug=r["university_slug"],
                 country_name=r["country_name"], country_code=r["country_code"], city=r["city"],
             )
@@ -203,8 +241,9 @@ def get_course(course_ref: str, db: Session = Depends(get_db)):
         ref = course_ref.strip().lower()
         unis = db.scalars(select(University).where(literal(ref).like(func.concat("%-", University.slug)), visible(db, University.status))).all()
         for u in sorted(unis, key=lambda x: len(x.slug), reverse=True):  # the longest university slug that fits
+            rep_names = repeated_names(db, [(u.id, n) for n in db.scalars(select(Course.name).where(Course.university_id == u.id).group_by(Course.name).having(func.count() > 1))])
             for cand in db.scalars(select(Course).where(Course.university_id == u.id, visible(db, Course.status)).order_by(Course.id).options(*opts)):
-                if course_slug(cand.name, u.slug) == ref:
+                if slug_of(cand, u.slug, rep_names) == ref:
                     c = cand
                     break
             if c:
@@ -222,7 +261,7 @@ def get_course(course_ref: str, db: Session = Depends(get_db)):
         .order_by(Subject.display_order, Subject.name)
     ).all()
     return schemas.CourseOut(
-        id=c.id, slug=course_slug(c.name, u.slug), name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
+        id=c.id, slug=slug_of(c, u.slug, repeated_names(db, [(u.id, c.name)])), name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
         study_level=lname, study_level_slug=lslug,
         university_name=u.name, university_slug=u.slug, country_name=u.country_name, country_code=u.country_code, city=u.city,
         name_en=c.name_en, study_mode=c.study_mode, language_of_instruction=c.language_of_instruction, start_dates=c.start_dates,

@@ -8,10 +8,11 @@ import LocationRoadmap from "@/components/LocationRoadmap";
 import SubjectsGrid from "@/components/SubjectsGrid";
 import SubNav from "@/components/SubNav";
 import { realType } from "@/lib/university-type";
+import UniversityLevels from "@/components/UniversityLevels";
 import { CtaChip, EligibilityCard, ExpertCard, GuideCard, IntakeStrip } from "@/components/UniversityCtas";
 import { UniversityListCard } from "@/components/UniversityCards";
 import { Band, DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, Section, Ticks, withHighlight } from "@/components/ui";
-import { getSubjects, getUniversities, getUniversity, getUniversityCourses, type Subject, type University, type UniversityCourse } from "@/lib/api";
+import { getCourse, getSubjects, getUniversities, getUniversity, getUniversityCourses, type Subject, type University, type UniversityCourse } from "@/lib/api";
 import { upcomingIntakes } from "@/components/site-config";
 import { withUtm } from "@/lib/utm";
 
@@ -48,6 +49,17 @@ export default async function UniversityPage({ params }: Props) {
 
   // Courses table of this university and the courses matched to each subject (courses + course_subjects). Empty if none or the API fails.
   const uc = await getUniversityCourses(u.slug, 10, 5);
+  // Fee statements of the university (course_fee_text / university_fee_text on its courses, "||"-separated, one audience each).
+  const feeSource = uc.courses.find((c) => c.fee);
+  const feeDetail = feeSource ? await getCourse(feeSource.id).catch(() => null) : null;
+  const feeLines = (() => {
+    const texts = (feeDetail?.course_fee_text || feeDetail?.university_fee_text || "").split("||").map((t) => t.trim());
+    const aud = (feeDetail?.university_fee_audience || feeDetail?.course_fee_audience || "").split("||").map((t) => t.trim());
+    return texts
+      .map((t, i) => ({ t: t.replace(/â€“|â€”|�/g, "–"), a: aud[i] || aud[0] || "" }))
+      .filter((x) => x.t)
+      .sort((x, y) => Number(/international/i.test(y.a)) - Number(/international/i.test(x.a)));
+  })();
   // Each course opens its own page (/courses/<id>); the university's official page is linked from there.
   const courseName = (c: UniversityCourse) => (
     <Link key={c.id} href={courseHref(c)}>
@@ -58,7 +70,7 @@ export default async function UniversityPage({ params }: Props) {
   const subjects: Subject[] =
     linkedSubjects.length > 0 ? linkedSubjects : uc.subjects.map((x) => ({ ...x.subject, specializations: [] }));
   const courseCounts = Object.fromEntries(uc.subjects.map((x) => [x.subject.slug, x.total]));
-  const allCoursesHref = `/courses?university=${encodeURIComponent(u.name)}`;
+  const allCoursesHref = `/universities/${u.slug}/courses`;
 
   const flag = u.country_code.length === 2 ? u.country_code : null;
   const real = (rows: [string, React.ReactNode][]) => rows.filter(([, v]) => v);
@@ -155,7 +167,7 @@ export default async function UniversityPage({ params }: Props) {
           { icon: Building2, label: "Type", value: realType(u.ownership) ?? realType(u.institution_type) ?? "-" },
           { icon: Award, label: "Scholarships", value: <Ph>N</Ph> },
           { icon: Trophy, label: "World rank", value: <Ph>RANK</Ph> },
-          { icon: Medal, label: "QS rank", value: <Ph>RANK</Ph> },
+          { icon: Medal, label: "QS rank", value: u.qs_rank ? `#${u.qs_rank}${u.qs_year ? ` (${u.qs_year})` : ""}` : <Ph>RANK</Ph> },
           { icon: Calendar, label: "Established in", value: u.founded_year ?? "-" },
           { icon: GraduationCap, label: "International students", value: number(u.international_students) ?? "-" },
           { icon: Percent, label: "Acceptance rate", value: <Ph>RATE</Ph> },
@@ -202,32 +214,16 @@ export default async function UniversityPage({ params }: Props) {
                 </Link>
               </div>
             )}
-            {uc.subjects.length > 0 && (
-              <div className="mt-8">
-                <h3 className="card-title">Courses by subject</h3>
-                {uc.subjects.map((s) => (
-                  <div className="mt-6" key={s.subject.id}>
-                    <h4>
-                      <Link href={`/universities/${u.slug}/${s.subject.slug}`}>{s.subject.name}</Link>{" "}
-                      <span className="muted small">
-                        ({s.total} course{s.total === 1 ? "" : "s"})
-                      </span>
-                    </h4>
-                    <DataTable
-                      head={["Course", "Level", "Duration"]}
-                      rows={s.courses.map((c) => [courseName(c), c.level ?? "-", c.duration ?? "-"])}
-                    />
-                    {s.total > s.courses.length && (
-                      <p className="small muted mt-2">
-                        +{s.total - s.courses.length} more in {s.subject.name}. <Link href={allCoursesHref}>See all courses</Link>
-                      </p>
-                    )}
-                  </div>
-                ))}
-              </div>
-            )}
           </Section>
         </Band>
+        )}
+
+        {uc.total > 0 && (
+          <Band>
+            <Section id="study-levels" title={`Study levels at ${u.name}`} intro="Choose a level to see all its courses.">
+              <UniversityLevels slug={u.slug} name={u.name} />
+            </Section>
+          </Band>
         )}
 
         <Band>
@@ -273,8 +269,16 @@ export default async function UniversityPage({ params }: Props) {
             <InfoTable
               head={["Fee", "Amount"]}
               rows={[
-                ["Undergraduate tuition / year", <Ph key="1">FEE</Ph>],
-                ["Postgraduate tuition / year", <Ph key="2">FEE</Ph>],
+                ...feeLines.slice(0, 6).map((f, i): [string, React.ReactNode] => [
+                  /international/i.test(f.a) ? "International students" : /domestic/i.test(f.a) ? "Domestic students" : "Tuition",
+                  <span key={i}>{f.t.length > 400 ? `${f.t.slice(0, 400)}…` : f.t}</span>,
+                ]),
+                ...(feeLines.length === 0
+                  ? ([
+                      ["Undergraduate tuition / year", <Ph key="1">FEE</Ph>],
+                      ["Postgraduate tuition / year", <Ph key="2">FEE</Ph>],
+                    ] as [string, React.ReactNode][])
+                  : []),
                 ["Application fee", <Ph key="3">FEE</Ph>],
                 ["Living costs / year (city)", <Ph key="4">COST</Ph>],
                 ["On-campus accommodation", <Ph key="5">YES / NO</Ph>],
@@ -307,10 +311,17 @@ export default async function UniversityPage({ params }: Props) {
             <InfoTable
               head={["Ranking", "Position"]}
               rows={[
-                ["QS World University Rankings", <Ph key="1">RANK</Ph>],
+                ["QS World University Rankings", u.qs_rank ? `#${u.qs_rank}${u.qs_year ? ` (QS ${u.qs_year})` : ""}` : <Ph key="1">RANK</Ph>],
                 ["Times Higher Education", <Ph key="2">RANK</Ph>],
                 ["National ranking", <Ph key="3">RANK</Ph>],
-                ["Accreditation", <Ph key="4">ACCREDITING BODY</Ph>],
+                [
+                  "Accreditation",
+                  u.official_register_id || u.international_students_status ? (
+                    [u.official_register_id && `Register ID ${u.official_register_id}`, u.international_students_status].filter(Boolean).join(". ")
+                  ) : (
+                    <Ph key="4">ACCREDITING BODY</Ph>
+                  ),
+                ],
               ]}
             />
           </Section>

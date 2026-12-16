@@ -4744,6 +4744,9 @@ a.ucta-pill:hover {
 .subj-card-head { display: flex; align-items: center; gap: 14px; }
 .subj-card-title { min-width: 0; flex: 1; }
 .subj-card-title .card-title a { color: inherit; }
+/* the whole card opens the subject; the specialization tags stay clickable on top of it */
+.subj-card .stretched::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.subj-card .above { position: relative; z-index: 1; }
 .subj-card-meta { margin: 4px 0 0; font-size: 13px; color: var(--slate-600, #4a5068); }
 .subj-card-desc {
   margin: 0; font-size: 14px; line-height: 1.55; color: var(--slate-600, #4a5068);

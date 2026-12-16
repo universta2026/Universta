@@ -416,6 +416,7 @@ export type CourseCard = {
   name: string;
   duration: string | null;
   intake: string[]; // month names
+  fee?: string | null; // short fee text; absent on older API versions
   course_url: string | null;
   study_level: string;
   study_level_slug: string;
@@ -429,6 +430,7 @@ export type CoursePage = { items: CourseCard[]; total: number; page: number; pag
 
 // Filters of the list, the same names as the query string of /courses and of the API.
 export type CourseQuery = {
+  q?: string; // words of the course name
   country?: string; // country slug or code
   university?: string; // part of the name
   university_slug?: string; // exactly one university
@@ -465,6 +467,30 @@ export async function getUniversityCourses(slug: string, limit = 10, perSubject 
   } catch {
     return empty;
   }
+}
+
+// Number of courses matching a filter, or null when the API did not answer (5 tries). Callers keep an item visible on null,
+// so a network blip never hides a level or specialization that does have courses.
+export async function getCourseTotal(query: CourseQuery): Promise<number | null> {
+  const params = new URLSearchParams();
+  for (const [k, v] of Object.entries({ ...query, page_size: 1 })) if (v !== undefined && v !== "") params.set(k, String(v));
+  for (let i = 0; i < 5; i++) {
+    try {
+      const res = await get(`/courses?${params}`);
+      if (res.ok) return ((await res.json()) as CoursePage).total;
+    } catch {
+      /* try again */
+    }
+    await new Promise((r) => setTimeout(r, 300 * (i + 1)));
+  }
+  return null;
+}
+
+// getCourseTotal for many filters, a few at a time (a burst of dozens of requests overloads a tunnelled API).
+export async function getCourseTotals(queries: CourseQuery[], batch = 6): Promise<(number | null)[]> {
+  const out: (number | null)[] = [];
+  for (let i = 0; i < queries.length; i += batch) out.push(...(await Promise.all(queries.slice(i, i + batch).map(getCourseTotal))));
+  return out;
 }
 
 const EMPTY_COURSES: CoursePage = { items: [], total: 0, page: 1, page_size: 24, pages: 1 };

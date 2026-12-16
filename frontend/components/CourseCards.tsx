@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { courseHref } from "@/lib/course-link";
-import { ArrowUpRight, CalendarDays, Clock } from "lucide-react";
+import { ArrowUpRight, Clock, Wallet } from "lucide-react";
 import { initials } from "./UniversityCards";
 import type { CourseCard } from "@/lib/api";
 
@@ -35,9 +35,11 @@ export function CourseListCard({ c }: { c: CourseCard }) {
         </div>
         <div>
           <dt>
-            <CalendarDays className="ico" aria-hidden /> Intake
+            <Wallet className="ico" aria-hidden /> Fees
           </dt>
-          <dd>{c.intake.length ? c.intake.join(", ") : "-"}</dd>
+          <dd title={c.fee ?? undefined} style={{ display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
+            {c.fee ?? "-"}
+          </dd>
         </div>
       </dl>
 
