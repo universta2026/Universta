@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { courseHref } from "@/lib/course-link";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, Award, BookOpen, Building2, Calendar, Globe, GraduationCap, Landmark, Medal, Percent, Trophy } from "lucide-react";
@@ -49,7 +50,7 @@ export default async function UniversityPage({ params }: Props) {
   const uc = await getUniversityCourses(u.slug, 10, 5);
   // Each course opens its own page (/courses/<id>); the university's official page is linked from there.
   const courseName = (c: UniversityCourse) => (
-    <Link key={c.id} href={`/courses/${c.id}`}>
+    <Link key={c.id} href={courseHref(c)}>
       {c.name}
     </Link>
   );

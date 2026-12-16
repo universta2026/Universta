@@ -90,10 +90,15 @@ def main():
             skipped_nouni += 1
             continue
         level, curl = clean(r[e["Level (from wording)"]]), clean(r[e["Course URL"]])
-        key = hashlib.sha1(f"{uid}|{name}|{level}|{curl}".encode()).hexdigest()
-        if key in seen:
-            skipped_dupe += 1
-            continue
+        base = f"{uid}|{name}|{level}|{curl}"
+        key = hashlib.sha1(base.encode()).hexdigest()
+        # The crawler can list a course more than once (several pages / listings). Every listing is kept as its own
+        # course: the first keeps the original key (so re-runs never duplicate rows already loaded), repeat n gets
+        # sha1(base|#n), numbered in workbook order.
+        n = 1
+        while key in seen:
+            n += 1
+            key = hashlib.sha1(f"{base}|#{n}".encode()).hexdigest()
         seen.add(key)
         mr = match_by_key.get((r[e["University Name (DB)"]], name, r[e["Course URL"]]))
         fr = frows[i] if aligned else fee_by_key.get((uid, name, r[e["Course URL"]]))

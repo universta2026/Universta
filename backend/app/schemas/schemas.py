@@ -308,6 +308,7 @@ class CourseCard(BaseModel):
     """One card of /courses: a course of one university at one study level."""
 
     id: uuid.UUID
+    slug: str = ""  # address of the course page: <course name>-<university slug>
     name: str
     duration: str | None = None
     intake: list[str] = []  # month names read from start_dates
@@ -325,6 +326,7 @@ class UniversityCourse(BaseModel):
     """One row of the courses table on a university page."""
 
     id: uuid.UUID
+    slug: str = ""
     name: str
     level: str | None = None
     duration: str | None = None

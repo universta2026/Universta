@@ -23,7 +23,7 @@ export default async function StudyAbroadIndexPage() {
     name: g.name,
     href: `/study-abroad/${continentSlug(g.name)}`,
     linkLabel: text(content, "index", "continent_link", "View all in {continent}"),
-    countries: g.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: `/study-abroad/${c.slug}` })),
+    countries: g.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: `/study-abroad/${c.slug}`, popular: c.is_popular })),
   }));
   const popular = popularCountries(countries, 8).map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: `/study-abroad/${c.slug}` }));
 

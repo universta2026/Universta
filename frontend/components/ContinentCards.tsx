@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ChevronDown, Globe } from "lucide-react";
+import { ArrowRight, ChevronDown, Flame, Globe } from "lucide-react";
 import { fill } from "@/lib/eligibility";
 import { Flag } from "./Flag";
 
@@ -12,7 +12,7 @@ export type ContinentCard = {
   name: string;
   href?: string; // set = the open panel also shows a link to the continent page
   linkLabel?: string; // text of that link (editable in page_content), e.g. "View all in Europe"
-  countries: { name: string; slug: string; code?: string | null; href?: string }[]; // href set = the row is a link
+  countries: { name: string; slug: string; code?: string | null; href?: string; popular?: boolean }[]; // href set = the row is a link; popular = trending badge
 };
 
 export const ROW_STYLE: React.CSSProperties = {
@@ -25,12 +25,29 @@ export const ROW_STYLE: React.CSSProperties = {
   color: "inherit",
 };
 
-export function CountryRow({ name, code, arrow }: { name: string; code?: string | null; arrow?: boolean }) {
+// "Trending" pill for a popular country, like the "hot" tags of a shop: flame icon, warm colours, a soft pulse.
+export function HotBadge({ label = "Trending", iconOnly }: { label?: string; iconOnly?: boolean }) {
+  if (iconOnly)
+    return (
+      <span className="hot-mark" title={label} aria-label={label} role="img">
+        <Flame className="ico" aria-hidden />
+      </span>
+    );
+  return (
+    <span className="hot-badge">
+      <Flame className="ico" aria-hidden />
+      {label}
+    </span>
+  );
+}
+
+export function CountryRow({ name, code, arrow, hot }: { name: string; code?: string | null; arrow?: boolean; hot?: boolean }) {
   return (
     <>
-      <span className="row" style={{ gap: 12, minWidth: 0 }}>
+      <span className="row" style={{ gap: 12, minWidth: 0, flexWrap: "wrap" }}>
         <Flag code={code} />
         <span style={{ fontWeight: 600, overflowWrap: "anywhere" }}>{name}</span>
+        {hot && <HotBadge />}
       </span>
       {arrow && <ArrowRight className="ico" aria-hidden style={{ flexShrink: 0 }} />}
     </>
@@ -104,15 +121,15 @@ export default function ContinentCards({
           {/* 4 countries per row (1 on phones). Each row is [flag slot][name]...[arrow]; the flag goes in the
               first <span> of CountryRow once it is added. */}
           <ul className="grid g-4 mt-4" style={{ gap: 10 }}>
-            {active.countries.map((k) => (
+            {[...active.countries].sort((a, b) => Number(!!b.popular) - Number(!!a.popular)).map((k) => (
               <li key={k.slug} style={{ minWidth: 0 }}>
                 {k.href ? (
-                  <Link className="card card-flat" href={k.href} style={ROW_STYLE}>
-                    <CountryRow name={k.name} code={k.code} arrow />
+                  <Link className={`card card-flat${k.popular ? " is-hot" : ""}`} href={k.href} style={ROW_STYLE}>
+                    <CountryRow name={k.name} code={k.code} arrow hot={k.popular} />
                   </Link>
                 ) : (
-                  <div className="card card-flat" style={ROW_STYLE}>
-                    <CountryRow name={k.name} code={k.code} />
+                  <div className={`card card-flat${k.popular ? " is-hot" : ""}`} style={ROW_STYLE}>
+                    <CountryRow name={k.name} code={k.code} hot={k.popular} />
                   </div>
                 )}
               </li>

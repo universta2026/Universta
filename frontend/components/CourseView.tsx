@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { Award, Building2, Calendar, Clock, FileText, GraduationCap, Layers, MessageCircle, Wallet } from "lucide-react";
+import { notFound, redirect } from "next/navigation";
+import { Award, BookOpen, Building2, Calendar, CalendarClock, Clock, FileText, GraduationCap, Globe, Hash, Languages, Layers, MapPin, MessageCircle, Monitor, Wallet } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { CountryTile } from "@/components/PlaceTile";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
-import { SectionCards } from "@/components/SubjectBlocks";
-import { DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
+import CountryItems from "@/components/CountryItems";
+import { CheckCards, FactGrid, FeeCard, MonthCards, NumberedCards, Panel } from "@/components/CoursePanels";
+import { courseHref } from "@/lib/course-link";
+import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import { getCourse, getCourses, getCountrySections, getStudyLevels, getSubjects, type CountrySections, type CourseDetail, type SectionItem } from "@/lib/api";
 import { withUtm } from "@/lib/utm";
 
@@ -26,7 +29,7 @@ export async function courseMetadata(id: string, country?: string): Promise<Meta
   return {
     title: `${c.name} at ${c.university_name} | Universta`,
     description: `${c.name}${c.study_level ? ` (${c.study_level})` : ""} at ${c.university_name}, ${[c.city, c.country_name].filter(Boolean).join(", ")}. Fees, entry requirements, intakes, deadlines, scholarships and how to apply.`,
-    alternates: { canonical: `/courses/${c.id}` },
+    alternates: { canonical: courseHref(c) },
   };
 }
 
@@ -37,23 +40,31 @@ const link = (url: string | null, label: string) =>
     </a>
   ) : null;
 
-const rows = (list: [string, React.ReactNode][]) => list.filter(([, v]) => v);
 const nothing = (what: string) => <Note>{what}</Note>;
 
-// Country content blocks are written for the whole country; shown here as "good to know" cards under the course's own data.
-function countryCards(items: SectionItem[] | undefined, label: string) {
-  return items && items.length > 0 ? <SectionCards items={items.slice(0, 6)} linkLabel={label} /> : null;
+// Country content blocks are written for the whole country; shown as "good to know" cards under the course's own data.
+// Same cards as the country pages (CountryItems): numbered boxes, a text panel for one block, a table for costs.
+function countryBlock(title: string, items: SectionItem[] | undefined, from: string, asTable = false) {
+  return items && items.length > 0 ? (
+    <div className="course-block">
+      <h3 className="card-title course-block-title">{title}</h3>
+      <CountryItems items={items.slice(0, 6)} sponsored="Sponsored" from={from} asTable={asTable} />
+    </div>
+  ) : null;
 }
 
 export default async function CourseView({ id, country }: { id: string; country?: string }) {
   const c = await getCourse(id);
   if (!c || (country && c.country_slug !== country)) notFound();
+  // An old link by id (or any other spelling) moves to the address with the course name in it.
+  if (c.slug && id !== c.slug) redirect(courseHref(c, country));
 
   const [levels, sections, allSubjects] = await Promise.all([
     getStudyLevels().catch(() => []),
     c.country_slug ? getCountrySections(c.country_slug) : Promise.resolve({} as Partial<CountrySections>),
     getSubjects().catch(() => []),
   ]);
+  const from = c.country_slug ?? "";
   const level = levels.find((l) => l.slug === c.study_level_slug);
   // Subjects of the course: the matched subjects, else the subjects of its specializations.
   const subjects = c.subjects?.length
@@ -67,20 +78,22 @@ export default async function CourseView({ id, country }: { id: string; country?
   const flag = c.country_code.length === 2 ? c.country_code : null;
   const intake = c.intake.length ? c.intake.join(", ") : c.start_dates;
   const uni = `/universities/${c.university_slug}`;
-  const sub = (s: CourseDetail["specializations"][number]) => `${uni}/${s.subject_slug}/${s.slug}`;
+  const req = level?.requirements?.filter(Boolean) ?? [];
+  const known = c.study_level && c.study_level !== "Not classified";
+  const fact = (icon: LucideIcon, label: string, value: React.ReactNode) => (value ? [{ icon, label, value }] : []);
 
   // ---------- 1. About ----------
-  const about = rows([
-    ["Course", c.name],
-    ["English name", c.name_en && c.name_en !== c.name ? c.name_en : null],
-    ["Study level", c.study_level],
-    ["University", <Link key="u" href={uni}>{c.university_name}</Link>],
-    ["Location", place],
-    ["Duration", c.duration],
-    ["Study mode", c.study_mode],
-    ["Language of instruction", c.language_of_instruction],
-    ["Credits", c.credits],
-    [
+  const aboutText = `${c.name} is ${known ? `a ${c.study_level.toLowerCase()} programme` : "a programme"} at ${c.university_name}${place ? `, ${place}` : ""}${c.duration ? `. It is taught over ${c.duration}` : ""}${c.study_mode ? ` (${c.study_mode.toLowerCase()})` : ""}${c.language_of_instruction ? `, in ${c.language_of_instruction}` : ""}.`;
+  const aboutFacts = [
+    ...fact(GraduationCap, "Study level", known ? c.study_level : null),
+    ...fact(Clock, "Duration", c.duration),
+    ...fact(Monitor, "Study mode", c.study_mode),
+    ...fact(Languages, "Language of instruction", c.language_of_instruction),
+    ...fact(Hash, "Credits", c.credits),
+    ...fact(Building2, "University", <Link key="u" href={uni}>{c.university_name}</Link>),
+    ...fact(MapPin, "Location", place),
+    ...fact(
+      BookOpen,
       "Subjects",
       subjects.length ? (
         <span key="s">
@@ -92,42 +105,30 @@ export default async function CourseView({ id, country }: { id: string; country?
           ))}
         </span>
       ) : null,
-    ],
-    [
+    ),
+    ...fact(
+      Layers,
       "Specializations",
       c.specializations.length ? (
         <span key="sp">
           {c.specializations.map((s, i) => (
             <span key={s.slug}>
               {i > 0 && ", "}
-              <Link href={sub(s)}>{s.name}</Link>
+              <Link href={`${uni}/${s.subject_slug}/${s.slug}`}>{s.name}</Link>
             </span>
           ))}
         </span>
       ) : null,
-    ],
-  ]);
-
-  // ---------- 2. Fees ----------
-  const fees = rows([
-    ["Course fee", c.course_fee_text],
-    ["Who it applies to", c.course_fee_text ? c.course_fee_audience : null],
-    ["Source", c.course_fee_text ? link(c.course_fee_source_url, "Course fee page") : null],
-    [c.study_level ? `Fees at ${c.study_level} level (university)` : "University fees", c.university_fee_text],
-    ["Who it applies to ", c.university_fee_text ? c.university_fee_audience : null],
-    ["How this was found", c.university_fee_text ? c.university_fee_basis : null],
-    ["Source ", c.university_fee_text ? link(c.university_fee_source_url, "University fee page") : null],
-  ]);
-
-  // ---------- 3. Eligibility ----------
-  const req = level?.requirements?.filter(Boolean) ?? [];
+    ),
+  ];
 
   // ---------- 5. Intakes and deadlines ----------
-  const dates = rows([
-    ["Intakes", intake],
-    ["Start dates", c.start_dates && c.start_dates !== intake ? c.start_dates : null],
-    ["Application deadline", c.application_deadline],
-  ]);
+  const months = c.intake;
+  const dateFacts = [
+    ...(months.length === 0 ? fact(Calendar, "Intakes", intake) : []),
+    ...fact(Calendar, "Start dates", c.start_dates && c.start_dates !== intake ? c.start_dates : null),
+    ...fact(CalendarClock, "Application deadline", c.application_deadline),
+  ];
 
   // ---------- 7. Required documents ----------
   const docs = req.length
@@ -138,15 +139,21 @@ export default async function CourseView({ id, country }: { id: string; country?
     {
       id: "about",
       title: `About ${c.name}`,
-      intro: `${c.study_level && c.study_level !== "Not classified" ? `${c.study_level} programme` : "Programme"} at ${c.university_name}${place ? `, ${place}` : ""}.`,
+      intro: `${known ? `${c.study_level} programme` : "Programme"} at ${c.university_name}${place ? `, ${place}` : ""}.`,
       children: (
         <>
           {c.needs_verification && <Note>This course was collected automatically and is still being verified. Check the official course page before you apply.</Note>}
           <div className={c.needs_verification ? "mt-6" : undefined}>
-            <InfoTable rows={about} />
+            <Panel>
+              <p>{aboutText}</p>
+              {c.name_en && c.name_en !== c.name && <p className="muted">In English: {c.name_en}</p>}
+            </Panel>
+          </div>
+          <div className="mt-6">
+            <FactGrid items={aboutFacts} />
           </div>
           {c.course_url && (
-            <p className="mt-4">
+            <p className="mt-6">
               <a className="btn btn-outline btn-sm" href={withUtm(c.course_url)} target="_blank" rel="noopener noreferrer">
                 View on the university website
               </a>
@@ -161,13 +168,24 @@ export default async function CourseView({ id, country }: { id: string; country?
       intro: "Exactly as published by the university. Check the source for the current amount.",
       children: (
         <>
-          {fees.length > 0 ? <InfoTable rows={fees} /> : nothing(`The university has not published a fee for this course yet. Ask our experts for the current ${c.country_name} figure.`)}
-          {countryCards(sections.costs, "Read more") && (
-            <div className="mt-8">
-              <h3 className="card-title">Living costs in {c.country_name}</h3>
-              <div className="mt-4">{countryCards(sections.costs, "Read more")}</div>
+          {c.course_fee_text || c.university_fee_text ? (
+            <div className="grid g-2">
+              {c.course_fee_text && (
+                <FeeCard title="Course fee" text={c.course_fee_text} meta={[c.course_fee_audience]} source={link(c.course_fee_source_url, "Course fee page")} />
+              )}
+              {c.university_fee_text && (
+                <FeeCard
+                  title={known ? `${c.study_level} fees at ${c.university_name}` : `Fees at ${c.university_name}`}
+                  text={c.university_fee_text}
+                  meta={[c.university_fee_audience, c.university_fee_basis]}
+                  source={link(c.university_fee_source_url, "University fee page")}
+                />
+              )}
             </div>
+          ) : (
+            nothing(`The university has not published a fee for this course yet. Ask our experts for the current ${c.country_name} figure.`)
           )}
+          <div className="mt-8">{countryBlock(`Living costs in ${c.country_name}`, sections.costs, from, true)}</div>
           <p className="small muted mt-4">
             <strong>Disclaimer:</strong> Fees change every year and differ for home and international students. The living cost depends on the city and the lifestyle you choose.
           </p>
@@ -180,28 +198,29 @@ export default async function CourseView({ id, country }: { id: string; country?
       children: (
         <>
           {c.entry_requirements || level?.entry_label || req.length > 0 ? (
-            <InfoTable
-              rows={rows([
-                ["Entry requirements", c.entry_requirements],
-                [`Usual entry for ${level?.name ?? "this level"}`, level?.entry_label],
-                ["What you need", req.length ? <ul key="r" className="ticks">{req.map((r) => <li key={r}>{r}</li>)}</ul> : null],
-              ])}
-            />
+            <>
+              {c.entry_requirements && (
+                <Panel>
+                  <h3 className="card-title">Entry requirements</h3>
+                  <p className="mt-2">{c.entry_requirements}</p>
+                </Panel>
+              )}
+              {(level?.entry_label || req.length > 0) && (
+                <div className={c.entry_requirements ? "mt-6" : undefined}>
+                  <NumberedCards
+                    items={[
+                      ...(level?.entry_label ? [{ title: `Usual entry for ${level.name}`, text: level.entry_label }] : []),
+                      ...req.map((r) => ({ title: r })),
+                    ]}
+                  />
+                </div>
+              )}
+            </>
           ) : (
             nothing("The university has not published entry requirements for this course on the page we read. Check the official course page or ask our experts.")
           )}
-          {countryCards(sections.eligibility, "Read more") && (
-            <div className="mt-8">
-              <h3 className="card-title">Studying in {c.country_name}: what to know</h3>
-              <div className="mt-4">{countryCards(sections.eligibility, "Read more")}</div>
-            </div>
-          )}
-          {countryCards(sections.exams, "Read more") && (
-            <div className="mt-8">
-              <h3 className="card-title">Exams for {c.country_name}</h3>
-              <div className="mt-4">{countryCards(sections.exams, "Read more")}</div>
-            </div>
-          )}
+          <div className="mt-8">{countryBlock(`Studying in ${c.country_name}: what to know`, sections.eligibility, from)}</div>
+          <div className="mt-8">{countryBlock(`Exams for ${c.country_name}`, sections.exams, from)}</div>
         </>
       ),
     },
@@ -212,28 +231,31 @@ export default async function CourseView({ id, country }: { id: string; country?
       children: (
         <>
           {level ? (
-            <div className="card">
-              {level.duration && <span className="tag">{level.duration}</span>}
-              <h3 className="card-title mt-4">{level.name}</h3>
-              {level.description && <p className="muted small mt-2">{level.description.replace(/<[^>]+>/g, "")}</p>}
-              {main && (
-                <Link className="link-arrow mt-4" href={`${uni}/${main.slug}/${level.slug}`}>
-                  All {level.name} options in {main.name}
-                </Link>
-              )}
+            <div className="card fact-card">
+              <span className="ico-tile">
+                <GraduationCap className="ico" aria-hidden />
+              </span>
+              <div className="fact-card-body">
+                {level.duration && <span className="caption">Usual length: {level.duration}</span>}
+                <strong>{level.name}</strong>
+                {level.description && <span className="muted small">{level.description.replace(/<[^>]+>/g, "")}</span>}
+                {main && (
+                  <Link className="link-arrow mt-2" href={`${uni}/${main.slug}/${level.slug}`}>
+                    All {level.name} options in {main.name}
+                  </Link>
+                )}
+              </div>
             </div>
           ) : (
             nothing(`This course has no standard study level yet${c.study_level ? ` (the university calls it "${c.study_level}")` : ""}.`)
           )}
           {others.length > 0 && (
             <div className="mt-8">
-              <h3 className="card-title">More {main?.name} courses at {c.university_name}</h3>
-              <div className="mt-4">
-                <DataTable
-                  head={["Course", "Level", "Duration", "Intake"]}
-                  rows={others.slice(0, 8).map((o) => [<Link key={o.id} href={`/courses/${o.id}`}>{o.name}</Link>, o.study_level || "-", o.duration ?? "-", o.intake.length ? o.intake.join(", ") : "-"])}
-                />
-              </div>
+              <h3 className="card-title course-block-title">More {main?.name} courses at {c.university_name}</h3>
+              <DataTable
+                head={["Course", "Level", "Duration", "Intake"]}
+                rows={others.slice(0, 8).map((o) => [<Link key={o.id} href={courseHref(o, country)}>{o.name}</Link>, o.study_level || "-", o.duration ?? "-", o.intake.length ? o.intake.join(", ") : "-"])}
+              />
             </div>
           )}
         </>
@@ -244,13 +266,19 @@ export default async function CourseView({ id, country }: { id: string; country?
       title: "Intakes and deadlines",
       children: (
         <>
-          {dates.length > 0 ? <InfoTable rows={dates} /> : nothing("The university has not published intake months or deadlines for this course on the page we read. Check the official course page.")}
-          {countryCards(sections.intakes, "Read more") && (
-            <div className="mt-8">
-              <h3 className="card-title">Intakes in {c.country_name}</h3>
-              <div className="mt-4">{countryCards(sections.intakes, "Read more")}</div>
-            </div>
+          {months.length > 0 || dateFacts.length > 0 ? (
+            <>
+              {months.length > 0 && <MonthCards months={months} />}
+              {dateFacts.length > 0 && (
+                <div className={months.length > 0 ? "mt-6" : undefined}>
+                  <FactGrid items={dateFacts} />
+                </div>
+              )}
+            </>
+          ) : (
+            nothing("The university has not published intake months or deadlines for this course on the page we read. Check the official course page.")
           )}
+          <div className="mt-8">{countryBlock(`Intakes in ${c.country_name}`, sections.intakes, from)}</div>
         </>
       ),
     },
@@ -258,19 +286,18 @@ export default async function CourseView({ id, country }: { id: string; country?
       id: "scholarships",
       title: "Scholarships",
       intro: `Funding you can look at for study in ${c.country_name}.`,
-      children: countryCards(sections.scholarships, "View scholarship") ?? nothing(`We are adding scholarships for ${c.country_name}. Ask our experts which ones you may qualify for.`),
+      children:
+        sections.scholarships && sections.scholarships.length > 0 ? (
+          <CountryItems items={sections.scholarships.slice(0, 6)} sponsored="Sponsored" from={from} />
+        ) : (
+          nothing(`We are adding scholarships for ${c.country_name}. Ask our experts which ones you may qualify for.`)
+        ),
     },
     {
       id: "documents",
       title: "Required documents",
       intro: req.length ? undefined : "A typical checklist. The university confirms the exact list when you apply.",
-      children: (
-        <ul className="ticks">
-          {docs.map((d) => (
-            <li key={d}>{d}</li>
-          ))}
-        </ul>
-      ),
+      children: <CheckCards items={docs} />,
     },
     {
       id: "admission",
@@ -278,31 +305,23 @@ export default async function CourseView({ id, country }: { id: string; country?
       intro: "How an application to this course works.",
       children: (
         <>
-          <ol className="ticks">
-            <li>Check the entry requirements and the intake you want.</li>
-            <li>Prepare your documents and, if needed, an English-language test.</li>
-            <li>Apply on the university&rsquo;s own application page{c.course_url ? " (link below)" : ""}.</li>
-            <li>Accept your offer, pay the deposit and apply for your student visa.</li>
-          </ol>
+          <NumberedCards
+            items={[
+              { title: "Check the requirements", text: "Read the entry requirements and pick the intake you want." },
+              { title: "Prepare your documents", text: "Gather your documents and, if needed, an English-language test." },
+              { title: "Apply to the university", text: c.course_url ? "Use the application link on the official course page." : "Apply on the university's own application page." },
+              { title: "Accept and get your visa", text: "Accept your offer, pay the deposit and apply for your student visa." },
+            ]}
+          />
           {c.course_url && (
-            <p className="mt-4">
+            <p className="mt-6">
               <a className="btn btn-primary btn-sm" href={withUtm(c.course_url)} target="_blank" rel="noopener noreferrer">
                 Official course page
               </a>
             </p>
           )}
-          {countryCards(sections.applications, "Read more") && (
-            <div className="mt-8">
-              <h3 className="card-title">Applying in {c.country_name}</h3>
-              <div className="mt-4">{countryCards(sections.applications, "Read more")}</div>
-            </div>
-          )}
-          {countryCards(sections.visa, "Read more") && (
-            <div className="mt-8">
-              <h3 className="card-title">Student visa for {c.country_name}</h3>
-              <div className="mt-4">{countryCards(sections.visa, "Read more")}</div>
-            </div>
-          )}
+          <div className="mt-8">{countryBlock(`Applying in ${c.country_name}`, sections.applications, from)}</div>
+          <div className="mt-8">{countryBlock(`Student visa for ${c.country_name}`, sections.visa, from)}</div>
         </>
       ),
     },
@@ -312,7 +331,7 @@ export default async function CourseView({ id, country }: { id: string; country?
       children: (
         <Faq
           items={[
-            { q: `What is ${c.name}?`, a: `${c.name} is ${c.study_level && c.study_level !== "Not classified" ? `a ${c.study_level.toLowerCase()} programme` : "a programme"} at ${c.university_name}${place ? ` in ${place}` : ""}${c.duration ? `, taught over ${c.duration}` : ""}.` },
+            { q: `What is ${c.name}?`, a: aboutText },
             ...(c.course_fee_text || c.university_fee_text ? [{ q: `How much does ${c.name} cost?`, a: `${c.course_fee_text ?? c.university_fee_text} Check the source for the current amount.` }] : []),
             ...(intake ? [{ q: `When can I start ${c.name}?`, a: `Intakes listed by the university: ${intake}.${c.application_deadline ? ` Application deadline: ${c.application_deadline}.` : ""}` }] : []),
             ...(c.entry_requirements ? [{ q: `What are the entry requirements?`, a: c.entry_requirements }] : []),
