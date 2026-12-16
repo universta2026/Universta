@@ -52,7 +52,7 @@ export default async function InternationalCountryView({ slug, country, spec: sp
   const destinations = countries.filter((c) => c.slug !== home.slug);
   const continents = groupByContinent(destinations).map((g) => ({
     name: g.name,
-    countries: g.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code })),
+    countries: g.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, popular: c.is_popular })),
   }));
 
   // The subject being viewed comes first, then the rest A-Z.

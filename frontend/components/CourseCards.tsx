@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { courseHref } from "@/lib/course-link";
 import { ArrowUpRight, CalendarDays, Clock } from "lucide-react";
 import { initials } from "./UniversityCards";
 import type { CourseCard } from "@/lib/api";
@@ -13,7 +14,7 @@ export function CourseListCard({ c }: { c: CourseCard }) {
         </span>
         <div className="uni-id">
           <h3 className="card-title">
-            <Link href={`/courses/${c.id}`}>{c.name}</Link>
+            <Link href={courseHref(c)}>{c.name}</Link>
           </h3>
           <p className="uni-country">
             <Link href={`/universities/${c.university_slug}`}>{c.university_name}</Link>
@@ -40,14 +41,15 @@ export function CourseListCard({ c }: { c: CourseCard }) {
         </div>
       </dl>
 
-      <div className="uni-foot">
-        <Link className="card-link" href={`/universities/${c.university_slug}`}>
-          {c.university_name}
-        </Link>
-        <Link className="btn btn-outline btn-sm" href={`/courses/${c.id}`}>
+      <div className="uni-foot course-actions">
+        <Link className="btn btn-outline btn-sm" href={courseHref(c)}>
           View course
           <ArrowUpRight className="ico" aria-hidden />
         </Link>
+        {/* Opens the enquiry pop-up (same as every call-to-action of the site) */}
+        <a className="btn btn-primary btn-sm" href="#advice">
+          Apply now
+        </a>
       </div>
     </article>
   );

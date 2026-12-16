@@ -21,8 +21,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${montserrat.variable} ${inter.variable}`}>
-      <body>
+    <html lang="en" className={`${montserrat.variable} ${inter.variable}`} suppressHydrationWarning>
+      {/* suppressHydrationWarning: browser extensions add attributes to <html>/<body> before React loads (not a bug in the page) */}
+      <body suppressHydrationWarning>
         <SiteHeader />
         {children}
         <SiteFooter />

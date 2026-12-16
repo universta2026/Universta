@@ -10,8 +10,8 @@ export default function PopularCountries({ countries }: { countries: { name: str
     <ul className="grid g-4" style={{ gap: 10 }}>
       {countries.map((c) => (
         <li key={c.slug} style={{ minWidth: 0 }}>
-          <Link className="card card-flat" href={c.href} style={ROW_STYLE}>
-            <CountryRow name={c.name} code={c.code} arrow />
+          <Link className="card card-flat is-hot" href={c.href} style={ROW_STYLE}>
+            <CountryRow name={c.name} code={c.code} arrow hot />
           </Link>
         </li>
       ))}

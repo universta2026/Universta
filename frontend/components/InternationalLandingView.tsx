@@ -82,7 +82,7 @@ export default async function InternationalLandingView(props: InternationalLandi
     .map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: countryHref(c.slug) }));
   const continents = groupByContinent(countries).map((g) => ({
     name: g.name,
-    countries: g.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: countryHref(c.slug) })),
+    countries: g.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: countryHref(c.slug), popular: c.is_popular })),
   }));
 
   // CTA and advertisement use the same blocks as the other pages (CtaBlock / AdBlock). This page has no

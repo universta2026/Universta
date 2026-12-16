@@ -412,6 +412,7 @@ export async function getUniversities(query: UniversityQuery = {}): Promise<Univ
 
 export type CourseCard = {
   id: string;
+  slug?: string; // address of the course page
   name: string;
   duration: string | null;
   intake: string[]; // month names
@@ -444,6 +445,7 @@ export type CourseQuery = {
 // Courses of one university page: the table rows and, per matched subject, its courses (GET /universities/<slug>/courses).
 export type UniversityCourse = {
   id: string;
+  slug?: string;
   name: string;
   level: string | null;
   duration: string | null;

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { courseHref } from "@/lib/course-link";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Award, BookOpen, Building2, Calendar, GraduationCap, Globe, Layers, MessageCircle } from "lucide-react";
@@ -121,7 +122,7 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
             <DataTable
               head={["Course", "Level", "Duration", "Intake"]}
               rows={courses.items.map((c) => [
-                <Link key={c.id} href={`/courses/${c.id}`}>
+                <Link key={c.id} href={courseHref(c)}>
                   {c.name}
                 </Link>,
                 c.study_level || "-",

@@ -1,8 +1,9 @@
 import re
+import unicodedata
 import uuid
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import case, func, or_, select
+from sqlalchemy import case, func, literal, or_, select
 from sqlalchemy.orm import Session, selectinload
 
 from app.db.database import get_db
@@ -57,9 +58,17 @@ def _fee(c: Course) -> str | None:
     return (text[:117] + "...") if len(text) > 120 else (text or None)
 
 
-def _row(c: Course) -> schemas.UniversityCourse:
+def course_slug(name: str, university_slug: str) -> str:
+    """Address of a course page: the course name, then the university ("bachelor-of-nursing-southern-cross-university").
+    Course names repeat across universities, so the university slug is part of it. Computed, not stored: nothing to migrate."""
+    ascii_name = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode()
+    words = re.sub(r"[^a-z0-9]+", "-", ascii_name.lower()).strip("-")[:120].strip("-")
+    return f"{words}-{university_slug}" if words else university_slug
+
+
+def _row(c: Course, university_slug: str = "") -> schemas.UniversityCourse:
     return schemas.UniversityCourse(
-        id=c.id, name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
+        id=c.id, slug=course_slug(c.name, university_slug) if university_slug else "", name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
         fee=_fee(c), course_url=c.course_url,
     )
 
@@ -95,10 +104,10 @@ def university_courses(
 
     return schemas.UniversityCourses(
         total=total,
-        courses=[_row(c) for c in top],
+        courses=[_row(c, slug) for c in top],
         subjects=[
             schemas.UniversitySubjectCourses(
-                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c) for c in cs[:per_subject]]
+                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c, slug) for c in cs[:per_subject]]
             )
             for s, cs in grouped.values()
         ],
@@ -174,7 +183,7 @@ def list_courses(
         lslug = r["level_slug"] or ""
         items.append(
             schemas.CourseCard(
-                id=r["id"], name=r["name"], duration=r["duration"], intake=intake_months(r["start_dates"]),
+                id=r["id"], slug=course_slug(r["name"], r["university_slug"]), name=r["name"], duration=r["duration"], intake=intake_months(r["start_dates"]),
                 course_url=r["course_url"], study_level=names.get(lslug) or (r["level"] or ""), study_level_slug=lslug,
                 university_name=r["university_name"], university_slug=r["university_slug"],
                 country_name=r["country_name"], country_code=r["country_code"], city=r["city"],
@@ -183,13 +192,23 @@ def list_courses(
     return schemas.CoursePage(items=items, total=total, page=page, page_size=page_size, pages=max(1, -(-total // page_size)))
 
 
-@router.get("/courses/{course_id}", response_model=schemas.CourseOut)
-def get_course(course_id: uuid.UUID, db: Session = Depends(get_db)):
-    c = db.scalar(
-        select(Course)
-        .where(Course.id == course_id, visible(db, Course.status))
-        .options(selectinload(Course.university), selectinload(Course.specializations).selectinload(Specialization.subject))
-    )
+@router.get("/courses/{course_ref}", response_model=schemas.CourseOut)
+def get_course(course_ref: str, db: Session = Depends(get_db)):
+    """One course, by its address (<course name>-<university slug>) or, for old links, by its id."""
+    opts = (selectinload(Course.university), selectinload(Course.specializations).selectinload(Specialization.subject))
+    c = None
+    try:
+        c = db.scalar(select(Course).where(Course.id == uuid.UUID(course_ref), visible(db, Course.status)).options(*opts))
+    except ValueError:  # not an id: an address
+        ref = course_ref.strip().lower()
+        unis = db.scalars(select(University).where(literal(ref).like(func.concat("%-", University.slug)), visible(db, University.status))).all()
+        for u in sorted(unis, key=lambda x: len(x.slug), reverse=True):  # the longest university slug that fits
+            for cand in db.scalars(select(Course).where(Course.university_id == u.id, visible(db, Course.status)).order_by(Course.id).options(*opts)):
+                if course_slug(cand.name, u.slug) == ref:
+                    c = cand
+                    break
+            if c:
+                break
     if not c or not is_visible(db, c.university.status):
         raise HTTPException(status_code=404, detail="Course not found")
     u = c.university
@@ -203,7 +222,7 @@ def get_course(course_id: uuid.UUID, db: Session = Depends(get_db)):
         .order_by(Subject.display_order, Subject.name)
     ).all()
     return schemas.CourseOut(
-        id=c.id, name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
+        id=c.id, slug=course_slug(c.name, u.slug), name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
         study_level=lname, study_level_slug=lslug,
         university_name=u.name, university_slug=u.slug, country_name=u.country_name, country_code=u.country_code, city=u.city,
         name_en=c.name_en, study_mode=c.study_mode, language_of_instruction=c.language_of_instruction, start_dates=c.start_dates,

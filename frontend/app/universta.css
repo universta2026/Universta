@@ -4757,3 +4757,45 @@ a.ucta-pill:hover {
 .subj-card-go .ico { width: 16px; height: 16px; transition: transform .15s; }
 .subj-card:hover .subj-card-go .ico { transform: translateX(4px); }
 @media (prefers-reduced-motion: reduce) { .subj-card, .subj-card-go .ico { transition: none; } .subj-card:hover { transform: none; } }
+
+/* ---------- Trending / hot countries (HotBadge in components/ContinentCards.tsx) ---------- */
+.hot-badge {
+  display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; padding: 2px 9px 2px 7px;
+  font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.5;
+  color: #fff; background: linear-gradient(135deg, #ff7a18, #ff3d54); border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(255, 90, 40, .35); animation: hot-pulse 2.4s ease-in-out infinite;
+}
+.hot-badge .ico { width: 12px; height: 12px; fill: currentColor; }
+.card.is-hot {
+  border-color: #ffb27a; background: linear-gradient(135deg, #fff7ef 0%, var(--white) 70%);
+  box-shadow: 0 4px 16px rgba(255, 122, 24, .14);
+}
+.card.is-hot:hover { border-color: #ff7a18; box-shadow: 0 8px 22px rgba(255, 122, 24, .26); }
+/* In forms: just a small flame, no text pill */
+.hot-mark { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-left: auto; color: #ff5a1f; }
+.hot-mark .ico { width: 16px; height: 16px; fill: currentColor; }
+@keyframes hot-pulse {
+  0%, 100% { box-shadow: 0 2px 8px rgba(255, 90, 40, .35); }
+  50% { box-shadow: 0 2px 14px rgba(255, 90, 40, .65); }
+}
+@media (prefers-reduced-motion: reduce) { .hot-badge { animation: none; } }
+
+/* ---------- Single course page boxes (components/CoursePanels.tsx) ---------- */
+.fact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.fact-card { display: flex; align-items: center; gap: 14px; padding: 18px 20px; }
+.fact-card-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.fact-card-body strong { overflow-wrap: anywhere; line-height: 1.35; }
+.fact-card-body a { color: var(--blue); }
+.check-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; font-weight: 500; }
+.ico-tile-ok { background: #e6f7ee; color: #12805c; width: 40px; height: 40px; }
+.ico-tile-ok .ico { width: 20px; height: 20px; }
+.fee-card { display: flex; flex-direction: column; gap: 12px; padding: 24px; border-top: 3px solid var(--blue); }
+.fee-card-text { margin: 0; font-size: 16px; line-height: 1.6; font-weight: 600; }
+.month-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.month-card { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-left: 4px solid var(--blue); }
+.course-block + .course-block { margin-top: 32px; }
+.course-block-title { margin: 0 0 16px; }
+
+/* Course card: two buttons side by side, filling the footer */
+.course-actions { display: flex; gap: 10px; }
+.course-actions .btn { flex: 1; justify-content: center; }
