@@ -67,3 +67,11 @@ backend/sql/seed_speclevel_content_*.sql
 # production deployment (secrets and backups never go to git)
 deploy/.env
 deploy/backups/
+
+# Office / OneNote junk
+~$*
+*.onetoc2
+
+# Local archive of old zips / superseded copies
+archive/
+backend/archive/

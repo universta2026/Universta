@@ -26,7 +26,8 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from app.models.models import Course, course_specializations, course_subjects
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parents[2]  # backend/
+sys.path.insert(0, str(BASE))  # so `import app...` works when run from anywhere
 DATA = BASE / "Universities data"
 SETS = {
     "oceania": ("Oceania_courses_ETL.xlsx", "Oceania_courses_subject_matches.xlsx", "Oceania_courses_fees.xlsx"),

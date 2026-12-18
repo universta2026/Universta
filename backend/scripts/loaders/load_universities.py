@@ -30,7 +30,9 @@ from sqlalchemy import text
 
 from app.db.database import engine
 
-BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Universities data")
+BACKEND = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, BACKEND)
+BASE = os.path.join(BACKEND, "Universities data")
 
 COLUMNS = [
     "id", "country_id", "country_code", "country_name", "continent", "name", "slug", "name_local",

@@ -18,10 +18,12 @@ import openpyxl
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-QS_FILE = os.path.join(ROOT, "2027 QS World University Rankings 1.1 (For qs.com).xlsx")
-LOG_FILE = os.path.join(ROOT, "DATA_LOG.xlsx")
+HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # backend/
+sys.path.insert(0, HERE)
+ROOT = os.path.dirname(HERE)  # repo root
+QS_FILE_DIR = os.path.join(ROOT, "data", "reference")
+QS_FILE = os.path.join(QS_FILE_DIR, "2027 QS World University Rankings 1.1 (For qs.com).xlsx")
+LOG_FILE = os.path.join(ROOT, "data", "logs", "DATA_LOG.xlsx")
 YEAR = 2027
 SOURCE = "QS World University Rankings 2027 (v1.1, qs.com Excel)"
 
