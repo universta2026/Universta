@@ -18,7 +18,8 @@ from dotenv import dotenv_values
 from sqlalchemy import create_engine, text
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parents[2]  # backend/
+sys.path.insert(0, str(BASE))  # so `import app...` works when run from anywhere
 PIPE = {"oceania": BASE / "oceania_courses_etl", "europe": BASE / "europe_courses_etl"}
 LEVEL_GROUP = {"Bachelor": "undergraduate", "Associate Degree": "undergraduate",
                "Master": "postgraduate coursework", "Graduate Certificate": "postgraduate coursework",

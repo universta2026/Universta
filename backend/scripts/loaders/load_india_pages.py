@@ -1,0 +1,212 @@
+"""Loads intakes, application, cost and eligibility overrides for students from India (international_student, all subjects).
+
+    python load_india_pages.py | docker exec -i <postgres container> psql -U abroad -d abroad
+Estimates only (rough annual ranges in local currency, typical months). Updates the (destination, India, all-subject) row or creates it.
+"""
+import html
+import json
+
+# slug: (label, intakes [(title, subtitle)], tuition+living text, apply route, apply url, apply link label, eligibility note)
+D = {
+ "canada": ("Canada", [("September (main)", "The biggest intake with the most courses."), ("January", "Many colleges and some universities."), ("May", "Fewer courses, mostly colleges.")],
+   "Tuition is roughly CAD 15,000 to 35,000 a year (more for medicine and some master's); living costs are roughly CAD 18,000 to 25,000 a year.", "Apply directly to each college or university (Ontario applicants use OUAC for some courses).", "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada.html", "Study in Canada (government)",
+   "Class 12 for bachelor's courses (some programmes need specific subjects) and a bachelor's degree for master's."),
+ "united-kingdom": ("the UK", [("September (main)", "Most courses start in September or October."), ("January", "A smaller number of courses."), ("May", "Some master's and foundation courses.")],
+   "Tuition is roughly GBP 12,000 to 30,000 a year (medicine and MBAs are higher); living costs are roughly GBP 12,000 to 16,000 a year.", "Undergraduates apply through UCAS; postgraduates apply directly to each university.", "https://www.ucas.com/", "UCAS",
+   "Class 12 with strong marks for bachelor's courses (some courses ask for a foundation year first) and a three- or four-year bachelor's degree for master's."),
+ "australia": ("Australia", [("February / March (main)", "Semester 1 intake."), ("July", "Semester 2 intake."), ("November", "A few universities and colleges.")],
+   "Tuition is roughly AUD 25,000 to 50,000 a year; living costs are roughly AUD 25,000 to 30,000 a year.", "Apply directly to the university or through an authorised partner.", "https://www.studyaustralia.gov.au/en/plan-your-move", "Study Australia",
+   "Class 12 for bachelor's courses (many need a foundation year) and a bachelor's degree for master's."),
+ "germany": ("Germany", [("Winter semester (October)", "The main intake; apply by about mid-July."), ("Summer semester (April)", "Fewer courses; apply by about mid-January.")],
+   "Most public universities charge little or no tuition (only a semester fee, roughly EUR 150 to 350 a term); some states and private universities charge more. Living costs are roughly EUR 11,000 to 13,000 a year.", "Apply through uni-assist or directly to the university.", "https://www.uni-assist.de/en/", "uni-assist",
+   "Indian Class 12 alone is often not enough for direct bachelor's entry; you may need one year of university study, an entrance assessment or a Studienkolleg place. A bachelor's degree is needed for master's."),
+ "united-states": ("the US", [("Fall (August/September, main)", "Apply 8 to 12 months earlier."), ("Spring (January)", "Fewer courses."), ("Summer", "Some programmes and short courses.")],
+   "Tuition is roughly USD 20,000 to 60,000 a year depending on the school; living costs are roughly USD 12,000 to 20,000 a year. Scholarships and assistantships can reduce this a lot.", "Undergraduates often use the Common App; graduates apply to each school's own portal.", "https://commonapp.org/", "Common App",
+   "Class 12 for bachelor's courses (SAT or ACT may be needed) and a four-year bachelor's or equivalent for master's."),
+ "ireland": ("Ireland", [("September (main)", "The main intake."), ("January", "Some postgraduate courses.")],
+   "Tuition is roughly EUR 10,000 to 30,000 a year; living costs are roughly EUR 10,000 to 15,000 a year.", "Undergraduates use the CAO or direct application; postgraduates apply to each university.", "https://www.cao.ie/", "CAO",
+   "Class 12 with strong marks for bachelor's courses and a bachelor's degree for master's."),
+ "new-zealand": ("New Zealand", [("February (main)", "Semester 1."), ("July", "Semester 2."), ("Some courses", "Other intakes at polytechnics and private schools.")],
+   "Tuition is roughly NZD 22,000 to 40,000 a year; living costs are roughly NZD 20,000 a year.", "Apply directly to the university or polytechnic.", "https://www.studywithnewzealand.govt.nz/", "Study with New Zealand",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "france": ("France", [("September (main)", "Most courses start in September or October."), ("January / February", "Some master's and business school programmes.")],
+   "Public universities charge roughly EUR 2,800 to 3,800 a year for non-EU students; private and business schools charge roughly EUR 10,000 to 25,000. Living costs are roughly EUR 8,000 to 12,000 a year.", "Most Indian applicants go through Campus France India and the Etudes en France platform.", "https://india.campusfrance.org/", "Campus France India",
+   "Class 12 for bachelor's courses (some need extra preparation) and a bachelor's degree for master's."),
+ "netherlands": ("the Netherlands", [("September (main)", "Apply by about April to May."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 9,000 to 20,000 a year for non-EU students; living costs are roughly EUR 11,000 to 14,000 a year.", "Apply through Studielink or the university; some courses have an early deadline.", "https://www.studyinholland.nl/", "Study in Holland",
+   "Class 12 may not be enough for direct bachelor's entry; some universities ask for a foundation year. A bachelor's degree is needed for master's."),
+ "singapore": ("Singapore", [("August (main)", "The main intake at the large universities."), ("January", "Some institutions and courses.")],
+   "Tuition is roughly SGD 17,000 to 40,000 a year (tuition grants lower it); living costs are roughly SGD 10,000 to 15,000 a year.", "Apply directly to the university or institute.", "https://www.moe.gov.sg/", "Ministry of Education Singapore",
+   "Strong Class 12 results for bachelor's courses and a bachelor's degree for master's."),
+ "united-arab-emirates": ("the UAE", [("September (main)", "The main intake."), ("January", "Many universities."), ("May", "Some courses.")],
+   "Tuition is roughly AED 40,000 to 100,000 a year; living costs are roughly AED 30,000 to 50,000 a year.", "Apply directly to the university.", "https://u.ae/en/information-and-services/education", "UAE government portal",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "italy": ("Italy", [("September / October (main)", "Pre-enrolment usually opens in the spring."), ("February", "Fewer courses.")],
+   "Public universities charge roughly EUR 1,000 to 4,000 a year depending on income; private universities charge more. Living costs are roughly EUR 8,000 to 12,000 a year.", "Pre-enrol on Universitaly and apply to the university.", "https://www.universitaly.it/", "Universitaly",
+   "Class 12 (12 years of schooling) for bachelor's courses; a bachelor's degree for master's, sometimes with a Declaration of Value."),
+ "sweden": ("Sweden", [("August / September (main)", "Apply in the winter before."), ("January", "A few courses.")],
+   "Tuition is roughly SEK 90,000 to 200,000 a year; living costs are roughly SEK 100,000 to 130,000 a year.", "Apply through the national admissions portal.", "https://www.universityadmissions.se/", "University Admissions Sweden",
+   "Strong Class 12 results for bachelor's courses and a bachelor's degree for master's."),
+ "spain": ("Spain", [("September (main)", "Most courses start in September or October."), ("February", "Some master's courses.")],
+   "Public tuition is roughly EUR 1,000 to 6,000 a year; private universities charge roughly EUR 8,000 to 20,000. Living costs are roughly EUR 9,000 to 13,000 a year.", "Apply directly to the university; public bachelor's courses also use a national process.", "https://www.exteriores.gob.es/", "Spanish foreign ministry",
+   "Indian Class 12 marks are usually recognised before bachelor's entry; a bachelor's degree is needed for master's."),
+ "finland": ("Finland", [("August / September (main)", "Apply in the winter or early spring."), ("January", "A few courses.")],
+   "Tuition is roughly EUR 10,000 to 18,000 a year; living costs are roughly EUR 9,000 to 12,000 a year.", "Apply through Studyinfo.", "https://studyinfo.fi/", "Studyinfo",
+   "Class 12 with strong marks for bachelor's courses and a bachelor's degree for master's."),
+ "denmark": ("Denmark", [("September (main)", "Apply by about March."), ("February", "Some master's courses.")],
+   "Tuition is roughly EUR 8,000 to 17,000 a year; living costs are roughly DKK 7,000 a month.", "Apply through the national admissions system or the university.", "https://studyindenmark.dk/", "Study in Denmark",
+   "Class 12 with specific subjects for bachelor's courses and a bachelor's degree for master's."),
+ "norway": ("Norway", [("August (main)", "Apply in the winter before.")],
+   "Tuition is roughly NOK 100,000 to 150,000 a year for non-EU students; living costs are roughly NOK 150,000 to 160,000 a year.", "Apply through the national application portal.", "https://www.studyinnorway.no/", "Study in Norway",
+   "Indian applicants may need extra study after Class 12 before a bachelor's course; a bachelor's degree is needed for master's."),
+ "switzerland": ("Switzerland", [("September (main)", "Apply in the winter or spring before."), ("February", "Some courses.")],
+   "Public tuition is low (roughly CHF 1,500 to 3,500 a year) but living costs are high at roughly CHF 20,000 to 28,000 a year; private schools charge more.", "Apply directly to the university.", "https://www.sem.admin.ch/", "State Secretariat for Migration",
+   "Entry is competitive; many Indian bachelor's applicants need an entrance exam or extra study."),
+ "austria": ("Austria", [("October (main)", "Winter semester."), ("March", "Summer semester.")],
+   "Tuition is roughly EUR 1,500 a year plus student fees at public universities; living costs are roughly EUR 11,000 to 13,000 a year.", "Apply directly to the university.", "https://www.migration.gv.at/en/", "Austrian migration portal",
+   "A qualification that gives access to universities in India; some courses need extra study or exams."),
+ "japan": ("Japan", [("April (main)", "Applications often open in autumn or winter."), ("October", "Some English-taught courses.")],
+   "Tuition is roughly JPY 535,000 a year at national universities and JPY 1,000,000 to 1,500,000 at private ones; living costs are roughly JPY 1,000,000 to 1,500,000 a year.", "Apply directly to the university.", "https://www.studyinjapan.go.jp/en/", "Study in Japan",
+   "Class 12 for bachelor's courses (12 years of schooling) and a bachelor's degree for master's."),
+ "south-korea": ("South Korea", [("March (main)", "Spring semester."), ("September", "Fall semester.")],
+   "Tuition is roughly KRW 4,000,000 to 10,000,000 a year; living costs are roughly KRW 8,000,000 to 12,000,000 a year.", "Apply directly to the university.", "https://www.studyinkorea.go.kr/en/main.do", "Study in Korea",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "malaysia": ("Malaysia", [("February", "A major intake."), ("May / June", "Many programmes."), ("September", "Many programmes.")],
+   "Tuition is roughly MYR 20,000 to 50,000 a year; living costs are roughly MYR 15,000 to 25,000 a year.", "Apply directly to the university.", "https://educationmalaysia.gov.my/", "EMGS",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "poland": ("Poland", [("October (main)", "Winter semester."), ("February", "Summer semester.")],
+   "Tuition is roughly EUR 2,000 to 6,000 a year; living costs are roughly EUR 5,000 to 8,000 a year.", "Apply through the university's online admission portal.", "https://study.gov.pl/", "Study in Poland",
+   "Class 12 for bachelor's courses (recognition may be needed) and a bachelor's degree for master's."),
+ "hungary": ("Hungary", [("September (main)", "Apply early."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 8,000 a year (medicine is higher, roughly EUR 12,000 to 18,000); living costs are roughly EUR 5,000 to 8,000 a year.", "Apply through the university or the Stipendium Hungaricum programme.", "https://studyinhungary.hu/", "Study in Hungary",
+   "Class 12 for bachelor's courses (medicine needs science subjects and an entrance exam) and a bachelor's degree for master's."),
+ "portugal": ("Portugal", [("September (main)", "Apply in spring or summer."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 8,000 a year; living costs are roughly EUR 8,000 to 10,000 a year.", "Apply to the university, often through the international student route.", "https://www.studyinportugal.edu.pt/", "Study in Portugal",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "belgium": ("Belgium", [("September (main)", "Apply by early spring."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 1,000 to 8,000 a year; living costs are roughly EUR 10,000 to 13,000 a year.", "Apply directly to the university.", "https://www.studyinbelgium.be/", "Study in Belgium",
+   "Class 12 with extra requirements for some courses and a bachelor's degree for master's."),
+ "russia": ("Russia", [("September (main)", "Apply in summer."), ("February", "A few courses.")],
+   "Tuition is roughly USD 3,000 to 6,000 a year; living costs are roughly USD 3,000 to 5,000 a year.", "Apply through the university or an approved agency.", "https://education-in-russia.com/", "Education in Russia",
+   "Class 12 with science subjects for medicine and engineering; NEET for medicine."),
+ "georgia": ("Georgia", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly USD 4,000 to 8,000 a year; living costs are roughly USD 3,000 to 5,000 a year.", "Apply directly to the university.", "https://www.geoconsul.gov.ge/en", "Georgia consular services",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "uzbekistan": ("Uzbekistan", [("September (main)", "The main intake.")],
+   "Tuition is roughly USD 3,000 to 5,000 a year; living costs are roughly USD 2,500 to 4,000 a year.", "Apply through the university.", "https://e-visa.gov.uz/", "Uzbekistan e-visa",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "kazakhstan": ("Kazakhstan", [("September (main)", "The main intake.")],
+   "Tuition is roughly USD 3,000 to 5,000 a year; living costs are roughly USD 2,500 to 4,000 a year.", "Apply through the university.", "https://www.gov.kz/", "Kazakhstan government portal",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "kyrgyzstan": ("Kyrgyzstan", [("September (main)", "The main intake.")],
+   "Tuition is roughly USD 3,000 to 5,000 a year; living costs are roughly USD 2,500 to 4,000 a year.", "Apply through the university.", "https://www.mfa.gov.kg/en", "Ministry of Foreign Affairs",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "philippines": ("the Philippines", [("June / August (main)", "The main intake."), ("January", "Some courses.")],
+   "Tuition is roughly USD 3,000 to 6,000 a year; living costs are roughly USD 2,000 to 4,000 a year.", "Apply directly to the university.", "https://immigration.gov.ph/", "Bureau of Immigration",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "china": ("China", [("September (main)", "Apply in the spring."), ("March", "Some courses.")],
+   "Tuition is roughly CNY 20,000 to 50,000 a year (medicine is higher); living costs are roughly CNY 15,000 to 25,000 a year.", "Apply through the university or the CSC portal for scholarships.", "https://www.campuschina.org/", "Campus China",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "turkey": ("Turkey", [("September (main)", "Apply in summer."), ("February", "Some courses.")],
+   "Tuition is roughly USD 1,000 to 8,000 a year; living costs are roughly USD 4,000 to 8,000 a year.", "Apply directly to the university.", "https://www.mfa.gov.tr/", "Turkish Ministry of Foreign Affairs",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "cyprus": ("Cyprus", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 6,000 to 12,000 a year; living costs are roughly EUR 8,000 to 10,000 a year.", "Apply directly to the university.", "https://www.moi.gov.cy/moi/crmd/crmd.nsf/home_en/home_en", "Civil Registry and Migration Department",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "malta": ("Malta", [("October (main)", "Main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 8,000 to 15,000 a year; living costs are roughly EUR 8,000 to 11,000 a year.", "Apply directly to the university.", "https://identitymalta.com/", "Identity Malta",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "lithuania": ("Lithuania", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 2,000 to 6,000 a year; living costs are roughly EUR 5,000 to 8,000 a year.", "Apply through the university or the national portal.", "https://studyinlithuania.lt/", "Study in Lithuania",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "latvia": ("Latvia", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 8,000 a year (medicine is higher); living costs are roughly EUR 5,000 to 8,000 a year.", "Apply directly to the university.", "https://www.studyinlatvia.lv/", "Study in Latvia",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "estonia": ("Estonia", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 8,000 a year; living costs are roughly EUR 6,000 to 9,000 a year.", "Apply through the university's portal.", "https://studyinestonia.ee/", "Study in Estonia",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "czechia": ("Czechia", [("September (main)", "Apply early for entrance exams."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 7,000 a year (medicine is higher, roughly EUR 10,000 to 14,000); living costs are roughly EUR 6,000 to 9,000 a year.", "Apply directly to the university.", "https://www.studyin.cz/", "Study in Czechia",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "greece": ("Greece", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition at English-taught courses is roughly EUR 1,000 to 8,000 a year; living costs are roughly EUR 8,000 to 11,000 a year.", "Apply directly to the university.", "https://studyingreece.edu.gr/", "Study in Greece",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "croatia": ("Croatia", [("October (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 8,000 a year; living costs are roughly EUR 6,000 to 9,000 a year.", "Apply directly to the university.", "https://mup.gov.hr/aliens-281621/281621", "Ministry of the Interior",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "bulgaria": ("Bulgaria", [("September / October (main)", "The main intake.")],
+   "Tuition is roughly EUR 4,000 to 8,000 a year (medicine); living costs are roughly EUR 4,000 to 6,000 a year.", "Apply through the university.", "https://www.mfa.bg/en", "Bulgarian Ministry of Foreign Affairs",
+   "Class 12 with biology and chemistry for medicine; NEET for medicine."),
+ "romania": ("Romania", [("October (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 3,000 to 7,000 a year (medicine is higher); living costs are roughly EUR 4,000 to 6,000 a year.", "Apply through the university; many need a letter of acceptance.", "https://www.mae.ro/en", "Romanian Ministry of Foreign Affairs",
+   "Class 12 with biology and chemistry for medicine; NEET for medicine."),
+ "armenia": ("Armenia", [("September (main)", "The main intake.")],
+   "Tuition is roughly USD 3,000 to 7,000 a year; living costs are roughly USD 2,500 to 4,000 a year.", "Apply through the university.", "https://www.mfa.am/en/", "Armenian Ministry of Foreign Affairs",
+   "Class 12 for bachelor's courses; NEET for medicine."),
+ "hong-kong": ("Hong Kong", [("September (main)", "Apply by winter or spring."), ("January", "A few courses.")],
+   "Tuition is roughly HKD 120,000 to 200,000 a year; living costs are roughly HKD 80,000 to 120,000 a year.", "Apply directly to the university.", "https://www.immd.gov.hk/eng/services/visas/study.html", "Hong Kong Immigration Department",
+   "Strong Class 12 results for bachelor's courses and a bachelor's degree for master's."),
+ "taiwan": ("Taiwan", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly TWD 80,000 to 120,000 a year; living costs are roughly TWD 150,000 to 250,000 a year.", "Apply through the university or the national portal.", "https://studyintaiwan.immigration.gov.tw/", "Study in Taiwan",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "thailand": ("Thailand", [("August (main)", "The main intake."), ("January", "Some courses.")],
+   "Tuition is roughly THB 100,000 to 400,000 a year; living costs are roughly THB 150,000 to 250,000 a year.", "Apply directly to the university.", "https://www.studyinthailand.org/", "Study in Thailand",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "vietnam": ("Vietnam", [("September (main)", "The main intake.")],
+   "Tuition is roughly USD 2,000 to 5,000 a year; living costs are roughly USD 3,000 to 5,000 a year.", "Apply directly to the university.", "https://evisa.gov.vn/", "Vietnam e-visa",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "mauritius": ("Mauritius", [("September (main)", "Main intake."), ("January", "Some courses.")],
+   "Tuition is roughly USD 4,000 to 8,000 a year; living costs are roughly USD 3,500 to 5,500 a year.", "Apply directly to the university.", "https://passport.govmu.org/", "Passport and Immigration Office",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "south-africa": ("South Africa", [("February (main)", "The main intake."), ("July", "Some courses.")],
+   "Tuition is roughly ZAR 60,000 to 150,000 a year; living costs are roughly ZAR 100,000 to 150,000 a year.", "Apply directly to the university.", "https://www.dha.gov.za/", "Department of Home Affairs",
+   "Class 12 meeting the university's entry rules; a bachelor's degree for master's."),
+ "qatar": ("Qatar", [("September (main)", "The main intake."), ("January", "Some courses.")],
+   "Tuition is roughly USD 20,000 to 40,000 a year at Education City; living costs are roughly USD 8,000 to 12,000 a year.", "Apply directly to the university.", "https://www.qf.org.qa/education", "Qatar Foundation",
+   "Strong Class 12 results for bachelor's courses and a bachelor's degree for master's."),
+ "oman": ("Oman", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly USD 5,000 to 10,000 a year; living costs are roughly USD 5,000 to 8,000 a year.", "Apply directly to the university.", "https://www.rop.gov.om/", "Royal Oman Police",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "saudi-arabia": ("Saudi Arabia", [("September (main)", "The main intake."), ("January", "Some courses.")],
+   "Tuition is roughly USD 5,000 to 15,000 a year; many places are funded; living costs are roughly USD 6,000 to 10,000 a year.", "Apply directly to the university or scholarship portal.", "https://visa.mofa.gov.sa/", "Saudi unified visa platform",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "luxembourg": ("Luxembourg", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 400 to 800 a term; living costs are roughly EUR 12,000 to 18,000 a year.", "Apply directly to the university.", "https://guichet.public.lu/en/citoyens/immigration.html", "Luxembourg government portal",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+ "slovakia": ("Slovakia", [("September (main)", "The main intake."), ("February", "Some courses.")],
+   "Tuition is roughly EUR 2,000 to 8,000 a year; living costs are roughly EUR 5,000 to 8,000 a year.", "Apply directly to the university.", "https://www.mzv.sk/", "Slovak Ministry of Foreign Affairs",
+   "Class 12 for bachelor's courses and a bachelor's degree for master's."),
+}
+
+INTAKES_INTRO = "The usual start months for students from India. Dates and deadlines differ by course; apply early because visas and documents take weeks."
+
+
+def q(s):
+    return s.replace("'", "''")
+
+
+def e(s):
+    return html.escape(s, quote=False)
+
+
+rows = []
+for slug, (label, intakes, cost, route, url, link, elig) in D.items():
+    cost_body = f"<p>{e(cost)}</p><p>Add the visa, insurance and flights. Amounts are estimates and change every year.</p>"
+    app_body = (f"<p>To apply for {e(label)} from India:</p><ol><li>Pick your course and check the entry rules for your Indian qualifications.</li>"
+                f"<li>Prepare your documents: passport, Class 10 and 12 or degree certificates and transcripts, English or other test results, a statement of purpose and references where asked.</li>"
+                f"<li>{e(route)}</li><li>Accept your offer and pay the deposit, then start the visa application.</li></ol>"
+                f'<p>Rules change. <a href="{url}" rel="noopener">Check the latest on the official site: {e(link)}</a>.</p>')
+    elig_body = (f"<p>{e(elig)}</p><p>Universities in {e(label)} may also ask about your marks, subjects, and test scores. Course pages list exact requirements.</p>")
+    items = [{"title": t, "subtitle": s} for t, s in intakes]
+    rows.append((slug, json.dumps(items, ensure_ascii=False), cost_body, app_body, elig_body))
+
+print("create temp table pv(slug text, intakes jsonb, cost text, app text, elig text);")
+print("insert into pv values\n" + ",\n".join(f"('{s}','{q(i)}','{q(c)}','{q(a)}','{q(el)}')" for s, i, c, a, el in rows) + ";")
+print(f"""
+update international_student i set intakes=pv.intakes, intakes_intro='{q(INTAKES_INTRO)}',
+  cost_title='Estimated costs for students from India', cost_body=pv.cost,
+  application_title='How to apply from India', application_body=pv.app,
+  eligibility_title='Eligibility for Indian students', eligibility_body=pv.elig, status='published'
+from pv join countries d on d.slug=pv.slug join countries h on h.slug='india'
+where i.destination_country_id=d.id and i.home_country_id=h.id and i.subject_id is null;
+select count(*) filter (where cost_body is not null and application_body is not null and eligibility_body is not null and intakes is not null) from international_student;""")

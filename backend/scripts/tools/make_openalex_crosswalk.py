@@ -9,7 +9,7 @@ import json
 import os
 import urllib.request
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.abspath(__file__))  # backend/scripts/tools
 OUT = os.path.join(HERE, "openalex_crosswalk.csv")
 
 S = dict(
