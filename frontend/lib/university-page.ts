@@ -1,4 +1,4 @@
-import { getCountries, getSubjects, getUniversity } from "@/lib/api";
+import { getCountries, getSubjects, getUniversity, type Subject, type UniversitySubjectCourses } from "@/lib/api";
 import { resolveFocus, type Focus } from "@/components/StudyAbroadFromView";
 
 // Shared by every /universities/<slug>/... and /study-abroad/<country>/universities/<slug>/... page.
@@ -51,4 +51,14 @@ export function universityCrumbs(d: Pick<Loaded, "u" | "dest" | "focus">, scoped
         ]
       : []),
   ];
+}
+
+// A university's subject cards list only the specializations it has courses in. `matched` is GET /universities/<slug>/courses
+// (its `subjects[].specializations` = slug -> course count). A subject the API sent no counts for keeps all its specializations.
+export function onlyOfferedSpecializations(subjects: Subject[], matched: UniversitySubjectCourses[]): Subject[] {
+  const counts = new Map(matched.filter((m) => m.specializations).map((m) => [m.subject.slug, m.specializations!]));
+  return subjects.map((s) => {
+    const c = counts.get(s.slug);
+    return c ? { ...s, specializations: s.specializations.filter((sp) => (c[sp.slug] ?? 0) > 0) } : s;
+  });
 }

@@ -342,6 +342,7 @@ class UniversitySubjectCourses(BaseModel):
     subject: SubjectOut
     total: int
     courses: list[UniversityCourse]
+    specializations: dict[str, int] = {}  # specialization slug -> courses of this university in it
 
 
 class UniversityCourses(BaseModel):

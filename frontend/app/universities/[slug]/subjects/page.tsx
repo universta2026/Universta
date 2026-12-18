@@ -8,6 +8,7 @@ import SubNav from "@/components/SubNav";
 import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
 import { getPageContent, getSubjects, getUniversity, getUniversityCourses, text } from "@/lib/api";
 import { fill } from "@/lib/eligibility";
+import { onlyOfferedSpecializations } from "@/lib/university-page";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -32,7 +33,7 @@ export default async function UniversitySubjectsPage({ params }: Props) {
     getUniversityCourses(u.slug, 1, 1),
   ]);
   // Subjects linked to the university; when none are linked yet, the subjects its own courses are matched to.
-  const subjects = linked.length > 0 ? linked : uc.subjects.map((x) => ({ ...x.subject, specializations: [] }));
+  const subjects = onlyOfferedSpecializations(linked.length > 0 ? linked : uc.subjects.map((x) => ({ ...x.subject, specializations: [] })), uc.subjects);
   const v = { university: u.name };
   const t = (section: string, key: string, fallback: string) => fill(text(content, section, key, fallback), v);
 

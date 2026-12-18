@@ -455,7 +455,7 @@ export type UniversityCourse = {
   fee: string | null;
   course_url: string | null;
 };
-export type UniversitySubjectCourses = { subject: Omit<Subject, "specializations">; total: number; courses: UniversityCourse[] };
+export type UniversitySubjectCourses = { subject: Omit<Subject, "specializations">; total: number; courses: UniversityCourse[]; specializations?: Record<string, number> }; // specializations: slug -> course count (absent on older API versions)
 export type UniversityCourses = { total: number; courses: UniversityCourse[]; subjects: UniversitySubjectCourses[] };
 
 // Never throws: with no data or the API down the page keeps its empty state.
@@ -507,7 +507,20 @@ export async function getCourses(query: CourseQuery = {}): Promise<CoursePage> {
   }
 }
 
+// Page text of one course (the live course-content table): each field is scraped text, items joined with " | ", often "Label: text".
+export type CourseContent = {
+  study_level_label?: string | null;
+  about?: string | null;
+  eligibility?: string | null;
+  intakes?: string | null;
+  scholarships?: string | null;
+  documents?: string | null;
+  admission?: string | null;
+  verification?: string | null;
+};
+
 export type CourseDetail = CourseCard & {
+  content?: CourseContent | null; // optional: older API versions, and courses with no content row, do not send it
   name_en: string | null;
   study_mode: string | null;
   language_of_instruction: string | null;

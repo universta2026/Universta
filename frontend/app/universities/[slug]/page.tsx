@@ -8,13 +8,15 @@ import LocationRoadmap from "@/components/LocationRoadmap";
 import SubjectsGrid from "@/components/SubjectsGrid";
 import SubNav from "@/components/SubNav";
 import { realType } from "@/lib/university-type";
+import { onlyOfferedSpecializations } from "@/lib/university-page";
 import UniversityLevels from "@/components/UniversityLevels";
 import { CtaChip, EligibilityCard, ExpertCard, GuideCard, IntakeStrip } from "@/components/UniversityCtas";
 import { UniversityListCard } from "@/components/UniversityCards";
 import { Band, DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, Section, Ticks, withHighlight } from "@/components/ui";
-import { getCourse, getSubjects, getUniversities, getUniversity, getUniversityCourses, type Subject, type University, type UniversityCourse } from "@/lib/api";
+import { getCourse, getSubjects, getUniversities, getUniversity, getUniversityCourses, type Subject, type University, type UniversityCourse, getStudyLevels } from "@/lib/api";
 import { upcomingIntakes } from "@/components/site-config";
 import { withUtm } from "@/lib/utm";
+import { coursesSecond } from "@/lib/section-order";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -49,6 +51,7 @@ export default async function UniversityPage({ params }: Props) {
 
   // Courses table of this university and the courses matched to each subject (courses + course_subjects). Empty if none or the API fails.
   const uc = await getUniversityCourses(u.slug, 10, 5);
+  const levels = await getStudyLevels().catch(() => []); // the course rows carry the level name only; its slug is part of the course address
   // Fee statements of the university (course_fee_text / university_fee_text on its courses, "||"-separated, one audience each).
   const feeSource = uc.courses.find((c) => c.fee);
   const feeDetail = feeSource ? await getCourse(feeSource.id).catch(() => null) : null;
@@ -60,15 +63,17 @@ export default async function UniversityPage({ params }: Props) {
       .filter((x) => x.t)
       .sort((x, y) => Number(/international/i.test(y.a)) - Number(/international/i.test(x.a)));
   })();
-  // Each course opens its own page (/courses/<id>); the university's official page is linked from there.
+  // Each course opens its own page (/universities/<slug>/courses/<level>/<course>); the university's official page is linked from there.
   const courseName = (c: UniversityCourse) => (
-    <Link key={c.id} href={courseHref(c)}>
+    <Link key={c.id} href={courseHref({ ...c, university_slug: u.slug, study_level_slug: levels.find((l) => l.name === c.level)?.slug })}>
       {c.name}
     </Link>
   );
   // Subjects: the ones linked to the university; when none are linked yet, the subjects its own courses are matched to.
-  const subjects: Subject[] =
-    linkedSubjects.length > 0 ? linkedSubjects : uc.subjects.map((x) => ({ ...x.subject, specializations: [] }));
+  const subjects: Subject[] = onlyOfferedSpecializations(
+    linkedSubjects.length > 0 ? linkedSubjects : uc.subjects.map((x) => ({ ...x.subject, specializations: [] })),
+    uc.subjects,
+  );
   const courseCounts = Object.fromEntries(uc.subjects.map((x) => [x.subject.slug, x.total]));
   const allCoursesHref = `/universities/${u.slug}/courses`;
 
@@ -174,7 +179,7 @@ export default async function UniversityPage({ params }: Props) {
         ]}
       />
 
-      <SubNav items={tabs} />
+      <SubNav items={coursesSecond(tabs)} />
 
       <div className="bands">
         <Band>
@@ -193,38 +198,6 @@ export default async function UniversityPage({ params }: Props) {
             )}
           </Section>
         </Band>
-
-        {/* The "we are still adding subjects" note shows only for a university with no subjects AND no courses. */}
-        {(subjects.length > 0 || uc.total === 0) && (
-        <Band>
-          <Section id="subjects" title={`Subjects at ${u.name}`}>
-            <SubjectsGrid
-              subjects={subjects}
-              counts={courseCounts}
-              limit={6}
-              hrefBase={`/universities/${u.slug}`}
-              searchPlaceholder="Search a subject or specialization"
-              emptyMessage="We are still adding the subjects of this university. Talk to our experts to find the right course."
-            />
-            {subjects.length > 6 && (
-              <div className="band-foot">
-                <Link className="btn-flow" href={`/universities/${u.slug}/subjects`}>
-                  View all subjects
-                  <ArrowRight className="ico" aria-hidden />
-                </Link>
-              </div>
-            )}
-          </Section>
-        </Band>
-        )}
-
-        {uc.total > 0 && (
-          <Band>
-            <Section id="study-levels" title={`Study levels at ${u.name}`} intro="Choose a level to see all its courses.">
-              <UniversityLevels slug={u.slug} name={u.name} />
-            </Section>
-          </Band>
-        )}
 
         <Band>
           <Section id="courses" title={`Courses at ${u.name}`} intro="Programmes by level, with duration and fee.">
@@ -262,6 +235,38 @@ export default async function UniversityPage({ params }: Props) {
             <GuideCard uni={u.name} />
           </Section>
         </Band>
+
+        {/* The "we are still adding subjects" note shows only for a university with no subjects AND no courses. */}
+        {(subjects.length > 0 || uc.total === 0) && (
+        <Band>
+          <Section id="subjects" title={`Subjects at ${u.name}`}>
+            <SubjectsGrid
+              subjects={subjects}
+              counts={courseCounts}
+              limit={6}
+              hrefBase={`/universities/${u.slug}`}
+              searchPlaceholder="Search a subject or specialization"
+              emptyMessage="We are still adding the subjects of this university. Talk to our experts to find the right course."
+            />
+            {subjects.length > 6 && (
+              <div className="band-foot">
+                <Link className="btn-flow" href={`/universities/${u.slug}/subjects`}>
+                  View all subjects
+                  <ArrowRight className="ico" aria-hidden />
+                </Link>
+              </div>
+            )}
+          </Section>
+        </Band>
+        )}
+
+        {uc.total > 0 && (
+          <Band>
+            <Section id="study-levels" title={`Study levels at ${u.name}`} intro="Choose a level to see all its courses.">
+              <UniversityLevels slug={u.slug} name={u.name} />
+            </Section>
+          </Band>
+        )}
 
         <Band>
           <Section id="fees" title="Fees and living costs">
