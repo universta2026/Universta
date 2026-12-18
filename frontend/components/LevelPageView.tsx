@@ -18,6 +18,7 @@ import HomeCountryBlock from "./HomeCountryBlock";
 import SubjectIcon from "./SubjectIcon";
 import SubNav from "./SubNav";
 import { LeadBand, CostTable, DetailHero, Faq, hrefFor, Note, NextStepsBand, Ph, Ticks } from "./ui";
+import { coursesSecond } from "@/lib/section-order";
 
 const entryLabel: Record<LevelKind, ReactNode> = {
   foundation: "School",
@@ -321,7 +322,7 @@ export default async function LevelPageView({
         ]}
       />
       <SubNav
-        items={[
+        items={coursesSecond([
           { id: "overview", label: "Overview", show: true },
           { id: "specializations", label: "Specializations", show: hasSpecs },
           { id: "why", label: "Why this level", show: !!why },
@@ -336,9 +337,9 @@ export default async function LevelPageView({
           { id: "scholarships", label: "Scholarships", show: true },
           { id: "careers", label: "Careers", show: !scoped },
           { id: "faq", label: "FAQ", show: true },
-        ].filter((t) => t.show)}
+        ].filter((t) => t.show))}
       />
-      <SectionBands items={items} about={fieldName} />
+      <SectionBands items={coursesSecond(items)} about={fieldName} />
 
       <NextStepsBand
         items={[

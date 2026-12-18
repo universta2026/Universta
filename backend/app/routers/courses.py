@@ -133,6 +133,20 @@ def university_courses(
     for subject, course in pairs:
         grouped.setdefault(subject.id, (subject, []))[1].append(course)
 
+    # per subject: the specializations (slug -> courses) this university really has courses in (same join the subject + specialization pages use)
+    spec_rows = db.execute(
+        select(course_subjects.c.subject_id, Specialization.slug, func.count(func.distinct(Course.id)))
+        .select_from(Course)
+        .join(course_subjects, course_subjects.c.course_id == Course.id)
+        .join(course_specializations, course_specializations.c.course_id == Course.id)
+        .join(Specialization, (Specialization.id == course_specializations.c.specialization_id) & (Specialization.subject_id == course_subjects.c.subject_id))
+        .where(*where)
+        .group_by(course_subjects.c.subject_id, Specialization.slug)
+    ).all()
+    spec_counts: dict = {}
+    for subject_id, spec_slug, n in spec_rows:
+        spec_counts.setdefault(subject_id, {})[spec_slug] = n
+
     shown = list(top) + [c for _, cs in grouped.values() for c in cs[:per_subject]]
     rep_names = repeated_names(db, ((c.university_id, c.name) for c in shown))
     return schemas.UniversityCourses(
@@ -140,7 +154,8 @@ def university_courses(
         courses=[_row(c, slug, rep_names) for c in top],
         subjects=[
             schemas.UniversitySubjectCourses(
-                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c, slug, rep_names) for c in cs[:per_subject]]
+                subject=schemas.SubjectOut.model_validate(s), total=len(cs), courses=[_row(c, slug, rep_names) for c in cs[:per_subject]],
+                specializations=spec_counts.get(s.id, {})
             )
             for s, cs in grouped.values()
         ],

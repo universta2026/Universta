@@ -50,7 +50,7 @@ export const PAGE_MAP: MapGroup[] = [
     pages: [
       { name: "Courses", path: "/courses" },
       { name: "Courses of one university", path: `/courses?university=VIT` },
-      { name: "Course", path: `/courses/${co}` },
+      { name: "Course (the old /courses/<id> address moves to the one below)", path: `${uni}/courses/${l}/${co}` },
     ],
   },
   {
@@ -106,12 +106,21 @@ export const PAGE_MAP: MapGroup[] = [
       { name: "Country + University + Subject + Home country", path: `${cUni}/${s}/international-students/${h}` },
       { name: "Country + University + Courses", path: `${cUni}/courses` },
       { name: "Country + University + Courses + Study level", path: `${cUni}/courses/${l}` },
+      { name: "Country + University + Courses + Study level + Course", path: `${cUni}/courses/${l}/${co}` },
       { name: "Country + University + Specialization or Level", path: `${cUni}/${s}/${sp}` },
       { name: "Country + University + Specialization or Level + International students", path: `${cUni}/${s}/${sp}/international-students` },
       { name: "Country + University + Specialization or Level + Home country", path: `${cUni}/${s}/${sp}/international-students/${h}` },
       { name: "Country + University + Specialization + Level", path: `${cUni}/${s}/${sp}/${l}` },
       { name: "Country + University + Specialization + Level + International students", path: `${cUni}/${s}/${sp}/${l}/international-students` },
       { name: "Country + University + Specialization + Level + Home country", path: `${cUni}/${s}/${sp}/${l}/international-students/${h}` },
+    ],
+  },
+  {
+    group: "Student visa",
+    pages: [
+      { name: "Student visa: pick a destination", path: "/student-visa" },
+      { name: "Student visa + Country", path: `/student-visa/${c}` },
+      { name: "Student visa + Country + Home country", path: `/student-visa/${c}/${h}` },
     ],
   },
 ];

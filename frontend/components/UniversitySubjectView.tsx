@@ -15,6 +15,7 @@ import { getCourses, getCourseTotals, getStudyLevels, getSubjects } from "@/lib/
 import { getLevels } from "@/lib/levels";
 import { plainText } from "@/lib/plain-text";
 import { focusPath, loadUniversityPage, universityCrumbs, uniBase } from "@/lib/university-page";
+import { coursesSecond } from "@/lib/section-order";
 
 const shortName = (name: string) => name.replace(" & IT", "").replace(" & Management", "");
 
@@ -244,8 +245,8 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
           { icon: Calendar, label: "Next intake", value: <Ph>MONTH</Ph> },
         ]}
       />
-      <SubNav items={nav} />
-      <SectionBands items={items} about={`${focus} at ${u.name}`} />
+      <SubNav items={coursesSecond(nav)} />
+      <SectionBands items={coursesSecond(items)} about={`${focus} at ${u.name}`} />
 
       <NextStepsBand
         eyebrow={false}

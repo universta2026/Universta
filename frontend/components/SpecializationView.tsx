@@ -12,6 +12,7 @@ import HomeCountryBlock from "./HomeCountryBlock";
 import SubNav from "./SubNav";
 import SubjectIcon from "./SubjectIcon";
 import { subjectHref, type Place } from "@/lib/place";
+import { coursesSecond } from "@/lib/section-order";
 import {
   LeadBand,
   CareersTable,
@@ -212,7 +213,7 @@ export default function SpecializationView({
         ]}
       />
       <SubNav
-        items={[
+        items={coursesSecond([
           { id: "overview", label: "Overview", show: true },
           { id: "why", label: "Why study", show: !!why },
           { id: "industries", label: "Industries", show: industries.length > 0 },
@@ -224,10 +225,10 @@ export default function SpecializationView({
           { id: "learn", label: "What you’ll study", show: !scoped },
           { id: "careers", label: "Careers", show: true },
           { id: "faq", label: "FAQ", show: true },
-        ].filter((t) => t.show)}
+        ].filter((t) => t.show))}
       />
 
-      <SectionBands items={items} about={spec.name} />
+      <SectionBands items={coursesSecond(items)} about={spec.name} />
 
       <NextStepsBand
         items={[

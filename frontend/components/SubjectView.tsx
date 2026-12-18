@@ -29,6 +29,7 @@ import {
 import { getCountrySections, getPageContent, getSubjects, text, type CountrySections, type SubjectDetail } from "@/lib/api";
 import { subjectHref, type Place } from "@/lib/place";
 import { getLevels } from "@/lib/levels";
+import { coursesSecond } from "@/lib/section-order";
 
 
 // "Computer Science & IT" -> "Computer Science" in running text
@@ -333,9 +334,9 @@ export default async function SubjectView({ subject, from }: { subject: SubjectD
           { icon: GraduationCap, label: "Courses", value: <Ph>NUMBER</Ph> },
         ]}
       />
-      <SubNav items={tabs.map((t) => ({ id: t.id, label: t.label }))} />
+      <SubNav items={coursesSecond(tabs).map((t) => ({ id: t.id, label: t.label }))} />
 
-      <SectionBands items={items} about={short} />
+      <SectionBands items={coursesSecond(items)} about={short} />
 
       <NextStepsBand
         items={[
