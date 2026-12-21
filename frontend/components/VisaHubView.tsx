@@ -10,12 +10,12 @@ import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, Ph, withHigh
 import { getSubjects, type Country, type VisaHub } from "@/lib/api";
 import { groupByContinent } from "@/lib/continents";
 
-// /student-visa : the hub. A student picks the destination (search, popular countries, or by continent) and lands on
-// /student-visa/<country>. The "how it works" steps, the document types and the questions are general and true for every
+// /visa : the hub. A student picks the destination (search, popular countries, or by continent) and lands on
+// /visa/<country>. The "how it works" steps, the document types and the questions are general and true for every
 // country; the counts come from /api/visa; "last checked" stays "Not yet verified" until a guide has a last_verified date (docs/visa-data-needed.md).
 export default async function VisaHubView({ countries, hub }: { countries: Country[]; hub: VisaHub | null }) {
   const subjects = await getSubjects().catch(() => []);
-  const href = (c: Country) => `/student-visa/${c.slug}`;
+  const href = (c: Country) => `/visa/${c.slug}`;
   const popular = countries.filter((c) => c.is_popular).slice(0, 8);
   const continents = groupByContinent(countries).map((g) => ({
     name: g.name,
@@ -33,7 +33,7 @@ export default async function VisaHubView({ countries, hub }: { countries: Count
           <div className="mb-6">
             <Note>Layout preview: the guide pages show finished sections with [PLACEHOLDER] boxes until each country&apos;s visa data is added.</Note>
           </div>
-          <HomeCountryPicker pathBase="/student-visa" placeholder="Search a study destination" focus="" countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))} />
+          <HomeCountryPicker pathBase="/visa" placeholder="Search a study destination" focus="" countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))} />
           {popular.length > 0 && (
             <div className="mt-8">
               <h3 className="t-h3 mb-4">Popular destinations</h3>

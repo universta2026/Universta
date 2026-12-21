@@ -13,7 +13,7 @@ async function load(slug: string, homeSlug: string) {
   return country && home && country.slug !== home.slug ? { countries, country, home } : null;
 }
 
-// /student-visa/<country>/<home> : the visa of one destination for a student from one home country ("Study in Australia visa for
+// /visa/<country>/<home> : the visa of one destination for a student from one home country ("Study in Australia visa for
 // students from India"). Same frame as the country page, personalised in lib/visa.ts (VisaPair). noindex until the data is real;
 // later a pair with no data of its own will point its canonical at the country page instead of being indexed.
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${d.country.name} student visa for students from ${d.home.name} | Universta`,
     description: `What a student from ${d.home.name} needs for a ${d.country.name} student visa: where to apply, documents, costs in your currency and what officers check.`,
-    alternates: { canonical: `/student-visa/${d.country.slug}/${d.home.slug}` },
+    alternates: { canonical: `/visa/${d.country.slug}/${d.home.slug}` },
     robots: { index: false, follow: true },
   };
 }

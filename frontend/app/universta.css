@@ -4802,3 +4802,15 @@ a.ucta-pill:hover {
 /* Course card: two buttons side by side, filling the footer */
 .course-actions { display: flex; gap: 10px; }
 .course-actions .btn { flex: 1; justify-content: center; }
+
+/* Official-website pop-up after the form is sent: "Submitted successfully" and a 3, 2, 1 countdown (components/UniversityWebsiteLink.tsx) */
+.redirect-box { text-align: center; padding: 24px 8px 8px; }
+.redirect-box .ico-tile { margin: 0 auto; }
+.redirect-count { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 20px; }
+.redirect-num { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--blue-100); color: var(--slate-600, #4a5068); font-size: 24px; font-weight: 700; transition: all .3s ease; }
+.redirect-num.is-now { background: var(--blue); border-color: var(--blue); color: var(--white); transform: scale(1.12); }
+.redirect-num.is-past { opacity: .35; }
+.redirect-arrow { font-size: 28px; color: var(--blue); font-weight: 700; }
+.redirect-bar { height: 6px; margin: 22px auto 0; max-width: 320px; border-radius: 99px; background: var(--blue-100); overflow: hidden; }
+.redirect-bar span { display: block; height: 100%; background: var(--blue); border-radius: 99px; transition: width 1s linear; }
+@media (prefers-reduced-motion: reduce) { .redirect-num, .redirect-bar span { transition: none; } }

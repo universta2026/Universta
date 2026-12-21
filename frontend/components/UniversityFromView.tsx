@@ -83,7 +83,9 @@ export default async function UniversityFromView({ slug, home: homeSlug, focus: 
         ]
       : [];
 
+  // The subjects (or specializations) list is the main content of this page, so it comes first; the overview follows.
   const items: BandItem[] = [
+    ...choose,
     {
       id: "overview",
       title: t("overview_title", "Studying {focus} at {university} as a student from {home}"),
@@ -108,14 +110,13 @@ export default async function UniversityFromView({ slug, home: homeSlug, focus: 
         </>
       ),
     },
-    ...choose,
     ...requirementBands(sections, dest.slug, t),
     { id: "faq", title: t("faq_title", "Frequently asked questions"), children: <Faq items={homeFaq(t)} /> },
   ];
 
   const nav = [
-    { id: "overview", label: t("nav_overview", "Overview") },
     ...choose.map((b) => ({ id: b.id, label: b.id === "subjects" ? "Subjects" : "Specializations" })),
+    { id: "overview", label: t("nav_overview", "Overview") },
     ...requirementNav,
     { id: "faq", label: "FAQ" },
   ];

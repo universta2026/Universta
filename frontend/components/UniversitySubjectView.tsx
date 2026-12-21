@@ -62,6 +62,7 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
   const levelHits = candidateLevels.map((l, i) => ({ l, n: levelTotals[i] ?? null })).filter((x) => x.n === null || x.n > 0);
   const shownLevels = levelTotals.some((n) => n) ? levelHits : candidateLevels.map((l) => ({ l, n: null as number | null }));
   const specTotals = showSpecs ? await getCourseTotals(subject.specializations.map((sp) => ({ ...scope, specialization: sp.slug, level: level?.slug }))) : [];
+  const specCount = new Map(subject.specializations.map((sp, i) => [sp.id, specTotals[i] ?? null]));
   const shownSpecs = specTotals.some((n) => n) ? subject.specializations.filter((_, i) => specTotals[i] === null || specTotals[i]! > 0) : subject.specializations;
 
   const items: BandItem[] = [
@@ -94,6 +95,7 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
                   name: sp.name,
                   description: sp.description ? plainText(sp.description) : undefined,
                   href: `${subjectBase}/${sp.slug}${level ? `/${level.slug}` : ""}`,
+                  courses: specCount.get(sp.id),
                 }))}
               />
             ),
