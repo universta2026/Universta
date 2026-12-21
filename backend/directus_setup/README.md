@@ -21,6 +21,7 @@ Generated admin passwords go to `.credentials.txt` (git-ignored).
 | `06b_middleware_check.mjs` | Helper of the above: runs the real `frontend/middleware.ts` in Node against the real API |
 | `06c_edit_notice_check.py` | Tests the 'Published content was edited' notification (about 30 s) |
 | `international_student.py` | Editing screen of the `international_student` collection |
+| `visa.py` | Editing screens of `visa_guides` and `visa_pairs` (student visa pages): grouped fields, list editors |
 
 Rules: one policy per role. Editors set status only to draft / pending_review; only Reviewers publish.
 

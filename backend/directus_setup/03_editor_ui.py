@@ -32,7 +32,7 @@ STATUS_CHOICES = [
     {"text": "Archived", "value": "archived", "foreground": "#991B1B", "background": "#FECACA"},
 ]
 STATUS_COLLECTIONS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-                      "study_levels", "subjects", "subject_sections", "universities", "courses"]
+                      "study_levels", "subjects", "subject_sections", "universities", "courses", "visa_guides", "visa_pairs"]
 
 # folder id -> (label, icon, note)
 FOLDERS = {
@@ -47,6 +47,8 @@ COLLECTIONS = {
     "countries": ("grp_destinations", "Country", "Countries", "flag", "One row per destination country (and home country).", "{{name}}"),
     "country_sections": ("grp_destinations", "Country page block", "Country page blocks", "view_agenda", "Blocks and cards on a country page: why study here, visa, cost, ...", "{{section}} - {{title}}"),
     "international_student": ("grp_destinations", "Home to destination page", "Home to destination pages", "travel_explore", "Reviewed facts for one home country to one destination (optionally one subject). Empty sections keep the automatic text.", "{{destination_country_id.name}} ← {{home_country_id.name}} · {{subject_id.name}}"),
+    "visa_guides": ("grp_destinations", "Visa guide", "Visa guides", "flight_takeoff", "Student-visa facts of one destination country (page /student-visa/<country>). Take every figure from the government site and fill the source links and the date checked.", "{{country_id.name}}"),
+    "visa_pairs": ("grp_destinations", "Visa for home country", "Visa for home countries", "badge", "What differs for a student from one home country going to one destination (page /student-visa/<country>/<home>).", "{{destination_country_id.name}} ← {{home_country_id.name}}"),
     "subjects": ("grp_subjects", "Subject", "Subjects", "menu_book", "Fields of study. Each has its own page.", "{{name}}"),
     "specializations": ("grp_subjects", "Specialization", "Specializations", "science", "Specializations inside a subject.", "{{name}}"),
     "study_levels": ("grp_subjects", "Study level", "Study levels", "layers", "Foundation, Bachelor's, Master's ... Fixed list: ask an administrator to add one.", "{{name}}"),
@@ -306,7 +308,9 @@ def main() -> None:
             "specializations": ["name", "subject_id.name", "status"], "study_levels": ["name", "status"],
             "subjects": ["name", "status"], "subject_sections": ["section", "title", "subject_id.name", "status"],
             "universities": ["name", "country_name", "city", "qs_rank", "status"],
-            "courses": ["name", "level", "university_id.name", "fee_status", "status"]}
+            "courses": ["name", "level", "university_id.name", "fee_status", "status"],
+            "visa_guides": ["country_id.name", "visa_name", "last_verified", "is_reviewed", "status"],
+            "visa_pairs": ["destination_country_id.name", "home_country_id.name", "last_verified", "is_reviewed", "status"]}
     for c in STATUS_COLLECTIONS:
         bookmark(c, "Pending review", {"_and": [{"status": {"_eq": "pending_review"}}]}, "rate_review", "#F59E0B", cols[c])
         bookmark(c, "Drafts", {"_and": [{"status": {"_eq": "draft"}}]}, "edit_note", "#6B7280", cols[c])

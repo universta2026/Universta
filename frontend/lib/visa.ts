@@ -1,15 +1,14 @@
 // Data of the visa pages: /student-visa, /student-visa/<country>, /student-visa/<country>/<home>.
 // THIS FILE IS THE CONTRACT: every field is one box on the page. A field that is missing shows a [PLACEHOLDER] in its box
 // (components/VisaView.tsx), so a country can be filled one field at a time. The same list, with examples, is in
-// docs/visa-data-needed.md. Until the backend has the visa tables, getVisaGuide / getVisaPair read the demo data in
-// lib/visa-demo.ts (see DUMMY_DATA_LOG.md); then they call the API and nothing else has to change.
-import { DEMO_GUIDES, DEMO_PAIRS } from "@/lib/visa-demo";
+// docs/visa-data-needed.md. The data comes from the backend (tables visa_guides / visa_pairs, API /api/visa/...): getVisaGuide and
+// getVisaPair are in lib/api.ts and re-exported here, so the pages keep importing them from this file.
+export { getVisaGuide, getVisaPair, getVisaHub } from "@/lib/api";
 
 export type VisaDoc = { type: string; document: string; note?: string }; // type: Identity, Academic, Language, Application, Financial, Health, Character...
 
 // ---- One destination country (page /student-visa/<country>) -----------------------------------------------------------
 export type VisaGuide = {
-  demo?: boolean; // true = invented sample data, shown with a "demo" note
   // facts strip (page top) - one value each, short text as the authority prints it
   visa_name?: string; // "Student visa (subclass 500)"
   code?: string; // "Subclass 500"
@@ -45,7 +44,6 @@ export type VisaGuide = {
 // ---- One destination + one home country (page /student-visa/<country>/<home>) -----------------------------------------
 // Only what differs for a student from <home>; everything else is read from the destination's VisaGuide.
 export type VisaPair = {
-  demo?: boolean;
   last_verified?: string;
   currency?: string; // home currency code, "INR"
   fee_home?: string; // fee in the home currency, "about Rs 1.4 lakh"
@@ -60,10 +58,3 @@ export type VisaPair = {
   faq?: { q: string; a: string }[];
 };
 
-// Loaders: the demo data today, the API later (same return types).
-export async function getVisaGuide(country: string): Promise<VisaGuide | null> {
-  return DEMO_GUIDES[country] ?? null;
-}
-export async function getVisaPair(country: string, home: string): Promise<VisaPair | null> {
-  return DEMO_PAIRS[`${country}/${home}`] ?? null;
-}

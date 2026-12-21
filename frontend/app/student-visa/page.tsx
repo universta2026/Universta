@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import VisaHubView from "@/components/VisaHubView";
-import { getCountries } from "@/lib/api";
+import { getCountries, getVisaHub } from "@/lib/api";
 
 // /student-visa : the visa hub. noindex until the visa data is real (the pages still show [PLACEHOLDER] boxes).
 export const metadata: Metadata = {
@@ -11,5 +11,6 @@ export const metadata: Metadata = {
 };
 
 export default async function Page() {
-  return <VisaHubView countries={await getCountries()} />;
+  const [countries, hub] = await Promise.all([getCountries(), getVisaHub()]);
+  return <VisaHubView countries={countries} hub={hub} />;
 }

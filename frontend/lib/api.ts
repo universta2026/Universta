@@ -3,6 +3,7 @@
 // see frontend/.env.example. It is only used on the server (pages and API helpers run server-side), so it needs no NEXT_PUBLIC_ prefix.
 import { draftMode } from "next/headers";
 import { encodeMarker, type MarkedCollection, type MarkedField } from "@/lib/stega";
+import type { VisaGuide, VisaPair } from "@/lib/visa";
 
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000/api";
 // Server-to-server secret that lets FastAPI return draft / pending_review items (must equal PREVIEW_TOKEN of the backend).
@@ -629,5 +630,36 @@ export async function getInternationalStudent(
     return res.ok ? await res.json() : null;
   } catch {
     return null; // API down or older: the general page is shown
+  }
+}
+
+// ---------- Student visa pages (/student-visa, backend app/routers/visa.py) ----------
+// null = no published row yet: the page then shows its [PLACEHOLDER] boxes. An API that is down or older also gives null.
+export async function getVisaGuide(country: string): Promise<VisaGuide | null> {
+  try {
+    const res = await get(`/visa/${encodeURIComponent(country)}`);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function getVisaPair(country: string, home: string): Promise<VisaPair | null> {
+  try {
+    const res = await get(`/visa/${encodeURIComponent(country)}/${encodeURIComponent(home)}`);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+// Numbers of the hub: destinations with a guide and the latest check date.
+export type VisaHub = { guides_ready: number; last_checked: string | null };
+export async function getVisaHub(): Promise<VisaHub | null> {
+  try {
+    const res = await get("/visa");
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
   }
 }

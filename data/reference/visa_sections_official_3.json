@@ -1,0 +1,2123 @@
+{
+ "_about": "Sections taken from official sites only (government, embassy, immigration authority, official visa centre pages). Empty list / null = not stated on the official pages found: shown as 'Not available'. Applied to the Excel by backend/scripts/tools/apply_visa_sections.py",
+ "_researched": "2026-12-21",
+ "countries": {
+  "Hong Kong": {
+   "steps": [
+    {
+     "title": "Nominate a local sponsor",
+     "text": "The educational institution or an individual in Hong Kong sponsors you.",
+     "time": ""
+    },
+    {
+     "title": "File the forms",
+     "text": "The applicant files form ID 995A and the sponsor files ID 995B, by post, through the sponsor, or in person at the nearest Chinese mission abroad.",
+     "time": ""
+    },
+    {
+     "title": "Receive the e-Visa",
+     "text": "Issued on a successful application.",
+     "time": "Normally 6 weeks; longer in June to August"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Recent photo and a copy of the passport",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of acceptance from the institution (mandatory)",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial support when the sponsor is an individual",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Sponsor's ID card, or school chop if the sponsor is the institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent letter and proof of accommodation for applicants under 18",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Certified translations of documents not in Chinese or English",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Normally six weeks after all documents are received; longer in the June to August rush (Immigration Department)",
+   "sources": [
+    {
+     "label": "Hong Kong Immigration Department: students",
+     "url": "https://www.immd.gov.hk/eng/services/visas/study.html"
+    },
+    {
+     "label": "GovHK: online application for entry for study",
+     "url": "https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applystudy.htm"
+    }
+   ]
+  },
+  "Nicaragua": {
+   "steps": [
+    {
+     "title": "Buy the form and submit the application",
+     "text": "To the General Directorate of Migration (or a Nicaraguan consulate if abroad); documents in Spanish.",
+     "time": ""
+    },
+    {
+     "title": "Home inspection, payment order and data capture",
+     "text": "Then collect the residence card.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form (C$109.87) and a cover letter to the General Directorate of Migration",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Original passport valid at least 6 months with a photocopy, and two passport-size photos",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate for the last 3 years, apostilled or authenticated",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Pre-enrolment certificate from the school (original plus an authenticated copy)",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Notarised declaration of income or financial support",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Degree or transcripts, apostilled or authenticated",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Nicaragua Migration: temporary residence application",
+     "url": "https://www.migob.gob.ni/migracion/tramites/solicitud-de-residencia-temporal/"
+    }
+   ]
+  },
+  "Kyrgyzstan": {
+   "steps": [
+    {
+     "title": "Apply on the e-visa portal",
+     "text": "Student visa (S) up to 90 days: scanned passport and photo, payment by card; no appointment needed.",
+     "time": "Electronic applications take 3 working days"
+    },
+    {
+     "title": "Visa support if needed",
+     "text": "A study visa can be issued inside Kyrgyzstan for up to 1 year at a registered educational organisation, on a written application from its head.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months beyond the visa, with at least 2 free pages",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Digital photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Documents in Kyrgyz or Russian or translated into them",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Letter of invitation from the educational institution and the contract with the host institution",
+     "note": "UK embassy list"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Electronic applications take three working days (Kyrgyz e-visa portal)",
+   "sources": [
+    {
+     "label": "Kyrgyz e-visa portal",
+     "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en"
+    },
+    {
+     "label": "Kyrgyz MFA: list of documents for visa support",
+     "url": "https://mfa.gov.kg/en/dks-mid-kr-en/Consular-Services/Visa-issues/Visa-support-for-inviting-foreign-citizens/The-list-of-documents-for-visa-support"
+    }
+   ]
+  },
+  "North Korea": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Uruguay": {
+   "steps": [
+    {
+     "title": "Email the documents to the Uruguayan consulate",
+     "text": "Most consulates take the documents by email, then give an interview.",
+     "time": "Apply about 40 days before travel (60 at Madrid)"
+    },
+    {
+     "title": "Interview",
+     "text": "Originals may need to be shown in person.",
+     "time": ""
+    },
+    {
+     "title": "Wait for the National Directorate of Migration",
+     "text": "Processing is handled by migration.",
+     "time": "At least 20 working days; up to 60 days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds for living costs and accommodation",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Enrolment certificate on letterhead, signed by the legal representative, with the Ministry of Education registration number",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Round-trip itinerary or flight reservation",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Completed visa form and a digital photo (1200x1200 pixels, white background)",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police record certificate, apostilled where required",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "At least 20 working days, up to 60 days (Uruguay XXI guide; Uruguayan embassy in Sweden)",
+   "sources": [
+    {
+     "label": "Uruguay MFA: student visa (Embassy in Sweden)",
+     "url": "https://www.gub.uy/ministerio-relaciones-exteriores/en/embassy-of-uruguay-in-sweden/student-visa"
+    },
+    {
+     "label": "Uruguay MFA: visas (Consulate in Sydney)",
+     "url": "https://www.gub.uy/ministerio-relaciones-exteriores/en/consulate-general-of-the-oriental-republic-of-uruguay-in-sydney/tramites-servicios/visas"
+    }
+   ]
+  },
+  "Mongolia": {
+   "steps": [
+    {
+     "title": "The institution requests the visa",
+     "text": "An official request from the inviting institution stating the field of study and stay length.",
+     "time": ""
+    },
+    {
+     "title": "Apply online and pay",
+     "text": "Online form, passport copy valid at least 180 days, and a bank-transfer fee.",
+     "time": "5 working days (3 expedited)"
+    },
+    {
+     "title": "Residence permit",
+     "text": "Apply at the Immigration Agency in Ulaanbaatar within 21 days of entering.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Official request from the inviting institution",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Institution's registration certificate",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport copy valid at least 180 days",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient funds, tuition paid if the institution sponsors you",
+     "note": "E4 category"
+    },
+    {
+     "type": "Health",
+     "document": "Medical examination done within 3 months",
+     "note": "E4 category"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Standard processing 5 working days, expedited 3 working days (Immigration Agency of Mongolia)",
+   "sources": [
+    {
+     "label": "Immigration Agency of Mongolia: study visa E1",
+     "url": "https://immigration.gov.mn/en/vizijn-zvshrl/tr-iregch/study/e1/"
+    },
+    {
+     "label": "Immigration Agency of Mongolia: study visa E4",
+     "url": "https://immigration.gov.mn/en/vizijn-zvshrl/tr-iregch/study/e4/"
+    }
+   ]
+  },
+  "Oman": {
+   "steps": [
+    {
+     "title": "The institution confirms your enrolment",
+     "text": "The higher education institution handles the procedure.",
+     "time": ""
+    },
+    {
+     "title": "The institution files the study visa application",
+     "text": "The Royal Oman Police residency directorate issues the visa; students abroad get a copy to show at the airport.",
+     "time": "About 10 days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport copy valid at least 12 months (institution page); ROP lists 6 months",
+     "note": "Sources differ"
+    },
+    {
+     "type": "Identity",
+     "document": "Recent photo",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Enrolment letter from the higher education institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa fee",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "About 10 days after the application procedures (Ministry of Higher Education, Research and Innovation)",
+   "sources": [
+    {
+     "label": "Study in Oman: study visa",
+     "url": "https://studyinoman.moheri.gov.om/en-us/Why-Oman/Study-Visa"
+    },
+    {
+     "label": "Royal Oman Police: student visa",
+     "url": "https://www.rop.gov.om/english/Visas.aspx?VisaName=StudentVisa"
+    }
+   ]
+  },
+  "Paraguay": {
+   "steps": [
+    {
+     "title": "Apply for temporary residence in person",
+     "text": "At Migraciones under Law 6984/2022; applicants get temporary resident status while it is processed.",
+     "time": ""
+    },
+    {
+     "title": "Consular visa if required",
+     "text": "Depending on nationality, verified through the Foreign Ministry.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport or ID, and proof of entry",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificates (home country and Interpol, foreigners' certificate from the National Police), legalised or apostilled",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Enrolment or official document confirming regular student status, and tuition receipts",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Sworn statements on law compliance, planned activity and address",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Fee G. 2,787,550 listed",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Temporary residence valid up to two years, extendable"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Paraguay Migraciones: temporary residence requirements",
+     "url": "https://www.ip.gov.py/ip/2026/05/04/the-paraguayan-migration-authority-details-requirements-and-procedures-for-temporary-residency/"
+    },
+    {
+     "label": "Paraguay MFA: residence",
+     "url": "https://www2.mre.gov.py/index.php/tramites/residencia-en-paraguay"
+    }
+   ]
+  },
+  "Zimbabwe": {
+   "steps": [
+    {
+     "title": "Apply at a Zimbabwean embassy before departure",
+     "text": "Form I.F.5 with the documents; without a permit entry may be refused, or a temporary permit is given at the border.",
+     "time": ""
+    },
+    {
+     "title": "Renew",
+     "text": "Within 30 days before expiry; extension fee USD 200 (USD 300 per dependant).",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed Residence Permit form I.F.5 and an application letter to the Chief Director of Immigration",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "School acceptance letter and a Ministry of Education clearance letter",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Certified passport bio-data page and two certified passport photos",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of fee payment in foreign currency",
+     "note": "University of Zimbabwe: USD 200 non-refundable"
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance from the country of origin not older than 6 months",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Radiological certificate",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Zimbabwe Department of Immigration: students permit requirements",
+     "url": "https://www.zimimmigration.gov.zw/?p=7277"
+    },
+    {
+     "label": "University of Zimbabwe: study permit",
+     "url": "https://www.uz.ac.zw/index.php/admissions/international-students/study-permit-student-visa"
+    }
+   ]
+  },
+  "Botswana": {
+   "steps": [
+    {
+     "title": "Apply for a visa if your country needs one",
+     "text": "Online at evisa.gov.bw or at an immigration office, embassy or consulate with Form 1.",
+     "time": "7 to 14 working days"
+    },
+    {
+     "title": "Apply for a residence permit",
+     "text": "Submit Form 15 and documents to any immigration office after registration and pay the fee (BWP 1,500).",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Certified copy of the passport data pages and two passport photos",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Covering letter and travel and accommodation details",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sponsorship; proof of tuition payment for the permit",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Certified birth certificate (University of Botswana)",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Visa typically 7 to 14 working days (Botswana government)",
+   "sources": [
+    {
+     "label": "Botswana government: study visa application",
+     "url": "https://gov.bw/visa-applications/visa-application-study-visa"
+    },
+    {
+     "label": "Botswana government: residence permit application",
+     "url": "https://www.gov.bw/residency-and-work/residence-permit-application"
+    }
+   ]
+  },
+  "Burkina Faso": {
+   "steps": [
+    {
+     "title": "Apply online",
+     "text": "Ordinary passport holders can apply on visaburkina.bf and pay by online wallet.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed, dated and signed application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Photocopy of the passport valid more than 6 months after the stay",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Photo 4.5 x 3.5 cm, white background",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of travel",
+     "note": "One embassy"
+    },
+    {
+     "type": "Health",
+     "document": "Vaccination record copy",
+     "note": "One embassy"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Burkina Faso national police: visa",
+     "url": "https://police.gov.bf/index.php/infos-utiles/our-services"
+    }
+   ]
+  },
+  "Malawi": {
+   "steps": [
+    {
+     "title": "Submit the student permit form",
+     "text": "At Immigration Headquarters (Blantyre) or a Regional Immigration Office after paying the fee; permits can also be requested through a foreign mission or a sponsor in Malawi.",
+     "time": ""
+    },
+    {
+     "title": "Decision",
+     "text": "The application goes to the Chief Immigration Officer; an interview may be held.",
+     "time": ""
+    },
+    {
+     "title": "Renew",
+     "text": "Submit the renewal form 3 months before expiry.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Student permit application form with supporting documents",
+     "note": "Self-attested copies; originals at the counter; the exact list depends on the category"
+    }
+   ],
+   "eligibility": [
+    "Any foreign national who intends to study in Malawi or conduct educational research"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Malawi Department of Immigration: Student Permit",
+     "url": "https://www.immigration.gov.mw/permits/student-permit/"
+    }
+   ]
+  },
+  "Dominican Republic": {
+   "steps": [
+    {
+     "title": "Get the student visa (E) abroad",
+     "text": "The consulate-side requirements were not on the pages found.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the student permit (E-1) online",
+     "text": "On the DGM portal; choose the service and the office, upload scanned documents as JPG.",
+     "time": ""
+    },
+    {
+     "title": "Medical exam",
+     "text": "Within 3 days of payment at a DGM-authorised clinic; results about 10 days.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 18 months, and the student visa (E)",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Apostilled or legalised birth certificate",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Four recent 2x2 photos (two front, two right profile)",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate from home country or last 5 years; Attorney General's certificate if over 6 months in the country",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of admission or registration at the study centre for the period",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical insurance approved by the DGM and a medical exam",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial solvency",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Dominican Migration: student permit (E-1)",
+     "url": "https://migracion.gob.do/en/servicio/permits-for-study-purposes/"
+    }
+   ]
+  },
+  "Mali": {
+   "steps": [],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Stamped application to the Border Police Director",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two passport-style photos and a copy of the passport identity pages",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record extract under 3 months old",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate under 2 months old",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Residence certificate",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Mali: official residence permit portal",
+     "url": "https://sejours.police.gouv.ml/"
+    }
+   ]
+  },
+  "Panama": {
+   "steps": [
+    {
+     "title": "Apply for a temporary resident permit for study",
+     "text": "At a Panamanian consulate or embassy in your country, or through a legal representative before the National Migration Service.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form and a passport copy checked by a notary or certified by the mission",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of admission and proof of tuition payment, and a certification from the school",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial support",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Paid return ticket or proof of onward travel",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Birth certificate and written parental authorisation for minors",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Full-time regular courses at recognised public or private institutions; work is not allowed except professional internships"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Panama Digital: temporary resident permit for education",
+     "url": "https://www.panamadigital.gob.pa/InformacionTramite/solicitud-de-permiso-de-residente-temporal-por-razones-de-educacion"
+    }
+   ]
+  },
+  "Bosnia and Herzegovina": {
+   "steps": [
+    {
+     "title": "File the first temporary residence application",
+     "text": "Inside the country with the local unit of the Service for Foreigners' Affairs (SFA), or through a Bosnian mission from abroad; no later than 15 days before the D visa or visa-free stay expires.",
+     "time": ""
+    },
+    {
+     "title": "Give biometrics",
+     "text": "Collected at filing; the application is generally filed in person.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form for temporary residence",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport copy with entry-stamp and data pages, valid 3 months beyond the permit, and photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of enrolment for the current academic year",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation: lease, dormitory placement or landlord statement",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance valid in Bosnia and a medical examination done in Bosnia",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Non-criminal record certificate from the home country",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds for living costs",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "SFA Bosnia and Herzegovina: stay of aliens",
+     "url": "https://sps.gov.ba/en/information-for-foreigners/stay-of-aliens-in-bih/"
+    },
+    {
+     "label": "SFA: application documents",
+     "url": "https://sps.gov.ba/en/information-for-foreigners/application-documents/"
+    }
+   ]
+  },
+  "El Salvador": {
+   "steps": [
+    {
+     "title": "Request authorisation from the General Directorate of Migration",
+     "text": "Foreigners entering only to study at a school recognised by the Ministry of Education; applications can be filed online in advance.",
+     "time": "DGME decides within 15 business days"
+    },
+    {
+     "title": "Register after arrival",
+     "text": "Appear at the DGME with your passport within 5 business days to receive the residence card.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate from the country of origin or residence, within 2 years before entry, apostilled or authenticated",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of enrolment at the institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Sworn statement before a Salvadoran notary by the person providing financial support",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Decision within fifteen business days (El Salvador migration law)",
+   "sources": [
+    {
+     "label": "El Salvador Migration: extension of temporary residence to study (F-25)",
+     "url": "https://www.migracion.gob.sv/wp-content/uploads/2022/01/F.25-PRORROGA-RESIDENCIA-TEMPORAL-PARA-ESTUDIAR-V6.pdf"
+    }
+   ]
+  },
+  "Gabon": {
+   "steps": [
+    {
+     "title": "Apply for the visa",
+     "text": "At a Gabonese mission or the e-visa portal with documents proving the purpose (study), accommodation and funds.",
+     "time": "About 15 days"
+    },
+    {
+     "title": "Request a residence card",
+     "text": "Present yourself at the DGDI one month after arrival for stays over 90 days.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed visa application form and two recent identical photos",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Documents proving the purpose of the trip, accommodation and sufficient funds",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Visa normally 15 days once the request is made (Gabon Foreign Ministry)",
+   "sources": [
+    {
+     "label": "Gabon Foreign Ministry: visa",
+     "url": "https://diplomatie.gouv.ga/visa/"
+    }
+   ]
+  },
+  "Moldova": {
+   "steps": [
+    {
+     "title": "Apply for the D (study) visa",
+     "text": "At the Moldovan embassy or consulate (through VFS for India) with the university confirmation and the documents; fee varies by post.",
+     "time": ""
+    },
+    {
+     "title": "Residence permit after arrival",
+     "text": "The university's international office usually files the application with the General Inspectorate for Migration (IGM).",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form and a recent 35x45 mm colour photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport issued within 10 years, valid at least 3 months beyond departure",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Confirmation of admission from the school",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds for tuition and living costs",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate translated into Romanian or English and legalised or apostilled",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Travel medical insurance of at least EUR 30,000",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent for minors",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Embassy of Moldova in India: long-stay visa requirements (type D)",
+     "url": "https://india.mfa.gov.md/en/content/long-stay-visa-requirements-and-supporting-documents-type-d"
+    },
+    {
+     "label": "IGM Moldova: studies",
+     "url": "https://igm.gov.md/en/services/right-to-stay/studies"
+    }
+   ]
+  },
+  "Mozambique": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Niger": {
+   "steps": [
+    {
+     "title": "Apply at the Niger embassy or consulate",
+     "text": "In principle from your place of residence; a visa may exceptionally be granted at entry with authorisation from the Interior Minister.",
+     "time": "15 days (Niger Foreign Ministry)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport with a copy",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa application form duly completed and signed in duplicate",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two recent 4x4 head-only photographs",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Visa processing time is 15 days (Niger Foreign Ministry)",
+   "sources": [
+    {
+     "label": "Niger Foreign Ministry: entry into Niger",
+     "url": "https://diplomatie.gouv.ne/index.php/services-aux-usagers/entree-au-niger"
+    }
+   ]
+  },
+  "Estonia": {
+   "steps": [
+    {
+     "title": "Apply for a D visa abroad",
+     "text": "At an Estonian foreign representation.",
+     "time": "Up to 30 calendar days"
+    },
+    {
+     "title": "Apply for a temporary residence permit for study",
+     "text": "After arrival, book an appointment at a Police and Border Guard Board service office; needed if the course is longer than one year.",
+     "time": "Response within 90 days; card within 30 days after"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 3 months beyond the stay and a photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "D-visa application form",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical insurance",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient income (four times the subsistence level per PBGB)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Confirmation letter from the school",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate from abroad, issued within 6 months",
+     "note": "Residence permit"
+    }
+   ],
+   "eligibility": [],
+   "processing": "D visa up to 30 days; residence permit answer within 90 days, then the card within 30 days (Police and Border Guard Board)",
+   "sources": [
+    {
+     "label": "Estonian Police and Border Guard Board: residence permit for study",
+     "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study"
+    },
+    {
+     "label": "Study in Estonia: visa and residence permit",
+     "url": "https://www.studyinestonia.ee/visa-and-residence-permit"
+    }
+   ]
+  },
+  "Liberia": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Qatar": {
+   "steps": [
+    {
+     "title": "Apply for a student visa",
+     "text": "International students without a valid Qatar residence permit apply for a student visa (university-sponsored at Qatar University); expatriate students already in Qatar request an educational residence visa from the Ministry of Interior committee.",
+     "time": "Typically about 72 hours (Visit Qatar)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "College confirmation letter",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid 6 months after the studies end",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Financial proof of ability to pay fees",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health check report with blood test, chest X-ray and HIV test",
+     "note": "Visit Qatar page"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Typically 72 hours (Visit Qatar student visa page)",
+   "sources": [
+    {
+     "label": "Visit Qatar: student visas and permits",
+     "url": "https://visitqatar.com/intl-en/plan-your-trip/education/student-assistance/visas-and-permits"
+    },
+    {
+     "label": "Hukoomi: apply for an educational residence visa",
+     "url": "https://hukoomi.gov.qa/en/services/apply-for-educational-residence-visa"
+    }
+   ]
+  },
+  "Togo": {
+   "steps": [
+    {
+     "title": "Apply online",
+     "text": "On the official portal; fill the form, upload documents and pay by card or mobile money.",
+     "time": "Submit at least 5 days before arrival; visa on arrival and express visas are suspended"
+    },
+    {
+     "title": "Residence permit",
+     "text": "Students staying longer request a residence card from the DGDN after arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "School enrolment certificate from an accredited institution in Togo, or an internship certificate",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Scan of the first 3 passport pages, valid 3 months beyond the visa",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Online application form and one recent passport photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Flight reservation or ticket copy if arriving by air",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Residence card: stamped application, certificate of non-conviction, current school attendance certificate, three photos, medical certificate under 3 months",
+     "note": "Temporary student card XOF 100,000 a year; ordinary XOF 250,000 for 3 years"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Togo DGDN: visa",
+     "url": "https://dgdn.gouv.tg/en/title-and-documents/visa"
+    },
+    {
+     "label": "Togo DGDN: residence permit",
+     "url": "https://dgdn.gouv.tg/en/title-and-documents/residence-permit"
+    }
+   ]
+  },
+  "Burundi": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Kosovo": {
+   "steps": [
+    {
+     "title": "Apply for the temporary residence permit",
+     "text": "At a Kosovo diplomatic or consular mission; visa holders coming for full-time studies may apply at the DCAM in Kosovo before the short stay expires.",
+     "time": ""
+    },
+    {
+     "title": "Renew",
+     "text": "At least 30 days before expiry; the student permit is valid up to one year or the end of the academic year.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Proof of enrolment at a higher education institution accredited in Kosovo",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient funds: bank statement or notarised evidence",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation with the exact address",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Prior education or qualification, original or notarised copy, translated",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Certificate showing no ongoing investigations from the home or last country of residence, translated",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Travel document valid at least 3 months beyond the requested permit",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Kosovo MIA: temporary residence permit for foreigners",
+     "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+    }
+   ]
+  },
+  "South Sudan": {
+   "steps": [
+    {
+     "title": "Apply for the visa",
+     "text": "Online on the eVisa portal (create an account, fill the form, pay by card, download the e-visa within 72 hours) or in person at the mission; no student category is listed.",
+     "time": "Approval within 72 hours (eVisa portal)"
+    },
+    {
+     "title": "Register after entry",
+     "text": "Register with the Directorate of Nationality, Passports and Immigration within 72 hours.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed visa form with originals and photocopies of the supporting documents",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months with an unused page, and a passport photo",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Yellow fever certificate",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Invitation letter from an organisation in South Sudan stating the purpose of travel, and its registration certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient financial resources",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "eVisa downloaded within 72 hours (South Sudan eVisa portal)",
+   "sources": [
+    {
+     "label": "South Sudan Foreign Ministry: visa requirements",
+     "url": "https://mofaic.gov.ss/visa-requirements/"
+    },
+    {
+     "label": "South Sudan eVisa portal",
+     "url": "https://www.evisa.gov.ss/"
+    }
+   ]
+  },
+  "Gambia": {
+   "steps": [
+    {
+     "title": "Apply for the visa",
+     "text": "The Gambia Immigration Department issues tourist, business and student visas.",
+     "time": ""
+    },
+    {
+     "title": "Residence permit",
+     "text": "Foreign students typically need a residence permit, with an interview and enrolment (biodata, fingerprints, photograph).",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Academic certificates authenticated through the Ministry of Foreign Affairs",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate",
+     "note": "Authentication fees listed by the Ministry: D200 per page for academic certificates"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Gambia Immigration Department: residential permit",
+     "url": "https://gid.gov.gm/residential-permit/"
+    }
+   ]
+  },
+  "Tajikistan": {
+   "steps": [
+    {
+     "title": "Get a sponsor petition",
+     "text": "A petition from the educational institution, your own enrolment application, or the sending organisation.",
+     "time": ""
+    },
+    {
+     "title": "Apply online at visa.gov.tj",
+     "text": "After pre-assessment you receive an email invitation to an embassy appointment for fingerprints and a photo.",
+     "time": ""
+    },
+    {
+     "title": "Collect the visa in person",
+     "text": "The fee is paid when you collect your passport.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Sponsor's petition",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Two copies of the visa application and a colour photo 3.5 x 4.5 cm",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Original passport with two blank visa pages, not expiring within 6 months of the visa, and a copy of the data page",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "HIV/AIDS medical certificate for stays over 3 months",
+     "note": "Islamabad embassy"
+    }
+   ],
+   "eligibility": [
+    "O-1 visa for students enrolled at Tajik institutions; O-2 for study, practice or language training up to 9 months"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Tajikistan MFA: visa and consular issues",
+     "url": "https://mfa.tj/index.php/en/main/view/94/visa-and-consular-issues"
+    },
+    {
+     "label": "Tajikistan MFA: standard visa (Vienna)",
+     "url": "https://mfa.tj/en/vienna/consular-issues/consular-services/standard-visa"
+    }
+   ]
+  },
+  "Malta": {
+   "steps": [
+    {
+     "title": "Apply for the study D visa",
+     "text": "Book a VFS appointment; apply at least 8 weeks and at most 6 months before the course starts.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the residence permit in Malta",
+     "text": "Online on the Expatriates Portal with Form CEA N.01; attend an in-person appointment with originals.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed application form and a passport photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid 10 months",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Course letter stating hours and location, and proof of fee payment",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank statements for the last 3 months with a recent bank certificate",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical and travel insurance with at least EUR 30,000 coverage",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Accommodation proof for the first 14 nights and a copy of the bank card used",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Permit: acceptance letter, proof of funds, insurance, accommodation",
+     "note": "Fee EUR 27.50 on the form; another page mentions EUR 50"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Identita Malta: required documents, student national visa",
+     "url": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+    },
+    {
+     "label": "Identita Malta: study FAQs",
+     "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/"
+    }
+   ]
+  },
+  "Guinea-Bissau": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Palestine": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Palestinian Ministry of Education and Higher Education",
+     "url": "https://www.mohe.pna.ps/"
+    }
+   ]
+  },
+  "Chad": {
+   "steps": [
+    {
+     "title": "Apply on the Chad e-Visa platform",
+     "text": "Documents are uploaded as PDF or JPEG; no student category was found.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport with a scan of the biographical page",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Recent colour passport-style photo",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Yellow fever vaccination proof carried for arrival checks",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Legalised invitation letter from an organisation or individual",
+     "note": "General entry visa list"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Chad e-Visa platform",
+     "url": "https://evisa.td/"
+    }
+   ]
+  },
+  "Madagascar": {
+   "steps": [
+    {
+     "title": "Apply for the long-stay (transformable) student visa",
+     "text": "At a Malagasy embassy or consulate; a short-stay visa cannot be converted in Madagascar.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the residence card",
+     "text": "At the Ministry of the Interior's immigration service within one month of arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed, dated and signed application form and one recent passport photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid more than 6 months after the return date, with two blank pages",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Certificate of enrolment at a higher-education institution approved by the Malagasy State, and a copy of the last diploma",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Housing certificate signed and stamped by the host organisation",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funding such as a scholarship letter or proof of income",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Copy of a round-trip or modifiable air ticket",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Embassy of Madagascar in Paris: long-stay study visa",
+     "url": "https://ambamad-paris.diplomatie.gov.mg/images/doc/visa/VISA%20POUR%20ETUDES%20LONGUE%20DUREE.pdf"
+    }
+   ]
+  },
+  "North Macedonia": {
+   "steps": [
+    {
+     "title": "Request the temporary residence permit abroad",
+     "text": "At a Macedonian diplomatic or consular office; an interview may be required.",
+     "time": ""
+    },
+    {
+     "title": "Report to the Ministry of Interior after arrival",
+     "text": "The D visa gives a single entry and 30-day stay; appear within 5 days of entry; the ministry issues the permit within 25 days.",
+     "time": "25 days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form from the Sector for Foreigners",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport, translated by a court translator and notarised, plus the visa certificate and copy",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of acceptance from the university and an enrolment certificate",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Local police registration and a notarised lease as proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance, translated and notarised",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Permit for studies up to one year, extendable"
+   ],
+   "processing": "The Ministry of Interior issues the permit within 25 days of the in-person visit (Law on Foreigners as cited by UKIM)",
+   "sources": [
+    {
+     "label": "UKIM: procedure for obtaining a temporary residence permit for studying",
+     "url": "https://ukim.edu.mk/wp-content/uploads/2025/11/procedure-for-obtaining-a-temporary-residence-permit-for-studying.pdf"
+    }
+   ]
+  },
+  "Bahrain": {
+   "steps": [
+    {
+     "title": "The guarantor or an authorised person applies",
+     "text": "The applicant must be outside Bahrain; each application needs its own file.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee and wait",
+     "text": "Apply through an NPRA service channel; incomplete files are rejected and the applicant is told by phone of approval or rejection.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport scan valid more than 6 months",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of the applicant's or legal representative's ID card",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Official letter from the enrolling university or institute",
+     "note": "Full-time student"
+    }
+   ],
+   "eligibility": [
+    "Locally registered students get a 5-year student residence permit; internationally registered students get a 1-year stay permit; the visa must be used within 3 months"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Bahrain NPRA: student visa",
+     "url": "https://www.npra.gov.bh/en/services/visas-residence-permit/visa-services/student-visa/"
+    },
+    {
+     "label": "Bahrain NPRA: student residence permit",
+     "url": "https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/student-resident-permit/"
+    }
+   ]
+  },
+  "Haiti": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Suriname": {
+   "steps": [
+    {
+     "title": "Apply for an Authorization for Temporary Stay (MKV)",
+     "text": "At a Surinamese embassy or consulate; apply at least 3 months before travel; fee USD 150 paid at the Central Bank.",
+     "time": ""
+    },
+    {
+     "title": "Register after arrival",
+     "text": "Register online within two weeks of arriving; residence stamps are placed in Suriname.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Two recent passport photos and a copy of the passport pages; passport valid 6 months on entry",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate with an apostille not older than 1 month",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Original good conduct certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank statements or other proof of sufficient financial means",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Valid health insurance",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Stays of more than 90 days; no student-specific checklist was found"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Suriname Consulate General in Amsterdam: authorization for temporary stay (MKV)",
+     "url": "https://netherlands.consulate.gov.sr/consular-affairs/temporary-stay-mkv/authorization-for-temporary-stay-mkv/"
+    }
+   ]
+  },
+  "Sierra Leone": {
+   "steps": [
+    {
+     "title": "Apply for the visa",
+     "text": "Use only the official eVisa portal (evisa.sl).",
+     "time": ""
+    },
+    {
+     "title": "Residence permit for stays over 90 days",
+     "text": "On the Unified Permit portal: register for a NIN and non-national ID, upload documents, pay fees and collect the card; permits are renewed yearly.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Student documents are listed on the Unified Permit portal checklist",
+     "note": "The checklist itself was not on the pages found"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Sierra Leone Immigration Department: Unified Permit",
+     "url": "https://unifiedpermit.gov.sl/"
+    },
+    {
+     "label": "Sierra Leone Immigration Department",
+     "url": "https://www.slid.gov.sl/"
+    }
+   ]
+  },
+  "Eritrea": {
+   "steps": [
+    {
+     "title": "Submit the online application",
+     "text": "On the Eritrean embassy portal (form B62.3) with a photo uploaded.",
+     "time": ""
+    },
+    {
+     "title": "Mail the passport and documents",
+     "text": "To the embassy for final processing.",
+     "time": "Minimum 15 days (Washington embassy page)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Online application form B62.3, completed and signed",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport photo 35x45 mm and a passport valid six months beyond the travel dates",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of residency, or a Permanent Resident Card for non-US citizens",
+     "note": "Washington embassy"
+    },
+    {
+     "type": "Academic",
+     "document": "Letter from your school stating the purpose and length of stay",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient funds",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "A minimum of 15 days (Eritrean embassy in Washington, DC; older list says 10 days)",
+   "sources": [
+    {
+     "label": "Eritrean embassy (USA): visa",
+     "url": "https://us.embassyeritrea.org/visa/"
+    }
+   ]
+  },
+  "Namibia": {
+   "steps": [
+    {
+     "title": "Get admitted and registered",
+     "text": "The institution issues proof of registration used for the permit.",
+     "time": ""
+    },
+    {
+     "title": "Apply to the Ministry of Home Affairs",
+     "text": "Submit the study permit application; fee payable only after approval.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Copy of a valid passport and passport photos",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate and radiological report",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Deed of surety form 3-1/0005 signed by a bank or employer",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance certificate from the home country for first-year students over 18",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of admission and a progress report from the previous institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Sponsor's written undertaking, motivation letter, proof of medical aid and proof of residence",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Namibia Ministry of Home Affairs: all permits general information",
+     "url": "https://mha.gov.na/all-permits-general-information"
+    },
+    {
+     "label": "NUST: study permit application",
+     "url": "https://www.nust.na/sites/default/files/announcements/2024-11/Announcement_StudyPermits_2025-26.pdf"
+    }
+   ]
+  },
+  "Guatemala": {
+   "steps": [
+    {
+     "title": "Apply for temporary residence as a student",
+     "text": "With the Guatemalan Migration Institute (IGM); granted for the school cycle or the length of the university courses.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee",
+     "text": "The general application payment is USD 25; the residence page lists USD 100 per year of residence.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with a legalised copy and proof of entry (certification of migration movement)",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Clean police record, apostilled",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Current enrolment record or certificate, or an acceptance letter from a school or university recognised in Guatemala, showing the study period",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds for the study costs (own, sponsor or scholarship)",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Guatemala IGM: temporary residences",
+     "url": "https://igm.gob.gt/informacion-residencias-temporales/"
+    }
+   ]
+  },
+  "Vatican City": {
+   "steps": [
+    {
+     "title": "Get a pre-enrolment certificate",
+     "text": "Ask the pontifical university's Registrar for the free pre-registration certificate, requested through the Dean of your faculty; requests after 15 July wait until September.",
+     "time": ""
+    },
+    {
+     "title": "Have the certificate authenticated",
+     "text": "By the Dicastery for Culture and Education and the Secretariat of State.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the Italian study visa",
+     "text": "At the Italian consulate in your home country; pontifical universities are exempt from the Universitaly portal step.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Prior qualifications and marks (photocopies) and an identity document copy",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Stated address in Rome for the study period",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Declaration of responsibility guaranteeing food, lodging and health costs, or proof of a scholarship",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Letters of presentation from the Religious Superior or local Ordinary for religious and diocesan candidates",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Pontifical Gregorian University: pre-enrolment certificate",
+     "url": "https://www.unigre.it/en/students/admission/foreign-students/pre-enrollment-certificate/"
+    }
+   ]
+  },
+  "Kuwait": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Kuwait e-visa portal (visit visas only)",
+     "url": "https://kuwaitvisa.moi.gov.kw/terms"
+    }
+   ]
+  },
+  "Turkmenistan": {
+   "steps": [
+    {
+     "title": "The inviting party requests an invitation",
+     "text": "The university or company in Turkmenistan files a request with the State Migration Service; it applies to all visa types and is valid 3 months from certification.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Turkmenistan embassy",
+     "text": "With the application form (photo glued), passport and invitation; payment methods vary by embassy.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Invitation letter certified by the State Migration Service",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Completed visa application form with a glued photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months beyond departure, and a copy of the main page",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Turkmenistan embassy in the UK: visa info",
+     "url": "https://uk.tmembassy.gov.tm/en/consular-services/visa-info"
+    },
+    {
+     "label": "Turkmenistan embassy in India: visa application",
+     "url": "https://india.tmembassy.gov.tm/consular-services/viza-application-of-turkmenistan"
+    }
+   ]
+  },
+  "Central African Republic": {
+   "steps": [
+    {
+     "title": "Apply to the CAR embassy",
+     "text": "Send the passport, two passport photos and all requested documents to the embassy; pre-paid return post if you want the visa mailed.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport and two passport photos",
+     "note": "The long-stay document list is in a PDF on the embassy site that was not read"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Embassy of the Central African Republic in Paris: long-stay visa",
+     "url": "https://paris.diplomatie.gouv.cf/services/7/visa-long-sejour"
+    }
+   ]
+  },
+  "Mauritius": {
+   "steps": [
+    {
+     "title": "The institution files the student visa application",
+     "text": "With the Passport and Immigration Office (PIO); for degree or TVET students the institution applies for you.",
+     "time": "The PIO aims to decide within 2 weeks of a complete application"
+    },
+    {
+     "title": "Residence permit",
+     "text": "Issued for the duration of the study programme; the institution confirms each new academic year.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "'Application to enter Mauritius' form, completed and signed",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two recent passport-size photos and a photocopy of the passport bio-data page",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Original admission letter from a recognised institution, with confirmation of full-time or part-time",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds for study and living costs",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate showing no contagious disease; HIV and hepatitis B tests and a chest X-ray done in Mauritius within a month of arrival",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "The PIO aims to decide within 2 weeks of a complete application (student visa guidelines)",
+   "sources": [
+    {
+     "label": "Mauritius Home Affairs: guidelines for student visa",
+     "url": "https://dha.govmu.org/Documents/Legislations/rp/Guidelines%20Student%20Visa.pdf"
+    }
+   ]
+  },
+  "Timor-Leste": {
+   "steps": [
+    {
+     "title": "Lodge the application",
+     "text": "The Class III study visa form goes to the Department of Consular Affairs; applicants abroad without a mission send it to Dili. It cannot be issued at the border on arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid travel document and copy, and a 3x4 cm colour photo on a plain background",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of means of subsistence",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Return ticket or departure arrangement, and proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Declaration from the school or university",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record from the country of origin and any country lived in over a year",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Student visa valid for the study period, extendable by six months"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Timor-Leste Migration Service: temporary stay visa",
+     "url": "https://migracao.gov.tl/wp/temporary-stay-visa/"
+    }
+   ]
+  },
+  "Comoros": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  }
+ }
+}

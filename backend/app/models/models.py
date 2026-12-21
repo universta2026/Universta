@@ -12,12 +12,13 @@ Assumptions:
 """
 
 import uuid
-from datetime import datetime
+from datetime import date, datetime
 from typing import Optional
 
 from sqlalchemy import (
     Boolean,
     CheckConstraint,
+    Date,
     DateTime,
     ForeignKey,
     Index,
@@ -812,6 +813,114 @@ class Course(Base):
     specializations: Mapped[list["Specialization"]] = relationship(secondary=course_specializations)
 
     __table_args__ = (Index("ix_courses_university_level", "university_id", "level"),)
+
+
+# -------------------------------------------------------------------
+# STUDENT VISA PAGES  (/student-visa/<country>, /student-visa/<country>/<home>)
+# -------------------------------------------------------------------
+
+class VisaGuide(Base):
+    """Student-visa facts for one destination country (one row per country). Field list: docs/visa-data-needed.md,
+    code contract: frontend/lib/visa.ts (VisaGuide). Amounts are written as the authority prints them, with the currency.
+    Empty column = that box shows a placeholder on the page. List columns are JSONB arrays shaped as noted."""
+
+    __tablename__ = "visa_guides"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    country_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="CASCADE"), nullable=False, unique=True, index=True
+    )
+
+    # Facts strip
+    visa_name: Mapped[Optional[str]] = mapped_column(String(200))
+    code: Mapped[Optional[str]] = mapped_column(String(100))
+    authority: Mapped[Optional[str]] = mapped_column(String(200))
+    authority_url: Mapped[Optional[str]] = mapped_column(String(500))
+    portal: Mapped[Optional[str]] = mapped_column(String(200))
+    last_verified: Mapped[Optional[date]] = mapped_column(Date)
+    validity: Mapped[Optional[str]] = mapped_column(String(300))
+    fee_amount: Mapped[Optional[str]] = mapped_column(String(200))
+    fee_note: Mapped[Optional[str]] = mapped_column(String(300))
+    processing_range: Mapped[Optional[str]] = mapped_column(String(200))
+    processing_note: Mapped[Optional[str]] = mapped_column(String(300))
+    funds_amount: Mapped[Optional[str]] = mapped_column(String(200))
+    funds_note: Mapped[Optional[str]] = mapped_column(String(300))
+    work_hours: Mapped[Optional[str]] = mapped_column(String(200))
+    work_note: Mapped[Optional[str]] = mapped_column(String(300))
+    interview: Mapped[Optional[str]] = mapped_column(String(300))
+    biometrics: Mapped[Optional[str]] = mapped_column(String(300))
+    health_cover: Mapped[Optional[str]] = mapped_column(String(500))
+    english: Mapped[Optional[str]] = mapped_column(String(500))
+    post_study: Mapped[Optional[str]] = mapped_column(String(300))
+
+    # What you can do on this visa
+    can_do_study: Mapped[Optional[str]] = mapped_column(Text)
+    can_do_stay: Mapped[Optional[str]] = mapped_column(Text)
+    can_do_work: Mapped[Optional[str]] = mapped_column(Text)
+    can_do_family: Mapped[Optional[str]] = mapped_column(Text)
+
+    # Lists (JSONB arrays)
+    updates: Mapped[Optional[list]] = mapped_column(JSONB)  # [{date, text}], newest first
+    types: Mapped[Optional[list]] = mapped_column(JSONB)  # [{name, code, for, validity}]
+    eligibility: Mapped[Optional[list]] = mapped_column(JSONB)  # [text]
+    documents: Mapped[Optional[list]] = mapped_column(JSONB)  # [{type, document, note}]
+    steps: Mapped[Optional[list]] = mapped_column(JSONB)  # [{title, text, time}] in order
+    fees: Mapped[Optional[list]] = mapped_column(JSONB)  # [{item, amount, note}]
+    processing_by_level: Mapped[Optional[list]] = mapped_column(JSONB)  # [{level, time}]
+    work_rules: Mapped[Optional[list]] = mapped_column(JSONB)  # [text]
+    post_study_options: Mapped[Optional[list]] = mapped_column(JSONB)  # [{name, duration, note}]
+    faq: Mapped[Optional[list]] = mapped_column(JSONB)  # [{q, a}]
+    links: Mapped[Optional[list]] = mapped_column(JSONB)  # [{label, url}] official sources
+
+    is_reviewed: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default="false")
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    __table_args__ = (
+        CheckConstraint("status IN ('draft', 'pending_review', 'published', 'archived')", name="ck_visa_guides_status"),
+    )
+
+
+class VisaPair(Base):
+    """What differs for a student from <home> going to <destination> (one row per destination + home country).
+    Everything else on the page is read from the destination's VisaGuide. Code contract: frontend/lib/visa.ts (VisaPair)."""
+
+    __tablename__ = "visa_pairs"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    destination_country_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="CASCADE"), nullable=False
+    )
+    home_country_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("countries.id", ondelete="CASCADE"), nullable=False
+    )
+
+    last_verified: Mapped[Optional[date]] = mapped_column(Date)
+    currency: Mapped[Optional[str]] = mapped_column(String(10))  # home currency code, "INR"
+    fee_home: Mapped[Optional[str]] = mapped_column(String(200))
+    funds_home: Mapped[Optional[str]] = mapped_column(String(200))
+    apply_route: Mapped[Optional[str]] = mapped_column(Text)
+    processing_home: Mapped[Optional[str]] = mapped_column(Text)
+
+    apply_at: Mapped[Optional[list]] = mapped_column(JSONB)  # [{city, place, what}]
+    extra_documents: Mapped[Optional[list]] = mapped_column(JSONB)  # [{type, document, note}]
+    money: Mapped[Optional[list]] = mapped_column(JSONB)  # [{item, destination_amount, home_amount, note}]
+    checks: Mapped[Optional[list]] = mapped_column(JSONB)  # [{title, text}]
+    refusal_reasons: Mapped[Optional[list]] = mapped_column(JSONB)  # [text]
+    faq: Mapped[Optional[list]] = mapped_column(JSONB)  # [{q, a}]
+
+    is_reviewed: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default="false")
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    __table_args__ = (
+        UniqueConstraint("destination_country_id", "home_country_id", name="uq_visa_pairs_destination_home"),
+        CheckConstraint("home_country_id <> destination_country_id", name="ck_visa_pairs_home_not_destination"),
+        CheckConstraint("status IN ('draft', 'pending_review', 'published', 'archived')", name="ck_visa_pairs_status"),
+        Index("ix_visa_pairs_home", "home_country_id"),
+    )
 
 
 # -------------------------------------------------------------------

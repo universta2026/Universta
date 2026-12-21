@@ -390,3 +390,27 @@ class CourseOut(CourseCard):
     country_slug: str | None = None
     specializations: list[CourseSpecialization] = []
     subjects: list[SubjectOut] = []  # subjects the course is matched to (course_subjects)
+
+
+# ---------- Student visa pages (shape = frontend/lib/visa.ts) ----------
+
+class VisaGuideOut(BaseModel):
+    """One destination country's visa facts. Missing fields are omitted (the page shows a placeholder for them)."""
+    model_config = ConfigDict(extra="allow")
+
+
+class VisaPairOut(BaseModel):
+    """What differs for a student from <home> going to <destination>. Missing fields are omitted."""
+    model_config = ConfigDict(extra="allow")
+
+
+class VisaCountryRow(ORMModel):
+    slug: str
+    name: str
+    last_verified: str | None = None
+
+
+class VisaHubOut(BaseModel):
+    guides_ready: int  # destinations with a published guide
+    last_checked: str | None = None  # latest last_verified among them
+    countries: list[VisaCountryRow]

@@ -14,31 +14,35 @@ import type { VisaDoc, VisaGuide, VisaPair } from "@/lib/visa";
 
 // /student-visa/<country>  and  /student-visa/<country>/<home>: the same page frame, the second one personalised for a student
 // from <home> (where to apply, extra documents, amounts in the home currency, what officers check, other destinations).
-// Every box reads one field of lib/visa.ts. A field with no data shows [ITS NAME] in the same box, so an empty country shows the
-// whole finished layout; fill a field and its placeholder disappears. Field list and examples: docs/visa-data-needed.md.
+// Every box reads one field of lib/visa.ts. A country with a guide shows "Not available" for a field we have no official value for;
+// a country with no guide shows [ITS NAME] placeholders, i.e. the whole finished layout. Field list and examples: docs/visa-data-needed.md.
 
-const ph = (label: string) => <Ph>{label}</Ph>;
-const val = (x: string | undefined | null, label: string): ReactNode => (x ? x : ph(label));
-// a value with a small line under it (the fact boxes)
-const withNote = (main: string | undefined, note: string | undefined, label: string): ReactNode =>
-  main ? (
-    <>
-      {main}
-      {note && <span className="muted small" style={{ display: "block", fontWeight: 400, marginTop: 4 }}>{note}</span>}
-    </>
-  ) : (
-    ph(label)
-  );
 const fmtDate = (iso?: string) => (iso ? new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : null);
-
-// a table from a list; with no list, the same table with placeholder rows
-function table<T>(head: string[], list: T[] | undefined, row: (x: T) => ReactNode[], labels: string[], placeholderRows = 3) {
-  const rows = list && list.length > 0 ? list.map(row) : Array.from({ length: placeholderRows }, () => labels.map(ph));
-  return <DataTable head={head} rows={rows} />;
-}
 
 export default async function VisaView({ country, home, guide, pair, countries }: { country: Country; home?: Country; guide: VisaGuide | null; pair: VisaPair | null; countries: Country[] }) {
   const g: VisaGuide = guide ?? {};
+  // A page with a guide shows "Not available" for a value we do not have (no official figure found); a country with no guide at all
+  // shows the [PLACEHOLDER] layout preview.
+  const na = !!guide;
+  const NA = <span className="muted">Not available</span>;
+  const ph = (label: string): ReactNode => (na ? NA : <Ph>{label}</Ph>);
+  const val = (x: string | undefined | null, label: string): ReactNode => (x ? x : ph(label));
+  // a value with a small line under it (the fact boxes)
+  const withNote = (main: string | undefined, note: string | undefined, label: string): ReactNode =>
+    main ? (
+      <>
+        {main}
+        {note && <span className="muted small" style={{ display: "block", fontWeight: 400, marginTop: 4 }}>{note}</span>}
+      </>
+    ) : (
+      ph(label)
+    );
+  // a table from a list; with no list: "Not available", or placeholder rows in the layout preview
+  function table<T>(head: string[], list: T[] | undefined, row: (x: T) => ReactNode[], labels: string[], placeholderRows = 3) {
+    if (!(list && list.length > 0) && na) return <p className="muted">Not available</p>;
+    const rows = list && list.length > 0 ? list.map(row) : Array.from({ length: placeholderRows }, () => labels.map((l) => ph(l)));
+    return <DataTable head={head} rows={rows} />;
+  }
   const p: VisaPair = pair ?? {};
   const C = country.name;
   const H = home?.name;
@@ -49,8 +53,8 @@ export default async function VisaView({ country, home, guide, pair, countries }
 
   const banner = !guide ? (
     <Note>Layout preview: the boxes marked [LIKE THIS] are filled from the visa data for {C} once it is added. The list of data each box needs is in docs/visa-data-needed.md.</Note>
-  ) : g.demo || p.demo ? (
-    <Note>Demo data: this page shows sample figures so the finished layout can be reviewed. They are not verified. Do not rely on them.</Note>
+  ) : !(p.last_verified ?? g.last_verified) ? (
+    <Note>Indicative information: these figures were collected from public sources and have not yet been checked against the official immigration authority. Fees, funds and processing times change often and sources can disagree, so confirm on the official site before you apply.</Note>
   ) : null;
 
   // ---- boxes shared by both pages --------------------------------------------------------------------------------------
@@ -126,7 +130,9 @@ export default async function VisaView({ country, home, guide, pair, countries }
     </>
   );
 
-  const steps = (
+  const steps = na && !(g.steps && g.steps.length > 0) ? (
+    <p className="muted">Not available</p>
+  ) : (
     <NumberedCards
       items={
         g.steps && g.steps.length > 0
@@ -179,7 +185,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
   );
 
   const faqItems = [...(pair?.faq ?? []), ...(g.faq ?? [])];
-  const faq = <Faq items={faqItems.length > 0 ? faqItems : [1, 2, 3].map((n) => ({ q: `[QUESTION ${n}]`, a: ph("ANSWER, 2 TO 3 SENTENCES") }))} />;
+  const faq = na && faqItems.length === 0 ? <p className="muted">Not available</p> : <Faq items={faqItems.length > 0 ? faqItems : [1, 2, 3].map((n) => ({ q: `[QUESTION ${n}]`, a: ph("ANSWER, 2 TO 3 SENTENCES") }))} />;
 
   const sources = (
     <>
@@ -222,7 +228,11 @@ export default async function VisaView({ country, home, guide, pair, countries }
       "eligibility",
       "Eligibility",
       `Who can apply for a ${C} student visa`,
-      <CheckCards items={g.eligibility && g.eligibility.length > 0 ? g.eligibility : [1, 2, 3, 4].map((n) => `[ELIGIBILITY REQUIREMENT ${n}]`)} />,
+      na && !(g.eligibility && g.eligibility.length > 0) ? (
+        <p className="muted">Not available</p>
+      ) : (
+        <CheckCards items={g.eligibility && g.eligibility.length > 0 ? g.eligibility : [1, 2, 3, 4].map((n) => `[ELIGIBILITY REQUIREMENT ${n}]`)} />
+      ),
     );
   } else {
     add(
@@ -299,6 +309,9 @@ export default async function VisaView({ country, home, guide, pair, countries }
       `What a ${C} visa officer looks at for applicants from ${H}`,
       <>
         <div className="course-block">
+          {na && !(p.checks && p.checks.length > 0) ? (
+            <p className="muted">Not available</p>
+          ) : (
           <NumberedCards
             items={
               p.checks && p.checks.length > 0
@@ -306,10 +319,15 @@ export default async function VisaView({ country, home, guide, pair, countries }
                 : [1, 2, 3, 4].map((n) => ({ title: `[CHECK ${n} TITLE]`, text: ph("WHAT IS CHECKED AND HOW TO PREPARE") }))
             }
           />
+          )}
         </div>
         <div className="course-block">
           <h3 className="card-title course-block-title">Common reasons for refusal</h3>
-          <CheckCards items={p.refusal_reasons && p.refusal_reasons.length > 0 ? p.refusal_reasons : [1, 2, 3].map((n) => `[COMMON REFUSAL REASON ${n}]`)} />
+          {na && !(p.refusal_reasons && p.refusal_reasons.length > 0) ? (
+            <p className="muted">Not available</p>
+          ) : (
+            <CheckCards items={p.refusal_reasons && p.refusal_reasons.length > 0 ? p.refusal_reasons : [1, 2, 3].map((n) => `[COMMON REFUSAL REASON ${n}]`)} />
+          )}
         </div>
       </>,
     );
