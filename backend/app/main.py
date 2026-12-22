@@ -14,6 +14,7 @@ from app.routers import (
     studylevels,
     subjects,
     universities,
+    visa,
 )
 
 app = FastAPI(title="Universta API")
@@ -35,7 +36,7 @@ async def no_store_for_previews(request: Request, call_next):
     return response
 
 
-for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities, courses, international_student, redirects):
+for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities, courses, international_student, visa, redirects):
     app.include_router(module.router, prefix="/api")
 
 

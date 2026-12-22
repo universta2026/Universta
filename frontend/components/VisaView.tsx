@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowRight, Award, Banknote, Briefcase, ClipboardCheck, Clock, FileCheck, Fingerprint, GraduationCap, Landmark, MessageCircle, Sparkles, Stamp, Users, Wallet } from "lucide-react";
+import { ArrowRight, Award, Banknote, Briefcase, ClipboardCheck, Clock, FileCheck, Landmark, MessageCircle, Sparkles, Stamp, Users, Wallet } from "lucide-react";
 import HomeCountryPicker from "@/components/HomeCountryPicker";
 import PopularHomeCountries from "@/components/PopularHomeCountries";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
@@ -8,77 +8,88 @@ import { CheckCards, FactGrid, NumberedCards, Panel } from "@/components/CourseP
 import { CountryTile, PairTile } from "@/components/PlaceTile";
 import { CtaStrip } from "@/components/CountryBlocks";
 import { HOME_COUNTRY_SLUG } from "@/components/site-config";
-import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, Ph, Source, withHighlight } from "@/components/ui";
+import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/ui";
 import { getSubjects, type Country } from "@/lib/api";
 import type { VisaDoc, VisaGuide, VisaPair } from "@/lib/visa";
 
-// /student-visa/<country>  and  /student-visa/<country>/<home>: the same page frame, the second one personalised for a student
+// /visa/<country>  and  /visa/<country>/<home>: the same page frame, the second one personalised for a student
 // from <home> (where to apply, extra documents, amounts in the home currency, what officers check, other destinations).
-// Every box reads one field of lib/visa.ts. A field with no data shows [ITS NAME] in the same box, so an empty country shows the
-// whole finished layout; fill a field and its placeholder disappears. Field list and examples: docs/visa-data-needed.md.
+// Every box reads one field of lib/visa.ts. A country with a guide shows "Not available" for a field we have no official value for;
+// a country with no guide shows [ITS NAME] placeholders, i.e. the whole finished layout. Field list and examples: docs/visa-data-needed.md.
 
-const ph = (label: string) => <Ph>{label}</Ph>;
-const val = (x: string | undefined | null, label: string): ReactNode => (x ? x : ph(label));
-// a value with a small line under it (the fact boxes)
-const withNote = (main: string | undefined, note: string | undefined, label: string): ReactNode =>
-  main ? (
-    <>
-      {main}
-      {note && <span className="muted small" style={{ display: "block", fontWeight: 400, marginTop: 4 }}>{note}</span>}
-    </>
-  ) : (
-    ph(label)
-  );
 const fmtDate = (iso?: string) => (iso ? new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : null);
-
-// a table from a list; with no list, the same table with placeholder rows
-function table<T>(head: string[], list: T[] | undefined, row: (x: T) => ReactNode[], labels: string[], placeholderRows = 3) {
-  const rows = list && list.length > 0 ? list.map(row) : Array.from({ length: placeholderRows }, () => labels.map(ph));
-  return <DataTable head={head} rows={rows} />;
-}
 
 export default async function VisaView({ country, home, guide, pair, countries }: { country: Country; home?: Country; guide: VisaGuide | null; pair: VisaPair | null; countries: Country[] }) {
   const g: VisaGuide = guide ?? {};
+  // A page with a guide shows "Not available" for a value we do not have (no official figure found); a country with no guide at all
+  // shows the [PLACEHOLDER] layout preview.
+  const na = !!guide;
+  const NA = <span className="muted">Not available</span>;
+  const ph = (label: string): ReactNode => (na ? NA : <Ph>{label}</Ph>);
+  const val = (x: string | undefined | null, label: string): ReactNode => (x ? x : ph(label));
+  // a value with a small line under it (the fact boxes)
+  const withNote = (main: string | undefined, note: string | undefined, label: string): ReactNode =>
+    main ? (
+      <>
+        {main}
+        {note && <span className="muted small" style={{ display: "block", fontWeight: 400, marginTop: 4 }}>{note}</span>}
+      </>
+    ) : (
+      ph(label)
+    );
+  // a table from a list; with no list: "Not available", or placeholder rows in the layout preview
+  function table<T>(head: string[], list: T[] | undefined, row: (x: T) => ReactNode[], labels: string[], placeholderRows = 3) {
+    if (!(list && list.length > 0) && na) return <p className="muted">Not available</p>;
+    const rows = list && list.length > 0 ? list.map(row) : Array.from({ length: placeholderRows }, () => labels.map((l) => ph(l)));
+    return <DataTable head={head} rows={rows} />;
+  }
   const p: VisaPair = pair ?? {};
   const C = country.name;
   const H = home?.name;
-  const base = `/student-visa/${country.slug}`;
+  const base = `/visa/${country.slug}`;
   const subjects = await getSubjects().catch(() => []);
+  // Home currency written the way the student knows it: Indian rupees get the rupee sign (INR / Rs before a number become the sign).
+  const inr = p.currency === "INR" || home?.slug === "india";
+  const rs = (x?: string) => (x && inr ? x.replace(/\b(?:INR|Rs)\.?\s*(?=\d)/gi, "₹") : x);
+  const curLabel = inr ? "Indian rupees (₹)" : p.currency ?? "your currency";
   const homes = countries.filter((c) => c.slug !== country.slug);
-  const verified = fmtDate(p.last_verified ?? g.last_verified);
 
   const banner = !guide ? (
     <Note>Layout preview: the boxes marked [LIKE THIS] are filled from the visa data for {C} once it is added. The list of data each box needs is in docs/visa-data-needed.md.</Note>
-  ) : g.demo || p.demo ? (
-    <Note>Demo data: this page shows sample figures so the finished layout can be reviewed. They are not verified. Do not rely on them.</Note>
+  ) : !(p.last_verified ?? g.last_verified) ? (
+    <Note>Indicative information: these figures were collected from public sources and have not yet been checked against the official immigration authority. Fees, funds and processing times change often and sources can disagree, so confirm on the official site before you apply.</Note>
   ) : null;
 
   // ---- boxes shared by both pages --------------------------------------------------------------------------------------
-  const fee = home && p.fee_home ? withNote(p.fee_home, g.fee?.amount ? `${g.fee.amount} in ${C}'s currency` : undefined, "VISA FEE") : withNote(g.fee?.amount, g.fee?.note, "VISA FEE");
-  const funds = home && p.funds_home ? withNote(p.funds_home, g.funds?.amount ? `${g.funds.amount} in ${C}'s currency` : undefined, "FUNDS TO SHOW") : withNote(g.funds?.amount, g.funds?.note, "FUNDS TO SHOW");
+  const fee = home && p.fee_home ? withNote(rs(p.fee_home), g.fee?.amount ? `${rs(g.fee.amount)} in ${C}'s currency` : undefined, "VISA FEE") : withNote(rs(g.fee?.amount), rs(g.fee?.note), "VISA FEE");
+  const funds = home && p.funds_home ? withNote(rs(p.funds_home), g.funds?.amount ? `${rs(g.funds.amount)} in ${C}'s currency` : undefined, "FUNDS TO SHOW") : withNote(rs(g.funds?.amount), rs(g.funds?.note), "FUNDS TO SHOW");
 
   const overview = (
     <>
       {banner && <div className="mb-6">{banner}</div>}
       <div className="course-block">
-      <FactGrid
-        items={[
-          { icon: Stamp, label: "Visa", value: withNote(g.visa_name, g.code, "VISA NAME AND CODE") },
-          { icon: Clock, label: "Validity", value: val(g.validity, "VALIDITY") },
-          { icon: Banknote, label: "Visa fee", value: fee },
-          { icon: Clock, label: "Processing time", value: withNote(g.processing?.range, g.processing?.note, "PROCESSING TIME") },
-          { icon: Wallet, label: "Funds to show", value: funds },
-          { icon: Briefcase, label: "Work while studying", value: withNote(g.work?.hours, g.work?.note, "WORK HOURS") },
-          { icon: Fingerprint, label: "Biometrics", value: val(g.biometrics, "BIOMETRICS") },
-          { icon: Users, label: "Interview", value: val(g.interview, "INTERVIEW") },
-        ]}
-      />
+      <Panel>
+        <ul style={{ marginTop: 0 }}>
+          {[
+            { label: "Visa", value: withNote(g.visa_name, g.code, "VISA NAME AND CODE") },
+            { label: "Validity", value: val(g.validity, "VALIDITY") },
+            { label: "Visa fee", value: fee },
+            { label: "Processing time", value: withNote(g.processing?.range, g.processing?.note, "PROCESSING TIME") },
+            { label: "Funds to show", value: funds },
+            { label: "Biometrics", value: val(g.biometrics, "BIOMETRICS") },
+            { label: "Interview", value: val(g.interview, "INTERVIEW") },
+          ].map((f) => (
+            <li key={f.label}>
+              <strong>{f.label}:</strong> {f.value}
+            </li>
+          ))}
+        </ul>
+      </Panel>
       </div>
       <div className="course-block">
       <h3 className="card-title course-block-title">What you can do on this visa</h3>
       <FactGrid
         items={[
-          { icon: GraduationCap, label: "Study", value: val(g.can_do?.study, "STUDY RIGHTS") },
           { icon: Clock, label: "Stay", value: val(g.can_do?.stay, "STAY LENGTH") },
           { icon: Briefcase, label: "Work", value: val(g.can_do?.work, "WORK RIGHTS") },
           { icon: Users, label: "Family", value: val(g.can_do?.family, "FAMILY RIGHTS") },
@@ -126,7 +137,9 @@ export default async function VisaView({ country, home, guide, pair, countries }
     </>
   );
 
-  const steps = (
+  const steps = na && !(g.steps && g.steps.length > 0) ? (
+    <p className="muted">Not available</p>
+  ) : (
     <NumberedCards
       items={
         g.steps && g.steps.length > 0
@@ -179,32 +192,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
   );
 
   const faqItems = [...(pair?.faq ?? []), ...(g.faq ?? [])];
-  const faq = <Faq items={faqItems.length > 0 ? faqItems : [1, 2, 3].map((n) => ({ q: `[QUESTION ${n}]`, a: ph("ANSWER, 2 TO 3 SENTENCES") }))} />;
-
-  const sources = (
-    <>
-      <ul className="mt-2">
-        {g.links && g.links.length > 0 ? (
-          g.links.map((l) => (
-            <li key={l.url}>
-              <a href={l.url} target="_blank" rel="noopener noreferrer">
-                {l.label}
-              </a>
-            </li>
-          ))
-        ) : (
-          <li>{ph("OFFICIAL SOURCE LINK: LABEL AND URL")}</li>
-        )}
-      </ul>
-      <Source>
-        {g.authority ? `Authority: ${g.authority}. ` : <>Authority: {ph("AUTHORITY NAME")}. </>}
-        Last verified: {verified ?? ph("DATE")}.
-      </Source>
-      <div className="mt-4">
-        <Note>Visa rules and fees change often and can differ by course and by applicant. Confirm the current rules on the official site before you apply.</Note>
-      </div>
-    </>
-  );
+  const faq = na && faqItems.length === 0 ? <p className="muted">Not available</p> : <Faq items={faqItems.length > 0 ? faqItems : [1, 2, 3].map((n) => ({ q: `[QUESTION ${n}]`, a: ph("ANSWER, 2 TO 3 SENTENCES") }))} />;
 
   // Helpful call-to-action strips between sections: all open the enquiry pop-up, none block the content.
   const strip = (title: string, text: string, primary: string, secondary?: string) => <CtaStrip title={title} text={text} primary={primary} secondary={secondary} />;
@@ -214,7 +202,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
   const sections: (BandItem & { tab: string })[] = [];
   const add = (id: string, tab: string, title: string, children: ReactNode, intro?: string, extra?: ReactNode) => sections.push({ id, tab, title, intro, children, extra });
 
-  add("overview", "Overview", home ? `${C} student visa for students from ${H}: at a glance` : `${C} student visa at a glance`, overview, home ? `The key facts, with amounts in ${p.currency ?? "your currency"} where they differ.` : undefined);
+  add("overview", "Overview", home ? `${C} student visa for students from ${H}: at a glance` : `${C} student visa at a glance`, overview, home ? `The key facts, with amounts in ${curLabel} where they differ.` : undefined);
 
   if (!home) {
     add("types", "Visa types", `Student visa types for ${C}`, table(["Visa", "Code", "Who it is for", "Validity"], g.types, (t) => [t.name, t.code, t.for, t.validity], ["VISA NAME", "CODE", "WHO IT IS FOR", "VALIDITY"], 3));
@@ -222,7 +210,11 @@ export default async function VisaView({ country, home, guide, pair, countries }
       "eligibility",
       "Eligibility",
       `Who can apply for a ${C} student visa`,
-      <CheckCards items={g.eligibility && g.eligibility.length > 0 ? g.eligibility : [1, 2, 3, 4].map((n) => `[ELIGIBILITY REQUIREMENT ${n}]`)} />,
+      na && !(g.eligibility && g.eligibility.length > 0) ? (
+        <p className="muted">Not available</p>
+      ) : (
+        <CheckCards items={g.eligibility && g.eligibility.length > 0 ? g.eligibility : [1, 2, 3, 4].map((n) => `[ELIGIBILITY REQUIREMENT ${n}]`)} />
+      ),
     );
   } else {
     add(
@@ -258,13 +250,13 @@ export default async function VisaView({ country, home, guide, pair, countries }
     add(
       "money",
       "Fees and funds",
-      `Fees and funds in ${p.currency ?? "your currency"}`,
-      table(["Item", `In ${C}'s currency`, `In ${p.currency ?? "your currency"}`, "Notes"], p.money, (m) => [m.item, m.destination_amount, m.home_amount, m.note ?? "-"], ["ITEM", "AMOUNT", "AMOUNT IN HOME CURRENCY", "NOTE"], 4),
+      `Fees and funds in ${curLabel}`,
+      table(["Item", `In ${C}'s currency`, `In ${curLabel}`, "Notes"], p.money, (m) => [m.item, m.destination_amount, rs(m.home_amount), rs(m.note) ?? "-"], ["ITEM", "AMOUNT", "AMOUNT IN HOME CURRENCY", "NOTE"], 4),
       "Home-currency amounts are approximate and change with the exchange rate.",
       strip("Find the recommended way to fund your studies", `Education loans, scholarships and sponsor options matched to your budget for ${C}. Free guidance.`, "See my funding options", "Talk to an expert"),
     );
   } else {
-    add("fees", "Fees", `${C} student visa fees and related costs`, table(["Cost", "Amount", "Notes"], g.fees, (f) => [f.item, f.amount, f.note ?? "-"], ["COST", "AMOUNT", "NOTE"], 4), undefined, strip("Find the recommended way to fund your studies", `Education loans, scholarships and sponsor options matched to your budget for ${C}. Free guidance.`, "See my funding options", "Talk to an expert"));
+    add("fees", "Fees", `${C} student visa fees and related costs`, table(["Cost", "Amount", "Notes"], g.fees, (f) => [f.item, rs(f.amount), rs(f.note) ?? "-"], ["COST", "AMOUNT", "NOTE"], 4), undefined, strip("Find the recommended way to fund your studies", `Education loans, scholarships and sponsor options matched to your budget for ${C}. Free guidance.`, "See my funding options", "Talk to an expert"));
   }
 
   add(
@@ -299,6 +291,9 @@ export default async function VisaView({ country, home, guide, pair, countries }
       `What a ${C} visa officer looks at for applicants from ${H}`,
       <>
         <div className="course-block">
+          {na && !(p.checks && p.checks.length > 0) ? (
+            <p className="muted">Not available</p>
+          ) : (
           <NumberedCards
             items={
               p.checks && p.checks.length > 0
@@ -306,10 +301,15 @@ export default async function VisaView({ country, home, guide, pair, countries }
                 : [1, 2, 3, 4].map((n) => ({ title: `[CHECK ${n} TITLE]`, text: ph("WHAT IS CHECKED AND HOW TO PREPARE") }))
             }
           />
+          )}
         </div>
         <div className="course-block">
           <h3 className="card-title course-block-title">Common reasons for refusal</h3>
-          <CheckCards items={p.refusal_reasons && p.refusal_reasons.length > 0 ? p.refusal_reasons : [1, 2, 3].map((n) => `[COMMON REFUSAL REASON ${n}]`)} />
+          {na && !(p.refusal_reasons && p.refusal_reasons.length > 0) ? (
+            <p className="muted">Not available</p>
+          ) : (
+            <CheckCards items={p.refusal_reasons && p.refusal_reasons.length > 0 ? p.refusal_reasons : [1, 2, 3].map((n) => `[COMMON REFUSAL REASON ${n}]`)} />
+          )}
         </div>
       </>,
     );
@@ -343,13 +343,11 @@ export default async function VisaView({ country, home, guide, pair, countries }
 
   add("faq", "FAQ", "Frequently asked questions", faq, undefined, strip("Still have a question about your visa?", `Ask a ${C} visa adviser. We reply with personalised, plain-English answers, free.`, "Ask a question", "Get personalised advice"));
 
-  add("sources", "Sources", "Official sources and last check", sources);
 
   const heroFacts = [
     { icon: Stamp, label: "Visa", value: val(g.visa_name, "VISA NAME") },
-    { icon: Banknote, label: "Visa fee", value: home && p.fee_home ? p.fee_home : val(g.fee?.amount, "VISA FEE") },
+    { icon: Banknote, label: "Visa fee", value: home && p.fee_home ? rs(p.fee_home) : val(rs(g.fee?.amount), "VISA FEE") },
     { icon: Clock, label: "Processing time", value: val(g.processing?.range, "PROCESSING TIME") },
-    { icon: Briefcase, label: "Work while studying", value: val(g.work?.hours, "WORK HOURS") },
   ];
 
   return (
@@ -357,7 +355,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
       <DetailHero
         crumbs={[
           { label: "Home", href: "/" },
-          { label: "Student visa", href: "/student-visa" },
+          { label: "Student visa", href: "/visa" },
           ...(home ? [{ label: C, href: base }, { label: `From ${H}` }] : [{ label: C }]),
         ]}
         tile={home ? <PairTile from={home.country_code} to={country.country_code} /> : <CountryTile code={country.country_code} />}

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
-export type SpecItem = { id: string | number; name: string; description?: string; href: string };
+export type SpecItem = { id: string | number; name: string; description?: string; href: string; courses?: number | null }; // courses: how many courses are listed in it (shown on the card)
 
 // The specializations of a subject: the first few, then a "Load more" button that shows the next batch.
 export default function SpecializationGrid({ items, pageSize = 9 }: { items: SpecItem[]; pageSize?: number }) {
@@ -22,6 +22,7 @@ export default function SpecializationGrid({ items, pageSize = 9 }: { items: Spe
               <h3 className="card-title">{sp.name}</h3>
               <ChevronRight className="ico" aria-hidden />
             </div>
+            {sp.courses ? <p className="subj-card-meta mt-2">{`${sp.courses.toLocaleString("en")} ${sp.courses === 1 ? "course" : "courses"}`}</p> : null}
             {sp.description && <p className="muted small mt-2">{sp.description}</p>}
           </Link>
         ))}

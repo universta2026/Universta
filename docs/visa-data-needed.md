@@ -1,6 +1,6 @@
 # Visa pages: the data each box needs
 
-Pages: `/student-visa` (hub), `/student-visa/<country>` (a destination), `/student-visa/<country>/<home>` (a destination for students from one home country).
+Pages: `/visa` (hub), `/visa/<country>` (a destination), `/visa/<country>/<home>` (a destination for students from one home country).
 The code contract is `frontend/lib/visa.ts` (`VisaGuide` per destination, `VisaPair` per destination + home). Every field below is one box on the page; a missing field shows `[ITS NAME]` in the same box, so a country can be filled one field at a time.
 The demo for Australia (and Australia for students from India) is `frontend/lib/visa-demo.ts`: invented sample figures, to review the layout only.
 
@@ -54,7 +54,7 @@ The demo for Australia (and Australia for students from India) is `frontend/lib/
 
 A pair with none of `apply_route`, `apply_at`, `extra_documents`, `money`, `checks` has nothing of its own: it should not be indexed (its canonical becomes the country page).
 
-## C. Hub `/student-visa`
+## C. Hub `/visa`
 
 Real now: the destination list (countries table), the six general steps, the general documents table and the FAQ.
 Needs data: "Visa guides ready" (count of countries with a complete guide) and "Last checked" (latest `last_verified`). Both can be computed from section A.

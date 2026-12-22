@@ -1,0 +1,2244 @@
+{
+ "_about": "Sections taken from official sites only (government, embassy, immigration authority, official visa centre pages). Empty list / null = not stated on the official pages found: shown as 'Not available'. Applied to the Excel by backend/scripts/tools/apply_visa_sections.py",
+ "_researched": "2026-12-21",
+ "countries": {
+  "Belize": {
+   "steps": [
+    {
+     "title": "Get a Belize visa if your country needs one",
+     "text": "Check the visa types on the Immigration Department site; the University of Belize says to email Immigration for your country's rules.",
+     "time": ""
+    },
+    {
+     "title": "Apply for a student permit in person",
+     "text": "At an Immigration Office; the permit is processed on submission and a sticker is placed in the passport.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Letter from your school stating the programme, institution and length of study",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Financial support letter from a parent or sponsor signed before a Justice of the Peace",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two 2x2 inch photos, white background, taken within 6 months",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate translated into English if needed",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport and a copy of the biographical page",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "One-year return ticket",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Belize Immigration Department: student permit",
+     "url": "https://immigration.gov.bz/permits/student-permit/"
+    }
+   ]
+  },
+  "Jamaica": {
+   "steps": [
+    {
+     "title": "Apply at a Jamaican mission",
+     "text": "With Form J, passport, acceptance letter and proof of funds; apply at least 30 to 35 business days before travel (Washington embassy).",
+     "time": ""
+    },
+    {
+     "title": "Or enter as a visitor and extend",
+     "text": "Visit PICA within 2 weeks of arrival with a registration letter from the school to have the extension endorsed.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport (6 months validity) and recent photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of acceptance from a locally accredited institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of adequate funds for one year or the full period of stay",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Round-trip itinerary or a one-year return ticket and accommodation details",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate or physician's letter confirming no communicable disease",
+     "note": "Washington embassy list"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Jamaican Embassy Washington: visitor to Jamaica",
+     "url": "http://embwashington.mfaft.gov.jm/visitor_to_jamaica"
+    },
+    {
+     "label": "PICA Jamaica: extension of stays",
+     "url": "https://www.pica.gov.jm/immigration/extension-of-stays"
+    }
+   ]
+  },
+  "Iceland": {
+   "steps": [
+    {
+     "title": "Pay the fee and prepare the paper application",
+     "text": "ISK 70,000 by bank transfer; first applications cannot be submitted electronically.",
+     "time": ""
+    },
+    {
+     "title": "Send the original paper application",
+     "text": "By mail or the drop box at the Directorate of Immigration; arrive by 1 May (autumn) or 1 October (spring).",
+     "time": "Applications with complete documents before 1 June are processed before the autumn semester"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Payment receipt and a passport photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of the passport",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Copy of the criminal record certificate from the highest authority, covering the whole country",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance confirmation",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial means",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Confirmation of admission to a study programme",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Directorate of Immigration Iceland: residence permit for students",
+     "url": "https://island.is/en/residence-permit-students"
+    },
+    {
+     "label": "Directorate of Immigration Iceland: fees",
+     "url": "https://island.is/en/o/directorate-of-immigration/fees"
+    }
+   ]
+  },
+  "Brunei": {
+   "steps": [
+    {
+     "title": "The university applies to Immigration for approval",
+     "text": "The registrar asks Immigration to approve the student visa; show the reply letter on arrival to get a single entry visa.",
+     "time": ""
+    },
+    {
+     "title": "Complete the Student Pass in Brunei",
+     "text": "The university processes the Student Pass, multiple-entry visa and ID card.",
+     "time": "About 2 weeks after arrival"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Health",
+     "document": "Medical fitness certificate from a registered doctor",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months, with a copy of the front page and entry stamp page",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa application form and a recent photo",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Copy of the university offer letter",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Valid insurance: at least BND 5,000 coverage from 1 Jan 2026 (Pakistan mission)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Approval letter from the Immigration Department of Brunei",
+     "note": "Embassy route"
+    }
+   ],
+   "eligibility": [],
+   "processing": "The university processes the Student Pass within about two weeks of arrival",
+   "sources": [
+    {
+     "label": "Universiti Brunei Darussalam: international student unit",
+     "url": "https://ubd.edu.bn/service-and-administration/registrars-office/international-student-unit/"
+    },
+    {
+     "label": "Universiti Teknologi Brunei: visa and pass",
+     "url": "https://www.utb.edu.bn/external-and-industry-relations-eir/corporate-communications-office-cco/incoming/visa-and-pass/"
+    }
+   ]
+  },
+  "Equatorial Guinea": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Equatorial Guinea eVisa (official)",
+     "url": "https://equatorialguinea-evisa.com/faq"
+    }
+   ]
+  },
+  "Laos": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [
+    "Student visa (ST-B2) exists for studying, research or technical internship"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Lao Department of Immigration: visas",
+     "url": "https://immigration.gov.la/en/visas"
+    }
+   ]
+  },
+  "Mauritania": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Mauritania Foreign Ministry: visa",
+     "url": "https://www.diplomatie.gov.mr/fr/node/50"
+    }
+   ]
+  },
+  "Djibouti": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Djibouti electronic visa platform",
+     "url": "http://www.evisa.gouv.dj/applicant-api/index.html"
+    }
+   ]
+  },
+  "Eswatini": {
+   "steps": [
+    {
+     "title": "Apply for a temporary residence permit",
+     "text": "Study in Eswatini needs a Temporary Residence Permit, not an entry visa, from the Ministry of Home Affairs Immigration Department.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed application Form 10",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two passport-size photos and a certified passport copy",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter from your school or institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Support letter from the Ministry of Education",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance from your country of origin (over 18)",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Eswatini Government: permits",
+     "url": "https://www.gov.sz/index.php/services-sp-22242747/permits"
+    },
+    {
+     "label": "Eswatini eVisa: required documents",
+     "url": "https://evisa.gov.sz/VisaRequirementDocuments"
+    }
+   ]
+  },
+  "Honduras": {
+   "steps": [
+    {
+     "title": "Apply for a special stay permit",
+     "text": "At the National Migration Institute (INM) as a student; documents uploaded as a PDF of up to 1 MB.",
+     "time": "The student permit card is issued for one year (2004 regulation)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Admission certificate from the school (student-specific)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "TGR-1 fee receipt of L 200 paid at a bank",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Authenticated passport copy",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate not older than 6 months",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "No-complaints certificate from the DPI for applicants over 18; criminal record from the home country",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Documents from abroad legalised and officially translated",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Honduras INM: requirements",
+     "url": "https://asuntosconsulares.inm.gob.hn/Login/Servicios"
+    }
+   ]
+  },
+  "Luxembourg": {
+   "steps": [
+    {
+     "title": "Apply for a visa D abroad",
+     "text": "At the Luxembourg diplomatic or consular representation in your country of origin or residence (from 1 Oct 2026 directly; earlier applications first asked for a temporary authorisation to stay).",
+     "time": "Response in principle within 60 days; visa D valid 6 months"
+    },
+    {
+     "title": "After arrival",
+     "text": "Declare your arrival at the commune within 3 days, do a medical check-up and file the residence permit application within 3 months.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Extract from the criminal record of your country of residence dated within the last 3 months",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of admission to a Luxembourg higher education establishment",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Monthly resources of at least 80% of the social inclusion income",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Travel health insurance valid across the Schengen Area",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental authorisation if under 18; official translation if not in English, French or German",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "In principle a response within 60 days (Guichet.lu)",
+   "sources": [
+    {
+     "label": "Guichet.lu: visa type D for students",
+     "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html"
+    },
+    {
+     "label": "Guichet.lu: conditions for third-country students",
+     "url": "https://guichet.public.lu/en/citoyens/immigration/plus-3-mois/ressortissant-tiers/etudiant/etudiant-pays-tiers.html"
+    }
+   ]
+  },
+  "Macau": {
+   "steps": [
+    {
+     "title": "Enrol first",
+     "text": "The institution confirms your status to the department, usually within 2 to 3 working days after registration.",
+     "time": ""
+    },
+    {
+     "title": "Apply online and book a slot",
+     "text": "In the Integrated Online System for the Special Authorization to Stay for Non-resident Students; you receive an application QR code.",
+     "time": ""
+    },
+    {
+     "title": "Complete in person",
+     "text": "At the Stay Subdivision of the Residence and Stay Affairs Department with the QR code screenshot and the original passport.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Original passport, travel document or identification document",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Screenshot of the application QR code",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Mainland students: Permit for Travelling to and from Hong Kong and Macao with a Type D endorsement",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Validity normally runs to the end date of the programme"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Macao SAR: PS-1479 special authorization to stay for non-resident students",
+     "url": "https://www.gov.mo/en/services/ps-1479/ps-1479a/"
+    }
+   ]
+  },
+  "Montenegro": {
+   "steps": [
+    {
+     "title": "Apply in person to the Ministry of Interior",
+     "text": "At your place of residence; the Ministry gets opinions from the Agency and the police.",
+     "time": "Permit valid up to one year; extend at least 30 days before expiry"
+    },
+    {
+     "title": "Register",
+     "text": "Visa-free arrivals register their stay within 24 hours and must obtain the permit within the 90-day period.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Certificate of studying or attending university",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of means of subsistence (bank statement; one university asks for EUR 10 a day of the permit)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation and health insurance",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate not older than 6 months, translated by a court interpreter",
+     "note": "University guidance"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Government of Montenegro: temporary residence",
+     "url": "https://www.gov.me/en/article/temporary-residence"
+    }
+   ]
+  },
+  "Papua New Guinea": {
+   "steps": [
+    {
+     "title": "Download and complete the paper student application",
+     "text": "From the ICA site; submit to ICA or to the PNG High Commission in Canberra or the Consulates-General in Brisbane or Sydney.",
+     "time": ""
+    },
+    {
+     "title": "Wait for the decision",
+     "text": "Turnaround for all visa applications is 10 working days if all requirements are met.",
+     "time": "10 working days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Sponsor or undertaking letter signed at managerial level",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Acceptance letter from the school registrar",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Application form signed by the applicant and the migration fee",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport bio page copy; passport valid at least 6 months from entry",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Supplementary Health Form; HIV tests and chest X-ray for over-16s where required",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police certificate for applicants 16 and over staying 6 months or more",
+     "note": "Canberra High Commission"
+    }
+   ],
+   "eligibility": [],
+   "processing": "10 working days if all requirements are met (ICA PNG)",
+   "sources": [
+    {
+     "label": "ICA PNG: student visa",
+     "url": "https://ica.gov.pg/visa/study/student"
+    },
+    {
+     "label": "PNG High Commission Canberra: student category",
+     "url": "https://pngcanberra.org/student-category/"
+    }
+   ]
+  },
+  "Guyana": {
+   "steps": [
+    {
+     "title": "Apply online on the ISS eServices platform",
+     "text": "Register, upload documents and pay at the Ministry or by Mobile Money.",
+     "time": "About one month (2021 requirements sheet)"
+    },
+    {
+     "title": "Receive the student visa on arrival",
+     "text": "The fee is paid after approval.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Letter requesting a student visa on arrival: arrival date, length of stay, port of entry",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Colour copy of the passport bio-data page and the birth certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Sponsor's passport copy and evidence of financial support for studies",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "One passport-size photo each for the applicant and the sponsor",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Institution documents: business registration, income tax and NIS receipts",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance and medical report for applicants 18 and over",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "About one month per application (Guyana Ministry of Home Affairs requirements sheet, 2021)",
+   "sources": [
+    {
+     "label": "Guyana Ministry of Home Affairs: requirements for student visa on arrival",
+     "url": "https://moha.gov.gy/wp-content/uploads/2021/12/REQUIREMENTS-FOR-STUDENT-VISA-ON-ARRIVAL.pdf"
+    }
+   ]
+  },
+  "Bhutan": {
+   "steps": [
+    {
+     "title": "The institute applies to the Department of Immigration",
+     "text": "Submit at least 15 working days before arrival (Royal University of Bhutan advises 45 working days).",
+     "time": ""
+    },
+    {
+     "title": "Receive the decision",
+     "text": "Conveyed within 7 working days of a complete application.",
+     "time": "7 working days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Proof of enrolment, sent by the institute",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Signed visa form",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of means of subsistence",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Signed Statement of Purpose written by the student (at least 300 words for the background)",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport copy valid at least 6 months beyond planned departure",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Indian citizens need an entry permit through the institute rather than a visa"
+   ],
+   "processing": "Decision within 7 working days of a complete application (DoI 2026 guideline)",
+   "sources": [
+    {
+     "label": "Bhutan Department of Immigration: visa/entry permit guideline for international students 2026",
+     "url": "https://www.doi.gov.bt/wp-content/uploads/2026/05/VisaEntry-Permit-Guideline-for-International-Students-2026.pdf"
+    }
+   ]
+  },
+  "Lesotho": {
+   "steps": [
+    {
+     "title": "Apply on the Lesotho e-visa portal",
+     "text": "Or through the Lesotho embassy; a counterpart in Lesotho can apply at the Ministry of Home Affairs.",
+     "time": ""
+    },
+    {
+     "title": "Residence permit",
+     "text": "Students already in Lesotho apply for a study permit.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application letter from the applicant",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from the school and a statement of tuition fees",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport copy valid at least 6 months",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sponsorship and invitation letter from the sponsor",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical report and medical insurance",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Confirmation of registration from the Ministry of Education",
+     "note": "Service charter"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Lesotho Ministry of Home Affairs: requirements of visa application",
+     "url": "http://www.homeaffairs.gov.ls/wp-content/uploads/2021/09/REQUIREMENTS-OF-VISA-APPLICATION-REVISED-PDF.pdf"
+    },
+    {
+     "label": "Government of Lesotho: issuance of entry visa",
+     "url": "https://www.gov.ls/eservice/format-for-non-citizens-service-delivery-charter/"
+    }
+   ]
+  },
+  "Maldives": {
+   "steps": [
+    {
+     "title": "Get an offer letter and a sponsor declaration",
+     "text": "The university helps with the IM21 sponsor declaration on the IMUGA portal; do not travel until approved.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the student visa within 30 days of arrival",
+     "text": "Form IM23 on IMUGA with insurance and a medical report.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Offer letter from the university registrar",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport bio page and photos",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance and a medical report from a Male hospital",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Form IM23, passport copy and the insurance payment (MVR 800)",
+     "note": "Maldives National University guidance"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Maldives National University: international students",
+     "url": "https://mnu.edu.mv/international-students/"
+    }
+   ]
+  },
+  "Barbados": {
+   "steps": [
+    {
+     "title": "The school and the student complete Forms H-1 and H-2",
+     "text": "H-1 is certified by the Ministry of Education; the student fills in H-2.",
+     "time": ""
+    },
+    {
+     "title": "Submit through the school",
+     "text": "For UWI Cave Hill, through the Admissions or International Office so Immigration receives it at least 3 months before the programme starts; fee BDS $300.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Form H-1 (Certificate of Eligibility) and Form H-2",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Original or notarised birth certificate, two passport photos and the passport biodata page copy",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of acceptance from a school registered or chartered by the Ministry of Education",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Evidence of funds for tuition and living costs",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police certificates from each country lived in for 6 months in the past 3 years (adults)",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Barbados Immigration Department: student visa guidelines",
+     "url": "https://immigration.gov.bb/pages/studentvisa.aspx"
+    },
+    {
+     "label": "UWI Cave Hill: immigration requirements for non-Barbadians",
+     "url": "https://www.cavehill.uwi.edu/admissions/application-process/immigration-requirements-non-barbadians/"
+    }
+   ]
+  },
+  "Curacao": {
+   "steps": [
+    {
+     "title": "Apply to the Immigration Office",
+     "text": "Online, or by scanning the form and documents to intake@immigrationcur.org if your purpose is not on the portal; institution fast-track arrangements exist.",
+     "time": ""
+    },
+    {
+     "title": "Visa if needed",
+     "text": "Some nationalities need a visa applied for at the Dutch embassy or consulate.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Proof of payment of fees",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of valid passport",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate issued within the past year, legalised or apostilled",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal background check from the last residence within 3 months (original)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of registration at an educational institution in Curacao",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Guarantee declaration signed by a local guarantor with proof of solvency, and a student declaration",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance (shown at the end of the process)",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Students cannot work under a student permit"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Immigration Office Curacao: study permit",
+     "url": "https://immigrationcur.org/en/dep/stage-studie-2/"
+    }
+   ]
+  },
+  "Fiji": {
+   "steps": [
+    {
+     "title": "Apply online on the Immigration portal",
+     "text": "Student permit application lodged through the Ministry's Immi Hub; international students apply from outside Fiji.",
+     "time": ""
+    },
+    {
+     "title": "Pay after approval",
+     "text": "Online by M-Paisa, Visa or MasterCard once the permit is approved.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Two certified passport-size photos (under 6 months) and a certified copy of the passport bio-data page",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Request letter",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "School acceptance letter for the current academic year",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police reports from countries lived in for 12 months or more in the last 10 years, less than one year old",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical report less than 3 months old",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Self-sponsored students: sponsor letter, financial statement, confirmed return ticket and a local guardian's support letter",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "No fixed figure on the student permit page; the standard processing period for related Fiji permits is 21 working days",
+   "sources": [
+    {
+     "label": "Fiji Immigration: student permit",
+     "url": "https://www.immigration.gov.fj/student-permit-application"
+    }
+   ]
+  },
+  "Greenland": {
+   "steps": [
+    {
+     "title": "Complete form ST1",
+     "text": "You and the educational institution each fill in a part; the PDF must be printed and completed by hand.",
+     "time": ""
+    },
+    {
+     "title": "Wait for SIRI",
+     "text": "Normal processing 3 months, up to 4; no fee; the permit must be obtained before entry.",
+     "time": "3 months"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Documentation of enrolment at an educational institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof you can support yourself: DKK 25,000 per family member for higher education",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of all passport pages",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Both parents' declaration of consent and the birth certificate for basic and youth programmes if under 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Normally 3 months, up to 4 months if more information is needed; no fee (Danish Immigration Service)",
+   "sources": [
+    {
+     "label": "Danish Immigration Service: higher education in Greenland",
+     "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/The-Faroe-Islands-and-Greenland/Greenland---Higher-education"
+    }
+   ]
+  },
+  "Saint Kitts and Nevis": {
+   "steps": [
+    {
+     "title": "Apply through your institution",
+     "text": "Student visas are issued through the school, not the eVisa portal; you cannot switch from a visitor visa inside the country.",
+     "time": ""
+    },
+    {
+     "title": "Pay the application fee",
+     "text": "EC$400 or US$150, non-refundable, by bank draft or money order to the Accountant General.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form and fee",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Acceptance letter",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport data page and a photograph",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate; translated and notarised if not in English",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funding: a minimum of US$10,000",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police record or background check",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health records: MMR, hepatitis B and polio vaccination, TB and VDRL/RPR tests",
+     "note": "Clarence Fitzroy Bryant College list"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "St Kitts and Nevis Embassy Washington: FAQs",
+     "url": "https://www.embassydc.gov.kn/faqs/"
+    },
+    {
+     "label": "Clarence Fitzroy Bryant College: student visa requirements",
+     "url": "https://cfbc.edu.kn/student-visa-requirements-and-processes/"
+    }
+   ]
+  },
+  "Saint Lucia": {
+   "steps": [
+    {
+     "title": "Submit the non-immigrant visa application form",
+     "text": "To Immigration at least two weeks before travel; in some cases a visa can be requested at the airport.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee",
+     "text": "EC$125 single entry or EC$190 multiple entry (government portal); a Ministry page lists US$25 for students through the Washington embassy.",
+     "time": "5 to 7 business days (embassy route)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Two certified passport-size photos and a passport valid 6 months",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Return ticket, itinerary and proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter from the school, college or university",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient funds",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "5 to 7 business days through the Saint Lucia embassy in Washington (Ministry of Health service page)",
+   "sources": [
+    {
+     "label": "Government of Saint Lucia: apply for a non-immigrant visa",
+     "url": "https://www.govt.lc/services/apply-for-saint-lucia-non-immigrant-visa"
+    }
+   ]
+  },
+  "Trinidad and Tobago": {
+   "steps": [
+    {
+     "title": "Apply online on ttconnect",
+     "text": "Check eligibility, prepare documents, start the Student Permit application, complete each section and pay.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee",
+     "text": "TTD 200 for non-CARICOM nationals (TTD 100 for CARICOM), non-refundable.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 12 months for student permits",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Acceptance letter from a designated learning institution",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Digital passport-size photo in JPEG",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Supporting documents as PDFs (each up to 450 KB, up to 20 files)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Valid email and a Visa or Mastercard",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Trinidad and Tobago: visa and student permit",
+     "url": "https://ttconnect.gov.tt/visa-student-permit/"
+    }
+   ]
+  },
+  "Bahamas": {
+   "steps": [
+    {
+     "title": "Prepare the Permit to Reside application",
+     "text": "Letter of request to the Director of Immigration, notarised First Schedule Form 1, with the documents; a first application is filed in person at an Immigration Office.",
+     "time": ""
+    },
+    {
+     "title": "Wait and follow up",
+     "text": "Contact the Consultation Unit within 8 to 12 weeks for an update; a non-refundable USD 200 processing fee is listed.",
+     "time": "8 to 12 weeks"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Letter of request and notarised Form 1",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Original medical certificate within 30 days",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Original police certificate covering 5 years of residence, within 6 months, for applicants 14 and older",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two recent passport photos and a copy of the passport bio page (valid 2 months)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Two character references",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter confirming enrolment at a Bahamian school",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Applicants for status in the first instance should not be in the country while the application is processed"
+   ],
+   "processing": "Follow up with the Consultation Unit after 8 to 12 weeks (Bahamas Immigration Department)",
+   "sources": [
+    {
+     "label": "Bahamas Immigration Department: permit to reside",
+     "url": "https://www.immigration.gov.bs/applying-to-stay/permit-to-reside/"
+    }
+   ]
+  },
+  "British Virgin Islands": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Government of the Virgin Islands: residence status",
+     "url": "https://gov.vg/service-details/apply-residence-status-virgin-islands"
+    }
+   ]
+  },
+  "Cayman Islands": {
+   "steps": [
+    {
+     "title": "Apply online for the student visa",
+     "text": "On the Customs and Border Control student visa form, with the medical form completed by a medical professional.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee",
+     "text": "KYD 92 (USD 112.20), non-refundable, by card.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport photo and a copy of the passport bio page",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of finances",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation where applicable",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Institution's written confirmation of acceptance with course details, duration, weekly hours and annual tuition",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical declaration cover letter and medical form for applicants over 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Aged 18 or over, full-time study at a recognised institution, intending to leave afterwards"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Cayman Islands Customs and Border Control: student visa",
+     "url": "https://gov.ky/web/cbc/travel/visas-extensions/student-visa"
+    }
+   ]
+  },
+  "Samoa": {
+   "steps": [
+    {
+     "title": "Complete the Temporary Resident Permit form MPMC100",
+     "text": "With original or certified documents; apply well before travel.",
+     "time": "About 10 working days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Letter from the education institution confirming enrolment",
+     "note": "Medical students: from the Ministry of Health"
+    },
+    {
+     "type": "Financial",
+     "document": "Proof you can support yourself for the whole stay, typically bank statements",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Scholarship letter or evidence of accommodation for private students",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical report (forms MPMC102 and 103) for stays of one year or more, over 16",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police report for people over 18, for countries lived in more than a year in the past 5 years",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "About 10 working days for temporary permits (Samoa Immigration)",
+   "sources": [
+    {
+     "label": "Samoa Immigration: permits",
+     "url": "https://immigration.gov.ws/permits/"
+    }
+   ]
+  },
+  "Tonga": {
+   "steps": [
+    {
+     "title": "Apply to the Immigration Division",
+     "text": "Ministry of Foreign Affairs, Nuku'alofa; the embassy page covers students aged 18 and under attending school.",
+     "time": "About one month; visa up to one year, renewable"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Written evidence from the school accepting the applicant, and proof the year's fees are paid",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Sponsor's declaration of financial support, or proof of own funds",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Evidence of any grants or fellowships; declaration from the previous school's principal",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Completed application form and the fee (USD 57.50 at the Beijing embassy)",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Normally about a month (Tonga embassy in Beijing)",
+   "sources": [
+    {
+     "label": "Tonga embassy Beijing: student visa",
+     "url": "https://tongaembassycn.gov.to/en/going-to-tonga-en/visas-en/student-visa-en"
+    }
+   ]
+  },
+  "Dominica": {
+   "steps": [
+    {
+     "title": "Apply for a visa",
+     "text": "Use the Commonwealth of Dominica visa application form; it asks for the name and address of the school if you intend to study.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport and two recent passport photos",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank statement from you or your sponsor",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Invitation letter; signatures notarised or sworn before a Commissioner of Oaths",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Application fee by bank draft: US$75 or EC$200 to the Accountant General",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Dominica government: how do I apply for a visitor's visa",
+     "url": "https://dominica.gov.dm/services/passports-and-travel-documents-non-nationals/how-do-i-apply-for-a-visitor-s-visa"
+    }
+   ]
+  },
+  "Liechtenstein": {
+   "steps": [
+    {
+     "title": "Apply for the short-term residence permit (L) for studies",
+     "text": "The complete application must reach the Migration and Passport Office at least 14 days before study starts; apply earlier if a visa is needed.",
+     "time": ""
+    },
+    {
+     "title": "Students from third countries also need a visa to enter",
+     "text": "Check your nationality's requirement; the permit is valid for the education period, up to 12 months.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Residence application for study or training (online counter form)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of admission to the University of Liechtenstein",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Maintenance guarantee or guarantor declaration",
+     "note": "The full checklist depends on nationality; contact bewilligungen@uni.li"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Liechtenstein Migration and Passport Office: short-term permit for study (L)",
+     "url": "https://www.llv.li/en/national-administration/migration-and-passport-office/residence-in-liechtenstein-without-employment/short-stay-permit-for-study-education-l-"
+    }
+   ]
+  },
+  "Reunion": {
+   "steps": [
+    {
+     "title": "Get the French long-stay student visa",
+     "text": "From a French consulate in your home country (see the France entry).",
+     "time": ""
+    },
+    {
+     "title": "Validate with OFII after arrival",
+     "text": "Send the OFII certificate, passport and visa copies, proof of residence and a photo to the university's international office, which forwards them to OFII, within 3 months.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Long stay visa OFII application certificate issued by the French consulate",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of the passport and of the visa stamped in it",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of residence on Reunion or a certificate of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Bareheaded identity photo",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Reunion is a French overseas department: the same long-stay student visa as France"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "University of Reunion Island: guide for foreign students",
+     "url": "https://lillet.univ-reunion.fr/fileadmin/Fichiers/Relations_internationales/venir_etudier_reunion/guide_de_l_etudiant/Guide_Etudiants_etrangers__anglais__2018-19_MAJ_09.11.18.pdf"
+    }
+   ]
+  },
+  "Andorra": {
+   "steps": [
+    {
+     "title": "Apply for the immigration authorisation for studies",
+     "text": "With the Immigration Service after arrival (procedure F); provisional accommodation such as a hotel is allowed.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport or national ID (original and copy) and a recent colour photo (35x40 mm)",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificates from the home and residence countries; civil status certificate",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Proof of health insurance",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank certificate with funds at least equal to the monthly minimum wage for the study period (government page: 100% of the minimum wage)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of enrolment for the current semester with the academic calendar",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Rental agreement or hotel or town hall registration certificate",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Permit authorises work up to 20 hours a week in study-related jobs"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "University of Andorra: access to the country and immigration",
+     "url": "https://www.uda.ad/en/international-mobility/study-at-the-uda/access-to-the-country-and-immigration/"
+    },
+    {
+     "label": "Govern d'Andorra: immigration authorisation for studies",
+     "url": "https://www.govern.ad/ca/tematiques/immigracio/residencia/autoritzacio-d-immigracio-per-estudis-en-practiques-formatives-per-entrenaments-esportius-d-alt-nivell-o-per-recerca-autoritzacio-inicial"
+    }
+   ]
+  },
+  "Antigua and Barbuda": {
+   "steps": [
+    {
+     "title": "Get the Ministry of Education stamp",
+     "text": "Take the acceptance letter, passport bio page and a university letter to the Ministry of Education.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Immigration Department",
+     "text": "With the stamped passport, proof of address and financial stability and a return ticket; processing fee EC$150.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Acceptance letters from the Ministry of Education and the institution",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport, passport-size photo and birth certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial support",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health certificate",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parents' or guardians' passports; custody order if a non-parent accompanies a minor",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Approval must be obtained before arrival; permits are granted one year at a time; no gainful employment on a student permit"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Antigua and Barbuda Immigration: student permit FAQs",
+     "url": "https://immigration.gov.ag/frequently-asked-questions/student-permit-faqs/"
+    }
+   ]
+  },
+  "Faroe Islands": {
+   "steps": [
+    {
+     "title": "Apply for the residence permit before entry",
+     "text": "Applying in person in the Faroes is generally not possible; since 1 September 2024 the Faroese authorities process permits (previously SIRI).",
+     "time": "Often 3 months or longer"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport copy covering all pages",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Documentation that you can support yourself during your stay",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Certified translations of documents not in English, German, Norwegian, Swedish or Danish",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Declaration signed by both parents and a birth certificate for applicants under 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Usually 3 months or longer (Setur, University of the Faroe Islands)",
+   "sources": [
+    {
+     "label": "Danish Immigration Service: basic and youth study in the Faroe Islands",
+     "url": "https://www.nyidanmark.dk/en-GB/Applying/The%20Faroe%20Islands%20and%20Greenland/Faroes%20-%20basic%20and%20youth%20studies"
+    },
+    {
+     "label": "Setur: international applicants",
+     "url": "https://www.setur.fo/en/education/master/mssc-in-west-nordic-studies/international-applicants"
+    }
+   ]
+  },
+  "French Guiana": {
+   "steps": [
+    {
+     "title": "Complete the Etudes en France procedure if your country is covered",
+     "text": "Submit as soon as you have an unconditional admission letter, at least 3 months before intake.",
+     "time": ""
+    },
+    {
+     "title": "Apply on France-Visas",
+     "text": "Fill in the online form, print it and sign it at the appointment at the visa application centre.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport with blank visa pages and passport-style photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from the French institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds: EUR 877.50 a month from 1 Aug 2026 (older guides EUR 615)",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance valid for the whole stay",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "French Guiana is a French overseas department: the same long-stay student visa as France; no territory-specific page found"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Campus France: guidance for student visa applicants",
+     "url": "https://www.usa.campusfrance.org/guidance-for-student-visa-applicants"
+    }
+   ]
+  },
+  "Guam": {
+   "steps": [
+    {
+     "title": "Apply for admission and get the Form I-20",
+     "text": "The University of Guam issues the I-20 after the application, test scores, transcripts, finances and health documents are received.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the F-1 visa abroad",
+     "text": "Complete the DS-160, pay the fees and interview at a US embassy or consulate; have the F-1 visa before entering Guam.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "International student application (UOG fee USD 77)",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "TOEFL iBT 61 or IELTS 5.5 (graduate applicants can use GRE or GMAT)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Transcripts sent directly by the issuing school and converted to US standards",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Financial support form certified by a bank, and USD 1,000 for initial entry",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Proof of medical insurance valid on Guam, immunisation records and medical history form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid 6 months beyond the stay",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Guam is a US territory: the standard F-1 process"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "University of Guam: international students",
+     "url": "https://uog.edu/admissions/international-students.php"
+    },
+    {
+     "label": "US Department of State: student visa",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+    }
+   ]
+  },
+  "Northern Mariana Islands": {
+   "steps": [
+    {
+     "title": "Get admitted and receive the Form I-20",
+     "text": "Northern Marianas College needs TOEFL or IELTS, the I-20 application and a notarised declaration of finances covering at least one year.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the F-1 visa",
+     "text": "DS-160, SEVIS I-901 fee, visa fee and a US embassy or consulate interview with passport, I-20 and receipt.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Language",
+     "document": "TOEFL or IELTS scores",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Completed Form I-20 application",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Notarised International Student Declaration of Finances; bank statements or guarantee dated within 6 months",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport copy (6 months beyond the stay)",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Deadlines at NMC: 1 July for fall and 1 December for spring"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Northern Marianas College: admissions",
+     "url": "https://www.marianas.edu/admissions/"
+    },
+    {
+     "label": "US Department of State: student visa",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+    }
+   ]
+  },
+  "Saint Vincent and the Grenadines": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Saint Vincent and the Grenadines: visa requirements",
+     "url": "https://www.gov.vc/index.php/visitors/23-visitors/visa-requirements/7-visa-requirements"
+    }
+   ]
+  },
+  "Solomon Islands": {
+   "steps": [
+    {
+     "title": "Apply to the Director of Immigration before entering",
+     "text": "Use Form 10 (application for a student visa); submit a hard copy with attachments and the receipt to the Permit Unit, or scanned copies electronically.",
+     "time": ""
+    },
+    {
+     "title": "Extend",
+     "text": "Apply at least two months before the long-term visa expires.",
+     "time": "Visa valid up to 2 years; a little longer than the course"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Form 10 application for a student visa and the receipt",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport photo and passport bio-data page",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance or report",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical report",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Letter of sponsorship",
+     "note": "University guidance (SINU)"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Solomon Islands Ministry of Commerce: long-term visas",
+     "url": "https://commerce.gov.sb/long-term-visa-2/"
+    },
+    {
+     "label": "Solomon Islands Ministry of Commerce: application forms",
+     "url": "https://commerce.gov.sb/application-forms/"
+    }
+   ]
+  },
+  "Aruba": {
+   "steps": [
+    {
+     "title": "Apply for a student permit for stays of a year or more",
+     "text": "Through the University of Aruba's Office of International Affairs; shorter stays use a tourist permit extension up to 180 days.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Lease agreement",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Certificate of good conduct, apostilled, from the Supreme Court Clerk's Office",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "University of Aruba acceptance letter",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds for the study period",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Private insurance covering the study period",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "University of Aruba: visiting student exchange",
+     "url": "https://www.ua.aw/oia/student-mobility-exchange-visitor/"
+    }
+   ]
+  },
+  "Grenada": {
+   "steps": [
+    {
+     "title": "Entry clearance if your country needs a visa",
+     "text": "St George's University obtains an entry clearance letter from the Ministry of Foreign Affairs; this can take up to 2 months or more.",
+     "time": ""
+    },
+    {
+     "title": "Visa upon arrival letter otherwise",
+     "text": "The university emails the proof of enrolment and visa-on-arrival letters at least a week before travel; carry physical copies.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid 6 months from arrival",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of enrolment and visa-on-arrival letter from the university",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Embassy route: completed form, passport and two photos taken within 3 months",
+     "note": "China-based embassy page: apply at least 6 weeks before departure"
+    }
+   ],
+   "eligibility": [
+    "Students may not work without permission from the Ministry of Labour"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "St George's University: accepted student enrolment checklist",
+     "url": "https://www.sgu.edu/wp-content/uploads/accepted-student-enrollment-checklist-2025.pdf"
+    },
+    {
+     "label": "Grenada embassy: who needs a visa",
+     "url": "https://gndembassyprc.mofa.gov.gd/who-needs-a-visa/"
+    }
+   ]
+  },
+  "Guadeloupe": {
+   "steps": [
+    {
+     "title": "Get the French long-stay student visa",
+     "text": "From a French consulate in your home country (see the France entry).",
+     "time": ""
+    },
+    {
+     "title": "Validate the visa with OFII after arrival",
+     "text": "Within 3 months, online or on paper; you receive a sticker for your passport.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Valid email address, visa information, date of arrival and home address in France",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Bank card to pay the validation fee online",
+     "note": "About EUR 58 per one source; check the current amount"
+    }
+   ],
+   "eligibility": [
+    "Guadeloupe is a French overseas department: the same VLS-TS rules as France; local OFII details not on the pages found"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Campus France: long term visa used as residence permit (VLS-TS)",
+     "url": "https://www.campusfrance.org/en/student-long-stay-visa"
+    }
+   ]
+  },
+  "Kiribati": {
+   "steps": [
+    {
+     "title": "Email the form and scans to the visa officer",
+     "text": "Send the completed student visa form (courses over 3 months) and scanned documents to visaofficer@mfa.gov.ki, then pay electronically.",
+     "time": ""
+    },
+    {
+     "title": "Present the receipt",
+     "text": "Treasury receipts must accompany the application; fees are in Australian dollars.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed application form and the visa fee",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two passport-sized colour photos taken within 6 months, and a passport or travel document",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Offer of place or confirmation of enrolment for tertiary fee-paying students",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds and a sponsorship or financial undertaking form",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Evidence of outward travel",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police certificate, generally only for stays of 24 months or longer",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Kiribati Immigration: student visa form",
+     "url": "https://www.mfa.gov.ki/wp-content/uploads/2020/11/Student-Visa-FINAL.pdf"
+    },
+    {
+     "label": "Kiribati Immigration: visas and entry",
+     "url": "https://immigration.mfai.gov.ki/visas-entry/"
+    }
+   ]
+  },
+  "Micronesia": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Monaco": {
+   "steps": [
+    {
+     "title": "Get a French long-stay visa for Monaco",
+     "text": "Non-EEA nationals first apply for a long-term visa for Monaco from the French authorities.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the residence permit",
+     "text": "Get the sworn declaration, submit scanned documents through the online service, bring originals to the interview, and pay the fee when the card is issued.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport including the long-stay visa",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate under 3 months old",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record extract under 3 months old from the countries lived in over the past 5 years",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of student status",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank reference from a Monaco bank under one month old showing sufficient funds",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation (registered tenancy agreement, property deed or certificate of free accommodation)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Sworn translation of documents not in French, English or Italian",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Anyone aged 16 or over staying more than 3 months needs a residence permit"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Monaco public services: how to apply for a residence permit",
+     "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit"
+    }
+   ]
+  },
+  "Montserrat": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "San Marino": {
+   "steps": [
+    {
+     "title": "Contact the Gendarmeria Foreigners' Office",
+     "text": "Written request with the passport; students from outside the Schengen Area also need an Italian entry visa.",
+     "time": ""
+    },
+    {
+     "title": "Biometrics and fees",
+     "text": "Descriptive, photographic and fingerprint procedures at the office; fees paid in revenue stamps.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Copy of a valid ID or passport",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Certificate of enrolment in studies",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of suitable housing: sworn declaration or registered lease",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Four ICAO-format passport photos; foreign certificates legalised or apostilled, dated within 6 months",
+     "note": "General permit list"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Gendarmeria San Marino: Foreigners Office",
+     "url": "https://www.gendarmeria.sm/on-line/home/in-evidenza/ufficio-stranieri.html"
+    },
+    {
+     "label": "University of San Marino: incoming students",
+     "url": "https://www.unirsm.sm/en/internazionale/incoming/"
+    }
+   ]
+  },
+  "Seychelles": {
+   "steps": [
+    {
+     "title": "Submit the Student's Permit Application Form",
+     "text": "With documentary proof of acceptance and financial means; a processing fee of SCR 1,000 is payable on submission.",
+     "time": ""
+    },
+    {
+     "title": "Obtain the permit before travelling",
+     "text": "The University of Seychelles says students must have a Student Permit before travelling.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed Student's Permit Application Form",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Documentary proof of acceptance from the educational institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Evidence of financial means for the studies and subsistence",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of the passport bio data page and two recent passport photographs",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Full birth certificate with translation where necessary",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "A student permit does not allow the holder to work"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Seychelles Immigration Control Service: student permit",
+     "url": "https://www.ics.gov.sc/permits/student-permit"
+    },
+    {
+     "label": "University of Seychelles: international students",
+     "url": "https://unisey.ac.sc/studentservicessection/international-students/"
+    }
+   ]
+  }
+ }
+}

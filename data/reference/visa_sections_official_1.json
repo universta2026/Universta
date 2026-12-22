@@ -1,0 +1,2884 @@
+{
+ "_about": "Sections taken from official sites only (government, embassy, immigration authority, official visa centre pages). Empty list / null = not stated on the official pages found: shown as 'Not available'. Applied to the Excel by backend/scripts/tools/apply_visa_sections.py",
+ "_researched": "2026-12-21",
+ "countries": {
+  "United States": {
+   "steps": [
+    {
+     "title": "Get accepted by an SEVP-certified school",
+     "text": "Only schools certified by the Student and Exchange Visitor Program can enrol international students.",
+     "time": ""
+    },
+    {
+     "title": "Receive your Form I-20",
+     "text": "The school's designated school official creates your SEVIS record and issues the I-20.",
+     "time": ""
+    },
+    {
+     "title": "Pay the I-901 SEVIS fee",
+     "text": "All international students pay this fee before the Department of State issues the visa.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the visa",
+     "text": "Complete the online DS-160, pay the visa fee, upload an acceptable photo and schedule an interview at the US embassy or consulate.",
+     "time": ""
+    },
+    {
+     "title": "Attend the interview and travel",
+     "text": "You may enter the US up to 30 days before the programme start date shown on your I-20.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Original Form I-20 with an ink signature",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid for travel to the US",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "DS-160 confirmation page",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa application fee receipt, if required before the interview",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Photo that meets the visa photo requirements",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Transcripts, diplomas and test scores if the officer asks",
+     "note": "The officer may also ask for proof of funds"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Not stated on the official pages found: see the wait times of your US embassy or consulate",
+   "sources": [
+    {
+     "label": "US Department of State: Student visa",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+    },
+    {
+     "label": "Study in the States: F-1 postsecondary",
+     "url": "https://studyinthestates.dhs.gov/guide/f-1/f-1-postsecondary"
+    }
+   ]
+  },
+  "Indonesia": {
+   "steps": [
+    {
+     "title": "Get a sponsor and admission",
+     "text": "A sponsor (the institution or an Indonesian citizen) applies for you; the institution confirms you are admitted.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the visa online",
+     "text": "The sponsor or you apply through the Online Visa Approval system (study visa, index C316).",
+     "time": ""
+    },
+    {
+     "title": "Pay and receive approval",
+     "text": "Processing starts once the visa payment is received.",
+     "time": "4 working days"
+    },
+    {
+     "title": "Report after arrival",
+     "text": "Convert the visa to a temporary stay permit (ITAS) at the immigration office within 30 days of arrival.",
+     "time": "ITAS issued within 4 working days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Letter of sponsorship from an Indonesian citizen or the institution",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of recommendation for study from the education or religious affairs authority",
+     "note": "Replaced by an admission statement from the institution if the school is the sponsor"
+    },
+    {
+     "type": "Financial",
+     "document": "Bank statement showing at least USD 2,000 over the last 3 months",
+     "note": "Listed on a regional immigration office page"
+    },
+    {
+     "type": "Health",
+     "document": "Proof of insurance from an Indonesian-licensed insurer",
+     "note": "Listed on a regional immigration office page"
+    }
+   ],
+   "eligibility": [],
+   "processing": "4 working days from the date the visa payment is received",
+   "sources": [
+    {
+     "label": "Directorate General of Immigration: study visa C316",
+     "url": "https://www.imigrasi.go.id/en/visa-tinggal-terbatas-mengikuti-pendidikan-c316/"
+    }
+   ]
+  },
+  "Brazil": {
+   "steps": [
+    {
+     "title": "Get an acceptance letter",
+     "text": "The Brazilian school issues a letter stating the course, duration and weekly workload (usually at least 15 hours a week).",
+     "time": ""
+    },
+    {
+     "title": "Fill in the online visa request",
+     "text": "Complete the request in the Itamaraty consular system, upload the documents and print and sign the receipt.",
+     "time": ""
+    },
+    {
+     "title": "Submit and wait for the decision",
+     "text": "Submit through the e-Consular system with the signed receipt; the process depends on the consulate.",
+     "time": ""
+    },
+    {
+     "title": "Register after arrival",
+     "text": "Students staying over 90 days register with the Federal Police within 90 days of entry.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid 6 months or more with two blank pages",
+     "note": "Differs by consulate"
+    },
+    {
+     "type": "Identity",
+     "document": "Recent passport-size photo",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Acceptance letter from the Brazilian institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank or credit card statements (last 3 months at some consulates) or a scholarship letter",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate for applicants 18 and over",
+     "note": "Often issued within 90 days; some consulates ask for an apostille"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Brazil MRE: VITEM IV student visa",
+     "url": "https://www.gov.br/mre/pt-br/embaixada-wellington/english/consular-section/visas/vitem-iv-temporary-visa-iv-student-visa"
+    }
+   ]
+  },
+  "China": {
+   "steps": [
+    {
+     "title": "Receive admission and the JW201/JW202 form",
+     "text": "The Chinese school admits you and the Chinese authorities issue the Visa Application for Study in China form.",
+     "time": ""
+    },
+    {
+     "title": "Complete the online visa form",
+     "text": "Fill in, print and sign the form and prepare one or two photos (48x33 mm).",
+     "time": ""
+    },
+    {
+     "title": "Submit at the visa application service centre",
+     "text": "Bring the passport, admission letter and JW form; some centres ask for a bank statement.",
+     "time": "About 1 to 2 weeks at the China Embassy in India (normal)"
+    },
+    {
+     "title": "Apply for a residence permit",
+     "text": "After arrival, apply for a residence permit within 30 days.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Original passport valid at least 6 months with 2 blank pages, plus a photocopy of the data page",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Online visa application form, printed and signed",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Recent colour photo (48x33 mm, white or light background)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Original and copy of the admission letter",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Original and copy of the JW201 or JW202 form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Proof of legal stay if applying outside your country of citizenship",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Normal processing takes about one to two weeks (China Embassy in India)",
+   "sources": [
+    {
+     "label": "Chinese Visa Application Service Center: X1 long-term study",
+     "url": "https://visaforchina.cn/CAI4_EN/qianzhengyewu/jichuzhishi/banliliucheng/553119309560418320.html"
+    },
+    {
+     "label": "Ministry of Foreign Affairs of China: X1 requirements",
+     "url": "https://www.mfa.gov.cn/ce/cgla/eng/visa/chinavisa/t1541768.htm"
+    }
+   ]
+  },
+  "Japan": {
+   "steps": [
+    {
+     "title": "Get a Certificate of Eligibility (COE)",
+     "text": "The school or a proxy in Japan applies for the COE at a regional immigration bureau.",
+     "time": "About 2 weeks"
+    },
+    {
+     "title": "Apply for the visa",
+     "text": "Submit the passport, visa application form, photo and the original COE at the Japanese embassy or consulate.",
+     "time": "Usually about 1 week after the COE"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Original or copy of the Certificate of Eligibility",
+     "note": "Other documents may be needed depending on nationality"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Without a COE, issuance usually takes one to three months (Embassy of Japan in India)",
+   "sources": [
+    {
+     "label": "MOFA Japan: student visa",
+     "url": "https://www.mofa.go.jp/j_info/visit/visa/long/visa6.html"
+    },
+    {
+     "label": "Embassy of Japan in India: long-term visas",
+     "url": "https://www.in.emb-japan.go.jp/long_term%20visas.html"
+    }
+   ]
+  },
+  "France": {
+   "steps": [
+    {
+     "title": "Complete the Etudes en France (Campus France) procedure",
+     "text": "Required before a long-stay student visa application is processed in countries under the procedure.",
+     "time": ""
+    },
+    {
+     "title": "Apply on the France-Visas portal",
+     "text": "Fill in the application and book an appointment at the visa centre.",
+     "time": ""
+    },
+    {
+     "title": "Attend the visa centre appointment",
+     "text": "Submit the documents and give biometrics; some posts also require an interview.",
+     "time": "Campus France guidance: about 3 to 4 weeks from submission"
+    },
+    {
+     "title": "Validate the visa in France",
+     "text": "Validate the VLS-TS online within three months of arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid beyond your stay",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter or enrolment proof from the French institution",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "CV and transcripts or most recent diploma",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation for the first weeks or months",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds, at least EUR 615 per month (older Campus France figure)",
+     "note": "One later source mentions a higher amount from August 2026: check France-Visas"
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance valid for the whole stay",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Stay of more than 90 days for studies (VLS-TS)"
+   ],
+   "processing": "About 3 weeks from the appointment (Campus France USA) to 3-4 weeks from submission (Campus France UAE); varies by country of residence",
+   "sources": [
+    {
+     "label": "Campus France: long-stay student visas",
+     "url": "https://www.philippines.campusfrance.org/long-stay-student-visas"
+    },
+    {
+     "label": "France-Visas",
+     "url": "https://france-visas.gouv.fr"
+    }
+   ]
+  },
+  "United Kingdom": {
+   "steps": [
+    {
+     "title": "Get a Confirmation of Acceptance for Studies (CAS)",
+     "text": "Your course provider issues the CAS.",
+     "time": ""
+    },
+    {
+     "title": "Apply online",
+     "text": "Apply on GOV.UK and pay the visa fee and the Immigration Health Surcharge.",
+     "time": "You can apply up to 3 months before travel"
+    },
+    {
+     "title": "Prove your identity",
+     "text": "Attend a visa application centre appointment or use the UK Immigration: ID Check app.",
+     "time": ""
+    },
+    {
+     "title": "Wait for the decision",
+     "text": "Processing starts after identity is proved.",
+     "time": "About 3 weeks from outside the UK"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Confirmation of Acceptance for Studies (CAS)",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof that you can pay for your course and support yourself",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "ATAS certificate for certain subjects",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Tuberculosis test results where required",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent and proof of relationship if under 18; consent of a financial sponsor if one pays",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Usually a decision within 3 weeks from outside the UK; priority service about 5 working days",
+   "sources": [
+    {
+     "label": "GOV.UK: Student visa documents",
+     "url": "https://www.gov.uk/student-visa/documents-you-must-provide"
+    },
+    {
+     "label": "GOV.UK: visa processing times, outside the UK",
+     "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk"
+    }
+   ]
+  },
+  "Nigeria": {
+   "steps": [
+    {
+     "title": "Prepare documents and the institution's application",
+     "text": "The Nigerian institution accepts Immigration Responsibility and applies for the R7A student visa.",
+     "time": ""
+    },
+    {
+     "title": "Apply online",
+     "text": "Apply through the Nigeria visa portal, upload documents and pay the fees.",
+     "time": ""
+    },
+    {
+     "title": "Enrol with biometrics",
+     "text": "Complete enrolment with an interview and biometric capture.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months with blank pages",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport-size photo",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from an accredited Nigerian institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of payment of the minimum tuition fee by the applicant or sponsor",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Formal application for the R7A visa by the institution accepting Immigration Responsibility",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Nigeria Immigration Service: Student visa R7A",
+     "url": "https://immigration.gov.ng/info-center/student-visa-r7a/"
+    }
+   ]
+  },
+  "Russia": {
+   "steps": [
+    {
+     "title": "Get an invitation",
+     "text": "The Russian university requests the invitation from the Ministry of Interior migration service.",
+     "time": ""
+    },
+    {
+     "title": "Fill in the visa form",
+     "text": "Apply through the consular portal (visa.kdmid.ru) and prepare the documents.",
+     "time": ""
+    },
+    {
+     "title": "Submit at the Russian embassy or consulate",
+     "text": "Pay the consular fee and submit the documents; apply no earlier than 3 months before travel.",
+     "time": "3 working days to 20 calendar days (Russian Embassy in the Netherlands)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Invitation (original at some consulates)",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with blank visa pages",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa application form and one photo",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance policy",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "HIV test certificate",
+     "note": "Requirements differ by consulate"
+    },
+    {
+     "type": "Academic",
+     "document": "Diploma or academic certificate",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "From 3 working days to 20 calendar days; the clock starts when the consulate has all documents (Russian Embassy in the Netherlands)",
+   "sources": [
+    {
+     "label": "Embassy of Russia in the Netherlands: student visas",
+     "url": "https://netherlands.mid.ru/en/consular%20section/visa/student_visas/"
+    }
+   ]
+  },
+  "Italy": {
+   "steps": [
+    {
+     "title": "Get admitted and pre-enrol",
+     "text": "Pre-enrol on the Universitaly portal after admission by an Italian institution.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the type D visa",
+     "text": "Submit the application at the Italian consulate or visa centre at least 15 days before travel and up to 6 months before; some consulates require a video interview.",
+     "time": "Up to 90 days"
+    },
+    {
+     "title": "Apply for a residence permit",
+     "text": "After arrival, apply for the residence permit.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "National visa application form and photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 3 months beyond the visa",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter and validated Universitaly pre-enrolment",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Previous certificates, apostilled, with a Declaration of Value or CIMEA certificate",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "Language certificate (often B2)",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds (one consulate: not less than EUR 6,947.33 for one year)",
+     "note": "Amount varies by consulate"
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation (Bengaluru: at least 30 days)",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical insurance",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Up to 90 days from receipt of the application (Italian consulate guidance); more if extra documents are requested",
+   "sources": [
+    {
+     "label": "Consulate General of Italy in Mumbai: study in Italy",
+     "url": "https://consmumbai.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/study-in-italy/"
+    },
+    {
+     "label": "Italian consulate Bengaluru: study visa (D) requisites",
+     "url": "https://consbangalore.esteri.it/wp-content/uploads/2025/07/Checklist-STUDY-D-2025-2026.pdf"
+    }
+   ]
+  },
+  "Bangladesh": {
+   "steps": [
+    {
+     "title": "Prepare documents",
+     "text": "Gather the printed, signed online application form, passport, photos and admission papers.",
+     "time": ""
+    },
+    {
+     "title": "Apply online",
+     "text": "Fill in the form at the Bangladesh visa portal (visa.gov.bd); embassies do not accept hand-written forms.",
+     "time": ""
+    },
+    {
+     "title": "Submit at the mission",
+     "text": "Book an appointment, pay the fee and submit in person (a postal option exists at some missions).",
+     "time": "About 5 to 7 working days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Printed, signed copy of the online application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months with blank pages",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Recent passport-size photos, white background",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission or offer letter from a government-approved Bangladeshi institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Sponsorship or recommendation letter from the institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank statement or bank guarantee",
+     "note": "Chennai asks for it only if the course is self-funded"
+    },
+    {
+     "type": "Academic",
+     "document": "Previous educational certificates or student ID",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "About 5 to 7 working days (Bangladesh missions); the Chennai mission says the fee does not apply to Indian nationals",
+   "sources": [
+    {
+     "label": "Bangladesh Mission in Chennai: Student (S) visa",
+     "url": "https://chennai.mofa.gov.bd/pages/static-pages/6952669a35ce18e1c05aa492"
+    }
+   ]
+  },
+  "Germany": {
+   "steps": [
+    {
+     "title": "Book an appointment",
+     "text": "Book a slot at the German mission through its online appointment system.",
+     "time": ""
+    },
+    {
+     "title": "Submit the national visa application",
+     "text": "Attend in person with the documents (originals plus copies).",
+     "time": ""
+    },
+    {
+     "title": "Approval by the local Aliens' Authority",
+     "text": "The application goes to the Aliens' Authority where you will live; the mission then issues the national visa.",
+     "time": "German Federal Foreign Office: about 25 days; Indian mission checklist: 6 to 8 weeks"
+    },
+    {
+     "title": "Residence permit in Germany",
+     "text": "The final residence permit is issued in Germany.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Completed application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Biometric photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "University admission letter",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financing: blocked account, formal sponsor commitment or a scholarship",
+     "note": "Current blocked-account amount to be checked on the mission site"
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of previous academic qualifications",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "Proof of German or English proficiency",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Motivation letter",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "The Foreign Office says about 25 days; the Indian mission's 2024 checklist says 6 to 8 weeks; sometimes months because the Aliens' Authority must approve",
+   "sources": [
+    {
+     "label": "Federal Foreign Office: study visa",
+     "url": "https://www.germany.info/us-en/service/visa/study-visa-916776"
+    },
+    {
+     "label": "German mission in India: student checklist",
+     "url": "https://india.diplo.de/resource/blob/2667080/7dd7f73d8f31ff53e4bcba81d070dae9/infostudents-data.pdf"
+    },
+    {
+     "label": "Federal Foreign Office: processing time",
+     "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/08a-bearbeitungszeit-studentenvisum/606760"
+    }
+   ]
+  },
+  "Philippines": {
+   "steps": [
+    {
+     "title": "Apply to a school authorised to admit foreigners",
+     "text": "The school issues a Notice of Acceptance.",
+     "time": ""
+    },
+    {
+     "title": "School files with DFA",
+     "text": "The school's liaison officer sends the file to the DFA, which forwards it to the Philippine post in your home country (some via CHED).",
+     "time": ""
+    },
+    {
+     "title": "Appear at the consulate",
+     "text": "The consulate interviews you and takes the visa application, photos and documents.",
+     "time": ""
+    },
+    {
+     "title": "Convert if needed",
+     "text": "Some posts issue an entry visa first and students convert to 9(f) after arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Letter of endorsement from the registrar and the Notice of Acceptance",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Personal History Statement forms",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Transcripts with apostille or consular authentication",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Notarised affidavit of support with bank statements or proof of scholarship",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid 6 months beyond the stay, plus a copy of the data page",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance from the home country",
+     "note": "Some posts require it within 6 months"
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate with chest X-ray",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "At least 18 years old, enrolling in a course above high school"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Bureau of Immigration: Student visa (9F)",
+     "url": "https://immigration.gov.ph/student-visa-9f/"
+    }
+   ]
+  },
+  "Mexico": {
+   "steps": [
+    {
+     "title": "Get an acceptance letter",
+     "text": "From a Mexican institution in the National Educational System.",
+     "time": ""
+    },
+    {
+     "title": "Book an appointment",
+     "text": "Book through the MiConsulado system (citas.sre.gob.mx); one consulate advises applying at least two months ahead.",
+     "time": ""
+    },
+    {
+     "title": "Apply in person at the Mexican consulate",
+     "text": "Submit the form, passport, photo, acceptance letter and proof of funds; the officer interviews you.",
+     "time": ""
+    },
+    {
+     "title": "Register after arrival",
+     "text": "Apply for the residence card with the National Migration Institute within 30 days of entering Mexico.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed visa application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with a copy of the photo page",
+     "note": "Some consulates ask for 6 months validity"
+    },
+    {
+     "type": "Identity",
+     "document": "Passport-style photos, white background",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Original and copy of the acceptance letter",
+     "note": "Must show course, dates and tuition"
+    },
+    {
+     "type": "Financial",
+     "document": "Three months of bank statements, pay stubs or pension documents, or a scholarship letter",
+     "note": "Thresholds vary by consulate"
+    },
+    {
+     "type": "Application",
+     "document": "Visa fee",
+     "note": "Amount varies by consulate"
+    }
+   ],
+   "eligibility": [
+    "Stay of more than 180 days for studies"
+   ],
+   "processing": "Varies by consulate; not stated on the pages found",
+   "sources": [
+    {
+     "label": "Consulate of Mexico: Student temporary resident visa",
+     "url": "https://consulmex.sre.gob.mx/leamington/index.php/non-mexicans/visas/117-student-visa"
+    }
+   ]
+  },
+  "Malaysia": {
+   "steps": [
+    {
+     "title": "Get an offer letter",
+     "text": "The Malaysian institution issues an offer letter.",
+     "time": ""
+    },
+    {
+     "title": "Application to EMGS",
+     "text": "Applications go online through the EMGS website, the EMGS HUB app, or through the institution (STARS system).",
+     "time": ""
+    },
+    {
+     "title": "Screening and eVisa Approval Letter",
+     "text": "EMGS screens the documents, then issues the electronic Visa Approval Letter (eVAL).",
+     "time": "EMGS charter: 14 working days for a complete application"
+    },
+    {
+     "title": "Travel, medical and passport endorsement",
+     "text": "Enter only after the eVAL; do the medical screening within 7 days of entry; the Student Pass is endorsed in your passport.",
+     "time": "Endorsement about 14 working days"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Offer letter from the institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Online EMGS application with supporting documents",
+     "note": "Full document list is on the EMGS guidelines page (visa.educationmalaysia.gov.my)"
+    }
+   ],
+   "eligibility": [],
+   "processing": "EMGS client charter is 14 working days for a complete application; the Immigration step is about 7 to 10 working days",
+   "sources": [
+    {
+     "label": "EMGS: FAQ (Education Malaysia)",
+     "url": "https://educationmalaysia.gov.my/get-in-touch/faq"
+    }
+   ]
+  },
+  "Ukraine": {
+   "steps": [
+    {
+     "title": "Get an invitation",
+     "text": "The university issues the standard invitation for study, registered by the Ministry of Education and Science.",
+     "time": ""
+    },
+    {
+     "title": "Fill in the online form",
+     "text": "Complete the visa application at the Ukraine visa portal (visa.mfa.gov.ua).",
+     "time": ""
+    },
+    {
+     "title": "Submit at the mission",
+     "text": "Book an appointment at the Ukrainian mission or visa application centre and submit the documents.",
+     "time": "Apply at least 2 months before departure (mission advice)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Original invitation for study, registered by the Ministry of Education and Science",
+     "note": "Name, date of birth and passport number must match the passport"
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport and passport photos",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds (sponsor letter, ID and bank statements at some missions)",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "School-leaving certificate legalised by the relevant foreign ministry",
+     "note": "Required by the India mission"
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate with notarised translation",
+     "note": "Some missions"
+    },
+    {
+     "type": "Health",
+     "document": "Document confirming absence of HIV infection",
+     "note": "Some missions"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Embassy of Ukraine in India: issuing visas",
+     "url": "https://india.mfa.gov.ua/en/consular-issues/5187-httpindiamfagovuauaconsular-affairsservicesvisasattheembassy"
+    },
+    {
+     "label": "Ukraine mission in Cyprus: how to apply",
+     "url": "https://cyprus.mfa.gov.ua/en/visa-issues/how-apply"
+    }
+   ]
+  },
+  "Pakistan": {
+   "steps": [
+    {
+     "title": "Get admission and approval",
+     "text": "The Pakistani institution processes the student visa with the Ministry of Interior; the New Delhi mission says it cannot issue without prior Ministry approval.",
+     "time": ""
+    },
+    {
+     "title": "Apply online",
+     "text": "Create an account on the Pakistan Online Visa System (visa.nadra.gov.pk), complete the form, pay and submit.",
+     "time": ""
+    },
+    {
+     "title": "Embassy processing",
+     "text": "The embassy or consulate processes the application.",
+     "time": "Ankara: 4 to 6 weeks; Astana: about 3 to 4 weeks"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Photograph up to 350 KB and passport valid more than 6 months",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission or bonafide letter from the Pakistani institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "NOC from HEC, Economic Affairs Division, IPC or the relevant ministry",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Sponsorship letter or bank statement showing adequate funds",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Proof of legal residence if applying from a third country",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Differs by mission: 4 to 6 weeks (Ankara), about 3 to 4 weeks (Astana), 1 to 2 months for the Ministry of Interior NOC (Shanghai)",
+   "sources": [
+    {
+     "label": "Pakistan Online Visa System: Student visa",
+     "url": "https://visa.nadra.gov.pk/student-visa/"
+    },
+    {
+     "label": "High Commission of Pakistan, New Delhi: requirements for student visa",
+     "url": "https://pakhcnewdelhi.org.pk/requirements-for-student-visa/"
+    }
+   ]
+  },
+  "Spain": {
+   "steps": [
+    {
+     "title": "Prepare the documents",
+     "text": "Get admission and paid enrolment, funds, insurance and certificates.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Spanish consulate",
+     "text": "Submit at the consulate or its visa centre; apply at least 2 months before the programme starts.",
+     "time": "5 to 8 weeks (San Francisco consulate); Washington advises at least 5 weeks"
+    },
+    {
+     "title": "Register after arrival",
+     "text": "For stays over six months the visa is valid 365 days; apply for the Foreigner Identity Card within one month of entry.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 1 year from programme start, two blank pages",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Signed national visa application form and recent photo",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from a Spanish institution",
+     "note": "A simple place reservation is not valid"
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of paid enrolment or tuition",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds: at least 100% of the IPREM for the student, plus 75% for the first family member and 50% for each further one",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance valid for the stay",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate",
+     "note": "Longer stays"
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate",
+     "note": "When the stay exceeds 180 days"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Varies by consulate: 5 to 8 weeks (San Francisco), at least 5 weeks (Washington)",
+   "sources": [
+    {
+     "label": "Spanish Embassy in New Delhi: Study visa",
+     "url": "https://www.exteriores.gob.es/Embajadas/nuevadelhi/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    }
+   ]
+  },
+  "South Korea": {
+   "steps": [
+    {
+     "title": "Get a Certificate of Admission",
+     "text": "From the Korean university.",
+     "time": ""
+    },
+    {
+     "title": "Fill in the e-Form",
+     "text": "Complete the visa application on the Korea Visa Portal and print the form with its barcode.",
+     "time": ""
+    },
+    {
+     "title": "Submit at the Korean embassy or consulate",
+     "text": "Submit the printed form and documents.",
+     "time": "Singapore 4 working days; Sydney about 7 working days; San Francisco 2 to 3 weeks"
+    },
+    {
+     "title": "Register after arrival",
+     "text": "Programmes longer than 90 days need a Registration Card from the local immigration office within 90 days.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Printed, signed e-Form from the Korea Visa Portal",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Certificate of Admission from the Korean university",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "University business registration certificate (accredited schools)",
+     "note": "Seattle embassy"
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of finances",
+     "note": "Some offices"
+    },
+    {
+     "type": "Academic",
+     "document": "Certificate of final education",
+     "note": "Singapore embassy"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Depends on the office: 4 working days (Singapore) to 3 to 4 weeks (US Seattle)",
+   "sources": [
+    {
+     "label": "Korean Embassy: D-2 student visa",
+     "url": "https://overseas.mofa.go.kr/us-seattle-en/brd/m_23042/view.do?seq=45"
+    }
+   ]
+  },
+  "Canada": {
+   "steps": [
+    {
+     "title": "Get a letter of acceptance",
+     "text": "From a designated learning institution (DLI).",
+     "time": ""
+    },
+    {
+     "title": "Get a provincial or territorial attestation letter",
+     "text": "Needed for most applicants; master's and doctoral students at public institutions from 1 Jan 2026 do not need one. Quebec has its own rules.",
+     "time": ""
+    },
+    {
+     "title": "Apply online",
+     "text": "Most applicants apply online before arriving in Canada.",
+     "time": ""
+    },
+    {
+     "title": "Give biometrics",
+     "text": "You have 30 days from the date on the letter.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Letter of acceptance from a DLI",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Provincial or territorial attestation letter (PAL/TAL)",
+     "note": "Not needed for master's or doctoral students at public institutions from 1 Jan 2026"
+    },
+    {
+     "type": "Identity",
+     "document": "Proof of identity",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial support, for example bank statements for the past 4 months",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Letter of explanation, Quebec CAQ, medical exam, police certificate or custodian declaration if needed",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Standard time varies by visa office and is on the IRCC processing-times page; doctoral students with faster processing: about 2 weeks after the DLI verifies the letter",
+   "sources": [
+    {
+     "label": "IRCC: Study permit, how to apply",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html"
+    },
+    {
+     "label": "IRCC: Study permit, get the right documents",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+    }
+   ]
+  },
+  "Poland": {
+   "steps": [
+    {
+     "title": "Find the right consulate and read its instructions",
+     "text": "Each Polish consulate publishes its own national-visa checklist.",
+     "time": ""
+    },
+    {
+     "title": "Book an appointment",
+     "text": "Usually online.",
+     "time": ""
+    },
+    {
+     "title": "Submit the documents and pay the fee",
+     "text": "Submit the application with the admission and funds documents.",
+     "time": "Up to 15 days; may extend to 30 or 60 days (consulate checklists)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Signed application form and recent photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission certificate from the school",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of tuition payment and funds",
+     "note": "Options include a Polish bank certificate, credit-card limit certificate or a scholarship letter"
+    },
+    {
+     "type": "Health",
+     "document": "Travel medical insurance",
+     "note": "Some consulates ask for EUR 30,000 coverage for a year"
+    },
+    {
+     "type": "Application",
+     "document": "Covering letter explaining the purpose and length of the stay",
+     "note": "One checklist"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Study portal: up to 15 days; consulate checklists: up to 30 calendar days, may extend to 60 days",
+   "sources": [
+    {
+     "label": "Study in Poland: visa and application",
+     "url": "https://study.gov.pl/visa-application"
+    },
+    {
+     "label": "Polish national visa checklist: study",
+     "url": "https://www.gov.pl/attachment/c3032696-9952-4fe0-b7b4-2e4a434f711d"
+    }
+   ]
+  },
+  "Iran": {
+   "steps": [
+    {
+     "title": "Get admission",
+     "text": "Admitted to an Iranian university; the Ministry of Foreign Affairs issues the approval (grant notice).",
+     "time": ""
+    },
+    {
+     "title": "Prepare approved documents",
+     "text": "Identity and education documents (Farsi or English) approved by the Iranian embassy or consulate in your country.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Iranian embassy or consulate",
+     "text": "Apply, usually through the e-Visa system, and pay the fee.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa grant notice from the Iranian Ministry of Foreign Affairs",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport-style photo and copy of the first page",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Travel insurance covering the trip",
+     "note": "Some consulates"
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of admission",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa fee payment receipt",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Notarised guardian consent for applicants under 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Iran consulate in Mumbai: Education visa",
+     "url": "https://mumbai.mfa.gov.ir/en/GeneralCategoryServices/15384"
+    },
+    {
+     "label": "Study in Iran",
+     "url": "https://studyiniran.saorg.ir/"
+    }
+   ]
+  },
+  "Australia": {
+   "steps": [
+    {
+     "title": "Get a Confirmation of Enrolment (CoE)",
+     "text": "Offshore applicants need a CoE for each intended course; a letter of offer alone is not enough.",
+     "time": ""
+    },
+    {
+     "title": "Check the document checklist",
+     "text": "Use the Document Checklist Tool; requirements depend on your passport country and provider.",
+     "time": ""
+    },
+    {
+     "title": "Lodge in ImmiAccount",
+     "text": "Apply online, answer the genuine student questions (150 words each) and attach documents.",
+     "time": ""
+    },
+    {
+     "title": "Wait for the decision",
+     "text": "Processing depends on ministerial direction and volumes.",
+     "time": "Median 31 days to 31 Dec 2025 (department report)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Confirmation of Enrolment (CoE) for each intended course",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Photo and details pages of your current passport",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "English test evidence",
+     "note": "Depends on provider and country"
+    },
+    {
+     "type": "Application",
+     "document": "Certified English translations of non-English documents",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent (Form 1229) and welfare arrangements if under 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "The course must be on CRICOS"
+   ],
+   "processing": "Median 31 days to 31 December 2025 (Department of Home Affairs 2025-26 report); varies with volumes and ministerial direction",
+   "sources": [
+    {
+     "label": "Department of Home Affairs: Student visa (subclass 500)",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+     "label": "Home Affairs: student visa processing priorities",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa"
+    }
+   ]
+  },
+  "Colombia": {
+   "steps": [
+    {
+     "title": "Prepare apostilled and translated documents",
+     "text": "Documents must be legalised or apostilled and translated into Spanish by an official translator.",
+     "time": ""
+    },
+    {
+     "title": "Apply at a Colombian consulate",
+     "text": "Submit the form, passport, photos and school and funds documents; the programme must be at least 10 hours a week.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Form DP-FO-67 completed and signed by the applicant",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport in good condition with at least two blank pages",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two recent 3x3 colour photos, white background",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission or registration certificate from the school",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Letter from the person financially responsible and proof of solvency",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Programme of at least 10 hours per week"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Colombia Foreign Ministry: Temporary student's visa",
+     "url": "https://www.cancilleria.gov.co/en/temporary-students-visa"
+    }
+   ]
+  },
+  "Portugal": {
+   "steps": [
+    {
+     "title": "Submit the D4 visa application",
+     "text": "At the consulate or visa centre (VFS Global for India).",
+     "time": "60 calendar days in New Delhi; up to 90 days elsewhere"
+    },
+    {
+     "title": "Enter Portugal on the visa",
+     "text": "The D4 visa gives two entries and is valid 4 months (120 days).",
+     "time": ""
+    },
+    {
+     "title": "Apply for a residence permit",
+     "text": "Apply with AIMA within the visa period.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed national visa application form and two photos",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 3 months beyond the stay",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of admission or letter of acceptance",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of means of support, or a term of responsibility from the host institution",
+     "note": "Researchers and scholarship holders are often exempt"
+    },
+    {
+     "type": "Health",
+     "document": "Travel insurance covering medical costs and repatriation",
+     "note": "Some checklists"
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate, apostilled and recent",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Academic certificates, legalised or apostilled",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "60 calendar days at the New Delhi consulate (VFS D4 checklist); about 90 days at some posts",
+   "sources": [
+    {
+     "label": "Embassy of Portugal in New Delhi: D4 checklist (VFS Global)",
+     "url": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+    }
+   ]
+  },
+  "Turkey": {
+   "steps": [
+    {
+     "title": "Apply in e-ikamet",
+     "text": "University students are handled through the student residence permit process in the e-ikamet system.",
+     "time": ""
+    },
+    {
+     "title": "Submit documents",
+     "text": "Student certificate (e-signed or stamped by the university), address proof, photos and fee receipts.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed residence permit application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport copy valid 60 days longer than the permit period",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Four biometric photos taken in the last 6 months, white background",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Student certificate e-signed or stamped by the university",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Address proof: dormitory document or notarised rental contract",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance (SGK within 3 months of enrolment, or private insurance)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Apostilled or consulate-approved foreign documents with notarised Turkish translation",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Enrolled in an associate, bachelor's, master's or doctoral programme (not only a Turkish learning programme)"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "e-ikamet: documents required for student residence permit",
+     "url": "https://e-ikamet.goc.gov.tr/Ikamet/BasvuruIstenenBelgeler/BasvuruFormuIstenenBelgeler?tur=5"
+    }
+   ]
+  },
+  "Belgium": {
+   "steps": [
+    {
+     "title": "Create a VisaOnWeb account",
+     "text": "Start the application online.",
+     "time": ""
+    },
+    {
+     "title": "Submit at the Belgian embassy or consulate",
+     "text": "In person or by post depending on the post; apply no more than 6 months before the stay.",
+     "time": "1 week (Hong Kong) to 3 weeks (accredited institution) or 10 to 16 weeks (private institution)"
+    },
+    {
+     "title": "Pay the fees",
+     "text": "Consular handling fee, plus a contribution to the Belgian Immigration Office at some posts.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 3 months beyond the stay, two photos and the application form",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission or enrolment letter from a Belgian institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds: scholarship, blocked account or sponsor guarantee",
+     "note": "Posts cite about EUR 800 to EUR 1,062 a month"
+    },
+    {
+     "type": "Health",
+     "document": "Insurance with at least EUR 30,000 coverage, valid at least 3 months from arrival",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate dated within 6 months",
+     "note": "Some posts"
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate for applicants over 18, apostilled",
+     "note": "Some posts"
+    },
+    {
+     "type": "Application",
+     "document": "Sponsor guarantee form (Annex 32) if someone else pays",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Varies by post and institution: about 1 week (Hong Kong) to 3 weeks or 3 months; 10 to 16 weeks for private institutions (Belgian missions)",
+   "sources": [
+    {
+     "label": "Belgium in India: Visa D for students",
+     "url": "https://india.diplomatie.belgium.be/sites/default/files/2026-05/Visa%20D%20for%20Students.pdf"
+    },
+    {
+     "label": "Belgium in Canada: long stay visa (D-visa)",
+     "url": "https://canada.diplomatie.belgium.be/en/visa/visa-belgium/long-stay-visa-d-visa"
+    }
+   ]
+  },
+  "Thailand": {
+   "steps": [
+    {
+     "title": "Get an enrolment or acceptance letter",
+     "text": "On the school's letterhead, signed by an authorised person with a copy of their ID.",
+     "time": ""
+    },
+    {
+     "title": "Apply online on the Thailand e-Visa platform",
+     "text": "In-person submission is no longer needed; you must apply from outside Thailand.",
+     "time": ""
+    },
+    {
+     "title": "Extend in Thailand",
+     "text": "Extensions are handled with the Immigration Bureau after arrival.",
+     "time": "Single-entry ED visa valid about 3 months"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Enrolment or acceptance letter on letterhead",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months and a photo taken in the last 6 months",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of current location (visa, travel receipts or accommodation)",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Three months of bank statements or a sponsor letter",
+     "note": "Balance thresholds differ by embassy"
+    },
+    {
+     "type": "Application",
+     "document": "Flight itinerary or ticket",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate",
+     "note": "Some embassies"
+    }
+   ],
+   "eligibility": [
+    "ED Plus is for bachelor's degree level and above"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Thailand e-Visa: Non-immigrant ED",
+     "url": "https://www.thaievisa.go.th/visa/non-immigrant-ed"
+    },
+    {
+     "label": "Royal Thai Embassy Washington: ED to study",
+     "url": "https://washingtondc.thaiembassy.org/en/page/non-immigrant-ed-to-study"
+    }
+   ]
+  },
+  "Vietnam": {
+   "steps": [
+    {
+     "title": "Obtain an authorisation document",
+     "text": "From the Immigration Department or consular department.",
+     "time": ""
+    },
+    {
+     "title": "Apply at a Vietnamese mission",
+     "text": "Submit the form with a photo, passport and the authorisation document.",
+     "time": ""
+    },
+    {
+     "title": "Apply for a temporary residence card",
+     "text": "At the Immigration Department in Hanoi after arrival.",
+     "time": "Within 5 working days of receipt"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Visa application form with a photo",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Authorisation document from the Immigration Department or consular department",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Temporary residence card within 5 working days of receiving the dossier (Immigration Department); the student visa time was not found",
+   "sources": [
+    {
+     "label": "Vietnam Immigration Department: temporary residence cards",
+     "url": "https://xuatnhapcanh.gov.vn/en/tin-tuc/procedures-temporary-residence-cards-foreigners-vietnam-immigration-department-ministry"
+    }
+   ]
+  },
+  "Netherlands": {
+   "steps": [
+    {
+     "title": "The institution applies for you",
+     "text": "Only recognised sponsor institutions can apply for the MVV and residence permit for their students.",
+     "time": ""
+    },
+    {
+     "title": "IND decides",
+     "text": "The IND usually decides within 2 weeks if the file is complete; the legal limit is 90 days.",
+     "time": "Usually 2 weeks (legal term 90 days)"
+    },
+    {
+     "title": "Collect the MVV",
+     "text": "Collect within 3 months at the Dutch embassy or consulate; then travel within 90 days.",
+     "time": "Up to 10 working days at some posts"
+    },
+    {
+     "title": "Collect the residence permit in the Netherlands",
+     "text": "Within two weeks of arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "The list of documents is provided by your educational institution",
+     "note": "The institution submits the application"
+    },
+    {
+     "type": "Application",
+     "document": "Foreign official documents legalised and translated into Dutch, English, French or German",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with at least 6 months validity when the MVV sticker is placed",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Stay of more than 90 days; EU, EEA and Swiss nationals are exempt"
+   ],
+   "processing": "IND usually decides within 2 weeks if the application is complete; legal decision term 90 days",
+   "sources": [
+    {
+     "label": "IND: Coming to study in the Netherlands",
+     "url": "https://ind.nl/en/forms/3087.pdf"
+    },
+    {
+     "label": "Netherlands Worldwide: MVV long stay",
+     "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-germany"
+    }
+   ]
+  },
+  "Switzerland": {
+   "steps": [
+    {
+     "title": "Apply at the Swiss embassy",
+     "text": "Apply in person by appointment for the national visa D; some embassies do not take online applications.",
+     "time": ""
+    },
+    {
+     "title": "Canton approves",
+     "text": "The embassy forwards the file to the cantonal migration authority; the visa is issued only after the canton approves.",
+     "time": "About 8 to 12 weeks (embassy pages); Senegal: at least 10 weeks"
+    },
+    {
+     "title": "Collect the visa",
+     "text": "After approval, return to the embassy to receive the visa.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed and signed Visa D application form (SEM form)",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport photos (ICAO standard) and a copy of the passport data page",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of admission or confirmation of enrolment from the Swiss school",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Diplomas and transcripts with certified translations",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "CV and motivation letter",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient funds: bank statements or sponsor declaration",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Signed commitment to leave Switzerland after the studies",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "About 8 to 12 weeks; varies by canton and embassy (Swiss embassies)",
+   "sources": [
+    {
+     "label": "Swiss embassy: documents for a national visa application",
+     "url": "https://www.schweiz-kanada.eda.admin.ch/en/documents-national-visa"
+    },
+    {
+     "label": "Swiss embassy Beijing: student visa",
+     "url": "https://www.schweiz-china.eda.admin.ch/dam/en/eda-cms/8aDIJc0DJVL6/131.3_Student_EN.pdf"
+    }
+   ]
+  },
+  "Taiwan": {
+   "steps": [
+    {
+     "title": "Fill in the online form",
+     "text": "At the Ministry of Foreign Affairs visa site, then print the form with its barcode and sign it.",
+     "time": ""
+    },
+    {
+     "title": "Apply for a resident visa at a Taiwan representative office",
+     "text": "Submit within one month before arrival (Poland office); documents must be authenticated.",
+     "time": ""
+    },
+    {
+     "title": "Apply for an ARC after arrival",
+     "text": "Resident visa holders apply for an Alien Resident Certificate with the National Immigration Agency.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Printed and signed online application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months and passport-size photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from a Taiwanese school",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health certificate issued within 3 months by an accredited facility",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of finances, for example 6 months of living costs",
+     "note": "Vancouver office"
+    },
+    {
+     "type": "Academic",
+     "document": "Highest diploma and transcripts authenticated by a Taiwanese mission, with translation if not Chinese or English",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Entering on a visitor visa or visa-exempt entry does not allow a student resident visa"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "TECC in India: student visa for pursuing degrees",
+     "url": "https://www.roc-taiwan.org/in_en/post/163.html"
+    },
+    {
+     "label": "Vancouver office: required documents for resident visa",
+     "url": "https://www.roc-taiwan.org/cayvr_en/post/9899.html"
+    }
+   ]
+  },
+  "Cameroon": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Ghana": {
+   "steps": [
+    {
+     "title": "Apply at a Ghana mission online",
+     "text": "Most missions use an online portal; some accept postal applications.",
+     "time": ""
+    },
+    {
+     "title": "Get a student residence permit after arrival",
+     "text": "The Ghana Immigration Service issues a student permit for the length of study.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Admission or acceptance letter from the educational institution",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of programme and enrolment dates",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds, scholarship attestation or evidence of fee payment",
+     "note": "Differs by mission"
+    },
+    {
+     "type": "Application",
+     "document": "Signed application form and passport photos",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with enough validity and blank pages",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Yellow fever vaccination certificate",
+     "note": "Some missions"
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent form for applicants under 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Ghana Immigration Service: Residence permit (student)",
+     "url": "https://gis.gov.gh/service/residence-permit-student/"
+    },
+    {
+     "label": "Ghana mission: visa application",
+     "url": "https://london.mfa.gov.gh/services/visa-application?lang=en"
+    }
+   ]
+  },
+  "Argentina": {
+   "steps": [
+    {
+     "title": "The school registers your data",
+     "text": "The institution files the student data electronically with the National Migration Directorate (DNM) and must be registered in RENURE.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Argentine consulate",
+     "text": "Appointment and in-person consular interview; submit the form, photos and documents.",
+     "time": ""
+    },
+    {
+     "title": "Residence in Argentina",
+     "text": "Temporary student residence can also be requested from inside Argentina through the RaDEX system.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed and signed visa application form and a study programme",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months on entry with two blank pages",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two recent 4x4 cm colour photos, white background",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of sufficient funds for stay and studies",
+     "note": "The consulate may ask for bank or card statements"
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificates for applicants 16 and over, apostilled or legalised",
+     "note": "Countries lived in for more than a year in the last 3 years"
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent from both parents and a guardian in Argentina for minors",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Argentine Foreign Ministry: Student visa",
+     "url": "https://cancilleria.gob.ar/en/services/visas/student-visa-365-days"
+    },
+    {
+     "label": "Argentina.gob.ar: temporary student residence",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-estudiante"
+    }
+   ]
+  },
+  "Egypt": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Egypt e-Visa Portal",
+     "url": "https://www.visa2egypt.gov.eg/eVisa/HowDoIApply"
+    }
+   ]
+  },
+  "Iraq": {
+   "steps": [
+    {
+     "title": "Apply for the e-visa",
+     "text": "General entry visa on evisa.iq: fill in the online form, upload documents and pay by card.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport (6 months minimum on some pages)",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Digital photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of residence or accommodation",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate legalised by the Iraqi embassy or consulate",
+     "note": "One page only"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Iraqi Electronic Visa",
+     "url": "https://evisa.iq/en/Instructions"
+    }
+   ]
+  },
+  "Uzbekistan": {
+   "steps": [
+    {
+     "title": "The university or ministry starts the process",
+     "text": "The inviting party applies to the Ministry of Internal Affairs for an invitation; the Foreign Ministry confirms to the mission abroad.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Uzbek mission",
+     "text": "Fill in the online form (evisa.mfa.uz) and submit with passport, photos and fee.",
+     "time": ""
+    },
+    {
+     "title": "Receive the A-1 study visa",
+     "text": "Issued for up to one year at the institution's request.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed online visa application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with at least one blank page, valid 3 months beyond the visa period",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two passport-size colour photos",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa fee, usually by bank transfer",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Invitation confirmed by the Foreign Ministry (supplied by the inviting institution)",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Uzbekistan Foreign Ministry: Visa to the Republic of Uzbekistan",
+     "url": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi"
+    }
+   ]
+  },
+  "Peru": {
+   "steps": [
+    {
+     "title": "Apply from outside Peru",
+     "text": "Apply online on the Migraciones platform for the student migratory status.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee",
+     "text": "At any Banco de la Nacion agency (code 07567), tied to your travel document.",
+     "time": ""
+    },
+    {
+     "title": "Upload documents and submit",
+     "text": "Upload the required documents as PDFs.",
+     "time": "Result within 30 business days by email"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Application form and proof of fee payment",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of valid passport",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Sworn statement of financial means covering the whole status",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal or police record certificate from your home country",
+     "note": "Covering 5 years before arrival (resident route)"
+    },
+    {
+     "type": "Academic",
+     "document": "Enrolment certificate from a Peru-recognised institution showing at least one year",
+     "note": "Resident route"
+    },
+    {
+     "type": "Character",
+     "document": "Interpol clearance certificate issued within 6 months",
+     "note": "Temporary route; minors exempt"
+    }
+   ],
+   "eligibility": [
+    "Apply from outside Peru; temporary status for study stays of 365 days, resident status for longer programmes"
+   ],
+   "processing": "Result sent within 30 business days to your registered email (Migraciones)",
+   "sources": [
+    {
+     "label": "Migraciones: temporary student status",
+     "url": "https://www.gob.pe/12918-solicitud-de-visa-temporal-segun-calidad-migratoria-solicitar-calidad-migratoria-temporal-por-formacion"
+    },
+    {
+     "label": "Migraciones: resident student status",
+     "url": "https://www.gob.pe/12881-solicitar-calidad-migratoria-de-formacion-residente"
+    }
+   ]
+  },
+  "Greece": {
+   "steps": [
+    {
+     "title": "Apply at the Greek consulate",
+     "text": "Appear in person at the consulate or its external service provider; apply up to 6 months before departure.",
+     "time": ""
+    },
+    {
+     "title": "Interview and fees",
+     "text": "An interview establishes the purpose of the stay; pay the fees.",
+     "time": "Up to 15 calendar days; up to 45 days with other Schengen consultation"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid 3 months beyond the stay with two blank pages",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate from the country of residence",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate and travel insurance",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from the school or university",
+     "note": "A study-specific list for each course was not found"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Up to 15 calendar days, may extend to 45 calendar days because of consultation with other Schengen countries (Greek consular pages)",
+   "sources": [
+    {
+     "label": "Greece in the USA: visas",
+     "url": "https://www.mfa.gr/usa/en/services/visas/"
+    },
+    {
+     "label": "Greek MFA: general supporting documents for national D-type visas",
+     "url": "https://www.mfa.gr/media/2025/08/General-Supporting-Documents-procedure-for-Granting-National-D-type-visas.docx"
+    }
+   ]
+  },
+  "Austria": {
+   "steps": [
+    {
+     "title": "Apply at the Austrian embassy",
+     "text": "First applications for a residence title are filed abroad in person; start at least 6 months ahead (OeAD). Some embassies ask for at least 12 weeks before the programme.",
+     "time": ""
+    },
+    {
+     "title": "Wait for approval in Austria",
+     "text": "The embassy forwards the file to Austria; the authority decides within 90 days of a complete file, extended by 90 days if documents are missing.",
+     "time": "Up to 90 days; general window 3 to 6 months"
+    },
+    {
+     "title": "Collect the visa D, travel and register",
+     "text": "Apply for the visa D once approval arrives; register your address within 3 working days of arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport photo 3.5 x 4.5 cm, not older than 6 months",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of admission or continued enrolment from the Austrian institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of living funds: EUR 722.58 a month under 24, EUR 1,308.39 a month aged 24 and over (2026)",
+     "note": "In an account or savings book accessible from Austria"
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation in Austria",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance details",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance certificate not older than 3 months (first-time applicants)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Foreign documents legalised and translated into German by a sworn translator",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "The authority decides within 90 days of a complete file (OeAD); embassy pages say 3 to 6 months overall",
+   "sources": [
+    {
+     "label": "OeAD: residence permit for students",
+     "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme"
+    },
+    {
+     "label": "Austrian Foreign Ministry: studying in Austria",
+     "url": "https://www.bmeia.gv.at/en/austrian-embassy-jakarta/your-travel-to-austria/studying-in-austria"
+    }
+   ]
+  },
+  "Saudi Arabia": {
+   "steps": [
+    {
+     "title": "Get an approval letter",
+     "text": "From the Saudi Ministry of Higher Education; the institution applies on your behalf.",
+     "time": ""
+    },
+    {
+     "title": "Institution submits the visa request",
+     "text": "Through the Ministry of Foreign Affairs visa platform (study visa request).",
+     "time": "3 business days (stated processing time)"
+    },
+    {
+     "title": "Complete the visa data in the Study in Saudi portal",
+     "text": "Register on the portal, select 'Other' as the ID type, and fill in the visa data after admission.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Approval letter from the Saudi Ministry of Higher Education",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Copy of the previous qualification certificate, with an equivalency certificate if obtained outside the Kingdom",
+     "note": "Scholarship applicants"
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate",
+     "note": "Some countries"
+    }
+   ],
+   "eligibility": [],
+   "processing": "3 business days for the Ministry of Foreign Affairs study visa request (institution-sponsored)",
+   "sources": [
+    {
+     "label": "Saudi Ministry of Foreign Affairs: study visa request",
+     "url": "https://www.mofa.gov.sa/en/eservices/Pages/svc90.aspx"
+    },
+    {
+     "label": "Study in Saudi portal (Ministry of Education)",
+     "url": "https://object.moe.gov.sa/studyinsaudi/Manual_en.pdf"
+    }
+   ]
+  },
+  "Kazakhstan": {
+   "steps": [
+    {
+     "title": "Get visa support",
+     "text": "The inviting party (university) requests the invitation or visa support from the Ministry of Internal Affairs migration service.",
+     "time": "Review within 5 working days; submit between 90 days and 2 weeks before entry"
+    },
+    {
+     "title": "Book an appointment and apply",
+     "text": "Apply at the Kazakh mission (appointment online; one form per person).",
+     "time": ""
+    },
+    {
+     "title": "Receive the C9 study visa",
+     "text": "Education visas follow the location of the enrolling institution.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed visa application form",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Visa support form approved by the Ministry of Internal Affairs",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Admission letter from the university",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 3 months beyond the visa, with two blank pages, plus a copy",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport-size photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Notarised parental consent, translated into Kazakh or Russian, for applicants under 18",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Visa support review takes 5 working days (Foreign Ministry); the visa time at the mission was not stated",
+   "sources": [
+    {
+     "label": "Kazakhstan Foreign Ministry: study visa C9",
+     "url": "https://www.gov.kz/memleket/entities/mfa-islamabad/press/article/details/126218?directionId=6356&lang=en"
+    }
+   ]
+  },
+  "Myanmar": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Myanmar eVisa (tourist and business only)",
+     "url": "https://evisa.moip.gov.mm/apply-visa"
+    }
+   ]
+  },
+  "Algeria": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Romania": {
+   "steps": [
+    {
+     "title": "Apply for the long-stay study visa (D/SD)",
+     "text": "At the Romanian embassy or consulate with the acceptance letter and proof of means.",
+     "time": ""
+    },
+    {
+     "title": "Apply for a residence permit after arrival",
+     "text": "At the IGI territorial unit in your county, or online; file at least 30 days before the visa-granted stay ends.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Acceptance letter from the Ministry of Education for a full-time course at an accredited institution",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of tuition payment for at least one year",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of means of support for the whole visa period",
+     "note": "Threshold is tied to the minimum wage; check the current figure"
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate or equivalent",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical insurance valid for the visa period",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental approval if a minor",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "IGI Romania: studies",
+     "url": "https://igi.mai.gov.ro/en/studies/"
+    },
+    {
+     "label": "Romanian MFA: long stay visa",
+     "url": "https://toronto.mae.ro/en/node/429"
+    }
+   ]
+  },
+  "Kenya": {
+   "steps": [
+    {
+     "title": "Institution prepares Form 30",
+     "text": "The institution fills in and stamps Form 30 and provides a cover letter to the Director of Immigration Services.",
+     "time": ""
+    },
+    {
+     "title": "Apply on the eFNS portal",
+     "text": "Create an account on the Government of Kenya Single Sign On portal, log in to eFNS and submit the Student pass application.",
+     "time": ""
+    },
+    {
+     "title": "Pay and wait",
+     "text": "Fee USD 100 a year for non-East Africans.",
+     "time": "15 working days (Service Delivery Charter 2025)"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Duly filled and stamped Form 30 from the institution",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Cover letter addressed to the Director of Immigration Services",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of the passport bio-data page and two recent passport photos",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Sponsor commitment letter; proof of funds if self-sponsored",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Certified academic certificates for new tertiary applicants",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Parental consent and birth certificate for minors",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "15 working days for the online student pass (Directorate of Immigration Services delivery charter, 2025)",
+   "sources": [
+    {
+     "label": "eFNS: Student pass information pack",
+     "url": "https://fns.immigration.go.ke/infopack/passes/studentpass/"
+    },
+    {
+     "label": "Kenya Immigration: Student's pass",
+     "url": "https://immigration.go.ke/students-pass/"
+    }
+   ]
+  },
+  "Singapore": {
+   "steps": [
+    {
+     "title": "Check eligibility and prepare documents",
+     "text": "Requirements depend on the type of school or institute.",
+     "time": ""
+    },
+    {
+     "title": "Apply online",
+     "text": "Through ICA SOLAR; the school registers you and you do not need to be in Singapore while it is processed.",
+     "time": ""
+    },
+    {
+     "title": "Pay and check status",
+     "text": "Pay the non-refundable S$45 processing fee, then track the application.",
+     "time": "Institutes of higher learning: 1 week (2 weeks if a visa is needed)"
+    },
+    {
+     "title": "Complete formalities",
+     "text": "The in-principle approval lets you enter; the Student's Pass is issued after formalities (issuance fee S$60).",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Passport biodata page",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Recent passport-sized digital colour photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Residential address and contact details in Singapore, and an email address",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Official translations of documents not in English",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "Institutes of higher learning: 1 week (2 weeks if a visa is required); private institutions: within 1 month (2 weeks for EduTrust-certified); foreign system schools: within 2 weeks",
+   "sources": [
+    {
+     "label": "ICA: Student's Pass, Institutes of Higher Learning",
+     "url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student's-pass-application-renewal/institutes-of-higher-learning"
+    },
+    {
+     "label": "ICA: apply for a Student's Pass",
+     "url": "https://www.ica.gov.sg/reside/STP/apply/gov"
+    }
+   ]
+  },
+  "Belarus": {
+   "steps": [
+    {
+     "title": "Get an invitation",
+     "text": "The Belarusian institution issues the original invitation, approved by the Citizenship and Migration Department of the Ministry of Internal Affairs.",
+     "time": ""
+    },
+    {
+     "title": "Submit at the Belarus embassy or consulate",
+     "text": "In person with the form, photo and documents (Mumbai consulate for India).",
+     "time": "About 5 working days; express 2 working days at extra cost"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Original invitation from the Belarusian institution",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport with at least two blank pages",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Application form in block letters and a photo 35 x 45 mm taken within 6 months",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical insurance covering Belarus",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Bank statement for the 3 months before submission",
+     "note": "Indian embassy"
+    },
+    {
+     "type": "Academic",
+     "document": "Indian educational documents",
+     "note": "Mumbai consulate; NEET result for medical students"
+    }
+   ],
+   "eligibility": [],
+   "processing": "About 5 working days after a complete application; express within 2 working days (Belarus mission pages)",
+   "sources": [
+    {
+     "label": "Belarus mission in India: study visa",
+     "url": "https://india.mfa.gov.by/docs/study_visa.pdf"
+    },
+    {
+     "label": "Belarus consulate in Mumbai: procedure",
+     "url": "https://india.mfa.gov.by/en/consular_issues/mumbai/"
+    }
+   ]
+  },
+  "Israel": {
+   "steps": [
+    {
+     "title": "Get accepted by an Israeli university or yeshiva",
+     "text": "The acceptance letter is the core document.",
+     "time": ""
+    },
+    {
+     "title": "Apply at the Israeli embassy or consulate",
+     "text": "In person by appointment at most missions; postal applications at some for adults.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed and signed application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid for the visa period",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Confirmation of university or yeshiva acceptance",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of tuition payment and at least 3 months of bank statements",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Birth certificate",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "International medical insurance",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation in Israel",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Israel embassies: entry visas for university or yeshiva students",
+     "url": "https://embassies.gov.il/england/en/services/foreign-citizens/entry-visas-university-or-yeshiva-students"
+    }
+   ]
+  }
+ }
+}

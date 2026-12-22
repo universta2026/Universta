@@ -19,14 +19,14 @@ DRAFT_STATES = ["draft", "pending_review"]
 
 # collections that have a `status` column
 STATUS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-          "study_levels", "subjects", "subject_sections", "universities", "courses"]
+          "study_levels", "subjects", "subject_sections", "universities", "courses", "visa_guides", "visa_pairs"]
 # reference / join tables without status: editors manage them freely
 PLAIN = ["subject_study_levels", "university_specializations", "university_study_levels", "university_subjects", "popular_searches",
          "course_subjects", "course_specializations"]
 # editors may not create these (structural: admin or reviewer adds them)
 NO_EDITOR_CREATE = {"study_levels"}
 # editors may delete drafts of these
-EDITOR_DELETE_DRAFTS = {"country_sections", "subject_sections", "international_student"}
+EDITOR_DELETE_DRAFTS = {"country_sections", "subject_sections", "international_student", "visa_guides", "visa_pairs"}
 # columns editors never write
 # publish_at: only reviewers schedule a publication (a scheduled item is published without a further review). expire_at may be set
 # by editors: it only takes content OFF the site.

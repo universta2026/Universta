@@ -118,9 +118,9 @@ export const PAGE_MAP: MapGroup[] = [
   {
     group: "Student visa",
     pages: [
-      { name: "Student visa: pick a destination", path: "/student-visa" },
-      { name: "Student visa + Country", path: `/student-visa/${c}` },
-      { name: "Student visa + Country + Home country", path: `/student-visa/${c}/${h}` },
+      { name: "Student visa: pick a destination", path: "/visa" },
+      { name: "Student visa + Country", path: `/visa/${c}` },
+      { name: "Student visa + Country + Home country", path: `/visa/${c}/${h}` },
     ],
   },
 ];

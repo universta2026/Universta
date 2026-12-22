@@ -7,15 +7,15 @@ import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
 import { NumberedCards } from "@/components/CoursePanels";
 import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/ui";
-import { getSubjects, type Country } from "@/lib/api";
+import { getSubjects, type Country, type VisaHub } from "@/lib/api";
 import { groupByContinent } from "@/lib/continents";
 
-// /student-visa : the hub. A student picks the destination (search, popular countries, or by continent) and lands on
-// /student-visa/<country>. The "how it works" steps, the document types and the questions are general and true for every
-// country; the counts and the "last checked" date are placeholders until the visa data exists (docs/visa-data-needed.md).
-export default async function VisaHubView({ countries }: { countries: Country[] }) {
+// /visa : the hub. A student picks the destination (search, popular countries, or by continent) and lands on
+// /visa/<country>. The "how it works" steps, the document types and the questions are general and true for every
+// country; the counts come from /api/visa; "last checked" stays "Not yet verified" until a guide has a last_verified date (docs/visa-data-needed.md).
+export default async function VisaHubView({ countries, hub }: { countries: Country[]; hub: VisaHub | null }) {
   const subjects = await getSubjects().catch(() => []);
-  const href = (c: Country) => `/student-visa/${c.slug}`;
+  const href = (c: Country) => `/visa/${c.slug}`;
   const popular = countries.filter((c) => c.is_popular).slice(0, 8);
   const continents = groupByContinent(countries).map((g) => ({
     name: g.name,
@@ -33,7 +33,7 @@ export default async function VisaHubView({ countries }: { countries: Country[] 
           <div className="mb-6">
             <Note>Layout preview: the guide pages show finished sections with [PLACEHOLDER] boxes until each country&apos;s visa data is added.</Note>
           </div>
-          <HomeCountryPicker pathBase="/student-visa" placeholder="Search a study destination" focus="" countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))} />
+          <HomeCountryPicker pathBase="/visa" placeholder="Search a study destination" focus="" countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))} />
           {popular.length > 0 && (
             <div className="mt-8">
               <h3 className="t-h3 mb-4">Popular destinations</h3>
@@ -113,8 +113,8 @@ export default async function VisaHubView({ countries }: { countries: Country[] 
         lead="Pick the country you want to study in and see what the visa needs: types, documents, fees, processing time and the steps, and the version for students from your own country."
         facts={[
           { icon: Globe, label: "Destinations", value: String(countries.length) },
-          { icon: Stamp, label: "Visa guides ready", value: <Ph>GUIDES READY</Ph> },
-          { icon: CalendarClock, label: "Last checked", value: <Ph>DATE</Ph> },
+          { icon: Stamp, label: "Visa guides ready", value: hub ? String(hub.guides_ready) : <Ph>GUIDES READY</Ph> },
+          { icon: CalendarClock, label: "Last checked", value: hub?.last_checked ? new Date(hub.last_checked).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "Not yet verified" },
         ]}
       />
       <SubNav items={items.map((s) => ({ id: s.id, label: s.tab }))} />

@@ -26,7 +26,7 @@ import json
 from common import call, login, q
 
 STATUS_COLLECTIONS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-                      "study_levels", "subjects", "subject_sections", "universities"]
+                      "study_levels", "subjects", "subject_sections", "universities", "visa_guides", "visa_pairs"]
 PLAIN_COLLECTIONS = ["subject_study_levels", "university_specializations", "university_study_levels", "university_subjects", "popular_searches"]
 ALL_CONTENT = STATUS_COLLECTIONS + PLAIN_COLLECTIONS
 

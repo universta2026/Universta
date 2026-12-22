@@ -1,0 +1,910 @@
+{
+ "_about": "Sections from official sites only; empty = Not available",
+ "_researched": "2026-12-21",
+ "countries": {
+  "Sint Maarten": {
+   "steps": [
+    {
+     "title": "Apply online for the First Time Student Permit",
+     "text": "Files must be good-quality PDFs; first-time applicants wait for the decision abroad.",
+     "time": "Permit requests generally take 6 to 8 weeks"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Colour copy of the passport",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Original police record not older than 6 months, translated into Dutch or English",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Original birth certificate legalised or apostilled, not older than 3 years",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "School registration letter",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of income of at least XCG 1,000 a month: scholarship, standing order or a local guarantor declaration",
+     "note": "2025 requirements list"
+    }
+   ],
+   "eligibility": [],
+   "processing": "Generally 6 to 8 weeks for permit requests (Sint Maarten government)",
+   "sources": [
+    {
+     "label": "Sint Maarten government: first time student permit",
+     "url": "https://www.sintmaartengov.org/services/pages/First-Time-Student-Permit.aspx"
+    }
+   ]
+  },
+  "Turks and Caicos Islands": {
+   "steps": [
+    {
+     "title": "Apply from outside the islands",
+     "text": "To the nearest British mission, the Director of Immigration in Grand Turk, or the TCI offices in London or New York; stay outside until the student visa is approved.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed application form with the local institution's name and Ministry of Education registration number",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Two photos certified by a Justice of the Peace and a passport valid 6 months",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Original school letter",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Evidence of the surety's legal status in TCI",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Administrative fee USD 100 (non-refundable) plus USD 150 on approval",
+     "note": "Visitor visa form; confirm the student amount"
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Turks and Caicos Border Control: FAQs",
+     "url": "https://www.gov.tc/bordercontrol/faqs"
+    }
+   ]
+  },
+  "Tuvalu": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Western Sahara": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "American Samoa": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Anguilla": {
+   "steps": [
+    {
+     "title": "Apply to the Higher Education Licensing Board (HELB)",
+     "text": "For the student permit, issued for up to 3 years; the HELB consults the Chief Immigration Officer and Labour Commissioner.",
+     "time": ""
+    },
+    {
+     "title": "Paid work",
+     "text": "Apply to the HELB with a letter from the institution's Dean and the employer; processing fee EC$270 and permit fee EC$1,345.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Student permit application form",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Two character references from non-family members and a police reference covering 5 years",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical certificate within 6 months and health insurance details",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Financial proof, or a parent's letter for minors",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Letter of acceptance from the institution and a colour passport photo",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Unpaid work related to studies is allowed with a valid permit"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Anguilla government: student permit and student work permit process",
+     "url": "https://gov.ai/forms/immigration/Student%20Permit%20and%20Student%20Work%20Permit%20Process.pdf"
+    }
+   ]
+  },
+  "Bermuda": {
+   "steps": [
+    {
+     "title": "Apply for permission to reside and attend college",
+     "text": "Applicants must be 18 or over and accepted full-time at Bermuda College; submit at least 2 months before term.",
+     "time": ""
+    },
+    {
+     "title": "Submit to the Department of Immigration",
+     "text": "Pay online and submit the documents in the Immigration drop box; staff email if anything is missing.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Certified passport copy and three passport-size photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of acceptance showing the academic period",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Original police certificate",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Valid private health insurance and a medical certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of financial means for tuition, living expenses and the return flight",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Fee receipt",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Students may not seek employment in Bermuda; permission is for the academic year with proof of enrolment each term"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Government of Bermuda: permissions to reside in Bermuda",
+     "url": "https://www.gov.bm/media/019f3778-57c5-74b9-91cf-7bee31b51895"
+    },
+    {
+     "label": "Government of Bermuda: Department of Immigration",
+     "url": "https://www3.gov.bm/department/immigration"
+    }
+   ]
+  },
+  "Cook Islands": {
+   "steps": [
+    {
+     "title": "Apply online in ASYPX",
+     "text": "For the International Adult Student permit, with the signed form, fee and documents.",
+     "time": ""
+    },
+    {
+     "title": "Pay the fee",
+     "text": "NZD 470 (Schedule 11 of the Immigration Regulations 2023), non-refundable.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed signed application form",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Copy of the passport or travel document",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Written offer of a place at a Cook Islands Government or registered private school",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "Evidence of English language proficiency",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Evidence of sufficient funds or a sponsor, and an onward travel plan or bond",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical and police certificates if required",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Work limited to 20 hours a week without permission; stay cannot exceed a continuous period of 6 years"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Cook Islands Immigration: visa and permit criteria",
+     "url": "https://mfai.gov.ck/immigration/visa-and-permit-criteria/"
+    },
+    {
+     "label": "Cook Islands MFAI: schedule of fees",
+     "url": "https://mfai.gov.ck/cook-islands-ministry-foreign-affairs-and-immigration-schedule-fees"
+    }
+   ]
+  },
+  "Gibraltar": {
+   "steps": [
+    {
+     "title": "Apply for a visa before arriving if you need one",
+     "text": "EEA and Swiss students need no visa; Irish and Canadian students need none; US, Polish and Portuguese students do.",
+     "time": ""
+    },
+    {
+     "title": "Carry documents on arrival",
+     "text": "Passport, offer letter, accommodation details and proof of funds.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "University of Gibraltar acceptance letter",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Accommodation details",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "On a student visa students can work up to 20 hours a week in term and 40 in vacations"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "University of Gibraltar: study in Europe at the University of Gibraltar",
+     "url": "https://www.unigib.edu.gi/study-in-europe-at-the-university-of-gibraltar-usa/"
+    }
+   ]
+  },
+  "Isle of Man": {
+   "steps": [
+    {
+     "title": "Get a CAS from a licensed education provider",
+     "text": "Applicants must be 16 or older and sponsored by a licensed provider in the Isle of Man.",
+     "time": ""
+    },
+    {
+     "title": "Apply through UK Visas and Immigration",
+     "text": "UKVI handles entry clearance for the Isle of Man; the applicant needs English ability and funds.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Confirmation of Acceptance for Studies (CAS)",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "Evidence of English language ability",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Enough money to support yourself and pay for your course",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "No public funds, no full-time permanent work, no route to settlement"
+   ],
+   "processing": "Varies; an older out-of-country table gave about 1 to 4 weeks (Isle of Man Immigration Service)",
+   "sources": [
+    {
+     "label": "Isle of Man Government: study",
+     "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/study/"
+    },
+    {
+     "label": "Isle of Man Government: visa application forms and fees",
+     "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/visa-application-forms-and-fees"
+    }
+   ]
+  },
+  "Jersey": {
+   "steps": [
+    {
+     "title": "Apply through GOV.UK",
+     "text": "The UK application is sent to Jersey to process; apply up to 3 months before travel.",
+     "time": ""
+    },
+    {
+     "title": "Give biometrics at a visa application centre",
+     "text": "Fingerprints and photo; the processing clock starts after this.",
+     "time": "About 5 weeks"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Acceptance on a full-time course at a publicly funded college or university, or a fee-paying school",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Enough money to support yourself and pay for your studies",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": "About 5 weeks, counted from the biometrics appointment (Government of Jersey)",
+   "sources": [
+    {
+     "label": "Government of Jersey: apply for a visa",
+     "url": "https://www.gov.je/Travel/InformationAdvice/Visitors/Pages/ApplyVisa.aspx"
+    }
+   ]
+  },
+  "Marshall Islands": {
+   "steps": [
+    {
+     "title": "Get conditional admission",
+     "text": "College of the Marshall Islands sends the admission letter to the RMI Immigration Office in Majuro with the entry permit request.",
+     "time": ""
+    },
+    {
+     "title": "Allow about six months",
+     "text": "CMI advises starting early for international students.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Application form, transcripts and diploma",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid government ID, passport or birth certificate",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Vaccination record and medical clearance",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Police clearance from the home country if not resident in the RMI for five or more years",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Confirmation of financial resources for tuition, fees and living costs for one year",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "College of the Marshall Islands: international applicants",
+     "url": "https://www.cmi.edu/academic-catalog/admissions/international-applicants/"
+    }
+   ]
+  },
+  "Niue": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Niue Immigration Department",
+     "url": "https://mof.gov.nu/immigration/"
+    }
+   ]
+  },
+  "Palau": {
+   "steps": [
+    {
+     "title": "Apply for admission and comply with immigration law",
+     "text": "Palau Community College asks for a copy of the student visa and permit number on arrival.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "PCC application form with a USD 10 non-refundable fee",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Official transcripts with certified English translation",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Affidavit of financial support of USD 15,000 or more with bank statements",
+     "note": ""
+    },
+    {
+     "type": "Language",
+     "document": "TOEFL 500 or higher, with waivers for English-medium schooling",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Palau Community College: how to apply",
+     "url": "https://pcc.palau.edu/admissions/apply-pcc/"
+    }
+   ]
+  },
+  "US Virgin Islands": {
+   "steps": [
+    {
+     "title": "Get admitted and submit the Certification of Finances",
+     "text": "The University of the Virgin Islands issues the I-20 only after acceptance and the finances form.",
+     "time": ""
+    },
+    {
+     "title": "Apply for the F-1 visa abroad",
+     "text": "Take the signed I-20, passport and I-901 fee receipt to the US embassy or consulate.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Financial",
+     "document": "Certification of Finances form with an official bank letter showing USD 38,000 for 2025-2026",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Signed Form I-20",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport and visa",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "I-901 SEVIS fee receipt",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Full-time study: 12 undergraduate credits a semester; F-1 status must be obtained before matriculation"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "University of the Virgin Islands: international checklist",
+     "url": "https://www.uvi.edu/admissions/international-checklist.html"
+    }
+   ]
+  },
+  "Vanuatu": {
+   "steps": [
+    {
+     "title": "Submit the student visa application",
+     "text": "With the signed form, fee, passport, photos and enrolment evidence.",
+     "time": "14 working days since 1 Feb 2023"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Signed application form and the fee",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport (or certified bio-data and used pages) and two recent passport-size photos",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Evidence of enrolment in a course of study and an offer letter",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Security deposit equal to the cost of an air ticket from Vanuatu",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Evidence of funds or income of at least VUV 40,000 per month",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Medical examination results for applicants 18 and over",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Students at USP or the Australia Pacific Technical College are exempt from the fee"
+   ],
+   "processing": "14 working days (Vanuatu Immigration, from 1 February 2023)",
+   "sources": [
+    {
+     "label": "Vanuatu Immigration: student visa",
+     "url": "https://immigration.gov.vu/student-visa/"
+    },
+    {
+     "label": "Vanuatu Immigration: changes in the visa processing time-frame",
+     "url": "https://immigration.gov.vu/changes-in-the-visa-processing-time-frame/"
+    }
+   ]
+  },
+  "French Polynesia": {
+   "steps": [
+    {
+     "title": "Get a long-stay visa that covers French Polynesia",
+     "text": "Apply before arrival at a French consulate in your country of residence.",
+     "time": ""
+    },
+    {
+     "title": "Apply for a residence authorisation after arrival",
+     "text": "Contact the High Commission of the French Republic within 2 months of arrival, and by the visa expiry date at the latest.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Identity",
+     "document": "Valid passport and long-stay visa",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Certificate of enrolment in an approved institution in French Polynesia, or a traineeship agreement",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Applies to non-EU students staying more than 3 months"
+   ],
+   "processing": null,
+   "sources": [
+    {
+     "label": "State services in French Polynesia: document checklist for long stays",
+     "url": "http://www.polynesie-francaise.pref.gouv.fr/Demarches-administratives/Etrangers/Demarches-en-Anglais-English/Conditions-for-the-entry-of-foreigners-in-French-Polynesia/Document-checklist-for-long-stays-in-French-Polynesia-more-than-3-months"
+    }
+   ]
+  },
+  "Mayotte": {
+   "steps": [
+    {
+     "title": "Apply in person at the Prefecture of Mayotte",
+     "text": "Immigration service, any weekday morning, with originals and copies; the interview is in French.",
+     "time": "At least one month"
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "CERFA 14052 long-stay form, completed and signed",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months and a photo",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Current residence card and proof of address in Mayotte",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Diplomas, last year's transcripts and proof of enrolment",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Resources of at least EUR 615 a month for 9 months, or a sponsor's standing transfer order",
+     "note": "Older list; the minimum is being revised to EUR 877.50 from 1 Aug 2026"
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance covering the stay; travel ticket reservation; accommodation documents",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Stamp duty EUR 99 for a long-stay visa",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "This list is for visas to move from Mayotte to another French department"
+   ],
+   "processing": "At least one month (Prefecture of Mayotte)",
+   "sources": [
+    {
+     "label": "Prefecture of Mayotte: student long-stay visa document list",
+     "url": "https://www.mayotte.gouv.fr/contenu/telechargement/26634/240097/file/Liste%20pi%C3%A8ces%20visa%20D%20Etudiant%20long%20s%C3%A9jour%20modifi%C3%A9%20le%2028072022.pdf"
+    },
+    {
+     "label": "Prefecture of Mayotte: visa FAQ",
+     "url": "https://www.mayotte.gouv.fr/Outils/Aide-FAQ/Je-souhaite-faire-une-demande-de-visa"
+    }
+   ]
+  },
+  "New Caledonia": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "Cabo Verde": {
+   "steps": [
+    {
+     "title": "Apply for a residence visa at a Cabo Verdean embassy or consulate",
+     "text": "Study cycles longer than 1 year as a higher education student; pre-register the trip on the EASE portal.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Health",
+     "document": "Health certificate and international vaccination certificate",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Proof of the purpose of residence (enrolment in a recognised higher education institution and tuition payment)",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Adequate accommodation",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate if requested",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 3 months beyond the stay (consular portal says 6 months)",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Cabo Verde Portal Único: visas",
+     "url": "https://www.gov.cv/en/pedir-visto"
+    },
+    {
+     "label": "Cabo Verde Portal Consular: visas",
+     "url": "https://portalconsular.mnec.gov.cv/en/vistos"
+    }
+   ]
+  },
+  "Côte d’Ivoire": {
+   "steps": [
+    {
+     "title": "Apply for the study visa at an Ivorian embassy",
+     "text": "Pre-register the application online on snedai.com where the embassy requires it, then lodge it in person.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Academic",
+     "document": "Proof of registration or pre-registration at an Ivorian university or public institution, and last school certificate or student card",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation: lease or university residence certificate",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of means for the stay or a scholarship certificate",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Health insurance and international yellow fever certificate",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Passport valid at least 6 months, recent photo, return flight reservation",
+     "note": ""
+    }
+   ],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Embassy of Côte d’Ivoire in Paris: visa",
+     "url": "https://france.diplomatie.gouv.ci/visa.php?num=1"
+    },
+    {
+     "label": "Côte d’Ivoire public service: temporary residence permit",
+     "url": "https://www.servicepublic.gouv.ci/accueil/detaildemarcheparticulier/1/369/44"
+    }
+   ]
+  },
+  "Czechia": {
+   "steps": [
+    {
+     "title": "Apply at a Czech embassy or consulate",
+     "text": "In-person appointment with fingerprints; the Ministry of the Interior decides the application.",
+     "time": "Up to 60 days, sometimes 120"
+    },
+    {
+     "title": "Get the residence card after arrival",
+     "text": "Visit the local Ministry of the Interior branch for your place of stay.",
+     "time": ""
+    }
+   ],
+   "documents": [
+    {
+     "type": "Application",
+     "document": "Completed application form and photos",
+     "note": ""
+    },
+    {
+     "type": "Identity",
+     "document": "Valid passport issued within 10 years, valid 3 months beyond the stay, with blank pages",
+     "note": ""
+    },
+    {
+     "type": "Academic",
+     "document": "Original acceptance letter from a Czech university",
+     "note": ""
+    },
+    {
+     "type": "Application",
+     "document": "Proof of accommodation",
+     "note": ""
+    },
+    {
+     "type": "Financial",
+     "document": "Proof of funds (15 times the existential minimum for the first month, double for later months; some posts state 55,000 CZK)",
+     "note": ""
+    },
+    {
+     "type": "Character",
+     "document": "Criminal record certificate from the home country and any country lived in for 6 months in the past 3 years",
+     "note": ""
+    },
+    {
+     "type": "Health",
+     "document": "Travel health insurance",
+     "note": ""
+    }
+   ],
+   "eligibility": [
+    "Requirements vary by embassy; foreign documents usually need apostille or legalisation and certified Czech translations"
+   ],
+   "processing": "Up to 60 days, up to 120 in some cases (Czech embassies)",
+   "sources": [
+    {
+     "label": "Czech Ministry of Foreign Affairs: study long-term visa",
+     "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/study_long_term.html"
+    }
+   ]
+  },
+  "Democratic Republic of the Congo": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "DRC e-visa portal",
+     "url": "https://evisa.gouv.cd/"
+    }
+   ]
+  },
+  "Nauru": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": [
+    {
+     "label": "Nauru government: visa requirements",
+     "url": "https://www.nauru.gov.nr/about-naoero/visiting-naoero/visa-requirements.aspx"
+    }
+   ]
+  },
+  "Republic of the Congo": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  },
+  "São Tomé and Príncipe": {
+   "steps": [],
+   "documents": [],
+   "eligibility": [],
+   "processing": null,
+   "sources": []
+  }
+ }
+}
