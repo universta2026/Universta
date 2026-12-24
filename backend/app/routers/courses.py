@@ -53,22 +53,170 @@ def level_names(db: Session) -> dict[str, str]:
     return {slug: name for slug, name in db.execute(select(StudyLevel.slug, StudyLevel.name))}
 
 
-def _fee(c: Course) -> str | None:
-    text = (c.course_fee_text or c.university_fee_text or "").strip()
-    return (text[:117] + "...") if len(text) > 120 else (text or None)
+def _card_fee(course_text: str | None, uni_text: str | None, uni_audience: str | None, level_slug: str = "", course_name: str = "") -> str | None:
+    """Short fee for a course card or table row: the amount from the fee texts (same rules as the course page), no long text."""
+    return fee_headline(course_text, uni_text, uni_audience, level_slug, course_name)
 
 
-def _card_fee(course_text: str | None, uni_text: str | None, uni_audience: str | None) -> str | None:
-    """Short fee for a course card: the course's own fee, else the university's international-student statement, else its first one."""
-    if (course_text or "").strip():
-        parts, aud = [p.strip() for p in course_text.split("||")], []
+def level_slug_of(name: str | None, level: str | None) -> str:
+    """Python twin of level_slug_expr() for rows already loaded."""
+    for slug, rx in LEVEL_RULES:
+        if re.search(rx.replace(r"\m", r"\b").replace(r"\M", r"\b"), name or "", re.I):
+            return slug
+    return LEVEL_WORDING.get((level or "").lower(), "")
+
+
+_CUR = r"(?:€|EUR|AU\$|A\$|NZ\$|US\$|C\$|\$|£|GBP|AUD|NZD|USD|CHF|FJD|PGK|SBD|TOP|RUB|₽|K)"
+_AMT = r"\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{1,2}|,-)?|\d+(?:[.,]\d{1,2}|,-)?"                  # '1,234.50', '1.234,50', '745,-'
+_POST = r"(?:€|euros?|EUR|AUD|NZD|USD|GBP|CHF|RUB|roubles?|rubles?|₽)"
+_MONEY = re.compile(
+    rf"(?:{_CUR}\s?(?:{_AMT})(?:\s*(?:-|–|to)\s*{_CUR}?\s?(?:{_AMT}))?|(?:{_AMT})(?:\s*(?:-|–|to)\s*(?:{_AMT}))?\s?{_POST})", re.I)
+_PER = re.compile(r"^\W{0,3}(?:\(?\s*)?(?:per|por|pro|a|/|each)\s*(year|annum|academic year|semester|term|trimester|month|credit(?: point)?|ECTS(?: credit)?|unit|subject|course|module)\b"
+                  r"|^\W{0,3}(?:total|in total|for the (?:whole|entire) (?:course|programme))\b", re.I)
+
+
+# an amount right after these words is not the tuition fee (deposit, semester contribution, application / exam fee ...)
+_NOT_TUITION = re.compile(r"semester (?:fee|contribution)|semesterbeitrag|student (?:services|union)|administrative|administration fee|reserva|deposit|"
+                          r"application fee|enrol(?:l)?ment fee|registration fee|exam(?:ination)? fee|prüfungsgebühr|resource fee|reduced|concession|"
+                          r"amenities|insurance|ticket|accommodation|living|visa|health cover|scholarship|discount|reduction|book", re.I)
+_NO_TUITION = re.compile(r"\bno (?:tuition|study) fees?\b|tuition[- ]free|free of tuition|do(?:es)? not charge (?:any )?tuition|keine studiengebühren|"
+                         r"weder .{0,60}studiengebühren|\bab 0 ?€|\bfrom (?:€ ?0|0 ?€)\b|financed by (?:your|the) (?:practice|company) partner|"
+                         r"studiengebühren .{0,60}abgeschafft|tuition fees (?:were|have been) abolished|übernimmt die studiengebühren|covers (?:the |all )?tuition fees", re.I)
+# currency named once for a whole price list: '2025 fee schedule, per semester (SBD$): Bachelor of Fisheries 7,650';
+# Spanish / Catalan price tables are in euros even when no € sign is printed ('Precio ... Grado en Derecho 5.040', 'Preu ... 10.708,20')
+_LIST_CUR = re.compile(r"\((?:in )?(AUD|A\$|NZD|NZ\$|SBD\$?|FJD|PGK|TOP|USD|US\$|EUR|€|GBP|£|CHF)\)|\b(AUD|NZD|SBD|FJD|PGK|USD|EUR|GBP|A\$|NZ\$)\s*:|"
+                       r"\b(precios?|preus?|honorarios|importe|tasas)\b", re.I)
+_ANNUAL = re.compile(r"\b(?:annual|yearly)\b[^.$€£]{0,80}?(?:fees?|tuition|cost)[^.$€£]{0,100}?(?=(?:AU\$|A\$|NZ\$|US\$|\$|€|£|AUD|NZD|USD|EUR|GBP)\s?\d)", re.I)
+# an amount labelled for international students: 'Scotland £12,550; Rest of UK £12,550; International £32,800'
+_INTL = re.compile(r"\b(?:international|overseas|non-EU|non EU)(?: students?)?(?: fees?)?\s*[:\-–]?\s*(?:fee\s*)?", re.I)
+_BARE = re.compile(r"(?<![\w.,$€£])\d{1,3}(?:[,.]\d{3})+(?:[.,]\d{2})?(?![\w%])")
+_LEVEL_WORDS = {"bachelors": r"bachelor|undergraduate", "masters": r"master|postgraduate|graduate", "mba": r"mba|master|postgraduate",
+                "phd": r"doctora|phd|research degree", "diploma": r"diploma|certificate|vocational", "pg": r"graduate (?:certificate|diploma)|postgraduate"}
+
+
+def _amounts(p: str, tuition: bool = True) -> list[tuple[str, float]]:
+    """Every fee amount in a text as (display text, numeric value). tuition=True skips deposits, semester contributions, exam fees ...;
+    tuition=False returns only those non-tuition amounts."""
+    out = []
+    for m in _MONEY.finditer(p):
+        amount = re.sub(r"\s+", " ", m.group(0)).strip()
+        digits = re.sub(r"\D", "", amount)
+        if len(digits) < 3 or re.fullmatch(r"(?:19|20)\d\d", digits):        # '$4', years like '2026' are not fees
+            continue
+        if bool(_NOT_TUITION.search(p[max(0, m.start() - 45): m.start()])) == tuition:
+            continue
+        per = _PER.search(p[m.end(): m.end() + 30])
+        unit = (per.group(1) or "total") if per else None
+        unit = unit if unit and "ECTS" in unit else unit.lower() if unit else None
+        out.append((f"{amount} {'total' if unit == 'total' else 'per ' + unit}" if unit else amount, _value(amount)))
+    return out
+
+
+def _value(amount: str) -> float:
+    """Numeric value of the first number in '22.500 €', '$1,234.50', '1.234,50 €', 'AU$36,000–AU$50,000'."""
+    n = re.search(r"\d[\d.,\s]*", amount).group(0).strip().replace(" ", "")
+    if re.search(r"[.,]\d{1,2}$", n):                         # decimal part
+        n = re.sub(r"[.,]", "", n[:-3]) + "." + n[-2:] if n[-3] in ".," else re.sub(r"[.,]", "", n[:-2]) + "." + n[-1:]
     else:
-        parts, aud = [p.strip() for p in (uni_text or "").split("||")], [a.strip().lower() for a in (uni_audience or "").split("||")]
-    parts = [p for p in parts if p]
-    if not parts:
+        n = re.sub(r"[.,]", "", n)
+    try:
+        return float(n)
+    except ValueError:
+        return 0.0
+
+
+def _amount(p: str) -> str | None:
+    a = _amounts(p)
+    return a[0][0] if a else None
+
+
+_STOP = {"bachelor", "bachelors", "master", "masters", "degree", "programme", "program", "course", "university", "studies", "science",
+         "arts", "with", "and", "the", "for", "honours", "diploma", "certificate", "graduate", "official", "online"}
+
+
+def _name_words(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-zà-ÿ]{4,}", s.lower())} - _STOP
+
+
+def fee_headline(course_text: str | None, uni_text: str | None, uni_audience: str | None, level_slug: str = "", course_name: str = "") -> str | None:
+    """Short fee for the course page header, always a number when the published fee text has one:
+    1. the course's own fee text                       -> '€8,410 per year'
+    2. a university line that names this course        -> '22.500 €'
+    3. a university statement for this study level     -> 'Typical: AU$36,000–AU$50,000 per year'
+    4. 'No tuition fees' when the university says so (Germany ...)
+    5. any other university tuition amounts            -> 'From €6,300' (lowest listed) or the single amount
+    6. only a semester contribution / admin fee        -> 'Semester fee: €331.80'
+    None when nothing is published (the page then shows 'Not available - Contact a consultant')."""
+    course_parts = [p.strip() for p in (course_text or "").split("||") if p.strip()]
+    for p in course_parts:
+        a = _amount(p)
+        if a:
+            return a
+    uni_parts = [p.strip() for p in (uni_text or "").split("||") if p.strip()]
+    if not course_parts and not uni_parts:
         return None
-    pick = next((p for i, p in enumerate(parts) if i < len(aud) and "international" in aud[i]), parts[0])
-    return (pick[:87].rstrip() + "...") if len(pick) > 90 else pick
+    # a line of the university fee text that names this course ('Master in Finance: Price: 22.500 €')
+    own = _name_words(course_name)
+    if own:
+        for p in uni_parts:
+            for seg in re.split(r"\s*[|;]\s*|(?<=[.)])\s+(?=[A-Z])", p):
+                head = seg.split(":")[0] if ":" in seg else seg[:80]
+                if own <= _name_words(head) or (len(own) >= 2 and len(own & _name_words(head)) >= len(own) - 0):
+                    a = _amount(seg)
+                    if a:
+                        return a
+    if any(_NO_TUITION.search(p) for p in course_parts + uni_parts):
+        return "No tuition fees"
+    lvl = _LEVEL_WORDS.get(level_slug)
+    if lvl:
+        aud = [a.strip().lower() for a in (uni_audience or "").split("||")]
+        order = sorted(range(len(uni_parts)), key=lambda i: 0 if i < len(aud) and "international" in aud[i] else 1)
+        for i in order:
+            p = uni_parts[i]
+            # a general statement for the level ('Bachelor's degrees can range ... per year'), not a price list of named programmes
+            if re.search(rf"(?:{lvl})\w*(?:'s)?\s+(?:degrees?|programmes?|programs?|courses?|students?)\b[^.:]{{0,60}}?(?:range|cost|from|between|are|is|:)", p, re.I) \
+                    and p.count(":") <= 1 and len(_MONEY.findall(p)) <= 2:
+                a = _amount(p)
+                if a and re.search(r"per |total", a):
+                    return f"Typical: {a}"
+    # other tuition amounts the university publishes: one amount as-is, several -> the lowest, as 'From ...'
+    aud = [a.strip().lower() for a in (uni_audience or "").split("||")]
+    intl = [p for i, p in enumerate(uni_parts) if i < len(aud) and "international" in aud[i]]
+    for p in uni_parts + course_parts:                           # an explicitly annual tuition figure beats per-unit / per-credit prices
+        m = _ANNUAL.search(p)
+        if m:
+            a = _amounts(p[m.end(): m.end() + 40])
+            if a and a[0][1] >= 1000:
+                return a[0][0] if re.search(r"per |total", a[0][0]) else f"{a[0][0]} per year"
+    for p in uni_parts:                                          # 'International £32,800' inside a list of home / international rates
+        for m in _INTL.finditer(p):
+            a = _amounts(p[m.end(): m.end() + 40])
+            if a and a[0][1] >= 50 and _MONEY.match(p[m.end():].lstrip()):
+                return a[0][0]
+    for group in (intl, uni_parts, course_parts):
+        found = [a for p in group for a in _amounts(p) if a[1] >= 50]          # ignore tiny numbers (per-credit cents, '$8')
+        if found:
+            if len({a[0] for a in found}) == 1:
+                return found[0][0]
+            low = min(found, key=lambda a: a[1])
+            return f"From {low[0]}"
+    # price list whose currency is named once in a heading: numbers without a symbol next to them
+    for p in course_parts + uni_parts:
+        cur = _LIST_CUR.search(p)
+        if cur:
+            raw = (cur.group(1) or cur.group(2) or "EUR").upper()
+            sym = {"EUR": "€", "€": "€", "GBP": "£", "£": "£", "SBD$": "SBD"}.get(raw, raw)
+            nums = [(m.group(0), _value(m.group(0))) for m in _BARE.finditer(p[cur.end():]) if _value(m.group(0)) >= 100]
+            if nums:
+                low = min(nums, key=lambda x: x[1])
+                per = re.search(r"per (year|semester|trimester|term|unit|subject|credit)", p, re.I)
+                return f"{'From ' if len(nums) > 1 else ''}{sym} {low[0]}{' per ' + per.group(1).lower() if per else ''}"
+    # no tuition amount at all: show the semester contribution / admin fee that is published
+    for p in course_parts + uni_parts:
+        extra = _amounts(p, tuition=False)
+        if extra:
+            return f"Semester fee: {extra[0][0]}" if re.search(r"semester|semesterbeitrag", p, re.I) else f"Fees from {extra[0][0]}"
+    return None                                                    # fee text without any number: the header says 'Not available'
 
 
 def course_slug(name: str, university_slug: str, course_id: uuid.UUID | None = None) -> str:
@@ -100,7 +248,7 @@ def slug_of(c: Course, university_slug: str, repeated: set[tuple]) -> str:
 def _row(c: Course, university_slug: str = "", repeated: set[tuple] = frozenset()) -> schemas.UniversityCourse:
     return schemas.UniversityCourse(
         id=c.id, slug=slug_of(c, university_slug, repeated) if university_slug else "", name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
-        fee=_fee(c), course_url=c.course_url,
+        fee=_card_fee(c.course_fee_text, c.university_fee_text, c.university_fee_audience, level_slug_of(c.name, c.level), c.name), course_url=c.course_url,
     )
 
 
@@ -237,7 +385,7 @@ def list_courses(
         items.append(
             schemas.CourseCard(
                 id=r["id"], slug=course_slug(r["name"], r["university_slug"], r["id"] if (r["university_id"], r["name"]) in rep_names else None), name=r["name"], duration=r["duration"], intake=intake_months(r["start_dates"]),
-                fee=_card_fee(r["course_fee_text"], r["university_fee_text"], r["university_fee_audience"]), course_url=r["course_url"], study_level=names.get(lslug) or (r["level"] or ""), study_level_slug=lslug,
+                fee=_card_fee(r["course_fee_text"], r["university_fee_text"], r["university_fee_audience"], lslug, r["name"]), course_url=r["course_url"], study_level=names.get(lslug) or (r["level"] or ""), study_level_slug=lslug,
                 university_name=r["university_name"], university_slug=r["university_slug"],
                 country_name=r["country_name"], country_code=r["country_code"], city=r["city"],
             )
@@ -248,7 +396,7 @@ def list_courses(
 @router.get("/courses/{course_ref}", response_model=schemas.CourseOut)
 def get_course(course_ref: str, db: Session = Depends(get_db)):
     """One course, by its address (<course name>-<university slug>) or, for old links, by its id."""
-    opts = (selectinload(Course.university), selectinload(Course.specializations).selectinload(Specialization.subject))
+    opts = (selectinload(Course.university), selectinload(Course.content), selectinload(Course.specializations).selectinload(Specialization.subject))
     c = None
     try:
         c = db.scalar(select(Course).where(Course.id == uuid.UUID(course_ref), visible(db, Course.status)).options(*opts))
@@ -277,6 +425,7 @@ def get_course(course_ref: str, db: Session = Depends(get_db)):
     ).all()
     return schemas.CourseOut(
         id=c.id, slug=slug_of(c, u.slug, repeated_names(db, [(u.id, c.name)])), name=c.name, duration=c.duration, intake=intake_months(c.start_dates), course_url=c.course_url,
+        fee=fee_headline(c.course_fee_text, c.university_fee_text, c.university_fee_audience, lslug, c.name),
         study_level=lname, study_level_slug=lslug,
         university_name=u.name, university_slug=u.slug, country_name=u.country_name, country_code=u.country_code, city=u.city,
         name_en=c.name_en, study_mode=c.study_mode, language_of_instruction=c.language_of_instruction, start_dates=c.start_dates,
@@ -287,6 +436,7 @@ def get_course(course_ref: str, db: Session = Depends(get_db)):
         university_fee_basis=c.university_fee_basis, university_fee_source_url=c.university_fee_source_url,
         needs_verification=c.needs_verification, university_website=u.website, country_slug=country_slug,
         subjects=[schemas.SubjectOut.model_validate(s) for s in matched],
+        content=schemas.CourseContentOut.model_validate(c.content) if c.content else None,
         specializations=[
             schemas.CourseSpecialization(name=sp.name, slug=sp.slug, subject_name=sp.subject.name, subject_slug=sp.subject.slug)
             for sp in sorted(c.specializations, key=lambda x: x.name)

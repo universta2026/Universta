@@ -6,8 +6,8 @@ import SectionBands from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
 import UniversityCourseList from "@/components/UniversityCourseList";
 import UniversityLevels from "@/components/UniversityLevels";
-import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
-import { getCourses, getStudyLevels, getUniversity } from "@/lib/api";
+import { DetailHero, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/ui";
+import { getCourses, getStudyLevels, getUniversity, getUniversityProfile } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string; level: string }> };
 
@@ -37,6 +37,7 @@ export default async function UniversityLevelCoursesPage({ params }: Props) {
   const d = await load(slug, level);
   if (!d) notFound();
   const { u, lvl, levels } = d;
+  const p = await getUniversityProfile(u.slug); // scholarships fact in the hero
   const first = await getCourses({ university_slug: u.slug, level: lvl.slug, page_size: 24 });
   const flag = u.country_code.length === 2 ? u.country_code : null;
   const count = first.total ? first.total.toLocaleString("en-US") : "";
@@ -56,10 +57,10 @@ export default async function UniversityLevelCoursesPage({ params }: Props) {
         title={withHighlight(`${lvl.name} courses at {${u.name.replace(/[{}]/g, "")}}`)}
         lead={`Every ${lvl.name} course ${u.name} offers. Pick one to see its duration, fees and how to apply.`}
         facts={[
-          { icon: GraduationCap, label: `${lvl.name} courses`, value: count || "-" },
-          { icon: Timer, label: "Typical duration", value: lvl.duration || <Ph>DURATION</Ph> },
+          { icon: GraduationCap, label: `${lvl.name} courses`, value: count || <NotAvailable /> },
+          { icon: Timer, label: "Typical duration", value: lvl.duration || <NotAvailable /> },
           { icon: Landmark, label: "Country", value: u.country_name },
-          { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
+          { icon: Award, label: "Scholarships", value: p?.scholarships ? <a className="fact-link" href={`/universities/${u.slug}#scholarships`}>Offered</a> : <NotAvailable /> },
         ]}
       />
       <SubNav

@@ -353,7 +353,8 @@ export type UniversityCard = {
   qs_rank: string | null; // "4" or a band such as "801-850", "1401+"; null = not in the QS ranking
   qs_year: number | null;
   website: string | null;
-  courses_count?: number | null; // published courses; lists only, absent on older API versions
+  courses_total?: number; // published courses (list endpoint; absent on older API versions)
+  has_scholarships?: boolean; // its official-page text describes scholarships (list endpoint)
 };
 
 export type University = UniversityCard & {
@@ -582,6 +583,36 @@ export async function getUniversity(slug: string): Promise<University | null> {
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GET /universities/${slug} failed with status ${res.status}`);
   return res.json();
+}
+
+// Facts of a university page gathered from its courses, their stored official-page text and its country
+// (GET /universities/<slug>/profile). Every field is null / [] when nothing was published. country_* fields are COUNTRY facts.
+export type UniversityProfile = {
+  courses_total: number;
+  subjects_total: number;
+  levels: string[];
+  intakes: string[]; // month names
+  english_tests: string[] | null; // "IELTS 6.5": lowest score asked on the university's pages
+  entry_requirements: string | null;
+  how_to_apply: string | null;
+  scholarships: string | null;
+  application_fee: string | null;
+  email: string | null;
+  phone: string | null;
+  country_name: string | null;
+  country_living_costs: string[];
+  country_scholarships: { title: string; url: string | null }[];
+  country_language_tests: string[];
+};
+
+// Never throws: with the API down the page shows "Not available" everywhere.
+export async function getUniversityProfile(slug: string): Promise<UniversityProfile | null> {
+  try {
+    const res = await get(`/universities/${encodeURIComponent(slug)}/profile`);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
 }
 
 

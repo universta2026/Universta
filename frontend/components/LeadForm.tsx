@@ -2,7 +2,6 @@
 
 import { useEffect, useId, useState, type FormEvent } from "react";
 import { Check } from "lucide-react";
-import Ph from "./Ph";
 import FlagSelect from "./FlagSelect";
 import { codeForName } from "@/lib/flags";
 import SubjectPicker, { type SubjectGroup } from "./SubjectPicker";
@@ -134,7 +133,7 @@ export default function LeadForm({ context, cta = "Get free advice", onSubmitted
         </span>
         <h4 className="t-h4 mt-4">Thanks - we’ve got it.</h4>
         <p className="muted small mt-2">
-          An adviser will reply within <Ph>TIME</Ph>. No spam, ever.
+          An adviser will reply to you soon. No spam, ever.
         </p>
       </div>
     </form>

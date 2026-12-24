@@ -1,6 +1,7 @@
 """EXTRACT (1/2): read the universities to crawl from the project database."""
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from urllib.parse import urlparse
 
@@ -52,13 +53,13 @@ def load_overrides() -> dict:
     return {}
 
 
-def fetch_universities(only: list[str] | None = None, limit_total: int | None = None) -> list[University]:
+def fetch_universities(only: list[str] | None = None, limit_total: int | None = None, top_n: int | None = None) -> list[University]:
     """Universities of config.COUNTRY_ORDER from the DB, in that country order (then by name).
     `only` restricts to some country codes (e.g. ["ES"]); the order of the rest never changes."""
     url = dotenv_values(config.ENV_FILE)["DATABASE_URL"]
     engine = create_engine(url, connect_args={"connect_timeout": 15})
     sql = """
-        select id::text, name, country_name, country_code, city, website
+        select id::text, name, country_name, country_code, city, website, qs_rank
         from universities
         where continent = :continent
         order by name
@@ -78,5 +79,16 @@ def fetch_universities(only: list[str] | None = None, limit_total: int | None = 
                 if _root_domain(urlparse(site).hostname or "") in parent_roots:
                     source += " | NOTE: page on a parent institution's site (also in DB); courses listed may belong to the whole parent"
             out.append(University(r.id, r.name, r.country_name, r.country_code, r.city, r.website, site, source))
+    if top_n:   # per country: QS-ranked first (best rank first), then unranked universities that have a usable website (by name)
+        def qkey(r):
+            m = re.match(r"\d+", r.qs_rank or "")
+            return (0, int(m.group())) if m else (1, 0)
+        meta = {r.id: r for r in rows}
+        keep = set()
+        for cc in config.COUNTRY_ORDER:
+            cand = [u for u in out if u.country_code == cc and (meta[u.id].qs_rank or u.site_url)]
+            cand.sort(key=lambda u: (qkey(meta[u.id]), u.name))
+            keep |= {u.id for u in cand[:top_n]}
+        out = [u for u in out if u.id in keep]
     out.sort(key=lambda u: config.COUNTRY_ORDER.index(u.country_code))   # stable: keeps name order inside a country
     return out[:limit_total] if limit_total else out

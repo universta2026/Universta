@@ -10,7 +10,7 @@ import CountryItems from "@/components/CountryItems";
 import { FactGrid, FeeCard, FeeCta, MonthCards, NumberedCards, Panel } from "@/components/CoursePanels";
 import { courseHref, NO_LEVEL } from "@/lib/course-link";
 import { documentRows } from "@/lib/course-documents";
-import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight, withLeadOptions } from "@/components/ui";
+import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight, withLeadOptions } from "@/components/ui";
 import UniversityWebsiteLink from "@/components/UniversityWebsiteLink";
 import { toPoints } from "@/lib/points";
 import VisaSummary from "@/components/VisaSummary";
@@ -304,7 +304,7 @@ export default async function CourseView({ id, country, university, level: pathL
             children: (
               <DataTable
                 head={["Course", "Level", "Duration", "Intake"]}
-                rows={others.slice(0, 8).map((o) => [<Link key={o.id} href={courseHref(o, country)}>{o.name}</Link>, o.study_level || "-", o.duration ?? "-", o.intake.length ? o.intake.join(", ") : "-"])}
+                rows={others.slice(0, 8).map((o) => [<Link key={o.id} href={courseHref(o, country)}>{o.name}</Link>, o.study_level || "Not available", o.duration || "Not available", o.intake.length ? o.intake.join(", ") : "Not available"])}
               />
             ),
           },
@@ -358,7 +358,7 @@ export default async function CourseView({ id, country, university, level: pathL
         <>
           <DataTable
             head={hasDocNotes ? ["Type", "Document", "Notes"] : ["Type", "Document"]}
-            rows={docTable.rows.map((r) => [<strong key="t">{r.type}</strong>, r.document, ...(hasDocNotes ? [r.note ?? "-"] : [])])}
+            rows={docTable.rows.map((r) => [<strong key="t">{r.type}</strong>, r.document, ...(hasDocNotes ? [r.note ?? ""] : [])])}
           />
           {docTable.footer && <p className="small muted mt-4">{docTable.footer}</p>}
           {!docTable.fromList && documentsBlock && (
@@ -454,16 +454,22 @@ export default async function CourseView({ id, country, university, level: pathL
         lead={`${c.university_name}${place ? ` - ${place}` : ""}`}
         destination={c.country_slug ? c.country_name : undefined}
         facts={[
-          { icon: GraduationCap, label: "Study level", value: c.study_level || "-" },
-          { icon: Clock, label: "Duration", value: c.duration ?? "-" },
-          { icon: Calendar, label: "Intake", value: intake ?? "-" },
+          { icon: GraduationCap, label: "Study level", value: (known ? c.study_level : levelLabel) || <NotAvailable /> },
+          { icon: Clock, label: "Duration", value: c.duration || <NotAvailable /> },
+          { icon: Calendar, label: "Intake", value: intake || <NotAvailable /> },
           {
             icon: Building2,
             label: "University link",
-            value: c.university_website ? <UniversityWebsiteLink name={c.university_name} url={c.university_website} lead={siteLead} /> : "-",
+            value: c.university_website ? <UniversityWebsiteLink name={c.university_name} url={c.university_website} lead={siteLead} /> : <NotAvailable />,
           },
-          { icon: Layers, label: "Study mode", value: c.study_mode || "-" },
-          { icon: Wallet, label: "Fee", value: c.course_fee_text ? "Published" : "-" },
+          { icon: Layers, label: "Study mode", value: c.study_mode || <NotAvailable /> },
+          {
+            icon: Wallet,
+            label: "Fee",
+            // the API sends a number read from the published fee text ("€8,410 per year", "From 18.200 €", "Typical: ...", "Semester fee: ...");
+            // no fee text, or text without any number -> Not available
+            value: c.fee || <NotAvailable />,
+          },
         ]}
       />
       <SubNav items={nav} />

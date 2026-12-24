@@ -1,0 +1,402 @@
+{
+ "found": {
+  "40": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Cycle préparatoire intégré ECAM-EPMI: Coût total de la scolarité : 10600 euros en 2025 ( 5300 euros par an )",
+    "url": "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/alpes-maritimes/ecam-epmi-site-de-grasse/cycle-preparatoire-integre-ecam-epmi-ingenieur-generaliste",
+    "basis": "web estimate: Onisep (onisep.fr programme sheet)"
+   }
+  ],
+  "41": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Classe prépa PCSI-PSI: 3 800 €/an sur 2 ans; Diplôme d'ingénieur généraliste (bac+5): 9 400 €/an",
+    "url": "https://www.chooseandconnect.com/choose-your-spot/ecam-louis-de-broglie-campus-de-rennes-ingenieur-generaliste-classe-preparatoire-associee-a-l-assomption",
+    "basis": "web estimate: Choose and Connect (chooseandconnect.com, school-supplied data)"
+   }
+  ],
+  "42": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "the first two years are offered at €7,995 per year and the total cost of the programme can be reduced to €15,990 (Master in Management / Programme Grande Ecole)",
+    "url": "https://www.edcparis.edu/en/practical-information",
+    "basis": "official"
+   }
+  ],
+  "43": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "EU students",
+    "text": "Master in Management (Business Management / Data Science & AI for Business): Tuition fees: €44,700* (EU students)",
+    "url": "https://www.edhec.edu/en/news/master/masters-in-management-cost-edhec-fees",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "non-EU students",
+    "text": "Master in Management (Business Management / Data Science & AI for Business): €51,250* (non-EU students); Global MiM (GETT): €66,700* for EU and Korean students, €75,180* for non-EU students",
+    "url": "https://www.edhec.edu/en/news/master/masters-in-management-cost-edhec-fees",
+    "basis": "official"
+   }
+  ],
+  "44": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Écoles de management privées, les EGC affichent des frais de scolarité qui varient de 3.500 à 6.500 euros par an.",
+    "url": "https://www.letudiant.fr/etudes/ecole-de-commerce/ancrage-regional-et-professionnalisation-zoom-sur-les-bachelors-du-reseau-egc.html",
+    "basis": "web estimate: L'Etudiant (EGC network-wide range)"
+   }
+  ],
+  "45": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Écoles de management privées, les EGC affichent des frais de scolarité qui varient de 3.500 à 6.500 euros par an.",
+    "url": "https://www.letudiant.fr/etudes/ecole-de-commerce/ancrage-regional-et-professionnalisation-zoom-sur-les-bachelors-du-reseau-egc.html",
+    "basis": "web estimate: L'Etudiant (EGC network-wide range)"
+   }
+  ],
+  "46": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Écoles de management privées, les EGC affichent des frais de scolarité qui varient de 3.500 à 6.500 euros par an.",
+    "url": "https://www.letudiant.fr/etudes/ecole-de-commerce/ancrage-regional-et-professionnalisation-zoom-sur-les-bachelors-du-reseau-egc.html",
+    "basis": "web estimate: L'Etudiant (EGC network-wide range)"
+   }
+  ],
+  "47": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Écoles de management privées, les EGC affichent des frais de scolarité qui varient de 3.500 à 6.500 euros par an.",
+    "url": "https://www.letudiant.fr/etudes/ecole-de-commerce/ancrage-regional-et-professionnalisation-zoom-sur-les-bachelors-du-reseau-egc.html",
+    "basis": "web estimate: L'Etudiant (EGC network-wide range)"
+   }
+  ],
+  "48": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "Master in Management: Tuition fees: €22,600 per year (2027–2028 academic year); Tuition fees: €20,600 per year for 2 years; Management overheads: €1,500 per year",
+    "url": "https://em-lyon.com/en/master-in-management",
+    "basis": "official"
+   }
+  ],
+  "49": [
+   {
+    "level_group": "undergraduate",
+    "audience": "international",
+    "text": "Bachelor: BM Year 1: €9,200; BM Year 2: €9,200; First-year admission: €9,200; Third-year admission: €9,500; Work-Study track: €11,000 tuition is paid by the host company",
+    "url": "https://en.em-normandie.com/tuition-fees",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "international",
+    "text": "M1 (Year 1): €14,350; Off-Campus Optional Year: €1,000; M2 (Year 2): €14,350; MSc programmes listed from €12,500 to €19,400",
+    "url": "https://en.em-normandie.com/tuition-fees",
+    "basis": "official"
+   }
+  ],
+  "50": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Bachelor of International Business: €8,500/year (university registration fees and the CVEC student services contribution are added (€178 and €105 for the 2026 intake))",
+    "url": "https://www.em-strasbourg.com/en/student/student-life-and-services/financing-your-studies/tuition-and-fees",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "PGE - Master in Management: €10,500/year; University Master's: €255/year (Corresponding to university registration fees)",
+    "url": "https://www.em-strasbourg.com/en/student/student-life-and-services/financing-your-studies/tuition-and-fees",
+    "basis": "official"
+   }
+  ],
+  "51": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "Master in Management (Grande École): €12500 per academic year; MSc programmes: €13400 per academic year",
+    "url": "https://www.emlv.fr/en/international/fees-and-funding/",
+    "basis": "official"
+   }
+  ],
+  "55": [
+   {
+    "level_group": "any",
+    "audience": "EU students",
+    "text": "Les frais de scolarité d'IMT Nord Europe s'élèvent en 2026 à 3 200 € par an pour les étudiants de l'Union européenne",
+    "url": "https://www.planetegrandesecoles.com/?p=132505",
+    "basis": "web estimate: Planete Grandes Ecoles"
+   },
+   {
+    "level_group": "any",
+    "audience": "non-EU students",
+    "text": "... et à 5 700 € par an pour les autres, que ce soit en cycle préparatoire ou en cycle ingénieur",
+    "url": "https://www.planetegrandesecoles.com/?p=132505",
+    "basis": "web estimate: Planete Grandes Ecoles"
+   }
+  ],
+  "56": [
+   {
+    "level_group": "undergraduate",
+    "audience": "non-EU students",
+    "text": "Licence: 2 902 € par an (droits différenciés, 2026-2027); EU students: 178 €",
+    "url": "https://www.cnam.fr/international/etudier-au-cnam/venir/droits-inscriptions",
+    "basis": "official (national tariff set by ministry; applies to public universities, via Cnam page)"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "non-EU students",
+    "text": "Master: 3 950 € par an (droits différenciés, 2026-2027); EU students: 255 €",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927",
+    "basis": "official (national tariff, service-public.gouv.fr)"
+   }
+  ],
+  "57": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Bachelors (Bac+3): Frais : 7 636 €/an",
+    "url": "https://www.chooseandconnect.com/explorer-ecoles/epf",
+    "basis": "web estimate: Choose and Connect (chooseandconnect.com, school-supplied data)"
+   },
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "Diplôme d'ingénieur généraliste (grade de master): Frais : 10 180 €/an (5 years); apprenticeship: droits pris en charge par l'entreprise",
+    "url": "https://www.chooseandconnect.com/explorer-ecoles/epf",
+    "basis": "web estimate: Choose and Connect (chooseandconnect.com, school-supplied data)"
+   }
+  ],
+  "59": [
+   {
+    "level_group": "any",
+    "audience": "not stated",
+    "text": "For students following the course in Penninghen in 2 years, the amount each year is 15.990 €. The rates for higher years are 13.990 €/year. ... the amount of the foundation year in applied arts is 10.990 € (2025/2026)",
+    "url": "https://www.penninghen.com/penninghen-fees",
+    "basis": "official"
+   }
+  ],
+  "61": [
+   {
+    "level_group": "any",
+    "audience": "not stated",
+    "text": "manager des activités du tourisme et des voyages: Coût total de la scolarité : 13800 euros en 2024; responsable des activités du tourisme et des voyages (entry bac+2): 8400 euros en 2026",
+    "url": "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/ecole-superieure-de-commerce-et-d-administration-des-entreprises-du-tourisme/manager-des-activites-du-tourisme-et-des-voyages",
+    "basis": "web estimate: Onisep (onisep.fr programme sheet)"
+   }
+  ],
+  "62": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "INTERNATIONAL BACHELOR'S PROGRAM: 8,990€ (per year); 3RD YEAR BACHELOR'S DEGREE – ORGANIZATIONAL MANAGEMENT: 6 990€",
+    "url": "https://www.esce.fr/en/rates-financing/",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "GRANDE ÉCOLE PROGRAM: 12,450€ (per year); MASTER OF SCIENCE PROGRAM (2-year program): 9,990€ (per year). Non-EU international students pay an additional 700 € fee",
+    "url": "https://www.esce.fr/en/rates-financing/",
+    "basis": "official"
+   }
+  ],
+  "63": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated (single fee column)",
+    "text": "Tuition fees 2026-2027: Bachelor International Track 1st year: €9,650; Bachelor in Business, Winter Intake 1st year: €9,400",
+    "url": "https://www.esdes.fr/en/welcome/student-life-services/financing/tariff-policy",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "EU",
+    "text": "Master in Management 4th/5th year parallel admission: €13,600; MSc 4th/5th year: €12,750 (EU); one-year MSc: €14,300 (EU)",
+    "url": "https://www.esdes.fr/en/welcome/student-life-services/financing/tariff-policy",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "non-EU",
+    "text": "MSc 4th/5th year: €13,050 (non-EU); one-year MSc: €14,800 (non-EU)",
+    "url": "https://www.esdes.fr/en/welcome/student-life-services/financing/tariff-policy",
+    "basis": "official"
+   }
+  ],
+  "64": [
+   {
+    "level_group": "vocational/diploma/certificate",
+    "audience": "not stated",
+    "text": "Expert en finance de marché: Coût total de la scolarité : 21600 euros en 2026 ( 10800 euros par an, gratuit en apprentissage )",
+    "url": "https://www.onisep.fr/ressources/structures-enseignement/ile-de-france/paris/ecole-superieure-de-gestion-et-finance-pole-esg/expert-en-finance-de-marche",
+    "basis": "web estimate: Onisep (onisep.fr programme sheet)"
+   },
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "En 2025, les frais de scolarité à l'ESG varient entre 7 950 € et 9 350 € par an en formation initiale.",
+    "url": "https://copeps.fr/actualites/esg-finance-frais-de-scolarite/",
+    "basis": "web estimate: Copeps"
+   }
+  ],
+  "66": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Bachelor ESG Finance (ESG Montpellier): Coût total de la scolarité : 24700 euros en 2026 ( 8150 euros en 1re année, 8200 euros en 2e année, 8350 euros en 3e année )",
+    "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/esg-montpellier/bachelor-esg-finance",
+    "basis": "web estimate: Onisep (onisep.fr programme sheet)"
+   }
+  ],
+  "67": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Responsable des ressources humaines: Coût total de la scolarité : 26800 euros en 2025 ( 8700 euros en 1ere année, 8900 euros en 2e année et 9200 euros en 3e année )",
+    "url": "https://www.onisep.fr/ressources/structures-enseignement/ile-de-france/paris/esgrh/responsable-des-ressources-humaines-esgcv",
+    "basis": "web estimate: Onisep (onisep.fr programme sheet)"
+   }
+  ],
+  "70": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Bachelor (Bac à Bac+3) : entre 7 000€ et 8 500€ par an selon le campus et la spécialisation.",
+    "url": "https://thotismedia.com/esgi-avis-classements-salaire/",
+    "basis": "web estimate: Thotis Media"
+   }
+  ],
+  "71": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Bac+3 : environ 6 800 € par an (150 € de frais de dossier); international students 7 300 €/an (300 € dossier)",
+    "url": "https://thotismedia.com/esiee-it-avis-classements-salaire/",
+    "basis": "web estimate: Thotis Media"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "Bac+5 : 7 400 € par an (150 € de frais de dossier); international students 7 900 €/an (300 € dossier). Tuition nulle en alternance",
+    "url": "https://thotismedia.com/esiee-it-avis-classements-salaire/",
+    "basis": "web estimate: Thotis Media"
+   }
+  ],
+  "73": [
+   {
+    "level_group": "any",
+    "audience": "not stated",
+    "text": "Tuition fees amount to 10,240 EUR per year for the first two years and 12,290 EUR per year thereafter.",
+    "url": "https://www.european-funding-guide.eu/fr-en/node/26850",
+    "basis": "web estimate: European Funding Guide"
+   }
+  ],
+  "74": [
+   {
+    "level_group": "undergraduate",
+    "audience": "EU (sliding scale)",
+    "text": "Grande École programme 2026-2027: tuition fees range from €3,620 for bracket 2 to €14,470 for bracket 12; Bachelor in International Management: €12,500",
+    "url": "https://www.essca.eu/en/programmes/all-programmes/grande-ecole-programme/tuition-fees-and-financing/",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "not stated",
+    "text": "Master in Management 2026/2027: €15,300; MSc in Business Analytics: €21,800 (2026-27)",
+    "url": "https://www.essca.eu/en/programmes/all-programmes/master-in-management-programme/tuition-fees-and-financing/",
+    "basis": "official"
+   }
+  ],
+  "76": [
+   {
+    "level_group": "undergraduate",
+    "audience": "not stated",
+    "text": "Bachelor Commerce, Techniques et Innovation: 4500 euros la 1re année, gratuit en apprentissage la 2e et 3e années; Parcours Grande École: 34000 euros en 2026 ( 6800 euros par an )",
+    "url": "https://www.onisep.fr/ressources/structures-enseignement/bourgogne-franche-comte/territoire-de-belfort/ecole-superieure-des-technologies-et-des-affaires-esta-belfort/bachelor-commerce-techniques-et-innovation",
+    "basis": "web estimate: Onisep (onisep.fr programme sheet)"
+   }
+  ],
+  "77": [
+   {
+    "level_group": "undergraduate",
+    "audience": "non-EU",
+    "text": "Licence 1ère, 2ème et 3ème année : 2902 € (étudiants extracommunautaires); EU: 178 €",
+    "url": "http://www.pantheonsorbonne.fr/inscription/frais-dinscription",
+    "basis": "official"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "non-EU",
+    "text": "Master 1 et Master 2 Professionnel ou Recherche : 3950 € (étudiants extracommunautaires); EU: 255 €. Doctorat : 398 €",
+    "url": "http://www.pantheonsorbonne.fr/inscription/frais-dinscription",
+    "basis": "official"
+   }
+  ],
+  "78": [
+   {
+    "level_group": "undergraduate",
+    "audience": "non-EU",
+    "text": "Licence: 2 902 € par an pour une licence (2026-2027); EU/EEA/Swiss: 178 €",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927",
+    "basis": "official (national tariff, service-public.gouv.fr)"
+   },
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "non-EU",
+    "text": "Master: 3 950 € par an pour un master (2026-2027); EU/EEA/Swiss: 255 €",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927",
+    "basis": "official (national tariff, service-public.gouv.fr)"
+   }
+  ],
+  "79": [
+   {
+    "level_group": "postgraduate coursework",
+    "audience": "EU / standard",
+    "text": "Academic year 2026/2027, New national rates: Master's degree programmes: €255; Doctoral programmes: €398",
+    "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+    "basis": "official"
+   }
+  ]
+ },
+ "not_found": {
+  "52": "No fee information found on official or credible sources.",
+  "53": "No fee information found on official or credible sources.",
+  "54": "Only Executive MBA fee (via EADA) found; no fees for the Master/Certificate programmes.",
+  "58": "Public agricultural lycee; Parcoursup lists 'Aucun frais' but no tuition page found.",
+  "60": "Only conflicting third-party aggregator figures found.",
+  "65": "No ESG Lyon-specific fee figure found.",
+  "68": "No ESG Tours fee figure found (Onisep sheet lists no cost).",
+  "69": "No fee information found.",
+  "72": "Only conflicting aggregator figures (and an unrelated Egyptian campus).",
+  "75": "Official ESSEC fee tables not readable (images/403); aggregators conflict."
+ },
+ "caveats": {
+  "40": "Only integrated preparatory cycle figure (Onisep, Grasse site); no official school page found. Text from search excerpt; Onisep page not fetchable.",
+  "41": "Figures taken from search excerpt of Choose and Connect page; not read directly. Older Campus France sheet gives different amounts.",
+  "42": "Only the Master in Management figure found on official page; no Bachelor/other figures.",
+  "43": "Indicative total programme fees (two-year MiM, 2026 intake, before scholarships), not per-year.",
+  "44": "Network-wide range for EGC campuses, not specific to this campus; taken from search excerpt.",
+  "45": "Network-wide range for EGC campuses, not specific to this campus; taken from search excerpt.",
+  "46": "Network-wide range for EGC campuses, not specific to this campus; taken from search excerpt.",
+  "47": "Network-wide range for EGC campuses, not specific to this campus; taken from search excerpt.",
+  "51": "Figures from search excerpt of official page (2026-2027); page fetch returned no fee text. No bachelor figure found.",
+  "55": "Official IMT Nord Europe page not located; text from search excerpt.",
+  "56": "National tariff; UCA may exempt some non-EU students under its own exemption policy; UCA page not directly read (PDF).",
+  "61": "Totals for whole programme (not per year); text from search excerpts.",
+  "64": "Text from search excerpts; Copeps figure is general ESG range.",
+  "74": "Pages returned HTTP 403 to fetch; figures from search excerpts of official pages. Bachelor page year label unclear (2027/2028).",
+  "78": "National tariff; UPEC applies exemptions per its own policy; UPEC page not read directly.",
+  "79": "Non-EU students may be subject to differentiated fees (national tariff Master 3 950 €) but SU's 7 July 2026 policy exempts them; no SU-specific non-EU amount on page."
+ }
+}

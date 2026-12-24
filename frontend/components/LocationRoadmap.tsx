@@ -2,14 +2,12 @@ import Link from "next/link";
 import { Building2, Compass, Globe, MapPin } from "lucide-react";
 import type { ReactNode } from "react";
 import { Flag } from "./Flag";
-import Ph from "./Ph";
 import type { University } from "@/lib/api";
 
 type Step = { key: string; label: string; value: ReactNode; icon: ReactNode };
 
 // "Where it is" as a route: Continent -> Country -> Region -> City -> the university (the destination pin).
-// Steps with no data are skipped, so the route is always connected with no gaps. The map is a placeholder until
-// coordinates exist in the dataset.
+// Steps with no data are skipped, so the route is always connected with no gaps. The map is looked up by name and place.
 export default function LocationRoadmap({ u }: { u: University }) {
   const flag = u.country_code.length === 2 ? u.country_code : null;
   const countryHref = u.country_slug ? `/study-abroad/${u.country_slug}` : null;
@@ -57,9 +55,15 @@ export default function LocationRoadmap({ u }: { u: University }) {
       </ol>
 
       <div className="roadmap-side">
-        <div className="roadmap-map">
-          <MapPin className="ico" aria-hidden />
-          <Ph>MAP</Ph>
+        {/* Map found by name and place (no coordinates in the dataset yet); keyless Google Maps embed, loaded only when scrolled to. */}
+        <div className="roadmap-map" style={{ padding: 0, overflow: "hidden" }}>
+          <iframe
+            title={`Map: ${u.name}`}
+            src={`https://www.google.com/maps?q=${encodeURIComponent([u.name, u.city, u.country_name].filter(Boolean).join(", "))}&output=embed`}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            style={{ border: 0, width: "100%", height: "100%", minHeight: 220, display: "block" }}
+          />
         </div>
         <div className="roadmap-links">
           <Link className="btn btn-outline btn-sm" href={listCountry}>

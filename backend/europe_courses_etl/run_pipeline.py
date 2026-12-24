@@ -74,6 +74,7 @@ def main() -> int:
     ap.add_argument("--only", nargs="+", default=None, help="country codes to run, e.g. --only ES")
     ap.add_argument("--limit-total", type=int, default=None,
                     help="only the first N universities of the ordered list are in scope (e.g. 323)")
+    ap.add_argument("--top", type=int, default=None, help="per country only the top N universities (QS-ranked first, then others with a website)")
     ap.add_argument("--retry-unreachable", action="store_true")
     ap.add_argument("--save-raw", action="store_true", help="keep gzip'd raw HTML under data/raw")
     ap.add_argument("--rebuild-excel", action="store_true")
@@ -84,7 +85,7 @@ def main() -> int:
         print("Workbook:", load_excel.build_workbook())
         return 0
 
-    unis = extract_db.fetch_universities(args.only, args.limit_total)   # EXTRACT
+    unis = extract_db.fetch_universities(args.only, args.limit_total, args.top)   # EXTRACT
     done = load_excel.done_university_ids(args.retry_unreachable, set(extract_db.load_overrides()))
     pending = [u for u in unis if u.id not in done]
     if args.status:

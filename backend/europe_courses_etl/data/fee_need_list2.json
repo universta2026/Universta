@@ -1,0 +1,2675 @@
+[
+{
+"id": "e972e5be-be60-4be3-98b2-538cbaa00e53",
+"name": "3IS INSTITUT INTERNATIONAL",
+"country": "France",
+"site": "https://3is-education.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 36
+},
+{
+"id": "2a402d21-e372-499d-9fda-279ff3d0f583",
+"name": "AFTEC",
+"country": "France",
+"site": "https://www.aftec.fr/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 52
+},
+{
+"id": "aac6f084-d4ca-4818-aaa3-4652eb51ade1",
+"name": "AMOS Sport Business School",
+"country": "France",
+"site": "https://www.amos-business-school.eu/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 92
+},
+{
+"id": "e9939742-5a5b-42ca-a377-d491bb153bba",
+"name": "Academy of Tourism",
+"country": "France",
+"site": "https://academie-tourisme.fr/",
+"levels": [
+"Bachelor",
+"Not classified"
+],
+"courses": 10
+},
+{
+"id": "94e8ea4a-de43-4f70-a055-7e8b5278103c",
+"name": "Académie des Métiers du Cinéma et de l'Audiovisuel",
+"country": "France",
+"site": "https://www.amcaparis.com",
+"levels": [
+"Bachelor",
+"Not classified"
+],
+"courses": 5
+},
+{
+"id": "c229f6c3-e48b-4e88-95a6-05491f162348",
+"name": "Académie des sciences d'outre-mer",
+"country": "France",
+"site": "https://www.academieoutremer.fr",
+"levels": [
+"Diploma"
+],
+"courses": 1
+},
+{
+"id": "e7818ac2-207e-400a-a7d2-085e231c1ccb",
+"name": "AgroParisTech Nancy",
+"country": "France",
+"site": "https://www.agroparistech.fr/lecole/ecole-8-sites/campus-nancy",
+"levels": [
+"Bachelor",
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 36
+},
+{
+"id": "61a6b804-1da0-4a56-b818-7e2302d61001",
+"name": "Aix-Marseille University",
+"country": "France",
+"site": "http://www.univ-amu.fr/",
+"levels": [
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 83
+},
+{
+"id": "e8b4529b-bbe6-43c3-b4ea-1353e260b241",
+"name": "American Business School of Paris",
+"country": "France",
+"site": "https://www.absparis.com/",
+"levels": [
+"Bachelor",
+"Graduate Certificate",
+"Master",
+"Not classified"
+],
+"courses": 120
+},
+{
+"id": "f9904a6c-1c1c-4131-b695-f71d68cd5bf0",
+"name": "American Graduate School in Paris",
+"country": "France",
+"site": "http://www.ags.edu/",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 20
+},
+{
+"id": "62bdb88e-b413-4415-913b-4245f7c1f5a2",
+"name": "American University of Paris",
+"country": "France",
+"site": "https://www.aup.edu",
+"levels": [
+"Master"
+],
+"courses": 3
+},
+{
+"id": "38b9c771-f71d-49d5-b7dd-dc329bb026e9",
+"name": "Artois University",
+"country": "France",
+"site": "http://www.univ-artois.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 16
+},
+{
+"id": "55328491-0f6a-46dd-b236-a2bf9b5c3130",
+"name": "Audiencia Business School",
+"country": "France",
+"site": "http://www.audencia.com",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 139
+},
+{
+"id": "be1c5930-2021-466b-8e8a-8ef939e86ac4",
+"name": "Bellecour Ecole",
+"country": "France",
+"site": "https://www.bellecour.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Not classified"
+],
+"courses": 169
+},
+{
+"id": "7a54e095-8de4-414f-b08f-5f7e3e0539f1",
+"name": "Brest Business School",
+"country": "France",
+"site": "http://international.brest-bs.com/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 49
+},
+{
+"id": "439d9b0b-00ad-4927-be06-50f999c932be",
+"name": "CEFAM",
+"country": "France",
+"site": "http://www.cefam.fr",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 8
+},
+{
+"id": "cea53172-e6f6-49bf-bddb-2269653513b7",
+"name": "CESACOM",
+"country": "France",
+"site": "https://www.cesacom.fr/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 90
+},
+{
+"id": "95cb7eb5-1c66-4e7b-b5f5-119ea2ec20e1",
+"name": "CIFACOM",
+"country": "France",
+"site": "https://www.cifacom.com/",
+"levels": [
+"Bachelor",
+"Not classified"
+],
+"courses": 154
+},
+{
+"id": "baf9fdf0-3bb1-4d38-b0d5-9f5f58e86b3f",
+"name": "CREAPOLE",
+"country": "France",
+"site": "https://www.creapole.fr/",
+"levels": [
+"Bachelor"
+],
+"courses": 1
+},
+{
+"id": "9a0ec5f3-a664-47a8-acf2-b6b43d531b4b",
+"name": "CY Cergy Paris University",
+"country": "France",
+"site": "http://www.cyu.fr",
+"levels": [
+"Bachelor",
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 68
+},
+{
+"id": "55870de5-fd39-4616-84ec-45e0235b71cb",
+"name": "Catholic Institute of Higher Studies",
+"country": "France",
+"site": "http://www.ices.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 680
+},
+{
+"id": "58fce8a4-bbe1-4858-975e-497a24317dbf",
+"name": "Catholic Institute of Lyon",
+"country": "France",
+"site": "https://www.ucly.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 44
+},
+{
+"id": "6bc63ed6-5798-4f6b-ba12-8180f85dcb55",
+"name": "Centrale Lille Institut",
+"country": "France",
+"site": "http://centralelille.fr/",
+"levels": [
+"Master"
+],
+"courses": 360
+},
+{
+"id": "bf7fff97-c99a-42c8-9462-9f8a9fdcba78",
+"name": "Centre de Formation des journalistes",
+"country": "France",
+"site": "https://www.cfjparis.com",
+"levels": [
+"Bachelor"
+],
+"courses": 2
+},
+{
+"id": "535aa0df-151d-4f5a-ace2-721e244295ea",
+"name": "Centre des études supérieures industrielles",
+"country": "France",
+"site": "http://www.cesi.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 146
+},
+{
+"id": "0de2de14-6788-4806-aff6-3fb5e6b96ced",
+"name": "Centre international de formation européenne",
+"country": "France",
+"site": "https://www.cife.eu/",
+"levels": [
+"Master"
+],
+"courses": 49
+},
+{
+"id": "c096c60f-6ae9-445b-8843-5aa5eb19bfcf",
+"name": "Centre national d'enseignement à distance",
+"country": "France",
+"site": "http://www.cned.fr",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 4
+},
+{
+"id": "8738477a-857d-45d1-980b-08fe02eb5377",
+"name": "Centre national des arts du cirque",
+"country": "France",
+"site": "https://cnac.fr",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 21
+},
+{
+"id": "1c7e23b9-bf6e-479c-9b02-9dcea9add087",
+"name": "CinéCréatis",
+"country": "France",
+"site": "https://www.cinecreatis.net/",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "59579eb1-dff5-4689-ae4f-e261fa85c58e",
+"name": "Comue Université Bourgogne Franche-Comté",
+"country": "France",
+"site": "http://www.ubfc.fr/",
+"levels": [
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 30
+},
+{
+"id": "3a91672a-92c3-41da-9517-277de0229c87",
+"name": "Conservatoire artistique de Polynésie française",
+"country": "France",
+"site": "https://conservatoire.pf/",
+"levels": [
+"Diploma"
+],
+"courses": 2
+},
+{
+"id": "78edc18b-8b2f-493a-a26b-32d2782d36d8",
+"name": "Conservatoire de Bordeaux Jacques Thibaud",
+"country": "France",
+"site": "https://conservatoire.bordeaux.fr",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "f92a5f59-3a54-4f3c-a13c-1826547b16bc",
+"name": "Conservatoire national supérieur musique et danse de Lyon",
+"country": "France",
+"site": "http://www.cnsmd-lyon.fr/",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 135
+},
+{
+"id": "2163ce03-8681-4d01-98ca-749ee37e85b2",
+"name": "Côte d'Azur Observatory",
+"country": "France",
+"site": "https://www.oca.eu/en/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 9
+},
+{
+"id": "6f99279e-2d78-428f-beec-dd71307d3758",
+"name": "Côte d'Azur University",
+"country": "France",
+"site": "http://www.univ-cotedazur.fr",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 3
+},
+{
+"id": "c6a6aa11-7a6e-43a1-943c-91eb1f1e9219",
+"name": "DSTI School of Engineering",
+"country": "France",
+"site": "https://dsti.school",
+"levels": [
+"Bachelor",
+"Not classified"
+],
+"courses": 186
+},
+{
+"id": "36b955dc-7c0b-4aaa-b9e5-8a5b5b8c93cf",
+"name": "DUT MMI - Université Bordeaux Montaigne",
+"country": "France",
+"site": "https://www.mmibordeaux.com/",
+"levels": [
+"Bachelor"
+],
+"courses": 3
+},
+{
+"id": "f5a83803-14db-41ee-a02d-82b1f200ef0c",
+"name": "Dijon-Burgundy Business School",
+"country": "France",
+"site": "https://www.bsb-education.com/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 178
+},
+{
+"id": "356706d2-c4cd-45bd-be08-acd912eec244",
+"name": "Domuni University",
+"country": "France",
+"site": "https://www.domuni.eu",
+"levels": [
+"Bachelor",
+"Diploma",
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 112
+},
+{
+"id": "d3605a71-f236-4455-93f2-5f21d8fd77a8",
+"name": "E-artsup",
+"country": "France",
+"site": "http://www.e-artsup.net/",
+"levels": [
+"Bachelor"
+],
+"courses": 73
+},
+{
+"id": "d72ecf64-ac63-433e-8053-859e78112322",
+"name": "ECAM - EPMI Graduate School of Engineering",
+"country": "France",
+"site": "http://www.ecam-epmi.fr/",
+"levels": [
+"Bachelor"
+],
+"courses": 6
+},
+{
+"id": "464e91c2-4775-46e1-ad36-f96fb13f499f",
+"name": "ECAM Rennes Louis de Broglie",
+"country": "France",
+"site": "http://www.ecam-rennes.fr/",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 11
+},
+{
+"id": "e8bb2436-0d29-42f0-be89-d533b7c451b5",
+"name": "EDC Paris Business School",
+"country": "France",
+"site": "https://www.edcparis.edu/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 830
+},
+{
+"id": "f8ec4061-3ba0-4935-923c-e3bdebce6a86",
+"name": "EDHEC Business School",
+"country": "France",
+"site": "https://www.edhec.edu/",
+"levels": [
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 176
+},
+{
+"id": "b69d5e7e-7159-40bb-9acf-04eee51ccc1b",
+"name": "EGC Business School",
+"country": "France",
+"site": "https://egc-bs.fr/",
+"levels": [
+"Bachelor"
+],
+"courses": 1
+},
+{
+"id": "92dc87a6-c1a2-43ff-b3d8-8af009cb87b3",
+"name": "EGC Occitanie",
+"country": "France",
+"site": "https://www.egc-occitanie.fr/",
+"levels": [
+"Bachelor"
+],
+"courses": 1
+},
+{
+"id": "a8accb9d-1411-49d4-bc90-5f74cbff9f6b",
+"name": "EGC Réunion",
+"country": "France",
+"site": "https://www.egc-reunion.re/",
+"levels": [
+"Bachelor"
+],
+"courses": 1
+},
+{
+"id": "2ed50218-f2aa-4746-b005-2a3a9b21562e",
+"name": "EGC Vendée",
+"country": "France",
+"site": "http://www.egc-vendee.fr/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 3
+},
+{
+"id": "7e95aeb3-6ee0-4738-a353-16e1ecbbc59a",
+"name": "EM Lyon Business School",
+"country": "France",
+"site": "http://www.em-lyon.com/fr",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 284
+},
+{
+"id": "92753432-b409-44aa-88ac-2b02c8909de6",
+"name": "EM Normandie Business School",
+"country": "France",
+"site": "https://www.em-normandie.com/fr",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 171
+},
+{
+"id": "81c8df4d-74c8-4c62-8a9b-b7cc63d8b493",
+"name": "EM Strasbourg Business School",
+"country": "France",
+"site": "https://www.em-strasbourg.eu/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 72
+},
+{
+"id": "f8c1e753-495d-49e1-93c7-208c54ecbc6e",
+"name": "EMLV Business School",
+"country": "France",
+"site": "https://www.emlv.fr/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 30
+},
+{
+"id": "9e28bcad-9c15-44a2-b899-86629096f4c1",
+"name": "ENACO",
+"country": "France",
+"site": "http://www.enaco.fr/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 131
+},
+{
+"id": "b17bf0df-29d4-47d1-8e8a-9f64fb6915b3",
+"name": "ENOES",
+"country": "France",
+"site": "http://www.enoes.com/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 167
+},
+{
+"id": "e4988662-9c15-4686-b0e2-2a6befe9ff06",
+"name": "ENPC School of International Management",
+"country": "France",
+"site": "https://pontsbschool.com",
+"levels": [
+"Certificate",
+"Master",
+"Not classified"
+],
+"courses": 59
+},
+{
+"id": "f742f860-a24e-4225-b798-559dbd2e776e",
+"name": "ENS Mines-Telecom Nord Europe",
+"country": "France",
+"site": "https://imt-nord-europe.fr/en/",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 42
+},
+{
+"id": "ac07f552-7482-452d-a3fb-fbd7ecf20b77",
+"name": "EPE-Université Clermont Auvergne",
+"country": "France",
+"site": "http://www.uca.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 124
+},
+{
+"id": "b0b600e4-6843-4462-8b7c-7fedb9ba6731",
+"name": "EPF - École d'ingénieurs",
+"country": "France",
+"site": "http://www.epf.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 197
+},
+{
+"id": "10ea8850-d2d0-4fca-902b-0e0bfb2a4c6e",
+"name": "EPLEFPA Le Valentin – Valence",
+"country": "France",
+"site": "https://levalentin.education",
+"levels": [
+"Bachelor"
+],
+"courses": 14
+},
+{
+"id": "adb7f384-d46a-4d66-984d-ed77b1a19ad6",
+"name": "ESAG Penninghen",
+"country": "France",
+"site": "http://www.penninghen.fr/",
+"levels": [
+"Not classified"
+],
+"courses": 4
+},
+{
+"id": "f4e371b0-e567-4689-9427-41939cb0749c",
+"name": "ESC Clermont",
+"country": "France",
+"site": "https://www.esc-clermont.fr/en/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 131
+},
+{
+"id": "3a952c15-25ad-4196-ab4e-4891375864ed",
+"name": "ESCAET - School Of Tourism",
+"country": "France",
+"site": "http://www.escaet.fr/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 68
+},
+{
+"id": "cfb5f0e3-b13d-4997-85d1-39b38ad0e323",
+"name": "ESCE International Business School",
+"country": "France",
+"site": "http://www.esce.fr/business-school/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 57
+},
+{
+"id": "7bff2458-0f48-4859-a5a0-35c7fc930cd1",
+"name": "ESDES Business School",
+"country": "France",
+"site": "http://www.esdes.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 245
+},
+{
+"id": "9ddc582c-e119-4b61-9eda-019300f15dce",
+"name": "ESG Finance",
+"country": "France",
+"site": "https://www.esgf.com/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 93
+},
+{
+"id": "4e0d25ee-2cae-48ad-b97c-018682f5d6ec",
+"name": "ESG Lyon",
+"country": "France",
+"site": "https://www.esg.fr/ecole-lyon",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 545
+},
+{
+"id": "9e70942a-23f0-4962-9402-d0ee188cace1",
+"name": "ESG Montpelllier",
+"country": "France",
+"site": "https://www.esg.fr/ecole-montpellier",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 535
+},
+{
+"id": "0b959eb0-b573-4632-aa0f-0effaad6cee9",
+"name": "ESG RH",
+"country": "France",
+"site": "https://www.esgrh.fr/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 115
+},
+{
+"id": "9116f025-1eb8-491e-8e1c-17cdebdbd9a8",
+"name": "ESG Tours",
+"country": "France",
+"site": "https://www.esg.fr/ecole-tours",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 532
+},
+{
+"id": "44e5a637-50be-476f-a358-f91f5946059b",
+"name": "ESGCI Paris",
+"country": "France",
+"site": "https://www.esgci.com",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 343
+},
+{
+"id": "dee347fe-f8e2-4b1a-ab87-35a1480dcb50",
+"name": "ESGI Paris",
+"country": "France",
+"site": "http://www.esgi.fr/",
+"levels": [
+"Bachelor"
+],
+"courses": 12
+},
+{
+"id": "0b80ed25-a1be-4854-8471-81327523bab3",
+"name": "ESIEE-IT",
+"country": "France",
+"site": "https://www.esiee-it.fr",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 11
+},
+{
+"id": "35296d55-34ba-4788-8842-b409ea92d074",
+"name": "ESLSCA Business School",
+"country": "France",
+"site": "https://www.eslsca.fr",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 617
+},
+{
+"id": "ea982939-7238-44a6-a981-20038f80bc32",
+"name": "ESME Sudria",
+"country": "France",
+"site": "http://www.esme.fr/en/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 133
+},
+{
+"id": "68d373cd-820e-4c7e-b14d-bca816851b4a",
+"name": "ESSCA School of Management",
+"country": "France",
+"site": "https://www.essca.fr/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 53
+},
+{
+"id": "3f9f500e-b6fa-4c70-9997-f60e2e1f7d01",
+"name": "ESSEC Business School",
+"country": "France",
+"site": "http://www.essec.edu",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 83
+},
+{
+"id": "731f88df-994d-4e20-8eb8-9653c234a6ec",
+"name": "ESTA Belfort",
+"country": "France",
+"site": "http://www.esta-groupe.fr/",
+"levels": [
+"Bachelor"
+],
+"courses": 2
+},
+{
+"id": "89f3d589-0c2c-47d3-aefe-ce2683adba8d",
+"name": "Pantheon-Sorbonne University",
+"country": "France",
+"site": "http://www.pantheonsorbonne.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 90
+},
+{
+"id": "f60eb8d1-3c27-4f56-b43a-18c4cf6115ee",
+"name": "Paris 12 Val de Marne University",
+"country": "France",
+"site": "http://www.u-pec.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 106
+},
+{
+"id": "78ad4f4c-3f7a-4e99-9f1e-cadec406c7c5",
+"name": "Sorbonne Université",
+"country": "France",
+"site": "https://www.sorbonne-universite.fr",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "0cff7bf5-d9aa-46cc-9f0b-8ae5e92559eb",
+"name": "University Paris Nanterre",
+"country": "France",
+"site": "https://www.parisnanterre.fr/",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 67
+},
+{
+"id": "4268a30e-354c-49cf-b8a4-d287b51b7a32",
+"name": "University Paris-Saclay",
+"country": "France",
+"site": "https://www.universite-paris-saclay.fr/",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "fc76d24c-ac5b-4342-aff1-ae09a46b714b",
+"name": "University of Limoges",
+"country": "France",
+"site": "http://www.unilim.fr/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 75
+},
+{
+"id": "2b12b172-2b81-4a41-a202-f822b9986bca",
+"name": "University of Lorraine",
+"country": "France",
+"site": "http://www.univ-lorraine.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 97
+},
+{
+"id": "5e6f3a2c-b386-4efb-a1d1-b135f22b00c1",
+"name": "University of Montpellier",
+"country": "France",
+"site": "http://www.umontpellier.fr/",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 4
+},
+{
+"id": "b889c2f2-8f0a-4769-bec9-8fa8c927fe79",
+"name": "University of Paris",
+"country": "France",
+"site": "http://u-paris.fr",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 108
+},
+{
+"id": "1894683f-bfdf-4784-8ae6-efef8af8ed44",
+"name": "University of Rennes (EPE)",
+"country": "France",
+"site": "http://www.univ-rennes1.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 22
+},
+{
+"id": "9c690780-d949-4044-8d42-afd87a1529a4",
+"name": "University of Toulouse II - Jean Jaurès",
+"country": "France",
+"site": "http://www.univ-tlse2.fr/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 15
+},
+{
+"id": "2f37ae19-667a-4dba-8e8e-57e4343fc7e5",
+"name": "Université Bourgogne Europe",
+"country": "France",
+"site": "https://www.ube.fr",
+"levels": [
+"Diploma"
+],
+"courses": 1
+},
+{
+"id": "673f0547-f1e6-4fbe-96a8-78ab7f1e8661",
+"name": "Université Polytechnique Hauts-de-France",
+"country": "France",
+"site": "http://www.uphf.fr/",
+"levels": [
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 47
+},
+{
+"id": "23b39d7a-f523-4023-a0a2-09dca01a529b",
+"name": "Université de Lille",
+"country": "France",
+"site": "https://www.univ-lille.fr/home/",
+"levels": [
+"Bachelor",
+"Certificate",
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 57
+},
+{
+"id": "abbf1dae-4882-4aa0-a442-c67820814e0c",
+"name": "Université de recherche Paris sciences et lettres",
+"country": "France",
+"site": "https://www.psl.eu/",
+"levels": [
+"Diploma",
+"Doctorate",
+"Master"
+],
+"courses": 33
+},
+{
+"id": "c001a67f-d946-4ed0-b4fa-fef654d9dd35",
+"name": "École normale supérieure de Lyon",
+"country": "France",
+"site": "http://www.ens-lyon.eu/",
+"levels": [
+"Diploma",
+"Master"
+],
+"courses": 5
+},
+{
+"id": "64f7731a-9781-4e07-80cb-95d32d270abc",
+"name": "Academy of Economic Security",
+"country": "Russia",
+"site": "https://www.ucheba.ru/",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 94
+},
+{
+"id": "b20df52a-3315-41b3-80fb-0acff904791a",
+"name": "Academy of Public Administration",
+"country": "Russia",
+"site": "https://kuro-mo.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 4
+},
+{
+"id": "a3242281-d39c-4ad5-a5a4-4bec6de58863",
+"name": "Academy of Social and Economic Development",
+"country": "Russia",
+"site": "http://amp1996.ru/",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 41
+},
+{
+"id": "b59b2a55-ea2b-43a7-a921-be7b43fc4cb4",
+"name": "Admiral Makarov State University of Maritime and Inland Shipping",
+"country": "Russia",
+"site": "https://gumrf.ru",
+"levels": [
+"Doctorate"
+],
+"courses": 5
+},
+{
+"id": "09762e49-35ab-48ef-9c0e-5a7ed977bae2",
+"name": "Admiral Nevelskoy Maritime State University",
+"country": "Russia",
+"site": "https://msun.ru",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 2
+},
+{
+"id": "a343d3ea-4512-4c67-ba11-8b6d046fc426",
+"name": "Admiral Ushakov State Maritime University",
+"country": "Russia",
+"site": "http://www.aumsu.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 58
+},
+{
+"id": "8b7594b5-b0b8-4474-93c5-17b79ba74208",
+"name": "Adyghe State University",
+"country": "Russia",
+"site": "http://www.adygnet.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 29
+},
+{
+"id": "ae5d7e14-fff2-4d3d-ab1a-b300017b36e9",
+"name": "Agrarian State University of Northern Zauralye",
+"country": "Russia",
+"site": "http://www.tsaa.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 64
+},
+{
+"id": "ac9414f6-040a-42c7-8475-9056ae297b82",
+"name": "Altai State Agricultural University",
+"country": "Russia",
+"site": "https://asau.ru",
+"levels": [
+"Doctorate"
+],
+"courses": 2
+},
+{
+"id": "3c70da62-d356-48ff-8599-589046d02d5d",
+"name": "Angarsk State Technical Academy",
+"country": "Russia",
+"site": "https://angtu.ru",
+"levels": [
+"Doctorate"
+],
+"courses": 1
+},
+{
+"id": "98af1a90-5167-4bb8-8b09-aac343684ff1",
+"name": "Arctic State Institute of Arts and Culture",
+"country": "Russia",
+"site": "https://agiki.ru/",
+"levels": [
+"Doctorate"
+],
+"courses": 7
+},
+{
+"id": "88ea7e0e-b861-431c-b6a5-1116433e3737",
+"name": "Arhangelsk State Technical University",
+"country": "Russia",
+"site": "http://www.agtu.ru/",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 31
+},
+{
+"id": "13ea68e8-f071-4156-9acf-0ed88f3481f2",
+"name": "Arkhangelsk State Technical University",
+"country": "Russia",
+"site": "https://narfu.ru/agtu/www.agtu.ru",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 31
+},
+{
+"id": "8b8ea67f-0bea-4c1b-a39a-6f6efd0e92d8",
+"name": "Astrakhan State Conservatory",
+"country": "Russia",
+"site": "https://astracons.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 52
+},
+{
+"id": "e8f7d08c-5213-443f-92ac-cd50ac27d0dd",
+"name": "Astrakhan Tatischev State University",
+"country": "Russia",
+"site": "https://asu-edu.ru",
+"levels": [
+"Bachelor",
+"Doctorate"
+],
+"courses": 42
+},
+{
+"id": "2b876d42-c8d2-4074-b19d-6dd63e531b18",
+"name": "Baikal State University",
+"country": "Russia",
+"site": "https://bgu.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 20
+},
+{
+"id": "e5d0f828-144b-45c3-84c8-d6955e634dd4",
+"name": "Baltic State Technical University Voenmeh",
+"country": "Russia",
+"site": "https://voenmeh.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 200
+},
+{
+"id": "a6b1546e-2da7-4521-a942-72760b25cf01",
+"name": "Bashkir Academy of Public Administration and Management under the Head of the Republic of Bashkortostan",
+"country": "Russia",
+"site": "http://www.bagsurb.ru/",
+"levels": [
+"Doctorate"
+],
+"courses": 2
+},
+{
+"id": "8a488a6d-56ec-4c87-991b-43e7123b131c",
+"name": "Bashkir State Medical University",
+"country": "Russia",
+"site": "http://bashgmu.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 29
+},
+{
+"id": "180ad30d-4df1-45e6-93eb-4b85bf6d0ea5",
+"name": "Belgorod National Research University",
+"country": "Russia",
+"site": "http://www.bsu.edu.ru/en/",
+"levels": [
+"Bachelor"
+],
+"courses": 1
+},
+{
+"id": "8f399559-1cf1-434d-812b-b92a6e4347e9",
+"name": "Belgorod State University of Arts and Culture",
+"country": "Russia",
+"site": "http://en.bgiik.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 24
+},
+{
+"id": "72fccfaf-97fe-4942-a509-0f5bdf3608c1",
+"name": "Birsk State Pedagogical Institute",
+"country": "Russia",
+"site": "https://www.birsk.ru/node/1002",
+"levels": [
+"Bachelor",
+"Master"
+],
+"courses": 12
+},
+{
+"id": "8355bdfc-3ee9-4117-aa0e-c6ed66ff5e43",
+"name": "Blagoveschensk State Pedagogical University",
+"country": "Russia",
+"site": "https://bgpu.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 75
+},
+{
+"id": "c7354d2f-538d-461e-881d-7ecdce14e56a",
+"name": "Bolgar Islamic Academy",
+"country": "Russia",
+"site": "https://bolgar.academy",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 11
+},
+{
+"id": "331e10ae-5d1e-47e8-88db-f5e92819e143",
+"name": "British Higher School of Art and Design",
+"country": "Russia",
+"site": "https://britishdesign.ru",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 357
+},
+{
+"id": "b75eed7d-8dee-476d-80ed-688c616da933",
+"name": "Bryansk State University",
+"country": "Russia",
+"site": "http://brgu.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 75
+},
+{
+"id": "aa87acbc-d4d1-4413-992d-aa593184a4a4",
+"name": "Buryat State Academy of Agriculture",
+"country": "Russia",
+"site": "http://bgsha.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 70
+},
+{
+"id": "9737788d-e518-4e63-a45c-781b2367d794",
+"name": "Buryat State University",
+"country": "Russia",
+"site": "http://www.bsu.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 5
+},
+{
+"id": "bac0b153-3a68-42e4-9c2e-f0bc6fdb514f",
+"name": "Chechen State University",
+"country": "Russia",
+"site": "https://chesu.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 16
+},
+{
+"id": "ed5c13c9-d783-4c2f-b6c9-621ef75f3b00",
+"name": "Chuvash State Pedagogical University",
+"country": "Russia",
+"site": "http://www.chgpu.edu.ru/",
+"levels": [
+"Doctorate"
+],
+"courses": 2
+},
+{
+"id": "04aff0b2-7c67-422b-ab9b-ec630c925e47",
+"name": "Dagestan State Medical University",
+"country": "Russia",
+"site": "https://www.dgmu.ru/",
+"levels": [
+"Specialist"
+],
+"courses": 2
+},
+{
+"id": "af4fadd3-48d5-4573-903b-c957e1c1c14b",
+"name": "Dagestan State University",
+"country": "Russia",
+"site": "https://dgu.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 4
+},
+{
+"id": "29d13525-dcd0-4f54-af64-6e5f157b0297",
+"name": "Don State Technical University",
+"country": "Russia",
+"site": "https://donstu.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 54
+},
+{
+"id": "4a124082-ab47-4a02-8cbb-7db4b5cc08dc",
+"name": "East European Institute of Psychoanalysis",
+"country": "Russia",
+"site": "http://eeip.ru/",
+"levels": [
+"Bachelor",
+"Master",
+"Specialist"
+],
+"courses": 76
+},
+{
+"id": "217714e3-81c9-4b02-adbe-324bd4875161",
+"name": "Ekaterinburg State Theatre Institute",
+"country": "Russia",
+"site": "http://www.egti.ru/",
+"levels": [
+"Bachelor",
+"Master",
+"Specialist"
+],
+"courses": 57
+},
+{
+"id": "17921755-9315-4afa-b16f-ea905efa4f0e",
+"name": "European University at Saint Petersburg",
+"country": "Russia",
+"site": "https://eusp.org",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 62
+},
+{
+"id": "e87a1929-4612-41b4-8c4a-c8102ca41f0e",
+"name": "Far Eastern Federal University",
+"country": "Russia",
+"site": "https://www.dvfu.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 24
+},
+{
+"id": "17aaa66e-ce41-4d86-9923-9a94bb4915bb",
+"name": "Far Eastern State Agrarian University",
+"country": "Russia",
+"site": "https://dalgau.ru",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 50
+},
+{
+"id": "db5baad1-9e77-4f56-b555-cf78f1e8f655",
+"name": "Far Eastern State Medical University",
+"country": "Russia",
+"site": "http://www.fesmu.ru/",
+"levels": [
+"Doctorate"
+],
+"courses": 8
+},
+{
+"id": "79aa57ee-1785-44b5-978b-96326b1d84c4",
+"name": "Far Eastern State Technical Fisheries University",
+"country": "Russia",
+"site": "http://dalrybvtuz.ru/",
+"levels": [
+"Bachelor",
+"Master",
+"Specialist"
+],
+"courses": 3
+},
+{
+"id": "665d7561-3d69-4dbc-bded-a0c1c21fd1c5",
+"name": "Fedorovsky Polar State University",
+"country": "Russia",
+"site": "https://polaruniversity.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 10
+},
+{
+"id": "6752e028-e14c-4620-b62b-31951f7025e5",
+"name": "Kazan Federal University",
+"country": "Russia",
+"site": "https://kpfu.ru",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 7
+},
+{
+"id": "548a0a8e-bd60-4dd6-985e-d1d43d6b3073",
+"name": "National Research Nuclear University MEPhI",
+"country": "Russia",
+"site": "https://eng.mephi.ru/",
+"levels": [
+"Bachelor"
+],
+"courses": 15
+},
+{
+"id": "f06f2b62-3ec7-44dc-952e-4c0a006ddd96",
+"name": "National University of Science and Technology",
+"country": "Russia",
+"site": "https://en.misis.ru/",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "a02c1f65-fe0d-4311-a0da-62c123404400",
+"name": "Peter the Great St. Petersburg Polytechnic University",
+"country": "Russia",
+"site": "https://www.spbstu.ru/",
+"levels": [
+"Bachelor",
+"Certificate",
+"Doctorate",
+"Master"
+],
+"courses": 28
+},
+{
+"id": "a15a8d2d-295f-42b1-a6a8-1c863283b07e",
+"name": "Plekhanov Russian University of Economics",
+"country": "Russia",
+"site": "https://www.rea.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 78
+},
+{
+"id": "3d3e22a3-4b6b-4098-b24f-88410f0f6e2d",
+"name": "Russian Presidential Academy of National Economy and Public Administration",
+"country": "Russia",
+"site": "https://www.ranepa.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 199
+},
+{
+"id": "7e8bcf9a-728a-42ff-be8d-bffb2eb9c89a",
+"name": "Sechenov University",
+"country": "Russia",
+"site": "https://www.sechenov.ru/",
+"levels": [
+"Master"
+],
+"courses": 2
+},
+{
+"id": "1e7ac9a5-1824-4738-a641-2529d8641e6d",
+"name": "South Ural State University",
+"country": "Russia",
+"site": "https://www.susu.ru",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Specialist"
+],
+"courses": 35
+},
+{
+"id": "64a0f6a1-062f-4878-97cc-057bdeefc46e",
+"name": "University of Tyumen",
+"country": "Russia",
+"site": "https://www.utmn.ru/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 30
+},
+{
+"id": "fec80d03-5380-41e6-81e4-464f0353bea2",
+"name": "AA School of Architecture",
+"country": "United Kingdom",
+"site": "https://www.aaschool.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 36
+},
+{
+"id": "3217f87d-1b2b-4619-8ae9-a602fe9272e2",
+"name": "ACM Guildford Limited",
+"country": "United Kingdom",
+"site": "https://www.acm.ac.uk/campus/",
+"levels": [
+"Graduate Certificate",
+"Master",
+"Not classified"
+],
+"courses": 12
+},
+{
+"id": "03f3762c-a12e-4396-b0f4-b9d943400e97",
+"name": "AECC University College",
+"country": "United Kingdom",
+"site": "https://www.hsu.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 10
+},
+{
+"id": "eb0d18c5-2975-492d-b50d-4e1acd9343d0",
+"name": "Abertay University",
+"country": "United Kingdom",
+"site": "http://www.abertay.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "34ddb75a-fb01-4b8d-ac57-998eee272d19",
+"name": "Aberystwyth University",
+"country": "United Kingdom",
+"site": "http://www.aber.ac.uk/",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 9
+},
+{
+"id": "07fcfea3-2983-48dc-8fdc-ba61a63280b5",
+"name": "Access Creative College",
+"country": "United Kingdom",
+"site": "https://www.accesscreative.ac.uk",
+"levels": [
+"Not classified"
+],
+"courses": 3
+},
+{
+"id": "57c8fd30-152d-4dbf-8277-74ce025772df",
+"name": "All Nations Christian College",
+"country": "United Kingdom",
+"site": "https://www.allnations.ac.uk/",
+"levels": [
+"Graduate Certificate"
+],
+"courses": 1
+},
+{
+"id": "29ca1547-c2f5-4c16-80f5-835627f053e6",
+"name": "American University in London",
+"country": "United Kingdom",
+"site": "http://www.aul.edu/",
+"levels": [
+"Bachelor"
+],
+"courses": 2
+},
+{
+"id": "64ee7412-b677-4746-a0b8-84093e8406e5",
+"name": "Aquinas College",
+"country": "United Kingdom",
+"site": "https://www.aquinas.ac.uk",
+"levels": [
+"Diploma"
+],
+"courses": 19
+},
+{
+"id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+"name": "BIMM University Limited",
+"country": "United Kingdom",
+"site": "https://www.bimm.co.uk/",
+"levels": [
+"Certificate",
+"Not classified"
+],
+"courses": 17
+},
+{
+"id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+"name": "BPP University",
+"country": "United Kingdom",
+"site": "https://www.bpp.com/",
+"levels": [
+"Graduate Certificate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 27
+},
+{
+"id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+"name": "Balliol College",
+"country": "United Kingdom",
+"site": "http://www.balliol.ox.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 25
+},
+{
+"id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+"name": "Bangor University",
+"country": "United Kingdom",
+"site": "http://www.bangor.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Not classified"
+],
+"courses": 19
+},
+{
+"id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+"name": "Barking and Dagenham College",
+"country": "United Kingdom",
+"site": "http://www.barkingdagenhamcollege.ac.uk/",
+"levels": [
+"Certificate"
+],
+"courses": 5
+},
+{
+"id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+"name": "Barnfield College",
+"country": "United Kingdom",
+"site": "http://www.barnfield.ac.uk/",
+"levels": [
+"Not classified"
+],
+"courses": 6
+},
+{
+"id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+"name": "Bath Spa University",
+"country": "United Kingdom",
+"site": "http://www.bathspa.ac.uk/",
+"levels": [
+"Certificate",
+"Master"
+],
+"courses": 6
+},
+{
+"id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+"name": "Bedford College",
+"country": "United Kingdom",
+"site": "https://bedfordcollegegroup.ac.uk/colleges-and-campuses/bedford-college/",
+"levels": [
+"Certificate"
+],
+"courses": 5
+},
+{
+"id": "7b3b7f91-93fc-4e41-b9a4-553f97d73fd0",
+"name": "Belfast Metropolitan College",
+"country": "United Kingdom",
+"site": "https://www.belfastmet.ac.uk",
+"levels": [
+"Not classified"
+],
+"courses": 4
+},
+{
+"id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+"name": "Bermuda College",
+"country": "United Kingdom",
+"site": "https://www.college.bm/",
+"levels": [
+"Associate Degree",
+"Certificate",
+"Diploma"
+],
+"courses": 114
+},
+{
+"id": "40464f0b-7964-4ad1-8399-1b4ebea55ed0",
+"name": "Bicton College",
+"country": "United Kingdom",
+"site": "http://www.bicton.ac.uk/",
+"levels": [
+"Diploma"
+],
+"courses": 1
+},
+{
+"id": "754a26dc-1280-43de-9669-80b4c6dd7d3b",
+"name": "Birkbeck, University of London",
+"country": "United Kingdom",
+"site": "http://www.bbk.ac.uk/",
+"levels": [
+"Certificate",
+"Not classified"
+],
+"courses": 4
+},
+{
+"id": "101de7bd-987d-424f-8b8f-9336463906ba",
+"name": "Birmingham Business School",
+"country": "United Kingdom",
+"site": "http://www.birmingham.ac.uk/schools/business/index.aspx",
+"levels": [
+"Not classified"
+],
+"courses": 4
+},
+{
+"id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+"name": "Birmingham City University",
+"country": "United Kingdom",
+"site": "http://www.bcu.ac.uk/",
+"levels": [
+"Bachelor",
+"Certificate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 13
+},
+{
+"id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+"name": "Bishop Auckland College",
+"country": "United Kingdom",
+"site": "https://bacoll.ac.uk/",
+"levels": [
+"Certificate",
+"Diploma"
+],
+"courses": 24
+},
+{
+"id": "0c0cb38a-984f-4bb5-8330-ba7f6309a9a7",
+"name": "Bishop Burton College",
+"country": "United Kingdom",
+"site": "https://www.bishopburton.ac.uk/",
+"levels": [
+"Certificate",
+"Graduate Certificate"
+],
+"courses": 2
+},
+{
+"id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+"name": "Bishop Grosseteste University",
+"country": "United Kingdom",
+"site": "http://www.bishopg.ac.uk/",
+"levels": [
+"Certificate",
+"Master"
+],
+"courses": 22
+},
+{
+"id": "f7297c7d-342e-4740-9841-4070b199b0b9",
+"name": "Blackburn College",
+"country": "United Kingdom",
+"site": "https://blackburn.ac.uk",
+"levels": [
+"Graduate Certificate"
+],
+"courses": 1
+},
+{
+"id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+"name": "Blackpool and The Fylde College",
+"country": "United Kingdom",
+"site": "https://www.blackpool.ac.uk",
+"levels": [
+"Certificate",
+"Diploma",
+"Not classified"
+],
+"courses": 7
+},
+{
+"id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+"name": "Bloomsbury Institute",
+"country": "United Kingdom",
+"site": "https://www.bil.ac.uk/",
+"levels": [
+"Master",
+"Not classified"
+],
+"courses": 7
+},
+{
+"id": "e126f201-0d05-4ad6-af05-5be996e76c28",
+"name": "Borders College",
+"country": "United Kingdom",
+"site": "https://www.borderscollege.ac.uk",
+"levels": [
+"Diploma"
+],
+"courses": 2
+},
+{
+"id": "680951b0-d993-4f06-af96-f2891e6745c5",
+"name": "Bournemouth and Poole College",
+"country": "United Kingdom",
+"site": "http://www.thecollege.co.uk/",
+"levels": [
+"Certificate"
+],
+"courses": 8
+},
+{
+"id": "339e6af3-750a-4599-8634-c7d614d75503",
+"name": "Bradford College, England",
+"country": "United Kingdom",
+"site": "https://www.bradfordcollege.ac.uk/",
+"levels": [
+"Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 12
+},
+{
+"id": "4eb83eed-a6c1-45d2-ae28-71b74934fa40",
+"name": "Bridgend College",
+"country": "United Kingdom",
+"site": "https://www.bridgend.ac.uk",
+"levels": [
+"Certificate",
+"Diploma"
+],
+"courses": 2
+},
+{
+"id": "89571106-1460-4b79-b143-bc3d2e39711d",
+"name": "Brighton and Sussex Medical School",
+"country": "United Kingdom",
+"site": "https://www.bsms.ac.uk/index.aspx",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "f0c0d2e5-a97f-45db-9dad-0eb330b5911e",
+"name": "Bristol Law School",
+"country": "United Kingdom",
+"site": "https://www.uwe.ac.uk/about/colleges-and-schools/business-and-law/bristol-law-school",
+"levels": [
+"Certificate",
+"Not classified"
+],
+"courses": 4
+},
+{
+"id": "031f1e79-6b1f-4b73-90e7-b97952a6b794",
+"name": "British College of Osteopathic Medicine",
+"country": "United Kingdom",
+"site": "http://www.bcom.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 3
+},
+{
+"id": "17feca37-b78d-469f-abf9-7d92d98186ae",
+"name": "Canterbury Christ Church University",
+"country": "United Kingdom",
+"site": "http://www.canterbury.ac.uk/",
+"levels": [
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 15
+},
+{
+"id": "06d2c30d-773f-4ccd-92db-d5fe631291dc",
+"name": "Coventry University",
+"country": "United Kingdom",
+"site": "http://www.coventry.ac.uk/",
+"levels": [
+"Doctorate",
+"Graduate Certificate",
+"Master",
+"Not classified"
+],
+"courses": 37
+},
+{
+"id": "a2596852-9a31-4c46-9ca0-9af6a53f2c08",
+"name": "De Montfort University",
+"country": "United Kingdom",
+"site": "http://www.dmu.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 22
+},
+{
+"id": "c7875d33-38a5-4555-83fd-40dfc8f0cdd7",
+"name": "Goldsmiths, University of London",
+"country": "United Kingdom",
+"site": "http://www.gold.ac.uk",
+"levels": [
+"Not classified"
+],
+"courses": 28
+},
+{
+"id": "eb913fbd-525a-4608-896c-dc366ef48255",
+"name": "Heriot-Watt University",
+"country": "United Kingdom",
+"site": "https://www.hw.ac.uk/",
+"levels": [
+"Bachelor"
+],
+"courses": 1
+},
+{
+"id": "fd70429e-73dd-44d1-84ca-9ac0bb882843",
+"name": "Imperial College London",
+"country": "United Kingdom",
+"site": "https://www.imperial.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 19
+},
+{
+"id": "9ee9b2ef-e8ea-496c-aea2-843d6f689267",
+"name": "Keele University",
+"country": "United Kingdom",
+"site": "http://www.keele.ac.uk/",
+"levels": [
+"Diploma",
+"Graduate Certificate",
+"Graduate Diploma"
+],
+"courses": 3
+},
+{
+"id": "68383928-82c0-4057-b7f7-31c7f21effac",
+"name": "King's College London",
+"country": "United Kingdom",
+"site": "http://www.kcl.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 2
+},
+{
+"id": "14c368ae-23d2-48d2-8edc-7035b4631675",
+"name": "Liverpool John Moores University",
+"country": "United Kingdom",
+"site": "http://www.ljmu.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Master",
+"Not classified"
+],
+"courses": 16
+},
+{
+"id": "38de59e3-c835-4988-878a-7ee2c43c9021",
+"name": "London Metropolitan University",
+"country": "United Kingdom",
+"site": "http://www.londonmet.ac.uk/",
+"levels": [
+"Doctorate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 20
+},
+{
+"id": "98d1530f-1f0a-488f-abd0-da2125983dc4",
+"name": "London School of Economics and Political Science",
+"country": "United Kingdom",
+"site": "http://www.lse.ac.uk",
+"levels": [
+"Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 11
+},
+{
+"id": "1958a43c-8f5e-49e7-a1ac-4fd2000dbd29",
+"name": "Loughborough University",
+"country": "United Kingdom",
+"site": "http://www.lboro.ac.uk/",
+"levels": [
+"Bachelor",
+"Diploma"
+],
+"courses": 108
+},
+{
+"id": "94052fc3-a9a8-4d17-8214-544de07f4c9e",
+"name": "Manchester Metropolitan University",
+"country": "United Kingdom",
+"site": "https://www2.mmu.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 12
+},
+{
+"id": "105d1241-d6ad-4b15-b0f1-b4b3e729ece3",
+"name": "Middlesex University",
+"country": "United Kingdom",
+"site": "http://www.mdx.ac.uk/",
+"levels": [
+"Diploma",
+"Doctorate",
+"Graduate Certificate",
+"Master",
+"Not classified"
+],
+"courses": 24
+},
+{
+"id": "20d2dffc-a7ad-43a4-91ce-c2d40b55d0da",
+"name": "Oxford Brookes University",
+"country": "United Kingdom",
+"site": "http://www.brookes.ac.uk",
+"levels": [
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 10
+},
+{
+"id": "a1ce9cf3-a94a-4951-9ae6-a1ff343d4878",
+"name": "Queen Mary University of London",
+"country": "United Kingdom",
+"site": "http://www.qmul.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 4
+},
+{
+"id": "7f4012bc-058d-48b0-baa6-8e777d760401",
+"name": "Royal Holloway, University of London",
+"country": "United Kingdom",
+"site": "http://www.rhul.ac.uk/",
+"levels": [
+"Bachelor",
+"Not classified"
+],
+"courses": 2
+},
+{
+"id": "ad7f29ab-2b71-45bb-b72e-a26c89e1a317",
+"name": "SOAS, University of London",
+"country": "United Kingdom",
+"site": "http://www.soas.ac.uk/",
+"levels": [
+"Graduate Diploma"
+],
+"courses": 6
+},
+{
+"id": "48b3dcfd-2d05-49b3-9320-e7fcb6a6da87",
+"name": "Sheffield Hallam University",
+"country": "United Kingdom",
+"site": "http://www.shu.ac.uk/",
+"levels": [
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 25
+},
+{
+"id": "047b2945-78e1-4da4-a391-73b9906c7a18",
+"name": "Swansea University",
+"country": "United Kingdom",
+"site": "http://www.swan.ac.uk/",
+"levels": [
+"Doctorate"
+],
+"courses": 3
+},
+{
+"id": "0ae5d731-5439-4792-aacc-907865dd96a8",
+"name": "The Robert Gordon University",
+"country": "United Kingdom",
+"site": "http://www.rgu.ac.uk/",
+"levels": [
+"Doctorate",
+"Graduate Certificate",
+"Master"
+],
+"courses": 15
+},
+{
+"id": "d3744042-1aba-45ca-a1b9-18f94c7ba3db",
+"name": "The University of Bath",
+"country": "United Kingdom",
+"site": "http://www.bath.ac.uk/",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 23
+},
+{
+"id": "15fabdbb-b08b-4194-ba23-514a51cad0e8",
+"name": "The University of Bradford",
+"country": "United Kingdom",
+"site": "http://www.brad.ac.uk/",
+"levels": [
+"Certificate",
+"Master"
+],
+"courses": 30
+},
+{
+"id": "936c5517-f0c8-4bcc-a98e-29c09c5544ad",
+"name": "The University of Brighton",
+"country": "United Kingdom",
+"site": "http://www.brighton.ac.uk/index.aspx",
+"levels": [
+"Diploma",
+"Not classified"
+],
+"courses": 5
+},
+{
+"id": "68514033-6562-4ef3-ab39-fcec5828efa7",
+"name": "The University of Bristol",
+"country": "United Kingdom",
+"site": "http://www.bristol.ac.uk/",
+"levels": [
+"Certificate"
+],
+"courses": 4
+},
+{
+"id": "fe22ff8b-72de-4622-a356-bec02c4f7853",
+"name": "The University of Cambridge",
+"country": "United Kingdom",
+"site": "http://www.cam.ac.uk/",
+"levels": [
+"Bachelor",
+"Certificate",
+"Diploma",
+"Doctorate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 232
+},
+{
+"id": "b98c97f1-d04b-40a9-b7b5-ce7357515e6d",
+"name": "The University of Exeter",
+"country": "United Kingdom",
+"site": "http://www.exeter.ac.uk/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 37
+},
+{
+"id": "c1411996-226d-4347-910e-2948da14bf36",
+"name": "The University of Glasgow",
+"country": "United Kingdom",
+"site": "http://www.gla.ac.uk/",
+"levels": [
+"Bachelor",
+"Diploma",
+"Master"
+],
+"courses": 25
+},
+{
+"id": "c387b31f-6c7f-4394-aeeb-0223cfd75624",
+"name": "The University of Huddersfield",
+"country": "United Kingdom",
+"site": "http://www.hud.ac.uk/",
+"levels": [
+"Doctorate"
+],
+"courses": 6
+},
+{
+"id": "9d494887-08b0-4de5-8b76-d46d92a47402",
+"name": "The University of Lancaster",
+"country": "United Kingdom",
+"site": "http://www.lancaster.ac.uk/",
+"levels": [
+"Certificate"
+],
+"courses": 2
+},
+{
+"id": "872f2a62-1e1b-44cb-9524-5206c86b64c3",
+"name": "The University of Leeds",
+"country": "United Kingdom",
+"site": "http://www.leeds.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 1
+},
+{
+"id": "52943447-9a8b-4431-a7a0-6c1a11c3a453",
+"name": "The University of Lincoln",
+"country": "United Kingdom",
+"site": "http://www.lincoln.ac.uk",
+"levels": [
+"Doctorate",
+"Master"
+],
+"courses": 3
+},
+{
+"id": "bed6a16a-1816-4149-b702-48b783a8eaa5",
+"name": "The University of Liverpool",
+"country": "United Kingdom",
+"site": "https://www.liverpool.ac.uk/",
+"levels": [
+"Certificate",
+"Doctorate",
+"Master",
+"Not classified"
+],
+"courses": 67
+},
+{
+"id": "e15fbdcc-9248-4f57-a022-262e7b00ab42",
+"name": "The University of Manchester",
+"country": "United Kingdom",
+"site": "http://www.manchester.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Graduate Diploma"
+],
+"courses": 2
+},
+{
+"id": "6b9745aa-dd35-49b8-8699-6c347afcdb47",
+"name": "The University of Northampton",
+"country": "United Kingdom",
+"site": "http://www.northampton.ac.uk/",
+"levels": [
+"Doctorate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 39
+},
+{
+"id": "ca96a0e8-ea44-4b26-9ac7-aedbe26c73c4",
+"name": "The University of Portsmouth",
+"country": "United Kingdom",
+"site": "http://www.port.ac.uk/",
+"levels": [
+"Certificate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 6
+},
+{
+"id": "7797c227-6556-4903-ad85-8093740bee50",
+"name": "The University of Salford",
+"country": "United Kingdom",
+"site": "http://www.salford.ac.uk/",
+"levels": [
+"Master",
+"Not classified"
+],
+"courses": 16
+},
+{
+"id": "72e164a9-28dd-4f40-bf3b-44ad0061b0e9",
+"name": "The University of Sheffield",
+"country": "United Kingdom",
+"site": "https://www.sheffield.ac.uk/",
+"levels": [
+"Doctorate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 10
+},
+{
+"id": "6a340fe3-02f4-4019-90ab-2490dc8f8e02",
+"name": "The University of Southampton",
+"country": "United Kingdom",
+"site": "http://www.soton.ac.uk/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 51
+},
+{
+"id": "d57a7c54-4de8-470f-b42c-62d855fdbc6f",
+"name": "The University of St Andrews",
+"country": "United Kingdom",
+"site": "http://www.st-andrews.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 4
+},
+{
+"id": "af01f172-13c2-4b08-b819-bd6374be2868",
+"name": "The University of Stirling",
+"country": "United Kingdom",
+"site": "https://www.stir.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 6
+},
+{
+"id": "a923a29b-c9ee-43c8-b040-acec8fad9715",
+"name": "The University of Strathclyde",
+"country": "United Kingdom",
+"site": "http://www.strath.ac.uk/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Master"
+],
+"courses": 319
+},
+{
+"id": "e037fe3e-5b55-4a06-a622-9385009f853f",
+"name": "The University of Surrey",
+"country": "United Kingdom",
+"site": "https://www.surrey.ac.uk/",
+"levels": [
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 22
+},
+{
+"id": "db656ac0-56ae-4e5d-8f33-c68e34d3582a",
+"name": "The University of Sussex",
+"country": "United Kingdom",
+"site": "http://www.sussex.ac.uk/",
+"levels": [
+"Master",
+"Not classified"
+],
+"courses": 24
+},
+{
+"id": "858d3486-35b8-4da8-884b-80af6af37095",
+"name": "The University of Warwick",
+"country": "United Kingdom",
+"site": "https://warwick.ac.uk/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 163
+},
+{
+"id": "2e71b816-30dd-4c66-9296-c7845e77a7bc",
+"name": "The University of Westminster",
+"country": "United Kingdom",
+"site": "http://www.westminster.ac.uk/",
+"levels": [
+"Master"
+],
+"courses": 4
+},
+{
+"id": "879c9c7b-8b4d-4831-a982-6f4f6193b5b8",
+"name": "The University of Wolverhampton",
+"country": "United Kingdom",
+"site": "http://www.wlv.ac.uk/",
+"levels": [
+"Bachelor",
+"Master",
+"Not classified"
+],
+"courses": 10
+},
+{
+"id": "36fbc00b-1d4e-4dbb-a331-e7ff55cf8280",
+"name": "The University of York",
+"country": "United Kingdom",
+"site": "http://www.york.ac.uk/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master",
+"Not classified"
+],
+"courses": 122
+},
+{
+"id": "99bdb99f-0b29-4102-8526-6d317fe65647",
+"name": "University of Birmingham",
+"country": "United Kingdom",
+"site": "https://www.birmingham.ac.uk/index.aspx",
+"levels": [
+"Not classified"
+],
+"courses": 3
+},
+{
+"id": "50aab871-5161-4ee5-964c-2830694a3db6",
+"name": "University of Derby",
+"country": "United Kingdom",
+"site": "http://www.derby.ac.uk/",
+"levels": [
+"Bachelor",
+"Doctorate",
+"Graduate Certificate",
+"Graduate Diploma",
+"Master"
+],
+"courses": 14
+},
+{
+"id": "dbc967c5-f4eb-46b8-8c5a-01df651a9d57",
+"name": "University of East Anglia",
+"country": "United Kingdom",
+"site": "http://www.uea.ac.uk/",
+"levels": [
+"Certificate",
+"Diploma",
+"Master",
+"Not classified"
+],
+"courses": 21
+},
+{
+"id": "353c40a7-24c2-4f5f-b9da-04283826a51b",
+"name": "University of East London",
+"country": "United Kingdom",
+"site": "http://www.uel.ac.uk/",
+"levels": [
+"Master",
+"Not classified"
+],
+"courses": 41
+},
+{
+"id": "4743e037-5aad-42d6-9774-2ded1639d997",
+"name": "University of Nottingham",
+"country": "United Kingdom",
+"site": "http://www.nottingham.ac.uk/",
+"levels": [
+"Graduate Certificate",
+"Master"
+],
+"courses": 11
+},
+{
+"id": "8639419e-5573-4bde-946d-f9f961c05215",
+"name": "University of Plymouth",
+"country": "United Kingdom",
+"site": "http://www.plymouth.ac.uk/",
+"levels": [
+"Bachelor",
+"Certificate",
+"Master"
+],
+"courses": 9
+},
+{
+"id": "813d5756-0002-4191-95d4-0717ef791f43",
+"name": "University of South Wales",
+"country": "United Kingdom",
+"site": "http://www.southwales.ac.uk",
+"levels": [
+"Master"
+],
+"courses": 13
+}
+]
