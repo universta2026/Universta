@@ -37,7 +37,7 @@ export default async function VisaHubView({ countries, hub }: { countries: Count
           {popular.length > 0 && (
             <div className="mt-8">
               <h3 className="t-h3 mb-4">Popular destinations</h3>
-              <PopularCountries countries={popular.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: href(c) }))} />
+              <PopularCountries destinations countries={popular.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: href(c) }))} />
             </div>
           )}
         </>
@@ -48,7 +48,7 @@ export default async function VisaHubView({ countries, hub }: { countries: Count
       tab: "By continent",
       title: "Student visa guides by continent",
       intro: "Open a continent to see its countries.",
-      children: <ContinentCards continents={continents} panelTitle="Student visa guides for countries in {continent}" />,
+      children: <ContinentCards destinations continents={continents} panelTitle="Student visa guides for countries in {continent}" />,
     },
     {
       id: "how",

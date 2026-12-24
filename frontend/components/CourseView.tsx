@@ -13,6 +13,7 @@ import { documentRows } from "@/lib/course-documents";
 import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight, withLeadOptions } from "@/components/ui";
 import UniversityWebsiteLink from "@/components/UniversityWebsiteLink";
 import { toPoints } from "@/lib/points";
+import VisaSummary from "@/components/VisaSummary";
 import { getCourse, getCourses, getCountrySections, getStudyLevels, getSubjects, type CountrySections, type CourseDetail, type SectionItem } from "@/lib/api";
 import { withUtm } from "@/lib/utm";
 
@@ -392,7 +393,15 @@ export default async function CourseView({ id, country, university, level: pathL
             </p>
           )}
           <div className="mt-8">{countryBlock(`Applying in ${c.country_name}`, sections.applications, from)}</div>
-          <div className="mt-8">{countryBlock(`Student visa for ${c.country_name}`, sections.visa, from)}</div>
+          {c.country_slug && (
+            <div className="mt-8">
+              <VisaSummary
+                country={{ slug: c.country_slug, name: c.country_name, country_code: c.country_code }}
+                heading={`Student visa for ${c.country_name}`}
+                fallback={countryBlock(`Student visa for ${c.country_name}`, sections.visa, from)}
+              />
+            </div>
+          )}
         </>
       ),
     },

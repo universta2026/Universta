@@ -159,7 +159,7 @@ export default async function CountryUniversitiesView({ slug, mode, home: homeSl
         </>
       ),
     },
-    ...requirementBands(sections, country.slug, tl),
+    ...requirementBands(sections, country, home, tl),
     { id: "faq", title: tl("faq_title", "Frequently asked questions"), children: <Faq items={homeFaq(tl)} /> },
   ];
 

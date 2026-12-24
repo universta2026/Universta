@@ -6,7 +6,7 @@ import Ph from "@/components/Ph";
 import { WorldTile } from "@/components/PlaceTile";
 import SaveButton from "@/components/SaveButton";
 import { DetailHero, LeadBand, Note, SecHead, withHighlight } from "@/components/ui";
-import { getCountries, getStudyAbroadContent, getSubjects, text } from "@/lib/api";
+import { getCountries, getCourseTotal, getStudyAbroadContent, getSubjects, text } from "@/lib/api";
 import { continentSlug, groupByContinent, popularCountries } from "@/lib/continents";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 // /study-abroad : pick a continent or a country. Countries come from the countries table,
 // text from page_content (page_key = "study-abroad", section "index").
 export default async function StudyAbroadIndexPage() {
-  const [countries, subjects, content] = await Promise.all([getCountries(), getSubjects().catch(() => []), getStudyAbroadContent()]);
+  const [countries, subjects, content, coursesCount] = await Promise.all([getCountries(), getSubjects().catch(() => []), getStudyAbroadContent(), getCourseTotal({})]);
 
   const continents = groupByContinent(countries).map((g) => ({
     name: g.name,
@@ -50,7 +50,7 @@ export default async function StudyAbroadIndexPage() {
             // Sum of the published universities of every country listed on this page.
             value: countries.some((c) => typeof c.universities_count === "number") ? countries.reduce((n, c) => n + (c.universities_count ?? 0), 0).toLocaleString("en-US") : <Ph>NUMBER</Ph>,
           },
-          { icon: GraduationCap, label: text(content, "facts", "courses_label", "Courses"), value: <Ph>NUMBER</Ph> },
+          { icon: GraduationCap, label: text(content, "facts", "courses_label", "Courses"), value: coursesCount ? coursesCount.toLocaleString("en-US") : <Ph>NUMBER</Ph> },
           { icon: Award, label: text(content, "facts", "scholarships_label", "Scholarships"), value: <Ph>NUMBER</Ph> },
         ]}
       />
@@ -63,7 +63,7 @@ export default async function StudyAbroadIndexPage() {
               title={text(content, "index", "popular_title", "Popular study destinations")}
               intro={text(content, "index", "popular_intro", "") || undefined}
             />
-            <PopularCountries countries={popular} />
+            <PopularCountries countries={popular} destinations />
           </div>
         </section>
       )}
@@ -78,7 +78,7 @@ export default async function StudyAbroadIndexPage() {
           {continents.length === 0 ? (
             <Note>{text(content, "index", "empty_message", "No destinations are listed yet.")}</Note>
           ) : (
-            <ContinentCards continents={continents} panelTitle={text(content, "index", "panel_title", "Study in {continent}")} />
+            <ContinentCards destinations continents={continents} panelTitle={text(content, "index", "panel_title", "Study in {continent}")} />
           )}
         </div>
       </section>

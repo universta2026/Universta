@@ -66,7 +66,7 @@ export default function StudyAbroadContinentView({
         main={
           <>
             <Section id="countries" title={t("countries", "title", "Countries in {continent}")} intro={t("countries", "intro", "")}>
-              <PopularCountries countries={continent.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: `/study-abroad/${c.slug}` }))} />
+              <PopularCountries destinations countries={continent.countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code, href: `/study-abroad/${c.slug}` }))} />
             </Section>
 
             {overviewHtml && (

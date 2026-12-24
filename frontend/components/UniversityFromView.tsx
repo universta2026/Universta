@@ -110,7 +110,7 @@ export default async function UniversityFromView({ slug, home: homeSlug, focus: 
         </>
       ),
     },
-    ...requirementBands(sections, dest.slug, t),
+    ...requirementBands(sections, dest, home, t),
     { id: "faq", title: t("faq_title", "Frequently asked questions"), children: <Faq items={homeFaq(t)} /> },
   ];
 

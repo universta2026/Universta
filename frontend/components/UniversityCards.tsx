@@ -147,7 +147,7 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
           <dt>
             <BookOpen className="ico" aria-hidden /> Courses
           </dt>
-          <dd>{u.courses_total ? u.courses_total.toLocaleString("en-US") : "Not available"}</dd>
+          <dd>{u.courses_total ? <Link href={`${href}/courses`}>{u.courses_total.toLocaleString("en-US")}</Link> : "Not available"}</dd>
         </div>
         <div>
           <dt>
