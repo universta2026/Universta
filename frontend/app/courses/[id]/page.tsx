@@ -7,3 +7,4 @@ export const generateMetadata = async ({ params }: Props) => courseMetadata((awa
 export default async function Page({ params }: Props) {
   return <CourseView id={(await params).id} />;
 }
+
