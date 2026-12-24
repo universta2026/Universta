@@ -10,7 +10,7 @@ import { CtaStrip } from "@/components/CountryBlocks";
 import { HOME_COUNTRY_SLUG } from "@/components/site-config";
 import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/ui";
 import { getSubjects, type Country } from "@/lib/api";
-import type { VisaDoc, VisaGuide, VisaPair } from "@/lib/visa";
+import { inRupees, type VisaDoc, type VisaGuide, type VisaPair } from "@/lib/visa";
 
 // /visa/<country>  and  /visa/<country>/<home>: the same page frame, the second one personalised for a student
 // from <home> (where to apply, extra documents, amounts in the home currency, what officers check, other destinations).
@@ -50,7 +50,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
   const subjects = await getSubjects().catch(() => []);
   // Home currency written the way the student knows it: Indian rupees get the rupee sign (INR / Rs before a number become the sign).
   const inr = p.currency === "INR" || home?.slug === "india";
-  const rs = (x?: string) => (x && inr ? x.replace(/\b(?:INR|Rs)\.?\s*(?=\d)/gi, "₹") : x);
+  const rs = (x?: string) => inRupees(x, inr);
   const curLabel = inr ? "Indian rupees (₹)" : p.currency ?? "your currency";
   const homes = countries.filter((c) => c.slug !== country.slug);
 

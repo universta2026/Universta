@@ -120,7 +120,7 @@ export default async function InternationalCountryView({ slug, country, spec: sp
                 title={t("destinations", "title", "Countries open to students from {country}")}
                 intro={t("destinations", "intro", "Open a continent to see its countries.")}
               >
-                {continents.length === 0 ? <Note>No destinations are listed yet.</Note> : <ContinentCards continents={continents} panelTitle={text(content, "destinations", "panel_title", "Study abroad countries in {continent} you are eligible for")} />}
+                {continents.length === 0 ? <Note>No destinations are listed yet.</Note> : <ContinentCards destinations continents={continents} panelTitle={text(content, "destinations", "panel_title", "Study abroad countries in {continent} you are eligible for")} />}
                 <div className="mt-6">
                   <Note>{t("destinations", "disclaimer", "Entry rules change. Confirm with the university and the embassy before you apply.")}</Note>
                 </div>

@@ -1,6 +1,5 @@
 "use client";
 
-import { HotBadge } from "./ContinentCards";
 import FlagSelect from "./FlagSelect";
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { ArrowLeft, Search } from "lucide-react";
@@ -62,7 +61,6 @@ export default function HeroQuiz({
     >
       <Flag code={c.code} w={20} h={14} />
       {c.name}
-      {c.popular && !q && <HotBadge iconOnly />}
     </button>
   );
 

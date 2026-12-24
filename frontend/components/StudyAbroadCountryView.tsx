@@ -9,6 +9,7 @@ import HomeCountryPicker from "@/components/HomeCountryPicker";
 import RichText from "@/components/RichText";
 import SubNav from "@/components/SubNav";
 import { Band, LeadBand, DetailHero, Faq, NextStepsBand, withHighlight } from "@/components/ui";
+import VisaSummary from "@/components/VisaSummary";
 import type { Country, CountrySections, PageSections, SectionItem, Subject, UniversityCard } from "@/lib/api";
 import { UniversityListCard } from "@/components/UniversityCards";
 import { text } from "@/lib/api";
@@ -43,6 +44,8 @@ export default function StudyAbroadCountryView({
   subjects,
   sections,
   universities = [],
+  coursesCount,
+  hasVisaGuide,
   content,
 }: {
   country: Country;
@@ -50,6 +53,8 @@ export default function StudyAbroadCountryView({
   subjects: Subject[];
   sections: Partial<CountrySections>;
   universities?: UniversityCard[]; // first 6 universities of this country from the universities table
+  coursesCount: number | null; // published courses in this country; null = the API did not answer
+  hasVisaGuide: boolean; // the country has a visa guide: show the visa block even without older visa text
   content: PageSections;
 }) {
   const continent = groupByContinent(countries).find((g) => g.countries.some((c) => c.slug === country.slug));
@@ -57,7 +62,7 @@ export default function StudyAbroadCountryView({
   const t = (section: string, key: string, fallback: string) => fill(text(content, section, key, fallback), v);
 
   const lead = t("hero", "intro", "") || plainText(country.description);
-  const blocks = BLOCKS.filter((b) => (sections[b.id]?.length ?? 0) > 0 || (b.id === "universities" && universities.length > 0));
+  const blocks = BLOCKS.filter((b) => (sections[b.id]?.length ?? 0) > 0 || (b.id === "universities" && universities.length > 0) || (b.id === "visa" && hasVisaGuide));
 
   const faq = [1, 2, 3, 4, 5, 6]
     .map((n) => ({ q: t("faq", `q${n}`, ""), a: t("faq", `a${n}`, "") }))
@@ -87,6 +92,8 @@ export default function StudyAbroadCountryView({
                 <UniversityListCard key={u.id} u={u} />
               ))}
             </div>
+          ) : b.id === "visa" ? (
+            <VisaSummary country={country} fallback={<CountryItems items={sections.visa ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} />} />
           ) : (
             <CountryItems items={sections[b.id] ?? []} sponsored={t("labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} />
           )}
@@ -176,7 +183,7 @@ export default function StudyAbroadCountryView({
             label: t("facts", "universities_label", "Universities"),
             value: typeof country.universities_count === "number" ? country.universities_count.toLocaleString("en-US") : <Ph>NUMBER</Ph>,
           },
-          { icon: GraduationCap, label: t("facts", "courses_label", "Courses"), value: <Ph>NUMBER</Ph> },
+          { icon: GraduationCap, label: t("facts", "courses_label", "Courses"), value: coursesCount === null ? <Ph>NUMBER</Ph> : coursesCount > 0 ? coursesCount.toLocaleString("en-US") : "-" },
           { icon: Award, label: t("facts", "scholarships_label", "Scholarships"), value: <Ph>NUMBER</Ph> },
         ]}
       />

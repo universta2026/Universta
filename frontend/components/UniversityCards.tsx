@@ -142,14 +142,14 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
         {realType(u.ownership) && <span className="tag tag-blue">{realType(u.ownership)}</span>}
       </div>
 
-      {/* Not in the dataset yet: placeholders until course and scholarship data are added (see DUMMY_DATA_LOG.md). */}
+      {/* Courses: the live count, "-" when none are loaded for this university. Scholarships: no data yet (see DUMMY_DATA_LOG.md). */}
       <dl className="uni-stats">
         <div>
           <dt>
             <BookOpen className="ico" aria-hidden /> Courses
           </dt>
           <dd>
-            <Ph>N</Ph>
+            {typeof u.courses_count === "number" ? u.courses_count > 0 ? <Link href={`${href}/courses`}>{u.courses_count.toLocaleString("en-US")}</Link> : "-" : <Ph>N</Ph>}
           </dd>
         </div>
         <div>

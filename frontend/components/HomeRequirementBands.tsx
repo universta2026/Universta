@@ -1,7 +1,8 @@
 import CountryItems from "@/components/CountryItems";
 import type { BandItem } from "@/components/SectionBands";
 import { Note } from "@/components/ui";
-import type { CountrySections } from "@/lib/api";
+import VisaSummary from "@/components/VisaSummary";
+import type { Country, CountrySections } from "@/lib/api";
 
 // What a student from <home> needs for the destination country, in the order a student asks it: the destination's own
 // country_sections blocks. Used by the university pages and /study-abroad/<country>/universities/international-students/<home>.
@@ -24,19 +25,20 @@ export const homeFaq = (t: (key: string, fallback: string) => string) => [
 
 export const requirementNav = BLOCKS.map((b) => ({ id: b.id as string, label: b.nav }));
 
-export function requirementBands(sections: Partial<CountrySections>, countrySlug: string, t: (key: string, fallback: string) => string): BandItem[] {
+export function requirementBands(sections: Partial<CountrySections>, country: Country, home: Country, t: (key: string, fallback: string) => string): BandItem[] {
   return BLOCKS.map((b) => {
     const list = sections[b.id] ?? [];
+    const children =
+      list.length === 0 ? (
+        <Note>{t("empty", "Nothing listed here yet for {country}. Talk to an expert and we will find the latest details for you.")}</Note>
+      ) : (
+        <CountryItems items={list} sponsored="Sponsored" from={country.slug} asTable={b.id === "costs"} />
+      );
     return {
       id: b.id as string,
       title: t(`${b.id}_title`, b.title),
       intro: t(`${b.id}_intro`, "") || undefined,
-      children:
-        list.length === 0 ? (
-          <Note>{t("empty", "Nothing listed here yet for {country}. Talk to an expert and we will find the latest details for you.")}</Note>
-        ) : (
-          <CountryItems items={list} sponsored="Sponsored" from={countrySlug} asTable={b.id === "costs"} />
-        ),
+      children: b.id === "visa" ? <VisaSummary country={country} home={home} fallback={children} /> : children,
     };
   });
 }

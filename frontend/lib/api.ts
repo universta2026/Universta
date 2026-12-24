@@ -353,6 +353,7 @@ export type UniversityCard = {
   qs_rank: string | null; // "4" or a band such as "801-850", "1401+"; null = not in the QS ranking
   qs_year: number | null;
   website: string | null;
+  courses_count?: number | null; // published courses; lists only, absent on older API versions
 };
 
 export type University = UniversityCard & {

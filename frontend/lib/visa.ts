@@ -5,6 +5,13 @@
 // getVisaPair are in lib/api.ts and re-exported here, so the pages keep importing them from this file.
 export { getVisaGuide, getVisaPair, getVisaHub } from "@/lib/api";
 
+// Indian rupees written the way an Indian student knows them: "INR 500" / "Rs 500" -> "₹500".
+export const inRupees = (x: string | undefined, on: boolean) => (x && on ? x.replace(/\b(?:INR|Rs)\.?\s*(?=\d)/gi, "₹") : x);
+
+// EU + EEA + Switzerland: their citizens study in each other's countries without a student visa.
+const FREE_MOVEMENT = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO CH".split(" "));
+export const isFreeMovement = (a: string | null, b: string | null) => FREE_MOVEMENT.has((a ?? "").toUpperCase()) && FREE_MOVEMENT.has((b ?? "").toUpperCase());
+
 export type VisaDoc = { type: string; document: string; note?: string }; // type: Identity, Academic, Language, Application, Financial, Health, Character...
 
 // ---- One destination country (page /visa/<country>) -----------------------------------------------------------

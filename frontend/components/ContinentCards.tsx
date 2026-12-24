@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ChevronDown, Flame, Globe } from "lucide-react";
+import { ArrowRight, ChevronDown, Globe, TrendingUp } from "lucide-react";
 import { fill } from "@/lib/eligibility";
+import { studentNumbers } from "@/lib/student-numbers";
 import { Flag } from "./Flag";
 
 export { Flag };
@@ -12,7 +13,7 @@ export type ContinentCard = {
   name: string;
   href?: string; // set = the open panel also shows a link to the continent page
   linkLabel?: string; // text of that link (editable in page_content), e.g. "View all in Europe"
-  countries: { name: string; slug: string; code?: string | null; href?: string; popular?: boolean }[]; // href set = the row is a link; popular = trending badge
+  countries: { name: string; slug: string; code?: string | null; href?: string; popular?: boolean }[]; // href set = the row is a link; popular = listed first
 };
 
 export const ROW_STYLE: React.CSSProperties = {
@@ -25,32 +26,44 @@ export const ROW_STYLE: React.CSSProperties = {
   color: "inherit",
 };
 
-// "Trending" pill for a popular country, like the "hot" tags of a shop: flame icon, warm colours, a soft pulse.
-export function HotBadge({ label = "Trending", iconOnly }: { label?: string; iconOnly?: boolean }) {
-  if (iconOnly)
-    return (
-      <span className="hot-mark" title={label} aria-label={label} role="img">
-        <Flame className="ico" aria-hidden />
-      </span>
-    );
-  return (
-    <span className="hot-badge">
-      <Flame className="ico" aria-hidden />
-      {label}
-    </span>
-  );
-}
-
-export function CountryRow({ name, code, arrow, hot }: { name: string; code?: string | null; arrow?: boolean; hot?: boolean }) {
+// destination = the row is a place to study in: shows its international student count, and a small arrow if that grew.
+// Leave it off where the visitor picks the country they come from.
+export function CountryRow({ name, code, arrow, destination }: { name: string; code?: string | null; arrow?: boolean; destination?: boolean }) {
+  const n = destination ? studentNumbers(code) : undefined;
   return (
     <>
-      <span className="row" style={{ gap: 12, minWidth: 0, flexWrap: "wrap" }}>
+      <span className="row" style={{ gap: 12, minWidth: 0 }}>
         <Flag code={code} />
-        <span style={{ fontWeight: 600, overflowWrap: "anywhere" }}>{name}</span>
-        {hot && <HotBadge />}
+        <span style={{ minWidth: 0 }}>
+          <span style={{ display: "block", fontWeight: 600, overflowWrap: "anywhere" }}>{name}</span>
+          {n && (
+            <span className="country-stat">
+              {n.count}
+              {n.growth && (
+                <span className="country-growth">
+                  <TrendingUp className="ico" aria-hidden />
+                  <span className="sr-only">up </span>
+                  {n.growth}%
+                </span>
+              )}
+            </span>
+          )}
+        </span>
       </span>
       {arrow && <ArrowRight className="ico" aria-hidden style={{ flexShrink: 0 }} />}
     </>
+  );
+}
+
+// What the counts on the cards above mean and where they come from. Nothing when no card has a count.
+export function StudentNumbersNote({ codes }: { codes: (string | null | undefined)[] }) {
+  const shown = codes.map(studentNumbers).filter((n) => n !== undefined);
+  if (shown.length === 0) return null;
+  return (
+    <p className="caption mt-4">
+      International students in each country, latest official figures.
+      {shown.some((n) => n.growth) && " The green arrow marks growth on the year before."} Sources: {shown.map((n) => `${n.source} (${n.period})`).join(", ")}.
+    </p>
   );
 }
 
@@ -59,9 +72,11 @@ export function CountryRow({ name, code, arrow, hot }: { name: string; code?: st
 export default function ContinentCards({
   continents,
   panelTitle, // e.g. "Study abroad countries in {continent} you are eligible for"
+  destinations, // the countries are places to study in (not home countries): show student numbers
 }: {
   continents: ContinentCard[];
   panelTitle: string;
+  destinations?: boolean;
 }) {
   // Europe is open by default; opening another continent closes it (one open at a time).
   const [open, setOpen] = useState<string | null>(
@@ -124,17 +139,18 @@ export default function ContinentCards({
             {[...active.countries].sort((a, b) => Number(!!b.popular) - Number(!!a.popular)).map((k) => (
               <li key={k.slug} style={{ minWidth: 0 }}>
                 {k.href ? (
-                  <Link className={`card card-flat${k.popular ? " is-hot" : ""}`} href={k.href} style={ROW_STYLE}>
-                    <CountryRow name={k.name} code={k.code} arrow hot={k.popular} />
+                  <Link className="card card-flat" href={k.href} style={ROW_STYLE}>
+                    <CountryRow name={k.name} code={k.code} arrow destination={destinations} />
                   </Link>
                 ) : (
-                  <div className={`card card-flat${k.popular ? " is-hot" : ""}`} style={ROW_STYLE}>
-                    <CountryRow name={k.name} code={k.code} hot={k.popular} />
+                  <div className="card card-flat" style={ROW_STYLE}>
+                    <CountryRow name={k.name} code={k.code} destination={destinations} />
                   </div>
                 )}
               </li>
             ))}
           </ul>
+          {destinations && <StudentNumbersNote codes={active.countries.map((k) => k.code)} />}
           {active.href && (
             <Link className="btn-flow mt-6" href={active.href}>
               {fill(active.linkLabel ?? "View all in {continent}", { continent: active.name })}

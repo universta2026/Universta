@@ -138,8 +138,16 @@ def list_universities(
     else:  # popular: featured first, then the biggest institutions
         order = [University.is_popular.desc(), University.display_order, University.total_students.desc().nulls_last(), University.name]
 
+    # Published courses of each university on this page (same rule as /universities/{slug}/courses).
+    courses_count = (
+        select(func.count(Course.id))
+        .where(Course.university_id == University.id, visible(db, Course.status))
+        .correlate(University)
+        .scalar_subquery()
+        .label("courses_count")
+    )
     rows = db.execute(
-        university_query(*CARD_COLUMNS)
+        university_query(*CARD_COLUMNS, courses_count)
         .where(*conds)
         .order_by(*order, University.id)
         .limit(page_size)

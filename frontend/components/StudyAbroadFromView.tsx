@@ -10,6 +10,7 @@ import { Flag, FlagName } from "@/components/Flag";
 import { PairTile } from "@/components/PlaceTile";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
+import VisaSummary from "@/components/VisaSummary";
 import UniversityCards, { toUniversity } from "@/components/UniversityCards";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/ui";
 import type { CountrySections } from "@/lib/api";
@@ -248,18 +249,19 @@ export default async function StudyAbroadFromView({ slug, home: homeSlug, focus:
     },
     ...blocks.flatMap((b) => {
       const list = itemsFor(b.id);
+      const children =
+        list.length === 0 ? (
+          <Note>{t("empty", "Nothing listed here yet for {country}. Talk to an expert and we will find the latest details for you.")}</Note>
+        ) : b.id === "universities" ? (
+          <UniversityCards items={list.map(toUniversity)} country={country.name} countryCode={country.country_code} />
+        ) : (
+          <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} home={b.id === "subjects" ? home.slug : undefined} edit={editFor(b.id)} />
+        );
       const item = {
         id: b.id as string,
         title: pageTitle[b.id as string] || t(focus ? `${b.id}_subject_title` : `${b.id}_title`, focus ? b.subjectTitle ?? b.title : b.title),
         intro: t(`${b.id}_intro`, "") || undefined,
-        children:
-          list.length === 0 ? (
-            <Note>{t("empty", "Nothing listed here yet for {country}. Talk to an expert and we will find the latest details for you.")}</Note>
-          ) : b.id === "universities" ? (
-            <UniversityCards items={list.map(toUniversity)} country={country.name} countryCode={country.country_code} />
-          ) : (
-            <CountryItems items={list} sponsored={text(content, "labels", "sponsored", "Sponsored")} from={country.slug} asTable={b.id === "costs"} home={b.id === "subjects" ? home.slug : undefined} edit={editFor(b.id)} />
-          ),
+        children: b.id === "visa" ? <VisaSummary country={country} home={home} fallback={children} /> : children,
         viewAll: b.id === "subjects" ? `${base}/international-students/${home.slug}/subjects` : undefined,
       };
       return b.id === "eligibility" && specItem ? [item, specItem] : [item];

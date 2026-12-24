@@ -214,6 +214,7 @@ class UniversityCard(ORMModel):
     qs_rank: str | None = None
     qs_year: int | None = None
     website: str | None = None
+    courses_count: int | None = None  # published courses; only the list fills it (null on the single-university page)
 
     @field_validator("website")
     @classmethod
