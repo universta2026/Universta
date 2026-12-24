@@ -1,4 +1,4 @@
-// Data of the visa pages: /student-visa, /student-visa/<country>, /student-visa/<country>/<home>.
+// Data of the visa pages: /visa, /visa/<country>, /visa/<country>/<home>.
 // THIS FILE IS THE CONTRACT: every field is one box on the page. A field that is missing shows a [PLACEHOLDER] in its box
 // (components/VisaView.tsx), so a country can be filled one field at a time. The same list, with examples, is in
 // docs/visa-data-needed.md. The data comes from the backend (tables visa_guides / visa_pairs, API /api/visa/...): getVisaGuide and
@@ -7,7 +7,7 @@ export { getVisaGuide, getVisaPair, getVisaHub } from "@/lib/api";
 
 export type VisaDoc = { type: string; document: string; note?: string }; // type: Identity, Academic, Language, Application, Financial, Health, Character...
 
-// ---- One destination country (page /student-visa/<country>) -----------------------------------------------------------
+// ---- One destination country (page /visa/<country>) -----------------------------------------------------------
 export type VisaGuide = {
   // facts strip (page top) - one value each, short text as the authority prints it
   visa_name?: string; // "Student visa (subclass 500)"
@@ -41,7 +41,7 @@ export type VisaGuide = {
   links?: { label: string; url: string }[]; // official sources
 };
 
-// ---- One destination + one home country (page /student-visa/<country>/<home>) -----------------------------------------
+// ---- One destination + one home country (page /visa/<country>/<home>) -----------------------------------------
 // Only what differs for a student from <home>; everything else is read from the destination's VisaGuide.
 export type VisaPair = {
   last_verified?: string;

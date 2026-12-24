@@ -665,7 +665,7 @@ export async function getInternationalStudent(
   }
 }
 
-// ---------- Student visa pages (/student-visa, backend app/routers/visa.py) ----------
+// ---------- Student visa pages (/visa, backend app/routers/visa.py) ----------
 // null = no published row yet: the page then shows its [PLACEHOLDER] boxes. An API that is down or older also gives null.
 export async function getVisaGuide(country: string): Promise<VisaGuide | null> {
   try {

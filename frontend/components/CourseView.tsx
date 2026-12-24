@@ -10,7 +10,9 @@ import CountryItems from "@/components/CountryItems";
 import { FactGrid, FeeCard, FeeCta, MonthCards, NumberedCards, Panel } from "@/components/CoursePanels";
 import { courseHref, NO_LEVEL } from "@/lib/course-link";
 import { documentRows } from "@/lib/course-documents";
-import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight } from "@/components/ui";
+import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight, withLeadOptions } from "@/components/ui";
+import UniversityWebsiteLink from "@/components/UniversityWebsiteLink";
+import { toPoints } from "@/lib/points";
 import { getCourse, getCourses, getCountrySections, getStudyLevels, getSubjects, type CountrySections, type CourseDetail, type SectionItem } from "@/lib/api";
 import { withUtm } from "@/lib/utm";
 
@@ -43,11 +45,23 @@ const link = (url: string | null, label: string) =>
 
 const nothing = (what: string) => <Note>{what}</Note>;
 
+// A long text as a tick list, one point per sentence (a single sentence stays a paragraph).
+function Points({ text, spaced }: { text: string; spaced?: boolean }) {
+  const points = toPoints(text);
+  if (points.length <= 1) return <p className={spaced ? "mt-2" : undefined}>{points[0] ?? text}</p>;
+  return (
+    <ul className={spaced ? "mt-2" : undefined}>
+      {points.map((x, i) => (
+        <li key={i}>{x}</li>
+      ))}
+    </ul>
+  );
+}
 
 // Page text of a course (course content table). Each field is scraped text with its items joined by " | ", mostly as "Label: text":
-// split it, drop empty and repeated items, cut long ones, and show each as a card. null when the field has nothing.
+// split it, drop empty and repeated items, and show each as a full-width card with its text as points, in full (lib/points.ts).
+// null when the field has nothing.
 function contentBlock(text: string | null | undefined, max = 6) {
-  const clip = (t: string) => (t.length > 500 ? `${t.slice(0, 500).replace(/\s+\S*$/, "")}…` : t);
   const seen = new Set<string>();
   const items: { title?: string; text: string }[] = [];
   for (const raw of (text ?? "").split(" | ")) {
@@ -56,14 +70,14 @@ function contentBlock(text: string | null | undefined, max = 6) {
     const key = (m ? m[2] : part).slice(0, 80).toLowerCase(); // same body under a different label ("Overview: ...") is a repeat
     if (!part || seen.has(key)) continue;
     seen.add(key);
-    items.push(m ? { title: m[1].replace(/[.*\s]+$/, ""), text: clip(m[2]) } : { text: clip(part) });
+    items.push(m ? { title: m[1].replace(/[.*\s]+$/, ""), text: m[2] } : { text: part });
   }
   return items.length > 0 ? (
-    <div className="grid g-2">
+    <div className="grid">
       {items.slice(0, max).map((it, i) => (
         <Panel key={i}>
           {it.title && <h3 className="card-title">{it.title}</h3>}
-          <p className={it.title ? "mt-2" : undefined}>{it.text}</p>
+          <Points text={it.text} spaced={!!it.title} />
         </Panel>
       ))}
     </div>
@@ -231,10 +245,10 @@ export default async function CourseView({ id, country, university, level: pathL
           ) : (
             nothing(`The university has not published a fee for this course yet. Ask our experts for the current ${c.country_name} figure.`)
           )}
-          <div className="mt-8">{countryBlock(`Living costs in ${c.country_name}`, sections.costs, from, true)}</div>
-          <p className="small muted mt-4">
+          <p className="small muted mt-6">
             <strong>Disclaimer:</strong> Fees change every year and differ for home and international students. The living cost depends on the city and the lifestyle you choose.
           </p>
+          <div className="mt-4">{countryBlock(`Living costs in ${c.country_name}`, sections.costs, from, true)}</div>
         </>
       ),
     },
@@ -248,7 +262,7 @@ export default async function CourseView({ id, country, university, level: pathL
               {c.entry_requirements && (
                 <Panel>
                   <h3 className="card-title">Entry requirements</h3>
-                  <p className="mt-2">{c.entry_requirements}</p>
+                  <Points text={c.entry_requirements} spaced />
                 </Panel>
               )}
               {eligibilityBlock && <div className={c.entry_requirements ? "mt-6" : undefined}>{eligibilityBlock}</div>}
@@ -267,10 +281,19 @@ export default async function CourseView({ id, country, university, level: pathL
             nothing("The university has not published entry requirements for this course on the page we read. Check the official course page or ask our experts.")
           )}
           <div className="mt-8">{countryBlock(`Studying in ${c.country_name}: what to know`, sections.eligibility, from)}</div>
-          <div className="mt-8">{countryBlock(`Exams for ${c.country_name}`, sections.exams, from)}</div>
         </>
       ),
     },
+    ...(sections.exams && sections.exams.length > 0
+      ? [
+          {
+            id: "exams",
+            title: `Exams for ${c.country_name}`,
+            intro: "Tests you may need to take before you apply.",
+            children: <CountryItems items={sections.exams.slice(0, 6)} sponsored="Sponsored" from={from} />,
+          },
+        ]
+      : []),
     ...(others.length > 0
       ? [
           {
@@ -394,6 +417,7 @@ export default async function CourseView({ id, country, university, level: pathL
     { id: "about", label: "About" },
     { id: "fees", label: "Fees" },
     { id: "eligibility", label: "Eligibility" },
+    ...(sections.exams && sections.exams.length > 0 ? [{ id: "exams", label: "Exams" }] : []),
     ...(others.length > 0 ? [{ id: "more-courses", label: "More courses" }] : []),
     { id: "intakes", label: "Intakes" },
     { id: "scholarships", label: "Scholarships" },
@@ -401,6 +425,9 @@ export default async function CourseView({ id, country, university, level: pathL
     { id: "admission", label: "Admission" },
     { id: "faq", label: "FAQ" },
   ];
+
+  const leadCtx = { subjects: allSubjects.map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })), ...(main && { subject: main.name }), ...(c.specializations[0] && { specialization: c.specializations[0].name }), ...(level && { level: level.name }) };
+  const siteLead = c.university_website ? await withLeadOptions(leadCtx) : undefined;
 
   return (
     <main>
@@ -421,8 +448,12 @@ export default async function CourseView({ id, country, university, level: pathL
           { icon: GraduationCap, label: "Study level", value: (known ? c.study_level : levelLabel) || <NotAvailable /> },
           { icon: Clock, label: "Duration", value: c.duration || <NotAvailable /> },
           { icon: Calendar, label: "Intake", value: intake || <NotAvailable /> },
-          { icon: Building2, label: "University", value: c.university_name },
-          { icon: Layers, label: "Subjects", value: subjects.length ? String(subjects.length) : <NotAvailable /> },
+          {
+            icon: Building2,
+            label: "University link",
+            value: c.university_website ? <UniversityWebsiteLink name={c.university_name} url={c.university_website} lead={siteLead} /> : <NotAvailable />,
+          },
+          { icon: Layers, label: "Study mode", value: c.study_mode || <NotAvailable /> },
           {
             icon: Wallet,
             label: "Fee",
@@ -445,7 +476,7 @@ export default async function CourseView({ id, country, university, level: pathL
           { icon: MessageCircle, title: "Find a consultant", desc: "Verified, reviewed advisers", key: "consultants" },
         ]}
       />
-      <LeadBand about={c.name} lead={{ subjects: allSubjects.map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })), ...(main && { subject: main.name }), ...(c.specializations[0] && { specialization: c.specializations[0].name }), ...(level && { level: level.name }) }} />
+      <LeadBand about={c.name} lead={leadCtx} />
     </main>
   );
 }

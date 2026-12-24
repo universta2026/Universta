@@ -840,7 +840,7 @@ class CourseContent(Base):
 
 
 # -------------------------------------------------------------------
-# STUDENT VISA PAGES  (/student-visa/<country>, /student-visa/<country>/<home>)
+# STUDENT VISA PAGES  (/visa/<country>, /visa/<country>/<home>)
 # -------------------------------------------------------------------
 
 class VisaGuide(Base):

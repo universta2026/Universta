@@ -1,4 +1,4 @@
-"""Student-visa pages: /student-visa (hub), /student-visa/<country>, /student-visa/<country>/<home>.
+"""Student-visa pages: /visa (hub), /visa/<country>, /visa/<country>/<home>.
 
 Reads visa_guides (one row per destination) and visa_pairs (destination + home country). The JSON has the same shape
 as frontend/lib/visa.ts (VisaGuide / VisaPair): fields without data are left out, so the page shows its placeholder.

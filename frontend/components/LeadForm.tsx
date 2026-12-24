@@ -21,7 +21,7 @@ export type LeadContext = {
 // "Get free advice" form with 6 fields. DESIGN ONLY for now: it is not connected to the backend yet
 // (the `enquiries` table exists, but there is no API call for it in lib/api.ts).
 // When that endpoint is ready, send the form values inside onSubmit before setDone(true).
-export default function LeadForm({ context, cta = "Get free advice" }: { context?: LeadContext; cta?: string }) {
+export default function LeadForm({ context, cta = "Get free advice", onSubmitted }: { context?: LeadContext; cta?: string; onSubmitted?: () => void }) {
   const uid = useId();
   const [done, setDone] = useState(false);
   const [iso, setIso] = useState("");
@@ -55,6 +55,7 @@ export default function LeadForm({ context, cta = "Get free advice" }: { context
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setDone(true);
+    onSubmitted?.();
   };
 
   return (

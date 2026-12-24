@@ -363,7 +363,7 @@ export function NextStepsBand({ title = "Your next step", eyebrow = "Keep explor
 }
 
 // Adds the study levels and countries from the database to the lead form, so its dropdowns are never hardcoded.
-async function withLeadOptions(lead?: LeadContext): Promise<LeadContext> {
+export async function withLeadOptions(lead?: LeadContext): Promise<LeadContext> {
   const [levels, countries] = await Promise.all([getStudyLevels(), getCountries()]);
   return {
     subjects: [],

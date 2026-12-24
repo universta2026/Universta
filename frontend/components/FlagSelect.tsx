@@ -61,6 +61,7 @@ export default function FlagSelect({
   }, [open]);
 
   // The list is drawn on <body> (position: fixed) so no section around the field can cut it off or paint over it.
+  // Inside a modal <dialog> (top layer) it is drawn in that dialog instead: <body> sits underneath a modal dialog and is inert.
   // It opens downwards, or upwards when there is more room above; its height is whatever space is left, then it scrolls.
   useLayoutEffect(() => {
     if (!open) return;
@@ -189,7 +190,7 @@ export default function FlagSelect({
             })}
           </ul>
         </div>,
-        document.body,
+        (root.current?.closest("dialog") as HTMLElement | null) ?? document.body,
       )}
     </div>
   );
