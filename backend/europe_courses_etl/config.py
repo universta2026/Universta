@@ -21,7 +21,7 @@ OVERRIDES_FILE = Path(__file__).resolve().parent / "data" / "website_overrides.j
 
 # --- crawler behaviour -------------------------------------------------
 USER_AGENT = "UniverstaCourseETL/1.0 (research crawler; honours robots.txt)"
-WORKERS = 4                       # universities crawled in parallel (different hosts)
+WORKERS = 8                       # universities crawled in parallel (different hosts)
 REQUEST_DELAY_SECONDS = 1.0       # minimum gap between requests to the SAME host
 MAX_CRAWL_DELAY_SECONDS = 10.0    # cap on a robots.txt Crawl-delay we are willing to honour
 REQUEST_TIMEOUT_SECONDS = 15

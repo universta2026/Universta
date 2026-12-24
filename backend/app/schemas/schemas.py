@@ -214,6 +214,8 @@ class UniversityCard(ORMModel):
     qs_rank: str | None = None
     qs_year: int | None = None
     website: str | None = None
+    courses_total: int = 0  # published courses (list endpoint only)
+    has_scholarships: bool = False  # the university's stored official-page text describes scholarships (list endpoint only)
 
     @field_validator("website")
     @classmethod
@@ -366,6 +368,21 @@ class CourseSpecialization(BaseModel):
     subject_slug: str
 
 
+class CourseContentOut(BaseModel):
+    """Page content of a course (course_contents). Fields stay None when the source had nothing."""
+
+    study_level_label: str | None = None
+    about: str | None = None
+    eligibility: str | None = None
+    intakes: str | None = None
+    scholarships: str | None = None
+    documents: str | None = None
+    admission: str | None = None
+    verification: str | None = None
+
+    model_config = {"from_attributes": True}
+
+
 class CourseOut(CourseCard):
     """The page of one course: the card plus everything known about it. Fee texts are exactly as published."""
 
@@ -390,6 +407,7 @@ class CourseOut(CourseCard):
     country_slug: str | None = None
     specializations: list[CourseSpecialization] = []
     subjects: list[SubjectOut] = []  # subjects the course is matched to (course_subjects)
+    content: CourseContentOut | None = None  # about / eligibility / intakes / scholarships / documents / admission
 
 
 # ---------- Student visa pages (shape = frontend/lib/visa.ts) ----------

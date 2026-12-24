@@ -811,8 +811,32 @@ class Course(Base):
     university: Mapped["University"] = relationship()
     subjects: Mapped[list["Subject"]] = relationship(secondary=course_subjects)
     specializations: Mapped[list["Specialization"]] = relationship(secondary=course_specializations)
+    content: Mapped[Optional["CourseContent"]] = relationship(back_populates="course", uselist=False)
 
     __table_args__ = (Index("ix_courses_university_level", "university_id", "level"),)
+
+
+class CourseContent(Base):
+    """Page content for a course (about / eligibility / intakes ...); one row per course."""
+    __tablename__ = "course_contents"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    course_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True), ForeignKey("courses.id", ondelete="CASCADE"), nullable=False, unique=True, index=True
+    )
+    study_level_label: Mapped[Optional[str]] = mapped_column(String(200))
+    about: Mapped[Optional[str]] = mapped_column(Text)
+    eligibility: Mapped[Optional[str]] = mapped_column(Text)
+    intakes: Mapped[Optional[str]] = mapped_column(Text)
+    scholarships: Mapped[Optional[str]] = mapped_column(Text)
+    documents: Mapped[Optional[str]] = mapped_column(Text)
+    admission: Mapped[Optional[str]] = mapped_column(Text)
+    verification: Mapped[Optional[str]] = mapped_column(String(200))
+    field_sources: Mapped[Optional[str]] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    course: Mapped["Course"] = relationship(back_populates="content")
 
 
 # -------------------------------------------------------------------

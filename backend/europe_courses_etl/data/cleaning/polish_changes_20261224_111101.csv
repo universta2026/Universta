@@ -1,0 +1,51 @@
+﻿id,country,university,old name,new name,other columns filled
+fa0df06b-8bce-43c8-ad62-f478968645ca,RU,British Higher School of Art and Design,Bachelor's 4 years Graphic and Digital Design Graphic Design Start of studies: Autumn,Bachelor's Degree in Graphic and Digital Design,duration=4 years; start_dates=Autumn
+b21d0acb-cf8a-4828-97ff-bb7cc312b84a,RU,British Higher School of Art and Design,Bachelor's 4 years Interior Design and Architecture Interior Design and Architecture Start of studies: Autumn,Bachelor's Degree in Interior Design and Architecture,duration=4 years; start_dates=Autumn
+b4164a43-bdea-4667-b107-f303a3638773,RU,British Higher School of Art and Design,Bachelor's 4 years Clothing and Textile Design Clothing and Textile Design Start of studies: Autumn,Bachelor's Degree in Clothing and Textile Design,duration=4 years; start_dates=Autumn
+da99f951-984b-4361-a3db-aa9cfa54fe9a,RU,British Higher School of Art and Design,Bachelor's 4 years Illustration Illustration Start of studies: Autumn,Bachelor's Degree in Illustration,duration=4 years; start_dates=Autumn
+b14763eb-e6b0-4998-91b2-24bd1e93fa31,RU,British Higher School of Art and Design,Bachelor's 4 years Object Design Object Design Start of studies: Autumn,Bachelor's Degree in Object Design,duration=4 years; start_dates=Autumn
+13c2a635-295a-4cbf-9cd8-0a111d0a4f66,RU,British Higher School of Art and Design,Bachelor's 4 years Contemporary Art Contemporary Artistic Practice and Training of Experts in Fine Arts Start of studies: Autumn,Bachelor's Degree in Contemporary Art,duration=4 years; start_dates=Autumn
+4eaac9d0-e205-4228-8202-0df74b5311af,RU,British Higher School of Art and Design,Master's 2 years Development of Creative Projects and Creative Entrepreneurship Development of Creative Projects Start of studies: Autumn,Master's Degree in Development of Creative Projects and Creative Entrepreneurship,duration=2 years; start_dates=Autumn
+670acb47-f29a-4acc-b644-4018c90d80d9,ES,Catholic University of Avila,(MBA in Sports Facilities and Institutions) University Master's Degree in Business Administration and Management (MBA),University Master's Degree in Business Administration and Management (MBA),
+e15a30b4-2e67-4587-8217-5b33d6c73c6f,FR,American Business School of Paris,Bachelor in Fashion and Luxury Retail Management in Paris Paris,Bachelor in Fashion and Luxury Retail Management in Paris,
+8ee707a7-2a00-416a-a4ab-0e4c81ec4723,AU,"Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",Bachelor of Economics(Honours),Bachelor of Economics (Honours),
+b93f6181-3e4c-4542-9088-f7fa77d725be,AU,"Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",Bachelor of Mathematics(Honours),Bachelor of Mathematics (Honours),
+12daa322-2e1e-4901-bfcb-a0ff664f100f,AU,"Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",Bachelor of Mathematics(Honours) majoring in Applied Mathematics,Bachelor of Mathematics (Honours) majoring in Applied Mathematics,
+c55ab539-4d83-40e8-b02e-2f2e1a899b1d,AU,"Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",Bachelor of Mathematics(Honours) majoring in Data Science,Bachelor of Mathematics (Honours) majoring in Data Science,
+b68bcacb-e587-4aea-a1d2-2a06f909bdb3,AU,"Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",Bachelor of Mathematics(Honours) majoring in Pure Mathematics,Bachelor of Mathematics (Honours) majoring in Pure Mathematics,
+a4199542-09e6-4c64-94e0-50d20c28dbb3,AU,"Eynesbury International, Eynesbury College, Eynesbury Education Group, Eynesbury Institute of Business and Technology, Eynesbury",Bachelor of Mathematics(Honours) majoring in Statistics,Bachelor of Mathematics (Honours) majoring in Statistics,
+d43ce715-3583-4fca-b57a-af5d6a9408af,ES,CES Cardenal Cisneros,Master's Degree in Psychotechnology ⤓ Download Brochure,Master's Degree in Psychotechnology,
+6a53b811-889e-476e-891d-581d31a39805,AU,AIH Higher Education,Associate Degree of Business (Hospitality and Tourism Management) – (2 years full-time),Associate Degree of Business (Hospitality and Tourism Management),duration=2 years full-time
+3f583de2-e349-4db3-b3e1-9be96789b2a0,AU,AIH Higher Education,Associate Degree of Business (Management) – (2 years full-time),Associate Degree of Business (Management),duration=2 years full-time
+226289de-6593-4377-8a12-ee799d2c5575,AU,AIH Higher Education,Associate Degree of Business (Project Management) – (2 years full-time),Associate Degree of Business (Project Management),duration=2 years full-time
+f4a95024-33c9-4659-ae15-dc6be48488ae,AU,AIH Higher Education,Associate Degree of Business Information Systems – (2 years full-time),Associate Degree of Business Information Systems,duration=2 years full-time
+cb865630-5313-4033-ae61-8d80ac6ce9b8,AU,Wentworth Institute of Higher Education,Bachelor of business(professional accounting),Bachelor of business (professional accounting),
+41d64cb4-ca70-4dbc-b79f-f52da6f392a5,AU,AIH Higher Education,Diploma of Business (Hospitality and Tourism Management) – (1 year full-time),Diploma of Business (Hospitality and Tourism Management),duration=1 year full-time
+4da736bb-954d-40d2-9ca2-6f75b567146d,AU,AIH Higher Education,Diploma of Business (Management) – (1 year full-time),Diploma of Business (Management),duration=1 year full-time
+36001536-0d57-4d15-a814-18a9353695c3,AU,AIH Higher Education,Diploma of Business (Project Management) – (1 year full-time),Diploma of Business (Project Management),duration=1 year full-time
+948cd975-41a3-4931-a158-41be356f1fc7,AU,AIH Higher Education,Diploma of Business Information Systems – (1 year full-time),Diploma of Business Information Systems,duration=1 year full-time
+29ac5c90-9f5c-4d30-8550-69f6b90e7761,AU,AIH Higher Education,Graduate Diploma of Business Administration (Business Analytics) – (1 year full-time),Graduate Diploma of Business Administration (Business Analytics),duration=1 year full-time
+1c4c3910-c0b8-43be-b496-eda6f7552a68,AU,AIH Higher Education,Graduate Diploma of Business Information Systems (Cyber Security) – (1 year full-time),Graduate Diploma of Business Information Systems (Cyber Security),duration=1 year full-time
+971fd802-a7ed-4667-b16f-3369ec41d88f,AU,AIH Higher Education,Graduate Diploma of Business Information Systems (Data Analytics) – (1 year full-time),Graduate Diploma of Business Information Systems (Data Analytics),duration=1 year full-time
+5b40bc99-2767-48c4-a1b0-f922f99156a6,AU,AIH Higher Education,Graduate Diploma of Business Information Systems – (1 year full-time),Graduate Diploma of Business Information Systems,duration=1 year full-time
+347cc992-0a77-4130-bacf-b1c882414d33,AU,AIH Higher Education,Graduate Diploma of Project Management) – (1 year full-time),Graduate Diploma of Project Management,duration=1 year full-time
+50b29289-ebc4-4354-9d3d-5b7530077b01,DE,Nuremberg School of Music,Bachelor of Music As of 2026/27 Elemental Instrumental/Vocal Pedagogy Jazz,Bachelor of Music – Elemental Instrumental/Vocal Pedagogy Jazz,
+3b56e0cc-9ace-4dd9-9f9a-c89b37e7eca8,AU,Chisholm Institute,Certificate IV in Alcohol and Other Drugs(CHC43215),Certificate IV in Alcohol and Other Drugs (CHC43215),
+2a4ea7cc-e839-4b45-88ae-da5615ac3656,ES,International University Isabel I de Castilla,Bachelor's Degree in Law Law,Bachelor's Degree in Law,
+f2f5e5e6-79e2-4fb8-8c65-9154c9def248,ES,University of Alicante,Double Degree in Human Nutrition and Dietetics UA - UNIVALI),Double Degree in Human Nutrition and Dietetics UA - UNIVALI,
+d192cb21-c34c-4f53-9dff-bd425cf9d3a8,AU,The University of Sydney,Bachelor of International Studies true true,Bachelor of International Studies,
+c63533e2-cc5e-43d8-bdb4-18e29bc674c7,AU,The University of Sydney,Bachelor of Languages true true,Bachelor of Languages,
+55696d68-9f76-4f43-b998-9b6b9054fe10,AU,University of Sydney Discipline of Finance,Bachelor of International Studies true true,Bachelor of International Studies,
+13988c24-1f8f-4eb6-ba96-02fa652c40ca,AU,University of Sydney Discipline of Finance,Bachelor of Languages true true,Bachelor of Languages,
+7a16cc75-fb41-408c-9df3-3a9e3c4cbf27,AU,University of Sydney China Studies Centre,Bachelor of International Studies true true,Bachelor of International Studies,
+db87582c-974c-45d8-a3e0-92b6b8e326f5,AU,University of Sydney China Studies Centre,Bachelor of Languages true true,Bachelor of Languages,
+2fce6867-9b79-4fd7-b7a1-c2d3563b2850,AU,University of Sydney Discipline of Work and Organisational Studies,Bachelor of International Studies true true,Bachelor of International Studies,
+ad7e938e-60f5-4b49-ae8c-c9c127142242,AU,University of Sydney Discipline of Work and Organisational Studies,Bachelor of Languages true true,Bachelor of Languages,
+5acac8cc-1ea1-410f-afd2-d102a5472b7d,AU,University of Sydney Veterinary Centre Camden,Bachelor of International Studies true true,Bachelor of International Studies,
+fd7751f7-9cc3-4a7e-9000-bc39b178577c,AU,University of Sydney Veterinary Centre Camden,Bachelor of Languages true true,Bachelor of Languages,
+f1d76260-6879-467f-982f-7858e78bd989,AU,"CIHE Australia, Crown Institute of Higher Education",Graduate Diploma in Education((Early Childhood)(Birth to Five),Graduate Diploma in Education (Early Childhood)(Birth to Five),
+236ae7c1-558b-48a1-a36a-e58d59bb04e8,DE,University of Applied Sciences Apollon,Master Psychology: Resilience and Health Psychology NEW NEW,Master Psychology: Resilience and Health Psychology,
+b995cf49-3731-43aa-b89d-cd434c086ec9,DE,University of Applied Sciences Apollon,Bachelor Childhood and Youth Education NEW NEW,Bachelor Childhood and Youth Education,
+992934b6-8b2f-4def-b774-87bd87b2844a,DE,University of Applied Sciences Apollon,Master Vocational Education NEW,Master Vocational Education,
+4344bd34-3d7f-4af2-8b3a-54ab1692085c,DE,University of Applied Sciences Apollon,Master Nutritional Sciences NEW NEW,Master Nutritional Sciences,
+1695f8c9-c3d3-497b-aaf2-041834be700a,DE,Leuphana University of Lüneburg,Tax Law - Tax Law (LL.M.),Tax Law (LL.M.),

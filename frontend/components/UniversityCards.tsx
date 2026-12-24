@@ -2,7 +2,6 @@ import Link from "next/link";
 import { realType } from "@/lib/university-type";
 import { ArrowUpRight, Award, BookOpen, MapPin, Trophy } from "lucide-react";
 import { Flag } from "./Flag";
-import Ph from "./Ph";
 import type { SectionItem, UniversityCard } from "@/lib/api";
 import { withUtm } from "@/lib/utm";
 
@@ -142,23 +141,19 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
         {realType(u.ownership) && <span className="tag tag-blue">{realType(u.ownership)}</span>}
       </div>
 
-      {/* Not in the dataset yet: placeholders until course and scholarship data are added (see DUMMY_DATA_LOG.md). */}
+      {/* Courses listed on Universta and whether the university's own pages describe scholarships (list API). */}
       <dl className="uni-stats">
         <div>
           <dt>
             <BookOpen className="ico" aria-hidden /> Courses
           </dt>
-          <dd>
-            <Ph>N</Ph>
-          </dd>
+          <dd>{u.courses_total ? u.courses_total.toLocaleString("en-US") : "Not available"}</dd>
         </div>
         <div>
           <dt>
             <Award className="ico" aria-hidden /> Scholarships
           </dt>
-          <dd>
-            <Ph>N</Ph>
-          </dd>
+          <dd>{u.has_scholarships ? "Offered" : "Not available"}</dd>
         </div>
       </dl>
 
@@ -170,10 +165,10 @@ export function UniversityListCard({ u }: { u: UniversityCard }) {
             {u.qs_rank}
           </span>
         ) : (
-          // Not in the QS 2027 ranking (or not matched yet): keep the placeholder tag.
-          <span className="tag tag-blue uni-rank">
+          // Not in the QS ranking (or not matched yet)
+          <span className="tag tag-cloud uni-rank">
             <Trophy className="ico" aria-hidden />
-            QS <Ph>RANK</Ph>
+            QS rank not available
           </span>
         )}
         <Link className="btn btn-outline btn-sm" href={href}>

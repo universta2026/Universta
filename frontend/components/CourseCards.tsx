@@ -38,7 +38,7 @@ export function CourseListCard({ c }: { c: CourseCard }) {
             <Wallet className="ico" aria-hidden /> Fees
           </dt>
           <dd title={c.fee ?? undefined} style={{ display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
-            {c.fee ?? "-"}
+            {c.fee ?? "Not available"}
           </dd>
         </div>
       </dl>

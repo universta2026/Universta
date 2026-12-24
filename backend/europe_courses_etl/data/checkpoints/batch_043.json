@@ -1,0 +1,3733 @@
+{
+ "run": {
+  "batch": 43,
+  "started": "2026-12-13 11:21:38",
+  "finished": "2026-12-13 11:29:47",
+  "universities": 50,
+  "with_courses": 23,
+  "courses": 335,
+  "no_website": 0,
+  "unreachable_or_blocked": 16,
+  "options": "batch_size=50; only=['GB']"
+ },
+ "universities": [
+  {
+   "university_id": "adc60b4a-80f6-4ca5-8f6c-15bd9cf7c7b2",
+   "university_name": "Bahr Academy",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Newcastle upon Tyne",
+   "website_db": "http://www.bahracademy.co.uk",
+   "website_used": "http://www.bahracademy.co.uk",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 5,
+   "crawled_at": "2026-12-13 11:21:45"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "university_name": "Balliol College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Oxford",
+   "website_db": "http://www.balliol.ox.ac.uk/",
+   "website_used": "http://www.balliol.ox.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:22:30"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "university_name": "Bangor University",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bangor",
+   "website_db": "http://www.bangor.ac.uk/",
+   "website_used": "http://www.bangor.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:22:40"
+  },
+  {
+   "university_id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+   "university_name": "Barking and Dagenham College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "London",
+   "website_db": "http://www.barkingdagenhamcollege.ac.uk/",
+   "website_used": "http://www.barkingdagenhamcollege.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:22:40"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "university_name": "Barnfield College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Luton",
+   "website_db": "http://www.barnfield.ac.uk/",
+   "website_used": "http://www.barnfield.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:22:40"
+  },
+  {
+   "university_id": "6f0e5d00-bf23-44c0-bacb-b8f06bf7c21f",
+   "university_name": "Barnsley College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Barnsley",
+   "website_db": "https://www.barnsley.ac.uk",
+   "website_used": "https://www.barnsley.ac.uk",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:23:30"
+  },
+  {
+   "university_id": "fe7ec3f3-59d2-43e6-8f49-5bfe5bbd88d8",
+   "university_name": "Barton Peveril College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Eastleigh",
+   "website_db": "http://www.barton-peveril.ac.uk/",
+   "website_used": "http://www.barton-peveril.ac.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:23:30"
+  },
+  {
+   "university_id": "60f2ca7b-82df-4c5a-8c83-c1a430f45563",
+   "university_name": "Bath College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bath",
+   "website_db": "https://www.bathcollege.ac.uk/",
+   "website_used": "https://www.bathcollege.ac.uk/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:23:30"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "university_name": "Bath Spa University",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bath",
+   "website_db": "http://www.bathspa.ac.uk/",
+   "website_used": "http://www.bathspa.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:23:30"
+  },
+  {
+   "university_id": "7789ad36-62f5-4c45-9af7-b9db4e1668c2",
+   "university_name": "Baylis Court School",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Slough",
+   "website_db": "http://www.bayliscourt.slough.sch.uk",
+   "website_used": "http://www.bayliscourt.slough.sch.uk",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 13,
+   "crawled_at": "2026-12-13 11:23:30"
+  },
+  {
+   "university_id": "dde92502-10d6-4437-a875-69e340796912",
+   "university_name": "Beacon Hill Academy",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "South Ockendon",
+   "website_db": "http://www.beaconhill.thurrock.sch.uk/s",
+   "website_used": "http://www.beaconhill.thurrock.sch.uk/s",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-13 11:23:30"
+  },
+  {
+   "university_id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+   "university_name": "Bedford College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bedford",
+   "website_db": "https://bedfordcollegegroup.ac.uk/colleges-and-campuses/bedford-college/",
+   "website_used": "https://bedfordcollegegroup.ac.uk/colleges-and-campuses/bedford-college/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:24:26"
+  },
+  {
+   "university_id": "547a0369-24b9-46f4-ad6d-1cd01c774011",
+   "university_name": "Belfast Bible College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Belfast",
+   "website_db": "http://www.belfastbiblecollege.com",
+   "website_used": "http://www.belfastbiblecollege.com",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:24:26"
+  },
+  {
+   "university_id": "7b3b7f91-93fc-4e41-b9a4-553f97d73fd0",
+   "university_name": "Belfast Metropolitan College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Belfast",
+   "website_db": "https://www.belfastmet.ac.uk",
+   "website_used": "https://www.belfastmet.ac.uk",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:24:26"
+  },
+  {
+   "university_id": "7420d131-e598-4600-a6e4-3763ef28a335",
+   "university_name": "Bellahouston Academy",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Glasgow",
+   "website_db": "http://www.bellahoustonacademy.glasgow.sch.uk/",
+   "website_used": "http://www.bellahoustonacademy.glasgow.sch.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectTimeout",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:24:26"
+  },
+  {
+   "university_id": "54bf0d3b-339b-4ae4-b85a-000c7118bc54",
+   "university_name": "Bellerive FCJ Catholic College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Liverpool",
+   "website_db": "http://www.bellerivefcj.org/",
+   "website_used": "http://www.bellerivefcj.org/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 11,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "23e6f891-202c-4698-a1c2-120c99503c04",
+   "university_name": "Benenden School",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Tenterden",
+   "website_db": "http://www.benenden.kent.sch.uk/",
+   "website_used": "http://www.benenden.kent.sch.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: SSLError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "d0264bfb-8bc0-4efb-a184-3f7e98a927b2",
+   "university_name": "Berkshire College of Agriculture",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Maidenhead",
+   "website_db": "https://www.bca.ac.uk",
+   "website_used": "https://www.bca.ac.uk",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "university_name": "Bermuda College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Paget",
+   "website_db": "https://www.college.bm/",
+   "website_used": "https://www.college.bm/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 20,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "be41ccbb-1667-44e5-bd3b-501265492019",
+   "university_name": "Bexley College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "London",
+   "website_db": "http://www.bexley.ac.uk/",
+   "website_used": "http://www.bexley.ac.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "40464f0b-7964-4ad1-8399-1b4ebea55ed0",
+   "university_name": "Bicton College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Budleigh Salterton",
+   "website_db": "http://www.bicton.ac.uk/",
+   "website_used": "http://www.bicton.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "university_name": "BIMM University Limited",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Brighton",
+   "website_db": "https://www.bimm.co.uk/",
+   "website_used": "https://www.bimm.co.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "44cf364d-c11f-4607-a09a-e1413ccfcc65",
+   "university_name": "Bird College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Sidcup",
+   "website_db": "http://www.birdcollege.co.uk",
+   "website_used": "http://www.birdcollege.co.uk",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "754a26dc-1280-43de-9669-80b4c6dd7d3b",
+   "university_name": "Birkbeck, University of London",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "London",
+   "website_db": "http://www.bbk.ac.uk/",
+   "website_used": "http://www.bbk.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:25:34"
+  },
+  {
+   "university_id": "101de7bd-987d-424f-8b8f-9336463906ba",
+   "university_name": "Birmingham Business School",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Birmingham",
+   "website_db": "http://www.birmingham.ac.uk/schools/business/index.aspx",
+   "website_used": "http://www.birmingham.ac.uk/schools/business/index.aspx",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:25:42"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "university_name": "Birmingham City University",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Birmingham",
+   "website_db": "http://www.bcu.ac.uk/",
+   "website_used": "http://www.bcu.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:25:55"
+  },
+  {
+   "university_id": "28e1a9c3-32d4-4124-b806-ecf951053afd",
+   "university_name": "Birmingham Metropolitan College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Birmingham",
+   "website_db": "http://www.bmetc.ac.uk/",
+   "website_used": "http://www.bmetc.ac.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:25:55"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "university_name": "Bishop Auckland College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bishop Auckland",
+   "website_db": "https://bacoll.ac.uk/",
+   "website_used": "https://bacoll.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:25:55"
+  },
+  {
+   "university_id": "0c0cb38a-984f-4bb5-8330-ba7f6309a9a7",
+   "university_name": "Bishop Burton College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Beverley",
+   "website_db": "https://www.bishopburton.ac.uk/",
+   "website_used": "https://www.bishopburton.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:26:20"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "university_name": "Bishop Grosseteste University",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Lincoln",
+   "website_db": "http://www.bishopg.ac.uk/",
+   "website_used": "http://www.bishopg.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "f7297c7d-342e-4740-9841-4070b199b0b9",
+   "university_name": "Blackburn College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Darwen",
+   "website_db": "https://blackburn.ac.uk",
+   "website_used": "https://blackburn.ac.uk",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "university_name": "Blackpool and The Fylde College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Blackpool",
+   "website_db": "https://www.blackpool.ac.uk",
+   "website_used": "https://www.blackpool.ac.uk",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "548cc364-8153-4548-a071-083a9a94ce4c",
+   "university_name": "Blairs College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Portlethen",
+   "website_db": "https://www.blairsmuseum.com/visit/blairs-museum/",
+   "website_used": "https://www.blairsmuseum.com/visit/blairs-museum/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "university_name": "Bloomsbury Institute",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "London",
+   "website_db": "https://www.bil.ac.uk/",
+   "website_used": "https://www.bil.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 12,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "4adff50f-a0b3-48bb-9211-ded64ca6aa75",
+   "university_name": "Blueberry Academy",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "York",
+   "website_db": "https://www.blueberryacademy.co.uk",
+   "website_used": "https://www.blueberryacademy.co.uk",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 1,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "72884605-0b7a-4a9b-a56e-f34da1090ca1",
+   "university_name": "Bluecoat",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Liverpool",
+   "website_db": "https://www.thebluecoat.org.uk",
+   "website_used": "https://www.thebluecoat.org.uk",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 2,
+   "crawled_at": "2026-12-13 11:27:26"
+  },
+  {
+   "university_id": "b5c3ee6d-d07e-4617-bc05-15e6d53d8b90",
+   "university_name": "Bolton College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bolton",
+   "website_db": "http://www.boltoncollege.ac.uk/",
+   "website_used": "http://www.boltoncollege.ac.uk/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "e126f201-0d05-4ad6-af05-5be996e76c28",
+   "university_name": "Borders College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Galashiels",
+   "website_db": "https://www.borderscollege.ac.uk",
+   "website_used": "https://www.borderscollege.ac.uk",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "449034fa-31aa-464e-9f87-1ee55d36e2d8",
+   "university_name": "Boundstone Community College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Worthing",
+   "website_db": "http://www.boundstone.w-sussex.sch.uk/",
+   "website_used": "http://www.boundstone.w-sussex.sch.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "university_name": "Bournemouth and Poole College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Poole",
+   "website_db": "http://www.thecollege.co.uk/",
+   "website_used": "http://www.thecollege.co.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "1ec18450-15fb-459e-8eea-496334a948d2",
+   "university_name": "Bournemouth University",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Poole",
+   "website_db": "https://www1.bournemouth.ac.uk/",
+   "website_used": "https://www1.bournemouth.ac.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "950183ed-9151-431b-ba7d-9ae8a46bddc3",
+   "university_name": "Bournville College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Birmingham",
+   "website_db": "http://www.bournville.ac.uk/",
+   "website_used": "http://www.bournville.ac.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "542d82b5-ead5-4542-b90a-bebfbe3ee8ce",
+   "university_name": "Bowel Cancer UK",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "London",
+   "website_db": "https://www.bowelcanceruk.org.uk/",
+   "website_used": "https://www.bowelcanceruk.org.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "university_name": "BPP University",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "London",
+   "website_db": "https://www.bpp.com/",
+   "website_used": "https://www.bpp.com/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "4dcf0d11-0aef-4de5-81ee-1ee9c3aa17bc",
+   "university_name": "Bracknell and Wokingham College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bracknell",
+   "website_db": "http://www.bracknell.ac.uk/",
+   "website_used": "http://www.bracknell.ac.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 403",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:11"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "university_name": "Bradford College, England",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bradford",
+   "website_db": "https://www.bradfordcollege.ac.uk/",
+   "website_used": "https://www.bradfordcollege.ac.uk/",
+   "website_source": "database",
+   "status": "ok_courses_found",
+   "notes": "",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:28:25"
+  },
+  {
+   "university_id": "7cfb16cb-97eb-4fa2-8964-c603d1be468a",
+   "university_name": "Bradford School of Art",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Bradford",
+   "website_db": "https://www.bradfordcollege.ac.uk/study/university-centre/schools/arts-media",
+   "website_used": "https://www.bradfordcollege.ac.uk/study/university-centre/schools/arts-media",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: HTTP 404",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:25"
+  },
+  {
+   "university_id": "0ca2fa28-786c-45e0-a3f6-d8a79980777e",
+   "university_name": "Braeside School",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Chingford",
+   "website_db": "https://www.braesideschool.co.uk/",
+   "website_used": "https://www.braesideschool.co.uk/",
+   "website_source": "database",
+   "status": "unreachable",
+   "notes": "error: ConnectionError",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:28:25"
+  },
+  {
+   "university_id": "b3f00ae4-54e5-4f20-8bba-cb6849358d71",
+   "university_name": "Braintree College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Braintree",
+   "website_db": "http://www.colchester.ac.uk/about-us/campuses/braintree/",
+   "website_used": "http://www.colchester.ac.uk/about-us/campuses/braintree/",
+   "website_source": "database",
+   "status": "error",
+   "notes": "ReadTimeoutError: HTTPSConnectionPool(host='www.colchester.ac.uk', port=443): Read timed out.",
+   "pages_fetched": 0,
+   "crawled_at": "2026-12-13 11:29:47"
+  },
+  {
+   "university_id": "674efb9b-db28-4c29-a899-ff80fea44b1d",
+   "university_name": "Brasenose College",
+   "country_name": "United Kingdom",
+   "country_code": "GB",
+   "city": "Oxford",
+   "website_db": "https://www.bnc.ox.ac.uk/",
+   "website_used": "https://www.bnc.ox.ac.uk/",
+   "website_source": "database",
+   "status": "ok_no_courses_found",
+   "notes": "Site read but no qualification titles matched (could be JavaScript-rendered or non-standard naming)",
+   "pages_fetched": 25,
+   "crawled_at": "2026-12-13 11:29:47"
+  }
+ ],
+ "courses": [
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/admissions/schools-and-outreach/access-programmes-year-12-students"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/admissions/schools-and-outreach/undergraduate-prospectus"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/postgraduate"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/current-members/college-handbook"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/joint-schools-history-further-information-undergraduate-applicants"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/modern-languages-and-joint-schools-modern-languages-further-information-undergraduate-applicants"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/admissions/undergraduate-admissions/further-information-joint-schools-with-history"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/classics-and-asian-and-middle-eastern-studies-further-information-undergraduate-applicants"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/admissions/undergraduate-admissions"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate-courses/biomedical-sciences"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate-courses/chemistry"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate-courses/engineering-science"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate-courses/mathematics"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate-courses/mathematics-and-statistics"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate-courses/physics-and-philosophy"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/Asian-and-Middle-Eastern-Studies"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/biology"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/classical-archaeology-and-ancient-history"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/classics"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/classics-with-asian-and-middle-eastern-studies"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/computer-science"
+  },
+  {
+   "university_id": "9986cb01-af90-42f1-9e7c-b222a64d5e05",
+   "name": "Masters of Balliol College",
+   "level": "Master",
+   "course_url": "https://www.balliol.ox.ac.uk/library/college-history/masters-balliol-college",
+   "method": "link text",
+   "evidence": "Masters of Balliol College",
+   "source_page_url": "https://www.balliol.ox.ac.uk/courses/undergraduate/computer-science-and-philosophy"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "ACCA Qualification",
+   "level": "Not classified",
+   "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/acca-qualification",
+   "method": "schema.org JSON-LD",
+   "evidence": "ACCA Qualification",
+   "source_page_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/acca-qualification"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=other_course&ug_subject_area=All&pgt_subject_area=All&pgr_subject_area=All&field_course_year_start_value=All&field_pgr_start_yr_multi_value=All&field_pgt_start_yr_multi_value=All&pgt_course_type=All&pgt_course_mode=All&pgr_course_type=All&oth_course_study_location=All&oth_subject_area=All"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgr_course"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?term=&level_of_study=pgt_course"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?level_of_study=pgt_course&pgt_subject_area=1156",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?level_of_study=pgt_course&pgt_subject_area=1156"
+  },
+  {
+   "university_id": "599e7069-4d8c-4918-a708-8f88e7ade068",
+   "name": "Graduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bangor.ac.uk/courses?level_of_study=pgt_course&pgt_subject_area=1156",
+   "method": "heading/list text",
+   "evidence": "Graduate Certificate",
+   "source_page_url": "https://www.bangor.ac.uk/courses?level_of_study=pgt_course&pgt_subject_area=1156"
+  },
+  {
+   "university_id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+   "name": "Certificate in Progression",
+   "level": "Certificate",
+   "course_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000012551",
+   "method": "link text",
+   "evidence": "Certificate in Progression",
+   "source_page_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000000199"
+  },
+  {
+   "university_id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+   "name": "Certificate in Progression",
+   "level": "Certificate",
+   "course_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000012551",
+   "method": "link text",
+   "evidence": "Certificate in Progression",
+   "source_page_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000000569"
+  },
+  {
+   "university_id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+   "name": "Certificate in Progression",
+   "level": "Certificate",
+   "course_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000012551",
+   "method": "link text",
+   "evidence": "Certificate in Progression",
+   "source_page_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000002963"
+  },
+  {
+   "university_id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+   "name": "Certificate in Progression",
+   "level": "Certificate",
+   "course_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000012551",
+   "method": "link text",
+   "evidence": "Certificate in Progression",
+   "source_page_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000005125"
+  },
+  {
+   "university_id": "89abee27-d496-47ab-a01e-dc5a49fbd5fd",
+   "name": "Certificate in Progression",
+   "level": "Certificate",
+   "course_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000012551",
+   "method": "link text",
+   "evidence": "Certificate in Progression",
+   "source_page_url": "https://barkingdagenhamcollege.ac.uk/find/courses/0000011433"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "name": "Level 1 Diploma in Plumbing Studies",
+   "level": "Not classified",
+   "course_url": "https://www.barnfield.ac.uk/courses/school-leavers/construction/level-1-diploma-in-plumbing-studies",
+   "method": "schema.org JSON-LD",
+   "evidence": "Level 1 Diploma in Plumbing Studies",
+   "source_page_url": "https://www.barnfield.ac.uk/courses/school-leavers/construction/level-1-diploma-in-plumbing-studies"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "name": "Level 1 Diploma Electrical Installation",
+   "level": "Not classified",
+   "course_url": "https://www.barnfield.ac.uk/courses/school-leavers/engineering/level-1-diploma-electrical-installation",
+   "method": "schema.org JSON-LD",
+   "evidence": "Level 1 Diploma Electrical Installation",
+   "source_page_url": "https://www.barnfield.ac.uk/courses/school-leavers/engineering/level-1-diploma-electrical-installation"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "name": "UAL Level 2 Diploma in Music Performance and Production",
+   "level": "Not classified",
+   "course_url": "https://www.barnfield.ac.uk/courses/school-leavers/music/ual-level-2-diploma-in-music-performance-and-production",
+   "method": "schema.org JSON-LD",
+   "evidence": "UAL Level 2 Diploma in Music Performance and Production",
+   "source_page_url": "https://www.barnfield.ac.uk/courses/school-leavers/music/ual-level-2-diploma-in-music-performance-and-production"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "name": "UAL Level 3 Diploma/Extended Diploma in Music Performance and Production",
+   "level": "Not classified",
+   "course_url": "https://www.barnfield.ac.uk/courses/school-leavers/music/ual-level-3-diploma-extended-diploma-in-music-performance-and-production",
+   "method": "schema.org JSON-LD",
+   "evidence": "UAL Level 3 Diploma/Extended Diploma in Music Performance and Production",
+   "source_page_url": "https://www.barnfield.ac.uk/courses/school-leavers/music/ual-level-3-diploma-extended-diploma-in-music-performance-and-production"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "name": "Level 1 Diploma in Plumbing Studies",
+   "level": "Not classified",
+   "course_url": "https://www.barnfield.ac.uk/courses/school-leavers/plumbing/level-1-diploma-in-plumbing-studies",
+   "method": "schema.org JSON-LD",
+   "evidence": "Level 1 Diploma in Plumbing Studies",
+   "source_page_url": "https://www.barnfield.ac.uk/courses/school-leavers/plumbing/level-1-diploma-in-plumbing-studies"
+  },
+  {
+   "university_id": "31c0a213-6036-439a-942f-ec26d3a76ec4",
+   "name": "Level 1 Introductory Diploma Sport",
+   "level": "Not classified",
+   "course_url": "https://www.barnfield.ac.uk/courses/school-leavers/sport/level-1-introductory-diploma-sport",
+   "method": "schema.org JSON-LD",
+   "evidence": "Level 1 Introductory Diploma Sport",
+   "source_page_url": "https://www.barnfield.ac.uk/courses/school-leavers/sport/level-1-introductory-diploma-sport"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "name": "MBA",
+   "level": "Master",
+   "course_url": "https://www.bathspa.ac.uk/courses/?courseLevelMulti=Postgraduate&schoolOfStudyMulti=Bath+Business+School",
+   "method": "heading/list text",
+   "evidence": "MBA",
+   "source_page_url": "https://www.bathspa.ac.uk/courses/?courseLevelMulti=Postgraduate&schoolOfStudyMulti=Bath+Business+School"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "name": "MBA Leadership",
+   "level": "Master",
+   "course_url": "https://www.bathspa.ac.uk/courses/pg-leadership/",
+   "method": "link text",
+   "evidence": "MBA Leadership",
+   "source_page_url": "https://www.bathspa.ac.uk/courses/pg-international-commercial-law/"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "name": "MBA Leadership",
+   "level": "Master",
+   "course_url": "https://www.bathspa.ac.uk/courses/pg-leadership/",
+   "method": "link text",
+   "evidence": "MBA Leadership",
+   "source_page_url": "https://www.bathspa.ac.uk/courses/pg-professional-practice-in-he/"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "name": "Certificate in Global Citizenship",
+   "level": "Certificate",
+   "course_url": "https://www.bathspa.ac.uk/courses/intl-global-citizenship/",
+   "method": "link text",
+   "evidence": "Certificate in Global Citizenship",
+   "source_page_url": "https://www.bathspa.ac.uk/courses/ug-criminology-and-politics/"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "name": "Certificate in Global Citizenship",
+   "level": "Certificate",
+   "course_url": "https://www.bathspa.ac.uk/courses/intl-global-citizenship/",
+   "method": "link text",
+   "evidence": "Certificate in Global Citizenship",
+   "source_page_url": "https://www.bathspa.ac.uk/courses/ug-criminal-and-investigative-psychology/"
+  },
+  {
+   "university_id": "0f34415e-bfbd-4fc3-b88d-829baf604e90",
+   "name": "Master the skills needed for an exciting career in Artificial Intelligence on this hands-on, industry-focused master’s degree.",
+   "level": "Master",
+   "course_url": "https://www.bathspa.ac.uk/courses/pg-artificial-intelligence/",
+   "method": "heading/list text",
+   "evidence": "Master the skills needed for an exciting career in Artificial Intelligence on this hands-on, industry-focused master’s degree.",
+   "source_page_url": "https://www.bathspa.ac.uk/courses/pg-artificial-intelligence/"
+  },
+  {
+   "university_id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+   "name": "Certificate of Education (CertEd) UoH Level 5 (Full time)",
+   "level": "Certificate",
+   "course_url": "https://bedfordcollegegroup.ac.uk/courses/certificate-of-education-certed-uoh-level-5-full-time-a166/",
+   "method": "link text",
+   "evidence": "Certificate of Education (CertEd) UoH Level 5 (Full time)",
+   "source_page_url": "https://bedfordcollegegroup.ac.uk/the-bedford-college-group-university-centre/higher-education-courses/"
+  },
+  {
+   "university_id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+   "name": "Certificate of Education (CertEd) UoH Level 5 (Part time)",
+   "level": "Certificate",
+   "course_url": "https://bedfordcollegegroup.ac.uk/courses/certificate-of-education-certed-uoh-level-5-part-time-a1341/",
+   "method": "link text",
+   "evidence": "Certificate of Education (CertEd) UoH Level 5 (Part time)",
+   "source_page_url": "https://bedfordcollegegroup.ac.uk/the-bedford-college-group-university-centre/higher-education-courses/"
+  },
+  {
+   "university_id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+   "name": "Certificate of Education (CertEd) UoH Level 5 (Full time) (Bedford College /Tresham College)",
+   "level": "Certificate",
+   "course_url": "https://bedfordcollegegroup.ac.uk/the-bedford-college-group-university-centre/higher-education-courses/",
+   "method": "heading/list text",
+   "evidence": "Certificate of Education (CertEd) UoH Level 5 (Full time) (Bedford College /Tresham College)",
+   "source_page_url": "https://bedfordcollegegroup.ac.uk/the-bedford-college-group-university-centre/higher-education-courses/"
+  },
+  {
+   "university_id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+   "name": "Certificate of Education (CertEd) UoH Level 5 (Part time) (Bedford College / Central Bedfordshire College / Tresham College)",
+   "level": "Certificate",
+   "course_url": "https://bedfordcollegegroup.ac.uk/the-bedford-college-group-university-centre/higher-education-courses/",
+   "method": "heading/list text",
+   "evidence": "Certificate of Education (CertEd) UoH Level 5 (Part time) (Bedford College / Central Bedfordshire College / Tresham College)",
+   "source_page_url": "https://bedfordcollegegroup.ac.uk/the-bedford-college-group-university-centre/higher-education-courses/"
+  },
+  {
+   "university_id": "0a6558ee-8ccb-47e8-a702-c3a1a5379919",
+   "name": "Certificate of Education (CertEd) UoH Level 5 (Part time)",
+   "level": "Certificate",
+   "course_url": "https://bedfordcollegegroup.ac.uk/courses/certificate-of-education-certed-uoh-level-5-part-time-a1341/",
+   "method": "link text",
+   "evidence": "Certificate of Education (CertEd) UoH Level 5 (Part time)",
+   "source_page_url": "https://bedfordcollegegroup.ac.uk/employers/employers-cpd/"
+  },
+  {
+   "university_id": "7b3b7f91-93fc-4e41-b9a4-553f97d73fd0",
+   "name": "Foundation DegreeCivil EngineeringValidated by Ulster University",
+   "level": "Not classified",
+   "course_url": "https://www.belfastmet.ac.uk/course-detail/22-24/p00197-aa/civil-engineering-foundation-degree-validated-by-ulster-university-ft-millfield",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation DegreeCivil EngineeringValidated by Ulster University",
+   "source_page_url": "https://www.belfastmet.ac.uk/course-detail/22-24/p00197-aa/civil-engineering-foundation-degree-validated-by-ulster-university-ft-millfield"
+  },
+  {
+   "university_id": "7b3b7f91-93fc-4e41-b9a4-553f97d73fd0",
+   "name": "Foundation DegreeProperty, Housing and PlanningValidated by Ulster University",
+   "level": "Not classified",
+   "course_url": "https://www.belfastmet.ac.uk/course-detail/23-25/p00193-aa/foundation-degree-property-housing-and-planning-validated-by-uu",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation DegreeProperty, Housing and PlanningValidated by Ulster University",
+   "source_page_url": "https://www.belfastmet.ac.uk/course-detail/23-25/p00193-aa/foundation-degree-property-housing-and-planning-validated-by-uu"
+  },
+  {
+   "university_id": "7b3b7f91-93fc-4e41-b9a4-553f97d73fd0",
+   "name": "Foundation DegreeConstruction Engineering with SurveyingValidated by Ulster University",
+   "level": "Not classified",
+   "course_url": "https://www.belfastmet.ac.uk/course-detail/23-25/p00195-aa/foundation-degree-construction-engineering-with-surveying-validated-by-uu",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation DegreeConstruction Engineering with SurveyingValidated by Ulster University",
+   "source_page_url": "https://www.belfastmet.ac.uk/course-detail/23-25/p00195-aa/foundation-degree-construction-engineering-with-surveying-validated-by-uu"
+  },
+  {
+   "university_id": "7b3b7f91-93fc-4e41-b9a4-553f97d73fd0",
+   "name": "Foundation DegreeArchitectural TechnologyValidated by Ulster University",
+   "level": "Not classified",
+   "course_url": "https://www.belfastmet.ac.uk/course-detail/23-25/p00196-aa/foundation-degree-architectural-technology-validated-by-uu",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation DegreeArchitectural TechnologyValidated by Ulster University",
+   "source_page_url": "https://www.belfastmet.ac.uk/course-detail/23-25/p00196-aa/foundation-degree-architectural-technology-validated-by-uu"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Computer Network Administration",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Computer Network Administration",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Computer Network Technology",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Computer Network Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Culinary Arts",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Culinary Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Food & Beverage Management",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Food & Beverage Management",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Heating, Ventilation & Air Conditioning Technology",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Heating, Ventilation & Air Conditioning Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Hospitality Management",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Hospitality Management",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Motor Vehicle Technology",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Motor Vehicle Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Plumbing Technology",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Plumbing Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Wood Technology",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes",
+   "method": "heading/list text",
+   "evidence": "Diploma in Wood Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/diploma-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Applied Science Technology CT-TECH",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment",
+   "method": "heading/list text",
+   "evidence": "Certificate in Applied Science Technology CT-TECH",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Culinary Arts DP-CUART",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment",
+   "method": "heading/list text",
+   "evidence": "Diploma in Culinary Arts DP-CUART",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Diploma in Hospitality Management DP-HSMGT",
+   "level": "Diploma",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment",
+   "method": "heading/list text",
+   "evidence": "Diploma in Hospitality Management DP-HSMGT",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/dual-enrolment"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/credit-course-descriptions"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/credit-course-descriptions"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/credit-course-descriptions"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes?view=ktbp"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes?view=ktbp"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes?view=ktbp"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/emergency-medical-technician-emt-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/emergency-medical-technician-emt-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/emergency-medical-technician-emt-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science (Culinary Arts)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Applied Science (Culinary Arts)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science (Heating Ventilation & Air Conditioning)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Applied Science (Heating Ventilation & Air Conditioning)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science (Hospitality Management)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Applied Science (Hospitality Management)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science (Motor Vehicle Technology)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Applied Science (Motor Vehicle Technology)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science (Plumbing Technology)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Applied Science (Plumbing Technology)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts and Science➔",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "heading/list text",
+   "evidence": "Associate of Arts and Science➔",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts (Art and Design)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "heading/list text",
+   "evidence": "Associate of Arts (Art and Design)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts (Business Administration)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "heading/list text",
+   "evidence": "Associate of Arts (Business Administration)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts (Early Childhood Education)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "heading/list text",
+   "evidence": "Associate of Arts (Early Childhood Education)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Actuarial Science)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Actuarial Science)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Computer Information Systems)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Computer Information Systems)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Education)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Education)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Marine Science)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Marine Science)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Nursing)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Nursing)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Pre-Health Science)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Pre-Health Science)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science (Pre-Medical Science)",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "heading/list text",
+   "evidence": "Associate of Science (Pre-Medical Science)",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Applied Science Technology",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Applied Science Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Electrical Wiring Technology",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Electrical Wiring Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Heating, Ventilation & Air Conditioning Technology",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Heating, Ventilation & Air Conditioning Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Motor Vehicle Technology",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Motor Vehicle Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Plumbing Technology",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Plumbing Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Wood Technology",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Wood Technology",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/general-education"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/general-education"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/academic-programmes/general-education"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Basic Horticulture ➔",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/apace/certificate-in-basic-horticulture",
+   "method": "link text",
+   "evidence": "Certificate in Basic Horticulture ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Accounting and Finance for Non Financial Managers ➔",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/apace",
+   "method": "link text",
+   "evidence": "Certificate in Accounting and Finance for Non Financial Managers ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Sales ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/index.cfm/Bermuda",
+   "method": "link text",
+   "evidence": "Certificate in Sales ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Basic Game Design ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Basic-Game-Design",
+   "method": "link text",
+   "evidence": "Certificate in Basic Game Design ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Business Writing ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Business-Writing",
+   "method": "link text",
+   "evidence": "Certificate in Business Writing ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Customer Service ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Customer-Service",
+   "method": "link text",
+   "evidence": "Certificate in Customer Service ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Workplace Communication ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Workplace-Communication",
+   "method": "link text",
+   "evidence": "Certificate in Workplace Communication ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Data Analysis ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Data-Analysis",
+   "method": "link text",
+   "evidence": "Certificate in Data Analysis ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Mastering Excel ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Mastering-Excel",
+   "method": "link text",
+   "evidence": "Certificate in Mastering Excel ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Leadership Development ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Leadership-Development",
+   "method": "link text",
+   "evidence": "Certificate in Leadership Development ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Project Management ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Project-Management",
+   "method": "link text",
+   "evidence": "Certificate in Project Management ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Non Profit Administration ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Non-Profit-Administration",
+   "method": "link text",
+   "evidence": "Certificate in Non Profit Administration ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Social Media for Busines ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Social-Media-for-Business-Certificate",
+   "method": "link text",
+   "evidence": "Certificate in Social Media for Busines ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Web Design ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Web-Design",
+   "method": "link text",
+   "evidence": "Certificate in Web Design ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Mastering Computer Skills for the Workplace ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Mastering-Computer-Skills-for-the-Workplace",
+   "method": "link text",
+   "evidence": "Certificate in Mastering Computer Skills for the Workplace ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Online Teaching ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/certificate/index.cfm/Bermuda/Certificate-in-Online-Teaching",
+   "method": "link text",
+   "evidence": "Certificate in Online Teaching ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Teaching Adults ➔",
+   "level": "Certificate",
+   "course_url": "https://ugotclass.org/course/index.cfm/Bermuda/Certificate-in-Teaching-Adults",
+   "method": "link text",
+   "evidence": "Certificate in Teaching Adults ➔",
+   "source_page_url": "https://www.college.bm/index.php/apace"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/corporate-governance-foundations-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/corporate-governance-foundations-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/corporate-governance-foundations-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/coaching-foundations-certificate-program"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/coaching-foundations-certificate-program"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/coaching-foundations-certificate-program"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in the Foundations of Coaching (TDS CFC2)",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/apace/coaching-foundations-certificate-program",
+   "method": "heading/list text",
+   "evidence": "Certificate in the Foundations of Coaching (TDS CFC2)",
+   "source_page_url": "https://www.college.bm/index.php/apace/coaching-foundations-certificate-program"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/ai-foundations-course"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/ai-foundations-course"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/ai-foundations-course"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in Human Resources (AMA 74)",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in Human Resources (AMA 74)",
+   "source_page_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Certificate in General Management (AMA 70)",
+   "level": "Certificate",
+   "course_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes",
+   "method": "heading/list text",
+   "evidence": "Certificate in General Management (AMA 70)",
+   "source_page_url": "https://www.college.bm/index.php/apace/ama-certificate-programmes"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/compliance-certification-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/compliance-certification-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/compliance-certification-programme"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/apace/blue-flag-ambassador"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/blue-flag-ambassador"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/apace/blue-flag-ambassador"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Arts",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-arts",
+   "method": "link text",
+   "evidence": "Associate of Arts",
+   "source_page_url": "https://www.college.bm/index.php/about-us/history-of-the-college"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Applied Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-applied-science",
+   "method": "link text",
+   "evidence": "Associate of Applied Science",
+   "source_page_url": "https://www.college.bm/index.php/about-us/history-of-the-college"
+  },
+  {
+   "university_id": "0b091957-8b0d-4704-9f7f-0c99515fa5b5",
+   "name": "Associate of Science",
+   "level": "Associate Degree",
+   "course_url": "https://www.college.bm/index.php/academic-programmes/associate-of-science",
+   "method": "link text",
+   "evidence": "Associate of Science",
+   "source_page_url": "https://www.college.bm/index.php/about-us/history-of-the-college"
+  },
+  {
+   "university_id": "40464f0b-7964-4ad1-8399-1b4ebea55ed0",
+   "name": "Diploma in Equine Management",
+   "level": "Diploma",
+   "course_url": "https://bicton.ac.uk/courses/diploma-in-equine-management/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Equine Management",
+   "source_page_url": "https://bicton.ac.uk/courses/diploma-in-equine-management/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Advanced Mixing &#038; Mastering (Evening)",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/advanced-mixing-mastering-evening/",
+   "method": "schema.org JSON-LD",
+   "evidence": "Advanced Mixing &#038; Mastering (Evening)",
+   "source_page_url": "https://www.bimm.ac.uk/courses/advanced-mixing-mastering-evening/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Foundation Diploma in Music and Audio Production",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/foundation-diploma-music-audio-production/",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation Diploma in Music and Audio Production",
+   "source_page_url": "https://www.bimm.ac.uk/courses/foundation-diploma-music-audio-production/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Foundation Diploma in Music Business",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/foundation-diploma-music-business/",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation Diploma in Music Business",
+   "source_page_url": "https://www.bimm.ac.uk/courses/foundation-diploma-music-business/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Foundation Diploma in Professional Musicianship &#8211; Songwriting",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/foundation-diploma-professional-musicianship-songwriting/",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation Diploma in Professional Musicianship &#8211; Songwriting",
+   "source_page_url": "https://www.bimm.ac.uk/courses/foundation-diploma-professional-musicianship-songwriting/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Foundation Diploma in Professional Musicianship – Guitar, Bass, Drums and Vocals",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/foundation-diploma-professional-musicianship/",
+   "method": "schema.org JSON-LD",
+   "evidence": "Foundation Diploma in Professional Musicianship – Guitar, Bass, Drums and Vocals",
+   "source_page_url": "https://www.bimm.ac.uk/courses/foundation-diploma-professional-musicianship/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Intro to Mixing &#038; Mastering",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/intro-to-mixing-and-mastering/",
+   "method": "schema.org JSON-LD",
+   "evidence": "Intro to Mixing &#038; Mastering",
+   "source_page_url": "https://www.bimm.ac.uk/courses/intro-to-mixing-and-mastering/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "MSc International Business Management",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/msc-international-business-management/",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc International Business Management",
+   "source_page_url": "https://www.bimm.ac.uk/courses/msc-international-business-management/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "CertHE Music Production",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/cert-he-music-production/",
+   "method": "schema.org JSON-LD",
+   "evidence": "CertHE Music Production",
+   "source_page_url": "https://www.bimm.ac.uk/courses/cert-he-music-production/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Certificate of Higher Education Music Production",
+   "level": "Certificate",
+   "course_url": "https://www.bimm.ac.uk/courses/cert-he-music-production/",
+   "method": "heading/list text",
+   "evidence": "Certificate of Higher Education Music Production",
+   "source_page_url": "https://www.bimm.ac.uk/courses/cert-he-music-production/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "CertHE Popular Music Performance",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/cert-he-popular-music-performance/",
+   "method": "schema.org JSON-LD",
+   "evidence": "CertHE Popular Music Performance",
+   "source_page_url": "https://www.bimm.ac.uk/courses/cert-he-popular-music-performance/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Certificate of Higher Education Popular Music Performance",
+   "level": "Certificate",
+   "course_url": "https://www.bimm.ac.uk/courses/cert-he-popular-music-performance/",
+   "method": "heading/list text",
+   "evidence": "Certificate of Higher Education Popular Music Performance",
+   "source_page_url": "https://www.bimm.ac.uk/courses/cert-he-popular-music-performance/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "CertHE Songwriting",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/cert-he-songwriting/",
+   "method": "schema.org JSON-LD",
+   "evidence": "CertHE Songwriting",
+   "source_page_url": "https://www.bimm.ac.uk/courses/cert-he-songwriting/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "Certificate of Higher Education Songwriting",
+   "level": "Certificate",
+   "course_url": "https://www.bimm.ac.uk/courses/cert-he-songwriting/",
+   "method": "heading/list text",
+   "evidence": "Certificate of Higher Education Songwriting",
+   "source_page_url": "https://www.bimm.ac.uk/courses/cert-he-songwriting/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "MA Popular Music Practice",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/ma-popular-music-practice/",
+   "method": "schema.org JSON-LD",
+   "evidence": "MA Popular Music Practice",
+   "source_page_url": "https://www.bimm.ac.uk/courses/ma-popular-music-practice/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "1-Week Logic Song Lab",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/1-week-logic-song-lab/",
+   "method": "schema.org JSON-LD",
+   "evidence": "1-Week Logic Song Lab",
+   "source_page_url": "https://www.bimm.ac.uk/courses/1-week-logic-song-lab/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "3-Day Songwriter Camp",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/3-day-songwriter-camp/",
+   "method": "schema.org JSON-LD",
+   "evidence": "3-Day Songwriter Camp",
+   "source_page_url": "https://www.bimm.ac.uk/courses/3-day-songwriter-camp/"
+  },
+  {
+   "university_id": "ed8d4ce7-afbd-4c2d-9493-c62c2871872e",
+   "name": "6-Week Vocal Development – Ensemble",
+   "level": "Not classified",
+   "course_url": "https://www.bimm.ac.uk/courses/6-week-vocal-development-ensemble/",
+   "method": "schema.org JSON-LD",
+   "evidence": "6-Week Vocal Development – Ensemble",
+   "source_page_url": "https://www.bimm.ac.uk/courses/6-week-vocal-development-ensemble/"
+  },
+  {
+   "university_id": "754a26dc-1280-43de-9669-80b4c6dd7d3b",
+   "name": "Certificate of higher education",
+   "level": "Certificate",
+   "course_url": "https://search.bbk.ac.uk/search/courses/?q=&level=undergraduate&subjects=Languages",
+   "method": "heading/list text",
+   "evidence": "Certificate of higher education",
+   "source_page_url": "https://search.bbk.ac.uk/search/courses/?q=&level=undergraduate&subjects=Languages"
+  },
+  {
+   "university_id": "754a26dc-1280-43de-9669-80b4c6dd7d3b",
+   "name": "Certificate of higher education",
+   "level": "Certificate",
+   "course_url": "https://www.bbk.ac.uk/courses/undergraduate/subject/certificate-of-higher-education",
+   "method": "link text",
+   "evidence": "Certificate of higher education",
+   "source_page_url": "https://www.bbk.ac.uk/courses/undergraduate"
+  },
+  {
+   "university_id": "754a26dc-1280-43de-9669-80b4c6dd7d3b",
+   "name": "Life Sciences for Subjects Allied to Medicine",
+   "level": "Not classified",
+   "course_url": "http://www.bbk.ac.uk/courses/undergraduate/life-sciences-for-subjects-allied-to-medicine-certificate-in-higher-education",
+   "method": "schema.org JSON-LD",
+   "evidence": "Life Sciences for Subjects Allied to Medicine",
+   "source_page_url": "https://www.bbk.ac.uk/courses/undergraduate/life-sciences-for-subjects-allied-to-medicine-certificate-in-higher-education"
+  },
+  {
+   "university_id": "754a26dc-1280-43de-9669-80b4c6dd7d3b",
+   "name": "Certificate of higher education (Undergraduate)",
+   "level": "Certificate",
+   "course_url": "https://www.bbk.ac.uk/courses/undergraduate/subject/certificate-of-higher-education",
+   "method": "heading/list text",
+   "evidence": "Certificate of higher education (Undergraduate)",
+   "source_page_url": "https://www.bbk.ac.uk/courses/undergraduate/subject/certificate-of-higher-education"
+  },
+  {
+   "university_id": "101de7bd-987d-424f-8b8f-9336463906ba",
+   "name": "Environmental, Social and Governance Law and Policy LLM",
+   "level": "Not classified",
+   "course_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/law-courses/environmental-social-and-governance-law-and-policy-llm",
+   "method": "schema.org JSON-LD",
+   "evidence": "Environmental, Social and Governance Law and Policy LLM",
+   "source_page_url": "https://www.birmingham.ac.uk/about/college-of-social-sciences/birmingham-business-school"
+  },
+  {
+   "university_id": "101de7bd-987d-424f-8b8f-9336463906ba",
+   "name": "Education MA",
+   "level": "Not classified",
+   "course_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/teacher-education-courses/education-ma",
+   "method": "schema.org JSON-LD",
+   "evidence": "Education MA",
+   "source_page_url": "https://www.birmingham.ac.uk/about/leadership/governance/policies-and-regulations/freedom-of-information"
+  },
+  {
+   "university_id": "101de7bd-987d-424f-8b8f-9336463906ba",
+   "name": "Advanced Computer Science MSc",
+   "level": "Not classified",
+   "course_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/advanced-computer-science-msc",
+   "method": "schema.org JSON-LD",
+   "evidence": "Advanced Computer Science MSc",
+   "source_page_url": "https://www.birmingham.ac.uk/about/college-of-social-sciences/birmingham-business-school/study"
+  },
+  {
+   "university_id": "101de7bd-987d-424f-8b8f-9336463906ba",
+   "name": "Geography with International Year MSci",
+   "level": "Not classified",
+   "course_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-with-international-year-msci",
+   "method": "schema.org JSON-LD",
+   "evidence": "Geography with International Year MSci",
+   "source_page_url": "https://www.birmingham.ac.uk/study/postgraduate/course-search"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Prescribing from the Community Practitioner Formulary Programme (V150) - 20 credits - Module",
+   "level": "Not classified",
+   "course_url": "https://www.bcu.ac.uk/courses/prescribing-from-the-community-practitioner-formulary-programme-v150",
+   "method": "schema.org JSON-LD",
+   "evidence": "Prescribing from the Community Practitioner Formulary Programme (V150) - 20 credits - Module",
+   "source_page_url": "https://www.bcu.ac.uk/courses/prescribing-from-the-community-practitioner-formulary-programme-v150"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Prescribing from the Community Practitioner Formulary Programme (V150) - 20 credits - Module",
+   "level": "Not classified",
+   "course_url": "https://www.bcu.ac.uk/health-cpd-courses/courses/prescribing-from-the-community-practitioner-formulary-programme-v150",
+   "method": "schema.org JSON-LD",
+   "evidence": "Prescribing from the Community Practitioner Formulary Programme (V150) - 20 credits - Module",
+   "source_page_url": "https://www.bcu.ac.uk/health-cpd-courses/courses/prescribing-from-the-community-practitioner-formulary-programme-v150"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Master of Music (MMus)",
+   "level": "Master",
+   "course_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate/which-postgraduate-qualification-is-right-for-you",
+   "method": "heading/list text",
+   "evidence": "Master of Music (MMus)",
+   "source_page_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate/which-postgraduate-qualification-is-right-for-you"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Postgraduate Certificate (PgCert)",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate/which-postgraduate-qualification-is-right-for-you",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate (PgCert)",
+   "source_page_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate/which-postgraduate-qualification-is-right-for-you"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Postgraduate Diploma (PgDip)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate/which-postgraduate-qualification-is-right-for-you",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma (PgDip)",
+   "source_page_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate/which-postgraduate-qualification-is-right-for-you"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Master of Music (MMus)",
+   "level": "Master",
+   "course_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate",
+   "method": "heading/list text",
+   "evidence": "Master of Music (MMus)",
+   "source_page_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Postgraduate Certificate (PgCert)",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate (PgCert)",
+   "source_page_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Postgraduate Diploma (PgDip)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma (PgDip)",
+   "source_page_url": "https://www.bcu.ac.uk/conservatoire/music/further-info/studying-as-a-postgraduate"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Master the arts",
+   "level": "Master",
+   "course_url": "https://www.bcu.ac.uk/student-info/types-of-study/postgraduate/masters-at-bcu",
+   "method": "link text",
+   "evidence": "Master the arts",
+   "source_page_url": "https://www.bcu.ac.uk/student-info/types-of-study/postgraduate/masters-at-bcu"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Certificate of completion",
+   "level": "Certificate",
+   "course_url": "https://www.bcu.ac.uk/business/recruitment/mentoring-programme",
+   "method": "heading/list text",
+   "evidence": "Certificate of completion",
+   "source_page_url": "https://www.bcu.ac.uk/business/recruitment/mentoring-programme"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Bachelor of Science (BSc) qualifications have a particular scientific approach.",
+   "level": "Bachelor",
+   "course_url": "https://www.bcu.ac.uk/student-info/types-of-study/undergraduates/types-of-qualification",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Science (BSc) qualifications have a particular scientific approach.",
+   "source_page_url": "https://www.bcu.ac.uk/student-info/types-of-study/undergraduates/types-of-qualification"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Bachelor of Arts (BA) qualifications are often more arts and humanities-focused.",
+   "level": "Bachelor",
+   "course_url": "https://www.bcu.ac.uk/student-info/types-of-study/undergraduates/types-of-qualification",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Arts (BA) qualifications are often more arts and humanities-focused.",
+   "source_page_url": "https://www.bcu.ac.uk/student-info/types-of-study/undergraduates/types-of-qualification"
+  },
+  {
+   "university_id": "185e4da5-7ce7-47a7-bbb9-95c004309db9",
+   "name": "Bachelor of Law (LLB) courses are qualifying law degrees aimed at those who wish to become solicitors or barristers.",
+   "level": "Bachelor",
+   "course_url": "https://www.bcu.ac.uk/student-info/types-of-study/undergraduates/types-of-qualification",
+   "method": "heading/list text",
+   "evidence": "Bachelor of Law (LLB) courses are qualifying law degrees aimed at those who wish to become solicitors or barristers.",
+   "source_page_url": "https://www.bcu.ac.uk/student-info/types-of-study/undergraduates/types-of-qualification"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Care L2",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Care L2",
+   "source_page_url": "https://bacoll.ac.uk/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L4",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L4",
+   "source_page_url": "https://bacoll.ac.uk/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L3 – Part Time",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L3 – Part Time",
+   "source_page_url": "https://bacoll.ac.uk/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Certificate in the Principles of Special Educational Needs L3",
+   "level": "Certificate",
+   "course_url": "https://bacoll.ac.uk/",
+   "method": "heading/list text",
+   "evidence": "Certificate in the Principles of Special Educational Needs L3",
+   "source_page_url": "https://bacoll.ac.uk/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L3 - Part Time",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-adult-care-l3-part-time/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L3 - Part Time",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-adult-care-l3-part-time/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L4",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-adult-care-l4/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L4",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-adult-care-l4/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Care L2",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-care-l2/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Care L2",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-care-l2/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Certificate in Information, Advice or Guidance L2",
+   "level": "Certificate",
+   "course_url": "https://bacoll.ac.uk/course/certificate-in-information-advice-or-guidance-l2/",
+   "method": "heading/list text",
+   "evidence": "Certificate in Information, Advice or Guidance L2",
+   "source_page_url": "https://bacoll.ac.uk/course/certificate-in-information-advice-or-guidance-l2/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Beauty Therapy L2 - Part Time",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-beauty-therapy-l2-part-time/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Beauty Therapy L2 - Part Time",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-beauty-therapy-l2-part-time/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Beauty Therapy L2",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-beauty-therapy-l2/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Beauty Therapy L2",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-beauty-therapy-l2/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Counselling Skills L3",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-counselling-skills-l3-3/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Counselling Skills L3",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-counselling-skills-l3-3/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Counselling Skills L3",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-counselling-skills-l3/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Counselling Skills L3",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-counselling-skills-l3/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Light Vehicle Maintenance and Repair Principles L3",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-light-vehicle-maintenance-and-repair-principles-l3/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Light Vehicle Maintenance and Repair Principles L3",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-light-vehicle-maintenance-and-repair-principles-l3/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Teaching (Further Education & Skills) L5",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-teaching-further-education-skills-l5/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Teaching (Further Education & Skills) L5",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-teaching-further-education-skills-l5/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Women's Hairdressing L2",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/course/diploma-in-womens-hairdressing-l2/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Women's Hairdressing L2",
+   "source_page_url": "https://bacoll.ac.uk/course/diploma-in-womens-hairdressing-l2/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Certificate in the Principles of Special Educational Needs L3",
+   "level": "Certificate",
+   "course_url": "https://bacoll.ac.uk/course/certificate-in-the-principles-of-special-educational-needs-l3/",
+   "method": "heading/list text",
+   "evidence": "Certificate in the Principles of Special Educational Needs L3",
+   "source_page_url": "https://bacoll.ac.uk/course/certificate-in-the-principles-of-special-educational-needs-l3/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Care L2",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Care L2",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L4",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L4",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L3 – Part Time",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L3 – Part Time",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Certificate in the Principles of Special Educational Needs L3",
+   "level": "Certificate",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Certificate in the Principles of Special Educational Needs L3",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Care L2",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Care L2",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L4",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L4",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Diploma in Adult Care L3 – Part Time",
+   "level": "Diploma",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Diploma in Adult Care L3 – Part Time",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "b26bfb06-61f8-4ba9-bb0e-4993006f0c93",
+   "name": "Certificate in the Principles of Special Educational Needs L3",
+   "level": "Certificate",
+   "course_url": "https://bacoll.ac.uk/courses/course-search/",
+   "method": "heading/list text",
+   "evidence": "Certificate in the Principles of Special Educational Needs L3",
+   "source_page_url": "https://bacoll.ac.uk/courses/course-search/"
+  },
+  {
+   "university_id": "0c0cb38a-984f-4bb5-8330-ba7f6309a9a7",
+   "name": "Certificate in Education (Lifelong Learning)",
+   "level": "Certificate",
+   "course_url": "https://www.bishopburton.ac.uk/degree-courses/information/fees-and-finance",
+   "method": "heading/list text",
+   "evidence": "Certificate in Education (Lifelong Learning)",
+   "source_page_url": "https://www.bishopburton.ac.uk/degree-courses/information/fees-and-finance"
+  },
+  {
+   "university_id": "0c0cb38a-984f-4bb5-8330-ba7f6309a9a7",
+   "name": "Postgraduate Certificate in Education (Lifelong Learning)",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bishopburton.ac.uk/degree-courses/information/fees-and-finance",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate in Education (Lifelong Learning)",
+   "source_page_url": "https://www.bishopburton.ac.uk/degree-courses/information/fees-and-finance"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "link text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/course-types/masters"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "heading/list text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "MBA",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "heading/list text",
+   "evidence": "MBA",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "link text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills-send",
+   "method": "link text",
+   "evidence": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills",
+   "method": "link text",
+   "evidence": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education Training and Skills",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills",
+   "method": "link text",
+   "evidence": "Certificate in Education Training and Skills",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/professional-graduate-diploma-in-education-training-and-skills"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills",
+   "method": "link text",
+   "evidence": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/professional-graduate-diploma-in-education-training-and-skills"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills-send",
+   "method": "link text",
+   "evidence": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/professional-graduate-diploma-in-education-training-and-skills"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "link text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/emba-top-up"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "MBA",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/emba-top-up",
+   "method": "heading/list text",
+   "evidence": "MBA",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/emba-top-up"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "link text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/executive-mba"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "MBA",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/executive-mba",
+   "method": "heading/list text",
+   "evidence": "MBA",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/executive-mba"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills",
+   "method": "link text",
+   "evidence": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/ipgce"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills-send",
+   "method": "link text",
+   "evidence": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/ipgce"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education Training and Skills (SEND).",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills-send",
+   "method": "link text",
+   "evidence": "Certificate in Education Training and Skills (SEND).",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/pgde-send"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills",
+   "method": "link text",
+   "evidence": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/pgde-send"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills-send",
+   "method": "link text",
+   "evidence": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/pgde-send"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills",
+   "method": "link text",
+   "evidence": "Certificate in Education (Teaching Post-16 and Further Education)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/course-types/teacher-training"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "level": "Certificate",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/certificate-in-education-training-and-skills-send",
+   "method": "link text",
+   "evidence": "Certificate in Education - Teaching Post-16 and Further Education (SEND)",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/course-types/teacher-training"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "link text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/bsc-hons-digital-marketing"
+  },
+  {
+   "university_id": "f3c83b36-c7f4-4ef8-9b0e-a0caa15599ba",
+   "name": "Master of Business Administration",
+   "level": "Master",
+   "course_url": "https://www.lincolnbishop.ac.uk/courses/master-of-business-administration",
+   "method": "link text",
+   "evidence": "Master of Business Administration",
+   "source_page_url": "https://www.lincolnbishop.ac.uk/courses/bsc-hons-digital-marketing-with-foundation-year"
+  },
+  {
+   "university_id": "f7297c7d-342e-4740-9841-4070b199b0b9",
+   "name": "Postgraduate Certificate of Education is a teacher training programme taken once you have an undergraduate bachelors degree.",
+   "level": "Graduate Certificate",
+   "course_url": "https://blackburn.ac.uk/study/higher-education-at-blackburn-college/higher-education-qualifications-explained",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate of Education is a teacher training programme taken once you have an undergraduate bachelors degree.",
+   "source_page_url": "https://blackburn.ac.uk/study/higher-education-at-blackburn-college/higher-education-qualifications-explained"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Health Adult Nursing (NHS Future Talent Programme) - T Level",
+   "level": "Not classified",
+   "course_url": "https://www.blackpool.ac.uk/course/se1fe0014",
+   "method": "schema.org JSON-LD",
+   "evidence": "Health Adult Nursing (NHS Future Talent Programme) - T Level",
+   "source_page_url": "https://www.blackpool.ac.uk/course/se1fe0014"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Certificate in Education (Cert. Ed) - Level 5 ST1HE0001",
+   "level": "Certificate",
+   "course_url": "https://www.blackpool.ac.uk/course/st1he0001",
+   "method": "link text",
+   "evidence": "Certificate in Education (Cert. Ed) - Level 5 ST1HE0001",
+   "source_page_url": "https://www.blackpool.ac.uk/course?f%5B0%5D=age%3A19%2B&f%5B1%5D=qualification_type%3ACourse"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Certificate in Education (Cert. Ed) - Level 5 ST1HE0001",
+   "level": "Certificate",
+   "course_url": "https://www.blackpool.ac.uk/course/st1he0001",
+   "method": "link text",
+   "evidence": "Certificate in Education (Cert. Ed) - Level 5 ST1HE0001",
+   "source_page_url": "https://www.blackpool.ac.uk/course?f%5B0%5D=age%3AUniversity%20Level&f%5B1%5D=qualification_type%3ACourse"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Diploma in Complementary Therapies - Level 3",
+   "level": "Diploma",
+   "course_url": "https://www.blackpool.ac.uk/course/tb1fe0008",
+   "method": "link text",
+   "evidence": "Diploma in Complementary Therapies - Level 3",
+   "source_page_url": "https://www.blackpool.ac.uk/courses-starting-soon"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Certificate of Higher Education in Conservation and Biodiversity",
+   "level": "Certificate",
+   "course_url": "https://www.blackpool.ac.uk/he-courses-starting-soon",
+   "method": "heading/list text",
+   "evidence": "Certificate of Higher Education in Conservation and Biodiversity",
+   "source_page_url": "https://www.blackpool.ac.uk/he-courses-starting-soon"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Certificate of Higher Education in Children, Families and Education",
+   "level": "Certificate",
+   "course_url": "https://www.blackpool.ac.uk/he-courses-starting-soon",
+   "method": "heading/list text",
+   "evidence": "Certificate of Higher Education in Children, Families and Education",
+   "source_page_url": "https://www.blackpool.ac.uk/he-courses-starting-soon"
+  },
+  {
+   "university_id": "8ae3a47a-63fd-407b-a2d8-b87ba08001ee",
+   "name": "Information Technology - Level 3 Triple Diploma",
+   "level": "Not classified",
+   "course_url": "https://www.blackpool.ac.uk/course/DC1FE005",
+   "method": "schema.org JSON-LD",
+   "evidence": "Information Technology - Level 3 Triple Diploma",
+   "source_page_url": "https://www.blackpool.ac.uk/course/DC1FE005"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "Master of Business Administration (MBA)",
+   "level": "Master",
+   "course_url": "https://bil.ac.uk/courses/business/master-of-business-administration",
+   "method": "schema.org JSON-LD",
+   "evidence": "Master of Business Administration (MBA)",
+   "source_page_url": "https://bil.ac.uk/courses/business/master-of-business-administration"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "BSc (Hons) Accounting and Finance Accelerated",
+   "level": "Not classified",
+   "course_url": "https://bil.ac.uk/courses/accounting-finance/bsc-accounting-and-finance-accelerated",
+   "method": "schema.org JSON-LD",
+   "evidence": "BSc (Hons) Accounting and Finance Accelerated",
+   "source_page_url": "https://bil.ac.uk/courses/accounting-finance/bsc-accounting-and-finance-accelerated"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "LLB Law & Legal Practice — 2-Year Accelerated",
+   "level": "Not classified",
+   "course_url": "https://bil.ac.uk/courses/law/llb-law-and-legal-practice-accelerated",
+   "method": "schema.org JSON-LD",
+   "evidence": "LLB Law & Legal Practice — 2-Year Accelerated",
+   "source_page_url": "https://bil.ac.uk/courses/law/llb-law-and-legal-practice-accelerated"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "LLB Law & Legal Practice — 1-Year Top-Up",
+   "level": "Not classified",
+   "course_url": "https://bil.ac.uk/courses/law/llb-law-legal-practice-1-year-top-up",
+   "method": "schema.org JSON-LD",
+   "evidence": "LLB Law & Legal Practice — 1-Year Top-Up",
+   "source_page_url": "https://bil.ac.uk/courses/law/llb-law-legal-practice-1-year-top-up"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "BSc (Hons) Accounting and Finance",
+   "level": "Not classified",
+   "course_url": "https://bil.ac.uk/courses/accounting-finance/bsc-accounting-and-finance",
+   "method": "schema.org JSON-LD",
+   "evidence": "BSc (Hons) Accounting and Finance",
+   "source_page_url": "https://bil.ac.uk/courses/accounting-finance/bsc-accounting-and-finance"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "BA (Hons) Business Management",
+   "level": "Not classified",
+   "course_url": "https://bil.ac.uk/courses/business/ba-business-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "BA (Hons) Business Management",
+   "source_page_url": "https://bil.ac.uk/courses/business/ba-business-management"
+  },
+  {
+   "university_id": "865461f1-b98b-4bfa-ab46-76c80118743f",
+   "name": "LLB Law & Legal Practice (3-Year)",
+   "level": "Not classified",
+   "course_url": "https://bil.ac.uk/courses/law/llb-law-and-legal-practice",
+   "method": "schema.org JSON-LD",
+   "evidence": "LLB Law & Legal Practice (3-Year)",
+   "source_page_url": "https://bil.ac.uk/courses/law/llb-law-and-legal-practice"
+  },
+  {
+   "university_id": "e126f201-0d05-4ad6-af05-5be996e76c28",
+   "name": "Diploma in Professional Cookery at SCQF Level 5",
+   "level": "Diploma",
+   "course_url": "https://www.borderscollege.ac.uk/courses/professional-cookery-and-hospitality-diploma-scqf-level-5-0",
+   "method": "heading/list text",
+   "evidence": "Diploma in Professional Cookery at SCQF Level 5",
+   "source_page_url": "https://www.borderscollege.ac.uk/courses/professional-cookery-and-hospitality-diploma-scqf-level-5-0"
+  },
+  {
+   "university_id": "e126f201-0d05-4ad6-af05-5be996e76c28",
+   "name": "Diploma in Professional Cookery at SCQF Level 6",
+   "level": "Diploma",
+   "course_url": "https://www.borderscollege.ac.uk/courses/professional-cookery-and-hospitality-diploma-scqf-level-6-0",
+   "method": "heading/list text",
+   "evidence": "Diploma in Professional Cookery at SCQF Level 6",
+   "source_page_url": "https://www.borderscollege.ac.uk/courses/professional-cookery-and-hospitality-diploma-scqf-level-6-0"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Counselling Skills",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-counselling-skills",
+   "method": "link text",
+   "evidence": "Certificate in Counselling Skills",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Lean Organisation Management - Business Improvement Techniques",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-lean-organisation-management-techniques",
+   "method": "link text",
+   "evidence": "Certificate in Lean Organisation Management - Business Improvement Techniques",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in LGBTQ+ Inclusion in the Workplace",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-lgbtq-inclusion-in-the-workplace",
+   "method": "link text",
+   "evidence": "Certificate in LGBTQ+ Inclusion in the Workplace",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Mental Health First Aid & Mental Health Advocacy in the Workplace",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-understanding-mental-health-first-aid-mental-health-advocacy-in-the-workplace",
+   "method": "link text",
+   "evidence": "Certificate in Mental Health First Aid & Mental Health Advocacy in the Workplace",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Principles of Team Leading",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-principles-of-team-leading",
+   "method": "link text",
+   "evidence": "Certificate in Principles of Team Leading",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Understanding Behaviour That Challenges",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-understanding-behaviour-that-challenges",
+   "method": "link text",
+   "evidence": "Certificate in Understanding Behaviour That Challenges",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Understanding Children and Young People's Mental Health",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-understanding-children-and-young-peoples-mental-health",
+   "method": "link text",
+   "evidence": "Certificate in Understanding Children and Young People's Mental Health",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "680951b0-d993-4f06-af96-f2891e6745c5",
+   "name": "Certificate in Understanding Climate Change and Environmental Awareness",
+   "level": "Certificate",
+   "course_url": "https://www.thecollege.co.uk/courses/free-online-course-level-2-certificate-in-understanding-climate-change-and-environmental-awareness",
+   "method": "link text",
+   "evidence": "Certificate in Understanding Climate Change and Environmental Awareness",
+   "source_page_url": "https://www.thecollege.co.uk/adults/study/course-types/free-online-courses"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Postgraduate Diploma in Digital Marketing",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bpp.com/courses/digital-marketing/postgraduate-diploma-digital-marketing",
+   "method": "schema.org JSON-LD",
+   "evidence": "Postgraduate Diploma in Digital Marketing",
+   "source_page_url": "https://www.bpp.com/courses/digital-marketing/postgraduate-diploma-digital-marketing"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "CIMA Finance Leadership Programme (FLP)",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/accountancy-and-tax/cima/finance-leadership-programme",
+   "method": "schema.org JSON-LD",
+   "evidence": "CIMA Finance Leadership Programme (FLP)",
+   "source_page_url": "https://www.bpp.com/accountancy-and-tax/cima/finance-leadership-programme"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "IFRS Refresher Modular Programme",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/accountancy-and-tax/ifrs-refresher-modular-programme",
+   "method": "schema.org JSON-LD",
+   "evidence": "IFRS Refresher Modular Programme",
+   "source_page_url": "https://www.bpp.com/accountancy-and-tax/ifrs-refresher-modular-programme"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Postgraduate Diploma",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bpp.com/law/sqe/courses",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma",
+   "source_page_url": "https://www.bpp.com/law/sqe/courses"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Postgraduate Certificate",
+   "level": "Graduate Certificate",
+   "course_url": "https://www.bpp.com/law/sqe/courses",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Certificate",
+   "source_page_url": "https://www.bpp.com/law/sqe/courses"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Leadership and Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Leadership and Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Business Administration Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Business Administration Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Team Leader / Supervisor Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Team Leader / Supervisor Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Project Management Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Project Management Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Operations / Departmental Manager Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Operations / Departmental Manager Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Coaching Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Coaching Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Senior Leader Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Senior Leader Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Business in a Digital World Cert HE",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "Business in a Digital World Cert HE",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "BSc Applied Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "BSc Applied Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Management with Project Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Management with Project Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Management with Data Analytics",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Management with Data Analytics",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Management with Digital Marketing",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Management with Digital Marketing",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Management with Hospitality Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Management with Hospitality Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Engineering Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Engineering Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Technology Management",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Technology Management",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Technology Management with Cyber Security",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Technology Management with Cyber Security",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "MSc Technology Management with Software Leadership",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "schema.org JSON-LD",
+   "evidence": "MSc Technology Management with Software Leadership",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Master the skills to lead with a management degree",
+   "level": "Master",
+   "course_url": "https://www.bpp.com/leadership-and-management",
+   "method": "heading/list text",
+   "evidence": "Master the skills to lead with a management degree",
+   "source_page_url": "https://www.bpp.com/leadership-and-management"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Level 5 Operations / Departmental Manager Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management/apprenticeships/operations-departmental-manager",
+   "method": "schema.org JSON-LD",
+   "evidence": "Level 5 Operations / Departmental Manager Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management/apprenticeships/operations-departmental-manager"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Level 3 Team Leader / Supervisor Apprenticeship",
+   "level": "Not classified",
+   "course_url": "https://www.bpp.com/leadership-and-management/apprenticeships/team-leader-supervisor",
+   "method": "schema.org JSON-LD",
+   "evidence": "Level 3 Team Leader / Supervisor Apprenticeship",
+   "source_page_url": "https://www.bpp.com/leadership-and-management/apprenticeships/team-leader-supervisor"
+  },
+  {
+   "university_id": "b2118e3b-9930-44f2-b986-6b9f769b1939",
+   "name": "Postgraduate Diploma in Digital Marketing",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bpp.com/study/postgraduate/courses?&subject=Digital%20Marketing",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Digital Marketing",
+   "source_page_url": "https://www.bpp.com/study/postgraduate/courses?&subject=Digital%20Marketing"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Master Technician Academy",
+   "level": "Master",
+   "course_url": "https://www.bradfordcollege.ac.uk/",
+   "method": "heading/list text",
+   "evidence": "Master Technician Academy",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Further Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-further-education-2/",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Further Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-further-education-2/"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Further Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-further-education/",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Further Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-further-education/"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Higher Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-higher-education-2/",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Higher Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-higher-education-2/"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Higher Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-higher-education/",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Higher Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/level-7-postgraduate-diploma-in-education-higher-education/"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Higher Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraddiploma",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Higher Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraddiploma"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Further Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraddiploma",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Further Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraddiploma"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Further Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraduate",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Further Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraduate"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Postgraduate Diploma in Education (Higher Education)",
+   "level": "Graduate Diploma",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraduate",
+   "method": "heading/list text",
+   "evidence": "Postgraduate Diploma in Education (Higher Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraduate"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Certificate in Education (Further Education)",
+   "level": "Certificate",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraduate",
+   "method": "heading/list text",
+   "evidence": "Certificate in Education (Further Education)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23postgraduate"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Certificate in Assessing Vocational Achievement AVA (QCF) (Pharmacy & Dental)",
+   "level": "Certificate",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23school-leaver",
+   "method": "heading/list text",
+   "evidence": "Certificate in Assessing Vocational Achievement AVA (QCF) (Pharmacy & Dental)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=%23school-leaver"
+  },
+  {
+   "university_id": "339e6af3-750a-4599-8634-c7d614d75503",
+   "name": "Certificate in Assessing Vocational Achievement AVA (QCF) (Pharmacy & Dental)",
+   "level": "Certificate",
+   "course_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=&order=title&area=&level=adult",
+   "method": "heading/list text",
+   "evidence": "Certificate in Assessing Vocational Achievement AVA (QCF) (Pharmacy & Dental)",
+   "source_page_url": "https://www.bradfordcollege.ac.uk/courses/?sterm=&order=title&area=&level=adult"
+  }
+ ],
+ "govt_courses": []
+}

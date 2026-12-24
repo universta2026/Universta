@@ -1,5 +1,5 @@
 from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import func, or_, select
+from sqlalchemy import func, or_, select, text
 from sqlalchemy.orm import Session
 
 from app.db.database import get_db
@@ -145,8 +145,19 @@ def list_universities(
         .limit(page_size)
         .offset((page - 1) * page_size)
     ).mappings().all()
+    # card stats for this page of results only: published courses, and whether its pages describe scholarships
+    ids = [r["id"] for r in rows]
+    stats = {}
+    if ids:
+        stats = {uid: (n, bool(s)) for uid, n, s in db.execute(text("""
+            select c.university_id, count(*),
+                   bool_or(cc.scholarships ~* '(scholarship|bursar|grant|stipend|financial aid|becas?\\M)')
+            from courses c left join course_contents cc on cc.course_id = c.id
+            where c.status = 'published' and c.university_id = any(:ids)
+            group by c.university_id"""), {"ids": ids}).all()}
     return schemas.UniversityPage(
-        items=[schemas.UniversityCard.model_validate(dict(r)) for r in rows],
+        items=[schemas.UniversityCard.model_validate({**dict(r), "courses_total": stats.get(r["id"], (0, False))[0],
+                                                      "has_scholarships": stats.get(r["id"], (0, False))[1]}) for r in rows],
         total=total,
         page=page,
         page_size=page_size,
@@ -209,6 +220,16 @@ def university_cities(
         .limit(limit)
     ).all()
     return [schemas.FacetCount(value=c, label=c, count=n) for c, n in rows]
+
+
+@router.get("/universities/{slug}/profile")
+def get_university_profile(slug: str, db: Session = Depends(get_db)):
+    """Page facts gathered from the university's courses, their stored page text and its country (see services/university_profile.py)."""
+    from app.services.university_profile import build_profile
+    uni = db.scalar(select(University).where(University.slug == slug, visible(db, University.status)))
+    if uni is None:
+        raise HTTPException(status_code=404, detail="University not found")
+    return build_profile(db, uni)
 
 
 @router.get("/universities/{slug}", response_model=schemas.UniversityOut)

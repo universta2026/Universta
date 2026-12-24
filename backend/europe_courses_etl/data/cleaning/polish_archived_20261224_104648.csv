@@ -1,0 +1,899 @@
+﻿id,country,university,name,why archived
+c4fe736d-e877-42fc-9573-f8837328cf64,DE,University of Bayreuth,MBA,not a title
+5d814250-e53c-4313-a4f3-d5a219cee440,DE,University of Bayreuth,MBA,not a title
+d9dda3c5-f1cc-41ae-8ebc-41d611174af2,DE,University of Bayreuth,MBA,not a title
+0c112b25-ec3b-4e4c-a2bb-5f4eba253dcb,DE,University of Bayreuth,MBA,not a title
+d7be4098-6aec-4417-8c0f-1d42939e58d2,DE,University of Bayreuth,MBA,not a title
+7f107643-a3f3-4388-a331-6672489305d6,DE,University of Bayreuth,MBA,not a title
+5b1a5674-a754-48a2-bfa6-43c3315529ab,DE,University of Bayreuth,MBA,not a title
+c4699b4a-c7bf-4129-83d1-461787db8c1a,DE,University of Bayreuth,MBA,not a title
+698b8df5-002c-4f1a-a574-06024ffcc8f7,DE,University of Europe for Applied Sciences,MBA,not a title
+41e7f234-2078-42a9-bfc8-e9afb491590e,GB,AA School of Architecture,hm18fxawib20e6io8hvj7q2z,not a title
+fa60f7d1-9b7b-40b8-a694-d0cd7667db94,GB,AA School of Architecture,j40wxa5zmxgoq10cnk5wsfh4,not a title
+ba92726b-19a9-45cd-8dca-32a72e935eb4,GB,AA School of Architecture,m2996qay8smoawtxwzyma3pc,not a title
+e9b25d03-bbf8-4ecc-90ea-a0a53c2acc61,GB,AA School of Architecture,mpcjat9nvoqaql67rbw3qf6s,not a title
+aecbe413-ac94-4728-84f5-3a6aaf10d85d,GB,AA School of Architecture,o8dmt915xa5oxh570v2tu3k6,not a title
+a6817f0c-50c2-4d4b-a571-5e710b2cb3f4,GB,AA School of Architecture,o8k65w4v4z739pnml2tlol28,not a title
+9df6da9d-5851-4702-9b7d-f59e825dfc25,GB,AA School of Architecture,op8bbolr4r0dh7d3tx41vs5q,not a title
+b987f42c-f986-4328-95b0-2d99f21a8ae1,GB,AA School of Architecture,whyt0wvqrjrlbt7so9ggpv0d,not a title
+19d4d640-c99a-455a-8733-718244b48b97,GB,Aberystwyth University,MBA,not a title
+a64f0041-aa96-4d80-afb3-353575654a10,GB,Bath Spa University,MBA,not a title
+0e8f4183-4f0a-40c4-8e73-6ae979af28fc,GB,Sheffield Hallam University,MBA,not a title
+c0540bcf-73fc-4eb5-b517-f63d7575a8b2,GB,The University of Bradford,MBA,not a title
+90ede1a1-711c-475b-a72a-341588445d36,GB,The University of Exeter,MBA,not a title
+5bff2fb7-79ff-4ca1-9c49-6329b8558dfe,GB,The University of Northampton,Postgraduate Certificate in Low Intensity Supervision Training Developed as part of CYP IAPT and the National Implementation...,truncated title
+55b54059-d1f5-436c-a056-2d04578257f2,GB,The University of Northampton,Postgraduate Diploma in Education Mental Health Practitioner The course will equip you to deliver evidence-based psychological treatments...,truncated title
+15f52d4a-130d-4262-916a-20032bbdff99,DE,praxisHochschule Köln (Priv. FH),Master Thesis,document / portal text
+50ee7bb9-6fd5-411e-968d-1151afdb790a,DE,praxisHochschule Köln (Priv. FH),Master Thesis,document / portal text
+d2d61337-ed39-4441-afe3-c42bda67722d,DE,praxisHochschule Köln (Priv. FH),MBA,not a title
+f1fa31ce-6ddd-48ee-b40b-960ba7975ca2,FR,ESSCA School of Management,"an ESSCA Master of Science, at no additional tuition fees;",menu / navigation text
+9e6808f3-68ae-43c8-8168-676c35aba1e8,DE,praxisHochschule Köln (Priv. FH),MBA,not a title
+bbb1be5e-2069-4682-801d-aa7a44890f39,DE,Institute Burghausen,Susanne Hoffmann Studiengangskoordinatorin Betriebswirtschaft (B.A.) Fakultät CTW +49 (0)8031 / 805 - 4047 susanne.hoffmann@th-rosenheim.de,staff / contact entry
+5c87cbd8-e74c-4cb7-8040-69c7cee4d187,GB,The University of Strathclyde,MBA,not a title
+a623730b-b7f0-4bae-a679-f40cee71a7e9,GB,The University of Surrey,mba@surrey.ac.uk,staff / contact entry
+fd4966c9-b970-405f-a361-97bab21bf639,GB,The University of Sussex,MBA,not a title
+b2a95cf2-a595-4bce-8377-7d29f1655344,GB,The University of Sussex,MBA,not a title
+36803db2-b719-4543-bc2d-e448e5f1fa78,GB,The University of Sussex,MBA,not a title
+fdd34301-6cb5-4e62-a29d-f043e39bf077,GB,The University of Wolverhampton,MBA,not a title
+26effca3-f160-4ff2-a4ed-e2f3b6bcebb0,GB,University of East London,MBA,not a title
+fef0795e-50c8-4c4a-bf27-2bba9bc9e163,GB,University of East London,MBA,not a title
+308ff217-458a-4714-af43-37156c53e607,GB,University of East London,MBA,not a title
+3c3ba06c-77e8-458e-baeb-e2873cd5bc6e,DE,SRH Berlin School of Design and Communication,MBA,not a title
+94b39a82-110a-4820-880e-5820cf94671b,FR,Centrale Lille Institut,Master thesis,document / portal text
+3c915fae-999c-4ed9-afd6-f81f4c6fdbe1,FR,Centrale Lille Institut,Master thesis,document / portal text
+25434248-a1a5-4e45-aa2b-9fc431092cef,FR,ESG Lyon,MBA,not a title
+07aad4f6-bb16-4ec0-9e63-d3b5f7007611,FR,ESG Montpelllier,MBA,not a title
+02f4ac3a-f0b5-41ca-8f80-72f8018bada3,FR,ESG Tours,MBA,not a title
+e5e973ea-5b04-456e-876e-7e5ce5e42369,ES,Centro Universitario de Tecnología y Arte Digital,+212 (MA),not a title
+ff4ea8a9-b93c-441c-ab82-979e131f3c71,ES,Centro Asociado UNED de Albacete,Bachelor's Degree in studies in,truncated title
+8af78edc-10df-45c4-bacc-c606dba0e34d,ES,Centro Asociado UNED de Albacete,Bachelor's Degree in History of,truncated title
+dd017eb7-7261-4db6-826f-356a00512e22,NZ,Massey University College of Business,"Bachelor of Social Work, or",truncated title
+cbef0a4b-312d-4708-84f3-2b172957c5f2,DE,Institute Burghausen,Susanne Hoffmann Study programme coordination Business Administration (B.A.) Fakultät CTW +49 (0)8031 / 805 - 4047 susanne.hoffmann@th-rosenheim.de,staff / contact entry
+e1605810-01f9-4510-9cca-c095189e00ac,DE,"International Business School, Germany",MBA,not a title
+d50d61f6-605e-444a-ae6a-ab25020a3299,ES,Centro Universitario de la Defensa en San Javier,Bachelor's Degree in Organisation Engineering…,truncated title
+f0a236c5-aa71-4735-b35f-2b8338a2d615,ES,Centro Universitario de Tecnología y Arte Digital,Double Degree in,truncated title
+8953835f-e416-4ee1-81b0-0501ebbccc28,ES,Centro Universitario de Tecnología y Arte Digital,Bachelor's Degree in,truncated title
+343899cb-e96d-4181-89df-f396767aa4a7,ES,Centro Universitario de Tecnología y Arte Digital,Bachelor's Degree in,truncated title
+269ac052-0502-41b0-8c18-02cf66f4a69f,ES,Centro Universitario de Tecnología y Arte Digital,Bachelor's Degree in,truncated title
+7b6e329e-65ec-48cb-a744-00f18776dc4d,ES,Centro Universitario de Tecnología y Arte Digital,Bachelor's Degree in,truncated title
+ff5ec667-c072-47dc-b608-27ebc54834e6,ES,Centro Universitario de Tecnología y Arte Digital,Bachelor's Degree in,truncated title
+1f893613-cee6-4336-986b-97009496d9f6,ES,Centro Universitario de Tecnología y Arte Digital,Master's Degree in,truncated title
+fe6b90c3-2450-4f59-a1a5-cdca0634d85f,ES,Centro Universitario de Tecnología y Arte Digital,Master's Degree in,truncated title
+fdce30eb-6da0-4617-a64e-ce6784b98de7,ES,Centro Universitario de Tecnología y Arte Digital,Master's Degree in,truncated title
+8d10d950-ae9f-4009-9d1c-41f6b726e24d,ES,Centro Universitario de Tecnología y Arte Digital,Master's Degree in,truncated title
+984df618-5a8b-492a-8cdf-431b1d1de823,ES,Centro Universitario de Tecnología y Arte Digital,Master's Degree in,truncated title
+842a66f6-4c29-4121-aeda-495f4e40781c,ES,Centro Universitario de Tecnología y Arte Digital,University Master's in,truncated title
+e2c36312-c032-489a-8512-14549ca92c13,NZ,Massey University,"Bachelor of Social Work, or",truncated title
+a6b1fb00-28ad-4e7d-87b8-d180f5bf73d0,ES,EADA Business School,MBA,not a title
+8736f122-d86d-4e84-bf35-66960ae054a9,ES,EADA Business School,MBA,not a title
+32aae806-1303-4ed6-8ac6-063110e43086,ES,EAE Business School,EAE,not a title
+76a22b5c-7c98-44d2-be64-4536a9fa2db0,DE,Reutlingen University,MBA,not a title
+0673d9eb-cb9d-4044-bdd4-587fac498741,DE,Reutlingen University,MBA,not a title
+d2410321-f918-46b4-a6bb-7664a8e8bac4,DE,Reutlingen University,MBA,not a title
+f6ad3f15-c9d3-4b99-969c-552842f8f853,DE,Reutlingen University,MBA,not a title
+752f0b5c-7433-4555-8123-d0d0b9d04f85,DE,Reutlingen University,MBA,not a title
+6e799618-0e72-4848-a3b2-eeb8cffb7681,DE,Reutlingen University,MBA,not a title
+a8c1f27a-f63d-41d7-adc5-6384f1706228,DE,Reutlingen University,MBA,not a title
+4bd2b784-ffc8-40d3-b7fd-f6bfa0f5d7ad,DE,Reutlingen University,MBA,not a title
+438afb08-2d5c-463a-967a-6e94d419030f,DE,Reutlingen University,MBA,not a title
+a05a3027-6354-416d-a45d-f8a72c5ca4eb,DE,Academy of Fine Arts in Munich,Master 23 | Visual Arts and Therapy,student project / exhibition
+4cae17fb-7309-41b3-8f89-48d4a9a42661,DE,Max Planck School Matter to Life,Master Thesis,document / portal text
+82b17579-0f0e-4606-a963-17a54eb532e8,DE,Max Planck School Matter to Life,Master Thesis,document / portal text
+1e80189d-44df-46bb-9e11-a3caf619999a,DE,Max Planck School Matter to Life,Master Thesis,document / portal text
+74a5aebd-3235-4151-bbfb-090ec95bde8a,DE,Graduate School Rhein-Neckar,Info Session (free of charge) Business Administration (MBA) Tue,event / info session
+7c09be12-e9a8-4aa4-822b-cb5ffc730ba7,AU,Adelaide University,MBA,not a title
+cc30661d-bf8a-4a9d-8160-dda89d5a9579,DE,GU - Deutsche Hochschule für angewandte Wissenschaften,Bachelor Online Info Event,event / info session
+830c228c-5012-4e13-afd5-e805ef2ba4d7,ES,Escuela Superior de Enseñanzas Técnicas,Master Thesis,document / portal text
+050ec5a2-50d1-470e-b173-7fdf2a0e06c1,NZ,Media Design School,Bachelor of Art & Design | Flock,student project / exhibition
+7a0145d0-efb2-4592-9809-fc5732a7f420,NZ,Media Design School,Bachelor of Art & Design | Perilune,student project / exhibition
+0568e10d-c8fd-4a84-80f8-6d8daf26d4ac,NZ,Media Design School,Bachelor of Media Design | Dearna Smith,student project / exhibition
+3ca16bdb-f2e4-43a0-9888-c3075df37a45,NZ,Media Design School,"Bachelor of Media Design | Ryen Muir, Amy Wood, Aston Gregory, Matthew Jackson",student project / exhibition
+6e87956c-d5db-4ab7-b74d-172773f8dcda,NZ,Media Design School,Bachelor of Media Design | Scarlett Kang,student project / exhibition
+c761f370-f2d4-4cab-a85f-a3d7c4311491,NZ,Media Design School,Graduate Diploma of Creative Advertising | David Gillard-Allen & Anja Pienaar.,student project / exhibition
+4be3dc92-3949-4d7a-b681-0f32584d9604,NZ,Media Design School,Graduate Diploma of Creative Advertising | Lili Davies & Josh Masterton,student project / exhibition
+b54c5777-daee-4746-b0df-5785ddc1b450,NZ,Media Design School,Graduate Diploma of Creative Advertising | Liza Plyshevsky & Jae Kim,student project / exhibition
+608ad0d7-bb1d-4aec-89fb-3b07763146fd,NZ,Media Design School,Graduate Diploma of Creative Advertising | Liza Plyshevsky & Jae Kim,student project / exhibition
+e92136a9-2826-441a-b974-44d05396fbf0,NZ,Media Design School,Graduate Diploma of Creative Advertising | Reece O’Gorman & James Sandham,student project / exhibition
+61d52f58-eaa4-4c82-8cc8-2890bba0f937,NZ,Media Design School,Graduate Diploma of Creative Technologies - Graphic Design | Mila van der Plas,student project / exhibition
+e332c7e4-7908-4817-a8a7-42da29c365cc,NZ,Media Design School,Graduate Diploma of Creative Technologies - Motion Design | Oliver Smith,student project / exhibition
+f0ebcf2f-198e-4f2e-b072-ceabc8d677c9,NZ,Media Design School,Graduate Diploma of Creative Technologies | Sarah Ireland,student project / exhibition
+e207f574-fbce-4c64-9e8f-bfdcbbf07e1f,AU,Australian Institute of Business,MBA,not a title
+f75088ba-2bcc-47ef-b0ff-9c3ef4a2fb2d,ES,ENAE Business School,Master's Degree in Business Management and Marketing and,truncated title
+0a0a574a-75ca-455b-863a-e6590e49965e,ES,ESDEN Business School,MBA,not a title
+dce4f3bd-f1d5-4887-8cdb-afa79b76ecd5,ES,Esneca Business School,MBA,not a title
+9ba13912-eea3-4c12-9a15-21a2c4760386,ES,"EU Business School, Barcelona",MBA,not a title
+c2072731-68dd-414f-884e-e7408b4025b5,DE,Internationale Hochschule Nürnberg,MBA,not a title
+57b8eea6-dd13-4973-93a5-30d5c6c2eb12,DE,Munich Business School München (Priv. FH),MBA,not a title
+cb2b3706-8821-4419-8130-a925c1157ecc,DE,GU - Deutsche Hochschule für angewandte Wissenschaften,MBA Online Info Event,event / info session
+0e4dbd90-6332-4f60-b151-29af4dfa5d4e,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+d4749d30-4f15-4214-b739-d77b0996ac74,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+70b38a70-eac4-479d-a9f2-6650c5139745,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+9327e4ae-adf9-473a-a951-fefca7af32c5,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+056c87b7-1def-4e0b-a615-eac7bbdc5401,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+a9ecb015-7d37-4a7a-80d7-4f175620839e,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+4cc886b4-7084-4a25-922c-947fc97367ab,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+104727d5-c8eb-41c7-ae6f-4ebdf54b2a32,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+c3c18a42-d638-4ab3-9986-9611cc870c95,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+d8277975-4e95-45df-831c-a3f884197a93,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+9d7b5c42-d9dd-4bc0-8aa6-54011dd369b5,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+baedb185-9ae3-42a6-884a-fae82099f70d,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+3e04d916-7c37-4492-99da-996717caf1f9,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+4c7a2056-f0c4-44db-9aaa-044805970a25,ES,Francisco de Vitoria University,BACHELOR'S DEGREE IN,truncated title
+ffcdf7ca-f1cb-4fbc-b91a-dfc417deafba,GB,University of Derby,A Bachelor of Science degree or,truncated title
+0f1ae819-6d97-46ae-878e-f251c90274af,ES,Francisco de Vitoria University,MASTER OF,truncated title
+94b63ade-ac1f-4de5-a85c-ed1ed3648be5,ES,Francisco de Vitoria University,MASTER OF,truncated title
+cb412f21-01e7-4b57-bb34-3bd1ded24e6c,ES,Francisco de Vitoria University,MASTER IN,truncated title
+7f8b6baf-867e-4bf4-9a6c-24fa901e998a,ES,Francisco de Vitoria University,MASTER IN,truncated title
+525c4944-dda2-45dd-885c-f61c8c0015d4,ES,Francisco de Vitoria University,MASTER IN,truncated title
+60f3b06d-e758-45ea-a03a-1c3f44f24856,ES,Francisco de Vitoria University,MASTER IN,truncated title
+565f3f7c-466f-43ef-963a-9f62dc85d22f,ES,Francisco de Vitoria University,MASTER IN,truncated title
+c25b01d3-257a-4df5-90df-196f5844ac60,ES,Francisco de Vitoria University,MASTER IN,truncated title
+70137dde-d583-4438-86f2-c2caf0f8733f,ES,Francisco de Vitoria University,MASTER IN,truncated title
+62cab83a-c2c0-4848-a197-32268a73d8b0,ES,Francisco de Vitoria University,UNIVERSITY MASTER'S DEGREE IN,truncated title
+be2d932d-b636-4ece-a5bb-aaf9282ecc3d,ES,Francisco de Vitoria University,UNIVERSITY MASTER'S DEGREE IN,truncated title
+79c722a6-4eb7-4ce8-b480-8bef0c4a4a22,AU,Blue Mountains International Hotel Management School,Diploma of Business (Hospitality and Tourism...,truncated title
+74790800-e9b7-4873-910c-366ff980f000,DE,Nuertingen-Geislingen University,MBA,not a title
+dcf7b593-5685-4396-8410-8b3bbaa41b13,ES,Global Business School Barcelona,MBA,not a title
+eac087ff-4ba7-43f8-8cab-20bd86f1609a,ES,Instituto Superior de Estudios Psicológicos,Master's Degree in Neuroeducation and Optimization of Capa...,truncated title
+1f62b8f8-053d-4da4-a3b9-15e9ac100afc,ES,IESE Business School,MBA,not a title
+308ca971-47c4-4012-93b5-74904ac8f334,AU,Chifley Business School,Graduate Certificate of Business...,truncated title
+4d0bdefa-3d46-4c33-a2b3-97e009133b2b,AU,Chifley Business School,MBA,not a title
+e15979d1-1231-4444-9072-90101f3ca6cd,AU,"CIHE Australia, Crown Institute of Higher Education","CIHE | CIHE | IT, Business, Education &amp; Accounting Degrees in Australia",menu / navigation text
+afd1e74a-2bc8-4c63-ad54-3fbbec569c78,ES,International University Isabel I de Castilla,"Master in Taxation from the Centro de Estudios Garrigues, in",truncated title
+58404475-39f7-4185-aa22-664c1d83aab6,ES,International University Isabel I de Castilla,"Master in Taxation from the Centro de Estudios Garrigues, in",truncated title
+0d18ecd1-ad1e-47c7-a81b-e287e4c05884,ES,International University Isabel I de Castilla,"Master in Taxation from the Centro de Estudios Garrigues, in",truncated title
+3650b663-2625-4bed-9e46-ed84eb8a74ab,ES,International University Isabel I de Castilla,"Master in Taxation from the Centro de Estudios Garrigues, in",truncated title
+05934cf0-7b9a-496a-8612-7c075f07cd0e,ES,International University Isabel I de Castilla,"Master in Taxation from the Centro de Estudios Garrigues, in",truncated title
+17b2f9bb-a746-42a8-940e-c2e39ac4ee21,AU,Elder Conservatorium of Music,MBA,not a title
+5642e8ac-0c64-4d00-9001-23ffc54d55a6,DE,Opresnik Business School,MBA,not a title
+39eebc56-6664-4b26-8b16-907fe14eb70c,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+90506706-0767-4ff4-aa01-65a5b19fe848,ES,Suffolk University Madrid,MBA,not a title
+23d586ef-3dda-422f-b6b1-c937f4e25be6,AU,Kaplan Business School Pty Limited,MBA,not a title
+101736e4-48f7-4792-8dfc-a583133340a4,AU,University of Western Australia Discipline of Accounting and Finance,MBA,not a title
+cca23901-3596-4336-81a5-dc0fce2ceb69,AU,Australian Institute of Business,Graduate Certificate in Research Methodologies; OR,truncated title
+bb9ea911-0cd8-4565-9ce2-205b3655b2d5,AU,University of South Australia,MBA,not a title
+26696e7e-99dc-40cd-b4d1-92d4c2254d8d,DE,Academy of Fine Arts in Munich,Master 21.2 | Architecture and Art,student project / exhibition
+40dc22b0-6088-4770-bf81-83e0ccc03541,DE,Academy of Fine Arts in Munich,Master 21.2 | Interior Architecture,student project / exhibition
+6c709fc0-cc74-4a78-8108-5a247fd7f4ae,DE,Academy of Fine Arts in Munich,Master 22.1 | Interior Architecture,student project / exhibition
+8ca4c642-4bac-484d-b535-42caa1e99c8c,DE,Academy of Fine Arts in Munich,Master 22.2 | Architecture and Art,student project / exhibition
+e04f844f-c510-45c1-9f47-d7a5462d588d,DE,Academy of Fine Arts in Munich,Master 22.2 | Interior Architecture,student project / exhibition
+39555a69-a0c2-422d-9055-f8f2482e9be5,DE,Academy of Fine Arts in Munich,Master 25 | Architecture and Art,student project / exhibition
+1375bb6f-ff43-4f13-8ead-b3efc670568f,DE,Academy of Fine Arts in Munich,Master 25 | Visual Arts and Therapy,student project / exhibition
+06eb7aa4-c87f-4001-999a-111deaadb5dd,DE,Academy of Fine Arts in Munich,Master 25 | Interior Architecture,student project / exhibition
+90ff4440-4126-4130-b5bb-fe11cdb51ac2,DE,Academy of Fine Arts in Munich,Master 26 | Architecture and Art,student project / exhibition
+0c93ecc6-0143-4475-9120-c7c95866414d,DE,accadis Hochschule Bad Homburg (Priv. FH),Bachelor | Dual Study Programme,menu / navigation text
+a97d1811-843b-426f-81e6-65bd44c168bc,DE,accadis Hochschule Bad Homburg (Priv. FH),Bachelor | Full-time Study,menu / navigation text
+7e2944b4-7c88-469c-906a-c707160f4002,DE,accadis Hochschule Bad Homburg (Priv. FH),Master | Dual and Part-time Study While Working,menu / navigation text
+7625e341-d72f-4459-b251-b199692e2804,DE,accadis Hochschule Bad Homburg (Priv. FH),Master | Full-time Study,menu / navigation text
+bb3b4fea-291f-485e-89e8-732294fcd54f,DE,accadis Hochschule Bad Homburg (Priv. FH),MBA | Part-time Studies,menu / navigation text
+76532a23-b5ee-440c-9183-ec5d0968699f,AU,The Institute of International Studies (TIIS),MBA,not a title
+d8da10cc-a50a-414d-bd52-5468d8af8c45,DE,IST-Hochschule für Management Düsseldorf (Priv. FH),Master Thesis,document / portal text
+4c1c8d82-f3aa-4cb6-8fd1-4827762ddd4d,DE,IST-Hochschule für Management Düsseldorf (Priv. FH),Master Thesis,document / portal text
+df6eac88-b34a-4a03-b655-13c63a8f30fc,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+ef7f3a93-3a42-49d0-a03b-5bb8af4e134a,DE,AMD Akademie Mode und Design Idstein mit allen Standorten,completed Bachelor's degree (210 ECTS) in Fashion & Design Management (B.A.) or Fashion Management (B.A.) or,truncated title
+dd6e0360-aa6b-4fd8-9ed5-da5f36f9721a,DE,AMD Akademie Mode und Design Idstein mit allen Standorten,Info Session Interior Architecture (B.A.) &#038; Interior Design (B.A.),event / info session
+0cf5b09f-f000-4b0c-be79-5a6846f3b196,DE,AMD Akademie Mode und Design Idstein mit allen Standorten,Fashion Design (B.A.) or Fashion Journalism & Communication (B.A.) incl. admission test or,truncated title
+35761bc8-0b5d-4910-a17d-5d404125400c,DE,AMD Akademie Mode und Design Idstein mit allen Standorten,Online Info Session Fashion & Design Management (B.A.),event / info session
+f5418048-ff5d-4708-bad2-ade02b300b2e,DE,Ansbach University of Applied Sciences,"Leonie Hugo (M. Sc.), Dunja Zöller (M. Sc.), Prof. Dr.-Ing. Sascha Müller-Feuerstein (Head) and Students of the Faculty of Media",staff / contact entry
+e61dff0c-55be-469f-addd-415437242013,DE,Baden-Wuerttemberg Cooperative State University,"Master ""Industrial Engineering and Management"" located@Heidenheim",staff / contact entry
+f30ddaad-2328-4816-ad73-a3f3a3b47af9,DE,Baden-Wuerttemberg Cooperative State University,Master Industrial Engineering (M. Sc.) located@Heidenheim,staff / contact entry
+36ab66d4-e469-46d6-8741-59227df38130,DE,Berlin University of the Arts,Bachelor of Arts Architecture...,truncated title
+9a6b3136-aaea-4a70-8d2b-92797ee9380b,AU,"Governance Institute of Australia, Chartered Secretaries Australia Ltd",Graduate Diploma of Applied Corporate Corporate Governance and Risk Management courses; and,truncated title
+893c8172-7a71-42ca-a714-2532730f50a4,DE,Biberach University of Applied Sciences,Master Building Automation: Online information event onat 5 pm,event / info session
+2978baa4-2f25-4b79-84dd-35dd280e2a63,DE,Bielefeld University of Applied Sciences,Online Info Event: Part-time Bachelor's Programme in Business Administration (B.A.) – online,event / info session
+da434aca-4cf6-43ff-a307-800c032e6741,DE,Brand Academy - Hochschule für Design und Kommunikation,Info Event on AI & Brand Communication Design (B.A.),event / info session
+42dcae48-9aea-4b96-98cf-6c90ef70a920,DE,Brand Academy - Hochschule für Design und Kommunikation,Info Event on AI & Brand Communication Design (B.A.),event / info session
+e7990f62-4228-40fd-8a4a-9671ade0c88c,DE,Brand Academy - Hochschule für Design und Kommunikation,Info Event on Brand & Marketing Management (B.A.),event / info session
+f56a5036-6080-4970-b2f1-b61cebfa2a3c,DE,Brand Academy - Hochschule für Design und Kommunikation,Info Event on Brand & Marketing Management (B.A.),event / info session
+e83b9dcb-dd8b-4d0d-ba5a-8e7441835df0,DE,Brand Academy - Hochschule für Design und Kommunikation,Info Event on Brand Innovation (M.A.),event / info session
+e6bdc344-654a-4360-a507-5224d2a28c98,AU,Youthworks College,Advanced Diploma of,truncated title
+2780bc04-c05b-41f5-b191-32ceb0f04cb0,AU,Youthworks College,Associate Degree of,truncated title
+b429e5f9-7af2-40bc-9026-60503b53fdf3,AU,Youthworks College,Diploma of,truncated title
+63b6d826-93b4-484f-9072-b199efdbb6cc,AU,Youthworks College,Graduate Certificate of,truncated title
+2a644119-86c4-49c4-a668-5d8e0ca72467,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+da6e2efd-1a0e-449b-b128-e9d04f94a725,AU,Roseworthy Agricultural College,MBA,not a title
+5b23ed3a-3328-48e0-9dca-077f429047d9,PG,IBSUniversity,Diploma in Accounting and Finance or,truncated title
+e48e91e8-b2cc-4afb-ac4a-bc502ede75eb,PG,IBSUniversity,Diploma in Accounting and Finance or,truncated title
+6034be78-51f9-4825-8fa8-385c96d3f73f,PG,IBSUniversity,Diploma in Accounting and Finance or,truncated title
+8532a1e8-6899-4b94-bbf7-6644dbc48793,PG,IBSUniversity,Diploma in Accounting and Finance or,truncated title
+c18ddb9e-d9c2-4a6a-82b5-92d6726bc2ed,PG,IBSUniversity,Diploma in Accounting and Finance or,truncated title
+27fad5e6-f1c6-4292-bd41-3a13810b80c0,PG,IBSUniversity,Diploma in Business and Management or,truncated title
+d6b43c8b-364c-4fff-8cdf-6bcf1a4b8fe8,NZ,Te Wānanga o Aotearoa,Certificate in Rongoā Māori Appreciation Level 4 and any type of NZ Certificate in Tikanga (Level 4) OR,truncated title
+c6717a78-5786-4b83-b353-9ec1ca03a0f2,DE,Coburg University of Applied Sciences,Master BW – Information Event | Join Meeting | Microsoft Teams,event / info session
+ebc8ee93-4006-4f20-ac0e-7b85ce7ab53b,DE,Coburg University of Applied Sciences,Master Change Management – Information Event | Join Meeting | Microsoft Teams,event / info session
+14685af1-9a02-41da-bcaa-cd546790e0f8,DE,"College of Philosophy and Theology, Vallendar",Corporate Management & Ethics (M. A.) Online information event on the study programme,event / info session
+422dc7b5-9f20-457f-88ef-f2cbcfc99278,DE,"College of Philosophy and Theology, Vallendar",Coaching (M. A.) and Sustainable Leadership (M. A.) Online information event on the study programme,event / info session
+c97987ee-d10b-4bac-8fb1-d138c77c72cf,DE,"College of Philosophy and Theology, Vallendar",Coaching (M. A.) and Sustainable Leadership (M. A.) Online information event on the study programme,event / info session
+1a0075de-9005-43cd-ad85-b98162209353,DE,"College of Philosophy and Theology, Vallendar",Coaching (M. A.) and Sustainable Leadership (M. A.) Online information event on the study programme,event / info session
+c4738987-3868-4991-9d50-dd80b6e65e5a,DE,"College of Philosophy and Theology, Vallendar",Coaching (M. A.) and Sustainable Leadership (M. A.) Online information event on the study programme,event / info session
+8e03bc78-1fef-4451-a7a8-bddc117fd88e,DE,"College of Philosophy and Theology, Vallendar",Coaching (M. A.) and Sustainable Leadership (M. A.) Online information event on the study programme,event / info session
+72297136-31c2-4310-b84a-33e586582fbb,DE,"College of Philosophy and Theology, Vallendar",Coaching (M. A.) and Sustainable Leadership (M. A.) Online information event on the study programme,event / info session
+5b7b484d-6320-41dc-a7ae-cc50de208053,DE,Cologne University of Applied Sciences,Information Stand Multilingual Communication (B.A.) | Faculty Information Stand | Study Orientation Weeks,event / info session
+06f2600d-7703-4a94-ab5e-136d3ffd548a,DE,Cologne University of Applied Sciences,Talk & Q&A | On Site & Digital Electrical Engineering (B.Eng.) at Campus Gummersbach | Study Orientation Weeks,event / info session
+49dd0667-4d60-4c13-bc73-94e0b9aaae0b,DE,Cologne University of Applied Sciences,Talk & Q&A | On Site Multilingual Communication (B.A.) | Study Orientation Weeks,event / info session
+2576ff21-b1b2-47ed-9e79-876bf0bd7165,DE,Cologne University of Applied Sciences,Individual Advice | On Site Terminology and Language Technology (M.A.) | Study Orientation Weeks,event / info session
+6225a4e0-2c8e-49f3-a8d9-5a1fb35d1d5c,DE,Cologne University of Applied Sciences,Online Talk & Q&A Green Building Engineering (M.Sc.) | Study Orientation Weeks,event / info session
+6538823a-97e1-4039-8d98-84b97b4000ee,DE,Cologne University of Applied Sciences,Talk & Q&A | On Site International Business (B.Sc.) | Study Orientation Weeks,event / info session
+1021ea5c-292e-4dc5-a0dc-f34c9df9eed4,DE,Cologne University of Applied Sciences,Talk & Q&A | On Site Conference Interpreting (M.A.) | Study Orientation Weeks,event / info session
+26d3221d-7ec7-468a-aa58-4cfd2804909f,DE,Cologne University of Applied Sciences,Talk & Q&A | On Site Multilingual Specialist Communication and Specialist Translation (M.A.) | Study Orientation Weeks,event / info session
+983edf17-5251-4437-a813-d67933666a82,DE,Cologne University of Applied Sciences,Electrical Engineering (B.Eng.) at the Gummersbach Campus | Study Orientation Weeks,event / info session
+178562dd-9b8a-4a3f-9ae9-87e678c8df94,DE,Cologne University of Applied Sciences,Green Building Engineering (M.Sc.) | Study Orientation Weeks,event / info session
+0374bf2c-5e31-4021-a936-52773bdb90e5,DE,Cologne University of Applied Sciences,International Business (B.Sc.) | Study Orientation Weeks,event / info session
+40f9a8b4-dc0e-4491-a5db-1e62e16a8bdd,DE,Cologne University of Applied Sciences,Conference Interpreting (M.A.) | Study Orientation Weeks,event / info session
+eb513fbf-86ab-48fa-a647-e9ef83ac661e,DE,Cologne University of Applied Sciences,Master's degree programme Gender and Queer Studies: Interview with Prof. Dr. Renate Kosuch,staff / contact entry
+3c7416fb-a4a7-4c3f-92aa-ee6df1cd91bb,DE,Cologne University of Applied Sciences,Multilingual Specialised Communication and Specialised Translation (M.A.) | Study Orientation Weeks,event / info session
+c122aee1-f330-452f-89a0-7cee7959f343,DE,Cologne University of Applied Sciences,Multilingual Communication (B.A.) | Faculty Information Stand | Study Orientation Weeks,event / info session
+1f2168c8-43f8-4be5-9eef-aaf2c5877873,DE,Cologne University of Applied Sciences,Multilingual Communication (B.A.) | Study Orientation Weeks,event / info session
+552ebb26-078d-44a7-b0bb-64fde5064a8d,DE,Cologne University of Applied Sciences,Terminology and Language Technology (M.A.) | Study Orientation Weeks,event / info session
+2a1e00a5-97df-408a-adff-8465c41e5b83,DE,Cologne University of Music and Dance,Bachelor of Music and Master of Music: expected end of,truncated title
+5eea0a4d-4ea4-4c14-b92e-1643a4baca8e,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+6c6db2b8-f5d9-4e03-aabd-1ce000d67524,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+dd189425-f249-43a8-b6e5-8801abd7c1c7,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+1017213c-cac7-4057-924e-8ec01cbc81e2,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+2114a86e-aa65-4426-b4d0-f873d778b5f2,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+0d22ab9b-16a3-4aa3-9258-b197b4427b14,DE,Reutlingen University,Master of Science Digital Industrial Management and Engineering of Reutlingen University and,truncated title
+2f78f3ee-714f-41d3-875a-70f0a5804535,DE,Beuth University of Applied Sciences,MBA,not a title
+0e0d8786-c6ab-4089-9c33-651c96d8222c,DE,EBS University of Business and Law,Online Info-Session Online Info Session Bachelor in Business Studies (B.Sc.) in German Thuonline via Zoom,event / info session
+0cc87482-4129-48af-b772-d74537e19261,DE,EBS University of Business and Law,Online Info-Session Online Info Session Bachelor in Business Studies (B.Sc.) in English Tueonline via Zoom,event / info session
+69554c14-aad6-4d9f-9c8b-76cb792e503a,DE,EBS University of Business and Law,Online Info-Session Online Info Session Bachelor in Business Studies (B.Sc.) in English Thuonline via Zoom,event / info session
+ba5244e7-45e0-4c36-937b-fd5fa4dbf66c,DE,EBS University of Business and Law,"Online Info-Session Online Info Session Bachelor in Law, Politics and Economics (B.A.) Tueonline via Zoom",event / info session
+56eaba0f-c80f-48cb-a802-0f22af9211fc,DE,EBS University of Business and Law,"Online Info-Session Online Info Session Bachelor in Law, Politics and Economics (B.A.) Thuonline via Zoom",event / info session
+6e52b183-e152-459f-9c2b-fe9b8ffc792d,DE,EBS University of Business and Law,Online Info-Session Online Info Session Master (M.Sc.) and MBA Wedonline via Zoom,event / info session
+8682d708-f316-4704-a4ec-ca351a948485,DE,EBS University of Business and Law,Online Info-Session Online Info Session Master (M.Sc.) and MBA Wedonline via Zoom,event / info session
+92c73b5c-717a-48d5-90c1-48162bcac55b,DE,EBS University of Business and Law,Online Info-Session Online Info Session Master (M.Sc.) and MBA Wedonline via Zoom,event / info session
+133283c8-ae11-4d42-8ef5-8b5a83ae727c,DE,ESCP-EAP European School of Management,99% of Bachelor in Management (BSc) students successfully complete the programme and are awarded the degree (Class of,truncated title
+1bda09db-7b35-4c17-a032-f406bee40d62,DE,European Business School Schloß Reichartshausen,Online Info-Session Online Info Session Bachelor in Business Studies (B.Sc.) in German Thuonline via Zoom,event / info session
+f776e301-7dd4-4709-8cc9-d59629f7465d,DE,European Business School Schloß Reichartshausen,Online Info-Session Online Info Session Bachelor in Business Studies (B.Sc.) in English Tueonline via Zoom,event / info session
+0a8aba89-8108-41f9-a679-91e4482cdec2,DE,European Business School Schloß Reichartshausen,Online Info-Session Online Info Session Bachelor in Business Studies (B.Sc.) in English Thuonline via Zoom,event / info session
+bdb4664c-794d-4e10-be5f-a74ce9bcb50b,DE,European Business School Schloß Reichartshausen,"Online Info-Session Online Info Session Bachelor in Law, Politics and Economics (B.A.) Tueonline via Zoom",event / info session
+94e27a7d-7845-4141-9313-b632992d3045,DE,European Business School Schloß Reichartshausen,"Online Info-Session Online Info Session Bachelor in Law, Politics and Economics (B.A.) Thuonline via Zoom",event / info session
+48304a05-76f7-4a32-b72d-a282471fb6a5,DE,European Business School Schloß Reichartshausen,Online Info-Session Online Info Session Master (M.Sc.) and MBA Wedonline via Zoom,event / info session
+62fb92c6-0b57-49c0-9f23-75a4faee0c95,DE,European Business School Schloß Reichartshausen,Online Info-Session Online Info Session Master (M.Sc.) and MBA Wedonline via Zoom,event / info session
+4fb30101-d2f5-4986-a464-811d7e228c52,DE,European Business School Schloß Reichartshausen,Online Info-Session Online Info Session Master (M.Sc.) and MBA Wedonline via Zoom,event / info session
+826b0fc7-960e-49d2-8581-b21c41f6cd33,DE,"Evangelische Hochschule für Soziale Arbeit, Dresden (FH)",Online Information Event Social Management Programme (MBA),event / info session
+54815d17-0ff2-4ac8-9a71-8d2d0a0aeea8,DE,"Fachhochschule Biberach, Hochschule für Bauwesen und Wirtschaft",Master Building Automation: Online information event onat 5 pm,event / info session
+750a2713-3724-47dc-a749-5a004c860ff2,DE,CODE University of Applied Sciences,MBA,not a title
+ea943063-23bd-47f1-bf4b-aca5f70f0951,DE,"Deutsch-Ordens Fachhochschule Riedlingen, Hochschule für Wirtschaft",MBA,not a title
+91b8c82c-057d-4a32-a049-83236491f9e2,DE,Fachhochschule Dresden (Priv. FH),"Prof. Dipl.- Des. Mike Wolff, Programme Director Graphic Design Screen & Print Media (B.A.)",staff / contact entry
+89f3846e-b8c3-465a-80fa-e323c4698898,DE,Fachhochschule Dresden (Priv. FH),"Prof. Dr. Katrin Pittius, Programme Director Social Pedagogy & Management (B.A.) Full-time",staff / contact entry
+c933b64a-057f-4e7e-8dcf-9e03e179e718,DE,Fachhochschule Dresden (Priv. FH),"Prof. Dr. Marco Richter, Programme Director Tourism & Event Management (B.A.)",staff / contact entry
+f2f52aa4-15a9-4669-8f36-40bb78eae1c6,DE,Fachhochschule Dresden (Priv. FH),"Prof. Dr. phil. Markus Andrä, Programme Director Social Pedagogy & Management (B.A.) part-time while working",staff / contact entry
+3e5368a2-81f4-4541-9816-7cee69457452,DE,Fachhochschule Dresden (Priv. FH),"Prof. Dr. rer. oec. Antonio Roldán-Ponce, Programme Director Business Administration (B.A.)",staff / contact entry
+6e5bd86c-8bbb-4c64-a9cb-8e10db1bf705,DE,Fachhochschule Gießen-Friedberg,Info Session | Studying a Bachelor in English: International Business and Leadership (B. Sc.),event / info session
+62cae0a1-7c0d-4c88-9645-185efc8034fe,DE,Fachhochschule Neubrandenburg,Information Event for the Part-time Bachelor Applied Business Administration (B.A.),event / info session
+1cc374cb-b94c-4a0d-b913-1d3e5c13d5c8,DE,Fachhochschule Neubrandenburg,Information Event on the Part-time Bachelor in Applied Business Administration (B.A.),event / info session
+4a52c65c-40bb-4594-a5fd-0c1f263cc988,DE,Duale Hochschule Baden-Württemberg Villingen-Schwenningen,(B.A.),not a title
+20a8546a-4362-4e63-b016-64bb73763f3e,DE,Fern-Fachhochschule Hamburg,Business Law Bachelor (LL.B.) - Online Information Session Online,event / info session
+09b1d9ca-7e6b-4d87-9a11-61572787364d,DE,ESB Business School,Master Thesis,document / portal text
+bc18cbb3-570b-4b70-a40f-5e6c661430e2,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+87570004-94a4-4c8d-b275-8a432780d7d3,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+407aacec-7956-495d-a9f1-23a6a387b93e,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+1d22780f-650e-46a0-9f11-939f437891b0,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+67fc237f-6b0d-4bc3-8d66-25c9d52551f9,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+e37c124b-f586-4e68-b443-1dfb4e99e184,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+a44b274a-01b7-47f5-8ed4-ff5359d3aa5d,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+6d352f1b-f89e-4a4d-a281-abfca6ab1cb2,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+da029936-6d90-4fee-a818-9bc5e19bab83,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+7ce24d99-e3ad-457e-a84e-ebc8e1c545ec,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+be242e28-3cde-40f2-82bf-c7b7ce48930d,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+12d370f6-c4ce-4c7a-8830-42e098146d1e,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+b4a308d4-4531-4409-822c-8d0057f4dbd6,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+86bbe9e5-45ce-4eba-9458-9dc2271c2e5b,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+ab20813e-0a79-4407-8235-0c06820e29f3,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+75003ec7-d0f1-4754-8e4a-08b82b55e42d,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+8563e027-a0e2-458a-951f-2a1b10aa2621,DE,ESCP-EAP European School of Management,Master Thesis,document / portal text
+edfd4593-c8f3-4f5c-9849-c6f982989ee9,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+f7793e24-7ac1-49d5-abbd-343080e33cf4,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+02b46c1b-dbe1-484f-8b87-29d184448580,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+00a91819-a89f-460c-b0ed-a65394405fec,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+d5ad16f2-fdeb-458c-90cd-0280ba3a5831,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+df3028cb-8521-41e3-b6f2-7b5d1a029b39,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+c0addf37-b142-4328-b9f9-2f7cae0d89c7,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+f68ef39d-635d-461b-ba19-d8f034bcbf3e,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+4f2c46ef-1f75-4658-99b6-fee3e6d3bb7a,DE,Folkwang University of the Arts,Degree Programmes Voice | Music Theatre (B.Mus.) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus),menu / navigation text
+c5f5c100-6e33-470f-b64e-528e7fce0042,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+0262e837-965b-4435-8e55-aa71773460e3,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+a373bf99-89ae-4762-a776-57608215d23b,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+7ba8a82d-e73a-4455-9226-8cf7071fbca3,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+0e2f9e75-c425-4588-8ff9-23e2c10044ec,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+a5ec0b32-0786-412d-8c8c-2cc289e0e441,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+56a7d18e-639e-4487-855f-3e02997f1f55,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+8d07c73e-03e6-4846-ad30-d3f031b6349b,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+426563cf-3928-4611-b2e9-5fb24e4a7f2d,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+d2b46702-c80e-42c4-a7b4-8892d39c95ab,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+65279b36-79bf-45f8-995f-8ef151e7ba6b,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+93b0b198-e690-44d1-925f-6dda89f9f68d,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+58765fc1-93a8-491e-b2d5-b38d6272f99e,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+c68dd2d8-2b9c-4b2a-91dc-a1f653053ef2,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+e46b1878-521b-4bd3-81ba-f1373792f9b3,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+6adfb01c-00dc-4f9f-9fed-d3c63efff571,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+f2bfbaa3-9e45-4b75-b838-9eeaaed3919e,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+a9faec49-4521-4378-b3e4-858004bda708,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+8fbead17-56b2-4a91-b05e-5f14f6be74f0,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+51780d1a-863e-4240-9cd5-b2dea45663b0,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+7baafcf3-923d-4926-afec-14fdadfd674a,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+f0572418-fceb-44cc-ac86-a62052318b71,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+8913207a-880f-4d67-9318-6aea81af5dfb,DE,Folkwang University of the Arts,Degree Programmes Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+613fa894-58e0-4fcb-a598-ca3879ad2cad,DE,Fresenius University Applied Sciences,Info Evening on Real Estate Management (B.Sc.) with Prof. Dr. Christian Schlicht,staff / contact entry
+2c2eaa1f-9b1a-4143-8772-3adf271dff06,DE,Georg August Göttingen University,Bachelor (also Teaching),menu / navigation text
+95ef2682-2abf-4f1a-be05-5d9da741d149,DE,Georg August Göttingen University,Bachelor (also Teaching) | Master,menu / navigation text
+c6473aaa-0432-45d8-ad30-3181d9a9ffe6,ES,National University of Distance Education,Bachelor's Degree in studies in,truncated title
+3936ec55-3ca6-41e1-8881-a46a1c379ecf,DE,"European School of Management and Technology, Berlin",Master thesis,document / portal text
+3a0aab67-4848-45d8-9df8-8ddcc373d2ec,DE,Heilbronn University of Applied Sciences,Online Info Session Management and Human Resources (B.A.),event / info session
+4c0ef43e-f705-416c-8511-bdf1becc0122,DE,HFH Hamburger Fern-Hochschule (Priv. FH),Business Law Bachelor (LL.B.) - Online Information Session Online,event / info session
+bb25c1ce-bdeb-460a-97be-f645f21f6274,DE,"Evangelische Hochschule für Soziale Arbeit, Dresden (FH)",MBA,not a title
+190b64bd-81d5-43ea-836d-d4277f1ed081,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+04b3f5cc-eac3-4861-96e0-83491900a60b,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+199707ed-16b7-499d-b8a6-65b443bcad47,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+f3ff99e4-6b3d-4158-8720-78ebd94e3eb4,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+d5ff7cea-79c6-4cb6-99e5-e7ea643d2607,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+3ddcee58-b96c-46a9-8dcb-3cbaeac01455,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+d4991450-a84f-41fd-9871-be8332392f79,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+5832fc7d-60c5-4112-bc6f-93af82df0e97,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+b17cc1fd-f639-4cf5-9761-ecdd50f3764f,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+9ccce7f1-4767-4f2e-afd5-0efac590de22,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+097cf201-fd92-491e-a574-f073c6c19ff4,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+1667e83e-9fee-4cef-b23f-1e0b3742586c,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+31bbdc78-1af7-4ee8-9c41-0eeabef7ff2f,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+96f11e6a-a1f9-4e20-9713-a09631f9dc9e,DE,HHL Leipzig Graduate School of Management,MBA Programmes MBA Programmes Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+c5a11c55-7593-4a33-902a-e2a1bae1afce,DE,praxisHochschule Köln (Priv. FH),Master Thesis,document / portal text
+c339f95c-2fd6-4153-9e24-6a8c1369deaa,DE,Hochschule Fresenius Heidelberg (Priv. FH),Info Evening on Real Estate Management (B.Sc.) with Prof. Dr. Christian Schlicht,staff / contact entry
+24cb5493-800f-4b48-8d18-37fa68f813bd,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+e8e981eb-9665-408c-871f-410739a8f722,DE,HSBA Hamburg School of Business Administration (Priv. FH),Bachelor Information Event – March,event / info session
+210467bc-9051-42bc-a6ab-09c0f01a28f5,DE,Fachhochschule Dresden (Priv. FH),"Prof. Dr. phil. Markus Andrä, Programme Director for Social Pedagogy & Management (BA) – part-time",staff / contact entry
+f58c8243-e5dc-4d36-8c21-3a176b0866d2,DE,Katholische Stiftungsfachhochschule München,"Applied Educational Sciences/ Pedagogy (M.A.), Prof. Dr. Jutta Reich-Claassen Zoom link",staff / contact entry
+100a779e-83de-4751-950c-06edbe8d73b8,DE,Katholische Stiftungsfachhochschule München,"Applied Health Services Research (M.Sc.), Prof. Dr. Bernd Reuschenbach Zoom link",staff / contact entry
+05d8818d-5323-424a-bfe3-48f22a8c473d,DE,Katholische Stiftungsfachhochschule München,"BEFAS (B.A.), BEFAS+ (B.A.), Prof. Dr. Tina Friederich Zoom link to follow",staff / contact entry
+ea19c26e-978b-4ebf-93f6-550f78d7ad8b,DE,Katholische Stiftungsfachhochschule München,"Education and Education Management in the Healthcare System (M.A.), Prof. Dr. Andrea Kerres Zoom link",staff / contact entry
+4e9ee9c1-c975-43a1-b268-39b300c6c943,DE,Katholische Stiftungsfachhochschule München,"Healthcare-Management (B.A.), Prof. Dr. Nadine Rohatsch Zoom link to follow",staff / contact entry
+6b5707fa-0b2b-40d8-b121-13dba6423de4,DE,Katholische Stiftungsfachhochschule München,"Midwifery (B.Sc.), Birgit Gollor Zoom link to follow",event / info session
+b530675a-7954-497d-abf8-785a9dbdcdaf,DE,Katholische Stiftungsfachhochschule München,"Human Rights and Social Transformation (M.A.), Prof. Dr. Susanne Nothhafft Zoom link",staff / contact entry
+4cf41c89-5a59-47ed-8b3e-df09a9e056cd,DE,Katholische Stiftungsfachhochschule München,"Early Childhood Education (B.A.), Early Childhood Education part-time/digital (B.A.), Prof. Dr. Helga Schneider Zoom link to follow",staff / contact entry
+e126f91c-95fa-4118-b0b1-00ab316d27eb,DE,Katholische Stiftungsfachhochschule München,"Management of Social and Healthcare Organisations (M.A.), Prof. Dr. Clemens Koob Zoom link",staff / contact entry
+b6c5d118-a1a6-40da-8545-9cfb63258b07,DE,Katholische Stiftungsfachhochschule München,"Midwifery-Led Care (M.Sc.), Prof. Dr. Karolina Luegmair p.m. Zoom link",staff / contact entry
+f73e137b-6b31-4b03-99d8-7dbe3463b578,DE,Katholische Stiftungsfachhochschule München,"Nursing (B.Sc.), Prof. Elisabeth Linseisen Zoom link to follow",event / info session
+c6b269c4-602d-4769-b697-dd84be5598b8,DE,Katholische Stiftungsfachhochschule München,"Nursing Pedagogy (B.A.), Prof. Dr. Andrea Kerres Zoom link to follow",staff / contact entry
+6b3e855f-a955-4f21-9a0e-eba836edcd43,DE,Katholische Stiftungsfachhochschule München,"Religious Education and Church Educational Work (B.A.) - Full-time, digital & dual, Prof. Dr. Ralf Gaus Zoom link to follow",staff / contact entry
+988d3670-c8b4-40d1-84f5-080a3bb25c89,DE,Katholische Stiftungsfachhochschule München,"Social Work (B.A.), Prof. Dr. Sylva Liebenwein Zoom link to follow",staff / contact entry
+4d4fff5d-b810-4636-8927-8083a2ee2fb3,DE,Katholische Stiftungsfachhochschule München,"Social Work (B.A.), Social Work 2plus (B.A.), Prof. Dr. Carsten Wippermann Zoom link to follow",staff / contact entry
+369f2614-0884-41ae-ad3d-2b619a21ce7a,DE,Katholische Stiftungsfachhochschule München,"Social Work as Science and Profession (M.A.), Prof. Dr. Florian Spensberger Zoom link",staff / contact entry
+1b9beea4-92f2-4dca-900c-a29b60f7c9e7,DE,Katholische Stiftungsfachhochschule München,"Social Work part-time while working (B.A.), Prof. Dr. Dorit Sing Zoom link to follow",staff / contact entry
+5e13d37c-d41e-408e-8972-27eba6893acc,DE,Katholische Stiftungsfachhochschule München,"Social Work dual (B.A.), Prof. Dr. Carolin Auner Zoom link to follow",staff / contact entry
+148c693c-3759-48d2-b7fd-55f817b768e6,DE,Katholische Stiftungsfachhochschule München,"Social Work dual (B.A.), Prof. Dr. Fabian Karsch Zoom link to follow",staff / contact entry
+711232a5-fd11-4e03-92dd-bb29685483c8,DE,Katholische Stiftungsfachhochschule München,"Social Work Green Care (B.A.), Prof. Dr. Michael Spieker Zoom link to follow",staff / contact entry
+31259bf3-b998-4b99-8420-a0fdd695111c,DE,Katholische Stiftungsfachhochschule München,"Studying with Enhanced Practice | Social Work (B.A.), Diana Haberl Zoom link to follow",event / info session
+fe0f82b9-4b90-494f-b83a-4d85801d231f,DE,Katholische Stiftungsfachhochschule München,"Business Psychology (B.Sc.), Prof. Dr. Nadine Rohatsch 15.00 Uhr Zoom-Link folgt noch",staff / contact entry
+faef585d-93d7-4973-8ac5-fcaeaedc7357,DE,Leuphana University of Lüneburg,Online Information Event: Tax Law (LL.M.),event / info session
+578fe4d2-1132-4ade-aeb8-2c8ba6f1813d,DE,Macromedia University of Applied Sciences,MBA,not a title
+408015e9-5f65-4c80-8d71-1112d2f160d3,DE,Neubrandenburg University of Applied Sciences,Information Event for the Part-time Bachelor Applied Business Administration (B.A.),event / info session
+c76d9f7c-56cf-4a59-9606-eba0c5e7fbf6,DE,Neubrandenburg University of Applied Sciences,Information Event on the Part-time Bachelor in Applied Business Administration (B.A.),event / info session
+2a924297-1f11-4dc4-bac1-2c5c2e09d013,DE,NORDAKADEMIE University of Applied Sciences,Bachelor Application Portal,document / portal text
+c34155bd-c54b-427f-a601-88a285025835,DE,NORDAKADEMIE University of Applied Sciences,Master Part-time Master's Programme | Info Session,event / info session
+0c7ad5a1-29eb-4057-85a5-c98241323475,DE,Fern-Fachhochschule Hamburg,MBA,not a title
+e829cc7c-e1ee-4a12-a7f1-45ad1cfcf067,DE,Nuertingen-Geislingen University,International Master of Landscape Architecture (M.Eng.) and,truncated title
+1c2ff3a7-e471-43ef-b861-e3453bf3e915,DE,German University of Digital Science,MBA,not a title
+20836a1f-515e-4145-b458-2309e1808226,DE,Hamburg Media School,MBA,not a title
+dd1edfc6-11d0-4d6f-b41f-adcc444c8643,DE,HDBW Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften (Priv. FH),MBA,not a title
+2828186d-cbf8-4912-813b-3800a3f066e0,DE,HFH Hamburger Fern-Hochschule (Priv. FH),MBA,not a title
+49afd3e7-2b57-4b39-93a7-123a7e22d9aa,DE,Ravensburg University of Cooperative Education,Master Electrical Engineering and Information Technology – Located@Friedrichshafen,staff / contact entry
+a165c59d-b36d-4bc1-bf0d-449e51e88535,DE,Ravensburg University of Cooperative Education,"Troll, Ulrike, Dipl.-Betriebsw. (BA) Head of Master's Office Ravensburg and Friedrichshafen Secretariat Business Administration – Retail Management",staff / contact entry
+b944616b-0747-4db2-b14b-093eb9d12a8a,DE,Ravensburg University of Cooperative Education,"Troll, Ulrike, Dipl.-Betriebsw. (BA) Head of Master's Office Ravensburg and Friedrichshafen Secretariat Business Administration – Retail Management",staff / contact entry
+a872c28d-e9ea-4b38-b91e-17cb27e2b86d,DE,Reutlingen University,"Master of Engineering Engineering Management of Stellenbosch University, South Africa or",truncated title
+b0e4dc2d-1a70-4262-b139-cbd1dacad3e3,DE,Rheinische Fachhochschule Cologne,Information Session Business Administration (B.A.),event / info session
+63385248-0ff6-4f3b-a76f-3100af28649f,DE,Rheinische Fachhochschule Cologne,Information Session Compliance & Corporate Security (LL.M.),event / info session
+e14a7b60-8e38-45b9-92b5-d6cd41fb08d5,DE,HSBA Hamburg School of Business Administration (Priv. FH),MBA,not a title
+9e81be70-543f-412f-8b35-5be536051b86,DE,Rheinische Fachhochschule Cologne,"Information Session Occupational, Operational and Plant Safety (M.Eng.)",event / info session
+ed90f489-136a-4269-a03e-0729a883a82f,DE,Rheinische Fachhochschule Cologne,Information Session Creative Management and Innovation (B.A.),event / info session
+e179f2ad-fcec-4fa7-90fe-753607e6a4f2,DE,Rheinische Fachhochschule Cologne,Information Session Digital Business Management (M.A.),event / info session
+44757405-cfa1-4cd0-ac6f-b8072ea7b801,DE,Rheinische Fachhochschule Cologne,Information Session Electrical Engineering (B.Eng.),event / info session
+0a15946c-2348-459e-914b-fd78dd8aae72,DE,Rheinische Fachhochschule Cologne,Information Session General Management (M.A.),event / info session
+ce6f716f-e685-4342-9c66-bbadaec07632,DE,Rheinische Fachhochschule Cologne,Information Session Health Economics (M.Sc.),event / info session
+fce69c1f-ce7c-400a-929a-0824ed5afb31,DE,Rheinische Fachhochschule Cologne,Information Session International Business Administration (M.A.),event / info session
+0c8ce7b0-8337-42f7-abd9-34e2b94a1d85,DE,Rheinische Fachhochschule Cologne,Information Session International Marketing and Media Management (M.A.),event / info session
+1c2eac93-4e71-4ade-8d54-f64b2efcc258,DE,Rheinische Fachhochschule Cologne,Information Session Marketing and Media Management (B.A.),event / info session
+340825e4-e126-49ee-abe3-38c6631c6525,DE,Rheinische Fachhochschule Cologne,Information Session Mechanical Engineering (B.Eng.),event / info session
+f59a053d-a8c4-40b1-9f93-1acb178c6073,DE,Rheinische Fachhochschule Cologne,Information Session Mechanical Engineering (B.Eng.),event / info session
+672ae60f-403c-41bd-a6e5-89715ad12bfa,DE,Rheinische Fachhochschule Cologne,Information Session MBA International Business (MBA),event / info session
+6b0eaff7-7cd7-4f29-bc8b-c0ea18c8864d,DE,Rheinische Fachhochschule Cologne,Information Session Tax Law (LL.M.),event / info session
+07cd136d-07c3-4b9e-801c-4851f523f571,DE,Rheinische Fachhochschule Cologne,Information Session Media Design (B.A.),event / info session
+953dc02b-2197-4744-902b-585c5fd8cf5a,DE,Rheinische Fachhochschule Cologne,Information Session Medical Economics (B.Sc.),event / info session
+cea4b257-e9b7-4766-9bb5-fa00282bee8b,DE,Rheinische Fachhochschule Cologne,Information Session Medical Economics (B.Sc.),event / info session
+b81f5e9f-7797-4052-ae2d-273e8900f29e,DE,Rheinische Fachhochschule Cologne,Information Session Molecular Biomedicine (B.Sc.),event / info session
+9669b1c3-d7cd-4d9f-88ee-2adb7c388a79,DE,Rheinische Fachhochschule Cologne,Information Session Personal Brand Strategy (M.A.),event / info session
+9aaa5ea3-14fb-48fa-93d5-e7b650eee4bc,DE,Rheinische Fachhochschule Cologne,Information Session Tax Law (LL.B.),event / info session
+391b3504-2abc-493e-8fd6-fa98545aeae4,DE,Rheinische Fachhochschule Cologne,Information Session Storytelling & Content Design for Digital Learning (M.A.),event / info session
+ed970bc1-f628-486d-86ff-f2f305695a3d,DE,Rheinische Fachhochschule Cologne,Information Session Sustainable Leadership (M.Sc.),event / info session
+005d5751-7e76-4504-8ef2-73a74b17af9c,DE,Rheinische Fachhochschule Cologne,Information Session Business Informatics (B.Sc.),event / info session
+c2bf6dd3-b521-4d64-b5db-434c0788c3b0,DE,Rheinische Fachhochschule Cologne,Information Session Public Safety (M.Sc.),event / info session
+4a1ce18a-8a3f-41f3-a8eb-8636e70ed1a1,AU,Royal Australian College of General Practitioners,MBA,not a title
+1d1574b5-e2d9-4020-a537-9c97f2e30f25,DE,German Graduate School of Management and Law,MBA,not a title
+e8f179df-f7e4-439c-87fe-db4b33e13242,DE,Stuttgart Media University,Master Digital Design Zoom Information Sessions,event / info session
+6b1f67a4-76b3-4c3f-a266-e92869f81a2f,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | 125 cm³ Material,student project / exhibition
+fb42ac1e-c316-46f6-abf6-507a31cc7698,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | 125 cm³ Material to the side for more details,student project / exhibition
+4f0e58ed-5db1-41b4-a111-ed45953ba288,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Funeral Hall Birkach Cemetery,student project / exhibition
+450b17b8-4cc5-4951-ad1e-8d7612f1a4fe,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Funeral Hall Birkach Cemetery to the side for more details,student project / exhibition
+4de0f8bf-bdfd-49e7-95f7-e132c7a9afaf,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Building with Natural Materials,student project / exhibition
+acb66d73-bcda-4c49-a1f3-0a8245cbd304,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Building with Natural Materials to the side for more details,student project / exhibition
+95cc49a6-fdd2-4e1a-959f-b4d4ec2f63c2,DE,Stuttgart University of Applied Sciences,"Bachelor Architecture | Visitor Centre, Forest Walkway",student project / exhibition
+b0ba7c2b-1df1-4049-bd11-65e51a012ccb,DE,Stuttgart University of Applied Sciences,"Bachelor Architecture | Visitor Centre, Forest Walkway to the side for more details",student project / exhibition
+361822d8-3379-45a7-90c0-e1e965a6a743,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Education Bridge Fasanerie – Roots & Routes,student project / exhibition
+9f71a711-4f7c-4006-8459-5eb98a80930a,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Education Bridge Fasanerie – Roots & Routes to the side for more details,student project / exhibition
+8769b65f-a5ad-4cd9-bd73-6974b6062e38,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Cliff Diver Sanctuary,student project / exhibition
+31a90bd4-cfd1-4fa8-a125-69bad066abe6,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Cliff Diver Sanctuary to the side for more details,student project / exhibition
+3b01770d-85ee-44b6-b815-2c7b8b6394d1,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | The New New,student project / exhibition
+ddda236a-899a-4708-8a2e-1bc994f41dd4,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | The New New to the side for more details,student project / exhibition
+2ecb6210-8bd1-4923-892a-b4f89702a25d,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | The Polyvalent Space,student project / exhibition
+21875b8f-8969-435a-8b5a-d9dd5433bcc0,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | The Polyvalent Space to the side for more details,student project / exhibition
+e6e7cb09-0df8-499d-b7bd-926647f70f72,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Things Architects Should Know,student project / exhibition
+48f18cfb-e3a8-492f-ba62-b682cff98a83,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Things Architects Should Know to the side for more details,student project / exhibition
+3e4ca1b1-791f-492c-9feb-70bf0273385a,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | A New Rowing Club on the Neckar in Stuttgart,student project / exhibition
+c2e8346b-f97d-469d-b959-019090fd6d13,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | A New Rowing Club on the Neckar in Stuttgart to the side for more details,student project / exhibition
+80d15642-bc22-46a1-80ae-a2b9cd763033,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | A Place for the Spot – Rohrdorf,student project / exhibition
+bc2bc5ec-cb0c-4335-b17c-d7cb2eb69837,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | A Place for the Spot – Rohrdorf to the side for more details,student project / exhibition
+96c5a7e8-e5ec-4809-924a-6678ecd468e9,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | A Travelling Cinema as a Vibrant Meeting Place,student project / exhibition
+7d2c1335-88be-43f2-bc2e-15b9dbe99a1b,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | A Travelling Cinema as a Vibrant Meeting Place to the side for more details,student project / exhibition
+befdf0fc-3a47-4b75-9629-cdb28c0e3f53,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Family Home,student project / exhibition
+1c8d0437-57fd-4428-935f-61cb7924b8f2,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Family Home to the side for more details,student project / exhibition
+c4f93b60-25b8-4e99-9f04-fce1e59296da,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Free Photo Academy Stuttgart,student project / exhibition
+c96982a4-9dc7-49ba-8c60-149bc787e108,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Free Photo Academy Stuttgart to the side for more details,student project / exhibition
+2d9ca31d-a2c4-403a-a0e4-824991cb9748,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Freehand Drawing,student project / exhibition
+8e8b3154-9ed8-4f32-ab8b-bd155e9b16e4,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Freehand Drawing to the side for more details,student project / exhibition
+df0db56a-0008-4724-aaa7-1dd1004b1e25,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Laundry Café Meeting Point,student project / exhibition
+a35e0b74-7bdc-4712-a028-05d01c6bcc60,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Garden 7 – Hybrid Vertical Farming for Stuttgart,student project / exhibition
+17bdc414-3830-499f-a41a-131b65d66ec9,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Garden 7 – Hybrid Vertical Farming for Stuttgart to the side for more details,student project / exhibition
+35786192-d073-4509-bce8-eb8c7f695409,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Building Theory,student project / exhibition
+33d4dd70-de41-475f-9a04-283e553f9c50,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Building Theory to the side for more details,student project / exhibition
+48624261-c882-49e4-a582-0d09e1a57b8f,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Guesthouse Neukirchen,student project / exhibition
+af411af9-4230-4903-abfd-88172d221018,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Guesthouse Neukirchen to the side for more details,student project / exhibition
+bcd9aa45-69f6-4f2a-aaf1-59e23d9a085e,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Holzmarkt Bauer – A House for Ten Students,student project / exhibition
+ea67c9a1-de5e-42c0-b5d8-13cabc1dce9c,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Holzmarkt Bauer – A House for Ten Students to the side for more details,student project / exhibition
+f977086f-9a35-4672-92f0-a0027299b44c,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Context Forest,student project / exhibition
+f74d7cd2-749e-4fcf-8146-682af4e06fe6,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Context Forest to the side for more details,student project / exhibition
+14e88714-9231-48a6-9ca5-54270708cc1f,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Art Building in the Gleisbogenpark,student project / exhibition
+23d3fb41-cdc6-4322-afed-4043d4e934b2,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Art Building in the Gleisbogenpark to the side for more details,student project / exhibition
+92036709-7ead-46d2-ae9c-29bff598e067,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Art Gallery and Housing,student project / exhibition
+2d22968d-79b2-434e-b21a-0b0b2f47fd9b,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Art Gallery and Housing to the side for more details,student project / exhibition
+5c9b9991-e831-47de-9c9d-4930c29c311a,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Art Retreat on Lake Walchensee,student project / exhibition
+ab9c4f23-acbc-4692-9b67-8fd106bdba1e,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Art Retreat on Lake Walchensee to the side for more details,student project / exhibition
+2d0f2fd4-72f3-41d0-ad8d-438f48c767c5,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Warehouse in the Normétal,student project / exhibition
+e26fea5a-4c8c-466c-a931-9bdcbffcfe5b,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Warehouse in the Normétal to the side for more details,student project / exhibition
+6492078a-46a1-49cb-957f-0e5d5883bdec,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Living Urban Nature,student project / exhibition
+97cdc4d8-bc0f-412e-a8b5-c15e9ec48aca,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Living Urban Nature to the side for more details,student project / exhibition
+ce3c4ef2-2ffa-4934-ae26-3b3afe6e302c,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Rehearsal Room Centre Stuttgart-Ost,student project / exhibition
+132a8cc1-b504-4170-be58-dedb66958d73,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Rehearsal Room Centre Stuttgart-Ost to the side for more details,student project / exhibition
+ca5e1266-7ca0-42c2-a6a4-5beae27aeb00,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Cattle Auction Hall St. Gallen,student project / exhibition
+4774cf10-a6db-4f49-9b89-3dbad9f316ae,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Cattle Auction Hall St. Gallen to the side for more details,student project / exhibition
+219b510d-c6a9-4c9c-bd5c-5b5e6d67a406,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | School for Stage Dance and Acrobatics,student project / exhibition
+25c19d51-9fa4-49a3-8dd9-2373e7152e04,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | School for Stage Dance and Acrobatics to the side for more details,student project / exhibition
+4c63ecc1-9a1d-4b4c-9eb2-802960d3eeaa,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | STUDI-WAVE,student project / exhibition
+2a1d079d-fa32-4dd9-8bd2-8fb16ccefd91,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | STUDI-WAVE to the side for more details,student project / exhibition
+5b4c297c-6a0d-474d-b01f-096a2037bd4b,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Laundry Café Meeting Point to the side for more details,student project / exhibition
+c16b93df-590e-4717-82fe-22bc996fc0fb,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Tower for Artists,student project / exhibition
+d289ae45-4c66-4e12-90b1-a8e32a5bba09,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Tower for Artists to the side for more details,student project / exhibition
+9a6bddbe-7a9b-4660-8b14-8adf8758d855,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Living by the Water,student project / exhibition
+9e93a20d-a7a6-4d16-884d-670ef8d79218,DE,Stuttgart University of Applied Sciences,Bachelor Architecture | Living by the Water to the side for more details,student project / exhibition
+dd17973d-dc5b-4f42-bc75-11c77c3c1613,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | ""CIRCULAB""",student project / exhibition
+c6e0462a-5cc0-4e5e-8929-a7c103724821,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | ""CIRCULAB"" to the page for more details",student project / exhibition
+d80080da-6afa-445e-a8dd-15ea00b0733a,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | ""Common Ground""",student project / exhibition
+75bf47c4-ab64-45a2-8d86-e3318721dcc5,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | ""Common Ground"" to the page for more details",student project / exhibition
+e6006e1f-b1b4-4eef-89f2-98d00c56d67e,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | ""WohnVielfalt""",student project / exhibition
+b31a1ce5-bfa4-4f4c-a5f9-ee62358c7451,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | ""WohnVielfalt"" to the page for more details",student project / exhibition
+5f791b41-84e9-47a0-b86d-a82908da29ff,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Present and Absent Myths,student project / exhibition
+2d163239-5d3e-40a2-9c74-9b41439448ec,DE,German University of Digital Science,MBA,not a title
+51f063df-19c8-42b0-8d38-fe17579644b8,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Present and Absent Myths to the page for more details,student project / exhibition
+f86314c2-dc97-4c22-b747-55fe7f8bd024,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Architecture and Film,student project / exhibition
+ab213a6e-b2a9-4d61-9787-a3a9f705a9f7,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Architecture and Film to the page for more details,student project / exhibition
+76ae44b0-7444-43ed-9a9a-4847971945e8,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Bachelor Thesis Furniture | Pixie,student project / exhibition
+6eaa3f37-89e5-40a9-bd94-2e2205441296,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Bachelor Thesis Furniture | Pixie to the page for more details,student project / exhibition
+551f49d3-0f6d-4341-8f75-42e99429077b,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Bachelor Thesis Space | RE:GEN,student project / exhibition
+8cefc253-db8a-4dc3-8452-0529a1c99fae,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Bachelor Thesis Space | RE:GEN to the page for more details,student project / exhibition
+9c886586-301f-4e40-af9a-de145757727f,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Bachelor Thesis Scenography | TONTRÄGER,student project / exhibition
+7e408cfd-f937-4274-ab0f-4eba74961dcd,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Bachelor Thesis Scenography | TONTRÄGER to the page for more details,student project / exhibition
+c625dfa5-427c-4725-b6c9-97e493ce9fae,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | The City as Interior,student project / exhibition
+3180dcd6-0267-441c-a468-83a56f4063e0,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | The City as Interior to the page for more details,student project / exhibition
+3fa21082-35e7-43a0-9e54-0c511a33df12,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Digital Architectural Model Making,student project / exhibition
+7a397f9d-aada-4335-9f8a-7b9890aa40d5,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Digital Architectural Model Making to the page for more details,student project / exhibition
+8aa5c7ca-a821-42c9-8364-17d6765ec232,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Fundamentals of Design 24_25,student project / exhibition
+804162a5-0eba-4230-96da-75bc7331529d,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Fundamentals of Design 24_25 to the page for more details,student project / exhibition
+d58dca01-8b22-4c7d-9f89-4223189e2844,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Furniture: ""Liegewiese""",student project / exhibition
+9a3c21a7-4eb0-4089-b515-4bd0959c4697,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Furniture: ""Liegewiese"" to the page for more details",student project / exhibition
+1682147f-695a-48f0-b009-00cc7f1f67c8,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Furniture: ""mobile shelter""",student project / exhibition
+1a1a25d1-0137-4d1e-b18e-2386b01c7199,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Furniture: ""mobile shelter"" to the page for more details",student project / exhibition
+45d108e9-9833-41c0-a470-89a1065142b0,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Space: ""Ecken und Kanten""",student project / exhibition
+2d627dae-4c82-4491-acb2-211bff45e990,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Space: ""Ecken und Kanten"" to the page for more details",student project / exhibition
+521fd107-e890-4abc-986d-c7d87557f150,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Space: ""Zusammen Wachsen "" to the page for more details",student project / exhibition
+af0983bd-9e8a-43c1-a54c-6010271bac35,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Space: ""Zusammen Wachsen """,student project / exhibition
+77a15177-aacf-4d5c-8d2a-28a50baa616d,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 1 | Baulücke,student project / exhibition
+5e55fe60-9e15-4f84-b9a5-cdecae5e79fa,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 1 | Baulücke to the page for more details,student project / exhibition
+af435d43-8256-491a-a76b-67ee55fdcf33,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 2 | Sobremesa,student project / exhibition
+f7dd3f23-ca16-472b-b342-762ebc684c5b,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 2 | Sobremesa to the page for more details,student project / exhibition
+5acdb3c2-96eb-40e5-b4d8-a779f838fd97,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 3 | Live Stream Shopping,student project / exhibition
+0d63874d-74a3-4417-a89c-d333de955d94,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 3 | Live Stream Shopping to the page for more details,student project / exhibition
+186287a1-01f6-4777-9186-89382736d7d8,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 3 | STUDIO REVIVAL,student project / exhibition
+ec6582ab-7259-421c-8596-e36d6321efdd,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design 3 | STUDIO REVIVAL to the page for more details,student project / exhibition
+ab31eb1c-f75a-477c-b286-d7e84e449b32,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design: Atelierhaus,student project / exhibition
+08e0053f-d817-43ad-b1ed-d70010332eb1,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Spatial Design: Atelierhaus to the page for more details,student project / exhibition
+b69a70a9-f4d8-4a6d-b236-50e925c1990f,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Räumling,student project / exhibition
+073a6e43-2f03-4115-93f2-59b06265c038,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Räumling to the page for more details,student project / exhibition
+b156129c-c1a8-4bc3-912f-fe28334d5081,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | SITZ.BANK,student project / exhibition
+e6a1495f-82b6-46c1-8c1b-5af772e5c9ae,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | SITZ.BANK to the page for more details,student project / exhibition
+44a204b2-67b9-4ab5-afe3-404663e3e97d,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Scenography 2 | DEEP FAKE SPACE – A Question of Perspective,student project / exhibition
+b908ab78-c1af-4f73-a96b-f5e07e0aff00,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Scenography 2 | DEEP FAKE SPACE – A Question of Perspective to the page for more details,student project / exhibition
+44c14046-7ff7-4478-8062-bf18df939e65,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Scenography 5 | Polaroid,student project / exhibition
+7345b6e4-e534-4faf-b5d3-f5030f49a9d5,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Scenography 5 | Polaroid to the page for more details,student project / exhibition
+6a7f1e9c-0f62-4bf8-b773-b8c98b769ae0,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Scenography: ""FORTplanzung""",student project / exhibition
+2e89bffd-610f-416e-a1a7-f1d042b95a34,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Scenography: ""FORTplanzung"" to the page for more details",student project / exhibition
+14285835-56d0-4958-a9d9-63dbee9eb087,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Scenography: ""Wasseradern""",student project / exhibition
+3b0f1686-0ee4-4306-9f6c-95a9bd622d55,DE,Stuttgart University of Applied Sciences,"Bachelor Interior Architecture | Scenography: ""Wasseradern"" to the page for more details",student project / exhibition
+5968e931-8914-484e-adfb-a8a7a45b49c9,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Scenography Design Cultural Technique,student project / exhibition
+f06c8362-7bef-4da6-8427-7be4a974e924,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | Scenography Design Cultural Technique to the page for more details,student project / exhibition
+b13b8651-c5df-463e-b426-c65001cf55ec,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | TONIS LADENCAFÉ,student project / exhibition
+98a4349b-ec1d-48b7-b4bb-a3496cacce49,DE,Stuttgart University of Applied Sciences,Bachelor Interior Architecture | TONIS LADENCAFÉ to the page for more details,student project / exhibition
+317ad7a7-c9dd-43f8-88a1-7f542e986838,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Casa Gago to the page for more details,student project / exhibition
+30953729-6190-4bcc-959c-8973f7d05e82,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Adaptive Renovation Envelope – Energy Efficiency in Heritage Buildings with Reversible Design HISTORY MEETS FUTURE,student project / exhibition
+803dbb9f-9961-48f7-b596-eaaf32eff7e8,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Adaptive Renovation Envelope – Energy Efficiency in Heritage Buildings with Reversible Design HISTORY MEETS FUTURE to the page for more details,student project / exhibition
+831be673-b1d4-4419-8a56-0a06e8e51fc9,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Casa Gago,student project / exhibition
+f088abbb-c835-40f0-a159-496006a8889d,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Easdale - The Modular Island,student project / exhibition
+7cf48a9d-3746-49cf-a3b5-501d2717173c,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Easdale - The Modular Island to the page for more details,student project / exhibition
+74e59cd6-eda4-4956-a060-d9291591c9f1,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Europaschule Kerpen,student project / exhibition
+87a2c440-9c67-44ef-b2e7-d6e1b0c5a8c3,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Europaschule Kerpen to the page for more details,student project / exhibition
+82c83af2-70e8-434d-8b33-35c33cb9baae,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Flexible Structures – Living and Working in a Timber Frame,student project / exhibition
+4c5beefe-a0cd-402b-a967-8e918777dfe0,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Flexible Structures – Living and Working in a Timber Frame to the page for more details,student project / exhibition
+99e534f3-0951-4f47-8f97-92eedf1d9fe9,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | House of One,student project / exhibition
+1e604ba6-0bae-426e-8a7d-621723ba87c4,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | House of One to the page for more details,student project / exhibition
+3afa2d98-ac28-411f-86d5-376b45e11a70,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Huit – Haus mal anders,student project / exhibition
+4ed7b644-99ca-4293-8908-242e2a873379,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Huit – Haus mal anders to the page for more details,student project / exhibition
+3d6b5d09-4b87-4cf4-adad-f30b48bf24a1,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | No Room for GREY! – New Room for COLOUR!,student project / exhibition
+58befb1c-282e-4ca4-a78c-6d18223b73ea,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | No Room for GREY! – New Room for COLOUR! to the page for more details,student project / exhibition
+96376819-8da3-4ca0-b6d1-3b593a88264d,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Mind the Gap – Auf Lücke,student project / exhibition
+f1ae0685-f9ff-4335-966b-a0e75ae869da,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Mind the Gap – Auf Lücke to the page for more details,student project / exhibition
+c00f5268-461d-43d8-af02-71dea815d006,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Nowa Energija – (Ge)schichten der Energie,student project / exhibition
+06ba9f74-1bb9-4d09-92d6-4b86e9394b02,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Nowa Energija – (Ge)schichten der Energie to the page for more details,student project / exhibition
+c3f46214-60d5-4f22-b17e-07ba8ce365ad,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Public Living Room,student project / exhibition
+0d245e0e-b16d-4007-9f70-5d60df846c94,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Public Living Room to the page for more details,student project / exhibition
+62849c4f-ea79-4f74-a86d-a880a8f0a26f,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | RE:ALEXIS - Where History Writes the Future,student project / exhibition
+f5698746-5608-498d-b322-48ccaa1321e0,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | RE:ALEXIS - Where History Writes the Future to the page for more details,student project / exhibition
+9b220980-f519-440f-9b5f-29b98386d2dd,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Renovation of the Listed Walter Erbe School in Tübingen,student project / exhibition
+f9a82c1c-dd97-4d4d-a6f0-11f16ae852f2,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Renovation of the Listed Walter Erbe School in Tübingen to the page for more details,student project / exhibition
+60c84f53-4633-4bc7-8adf-d68848e2ce06,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Conversion of the Weingarten Monastery Complex into a Seminar Hotel,student project / exhibition
+e3c1c420-7990-4a2d-b9d4-ec32a393cf74,DE,Stuttgart University of Applied Sciences,Bachelor Climate Engineering | Conversion of the Weingarten Monastery Complex into a Seminar Hotel to the page for more details,student project / exhibition
+29ffc678-b034-4e83-bfdf-6fafddfaf56e,DE,Stuttgart University of Applied Sciences,"Master Architecture | ""City Hub"" in Stuttgart West on the SVG Site",student project / exhibition
+ec778a00-e7de-4509-8269-2cc4a27020a3,DE,Stuttgart University of Applied Sciences,"Master Architecture | Europaviertel Freiburg, go to page for more details",student project / exhibition
+7b3e646d-538b-4b2c-a166-7f2eb98f695e,DE,Stuttgart University of Applied Sciences,"Master Architecture | ""City Hub"" in Stuttgart West on the SVG Site, go to page for more details",student project / exhibition
+d33fe423-cf9a-4995-88f6-1e4ddc6d92d1,DE,Stuttgart University of Applied Sciences,Master Architecture | The New Roser Quarter – Converting Office Buildings into Residential Buildings,student project / exhibition
+9b4fb6ed-860d-4f59-b8e1-e743ac55b153,DE,Stuttgart University of Applied Sciences,"Master Architecture | The New Roser Quarter – Converting Office Buildings into Residential Buildings, go to page for more details",student project / exhibition
+51f87b82-6f06-418c-b290-acc62e41f6e6,DE,Stuttgart University of Applied Sciences,Master Architecture | Spatial Design – The Parasite,student project / exhibition
+8cf11962-2d91-49b2-9eb8-c1823f5d9fa1,DE,Stuttgart University of Applied Sciences,"Master Architecture | Spatial Design – The Parasite, go to page for more details",student project / exhibition
+00a5cd5d-e57d-428d-a508-8299b8dbbc45,DE,Stuttgart University of Applied Sciences,Master Architecture | Europaviertel Freiburg,student project / exhibition
+1621aac3-0a40-4df1-a4c9-8532c8c96364,DE,Stuttgart University of Applied Sciences,Master Architecture | Mühlstein Music Academy – A Place for Music at the Ehrenfels Castle Ruins,student project / exhibition
+450b357c-bf98-421c-a8cd-b3e1fa3990b4,DE,Stuttgart University of Applied Sciences,"Master Architecture | Mühlstein Music Academy – A Place for Music at the Ehrenfels Castle Ruins, go to page for more details",student project / exhibition
+8922f0c2-dda0-49e2-af00-584995308812,DE,Stuttgart University of Applied Sciences,Master Architecture | SHELF FOR SPACE,student project / exhibition
+ade283b4-0502-445f-8ed0-883ab32bdcc0,DE,Stuttgart University of Applied Sciences,"Master Architecture | SHELF FOR SPACE, go to page for more details",student project / exhibition
+940c4e84-4ba5-4e87-b0f7-bc555f1169c7,DE,Stuttgart University of Applied Sciences,Master Architecture | Studio City,student project / exhibition
+0cc17bfd-c47f-45ed-b665-6939de8a9c92,DE,Stuttgart University of Applied Sciences,"Master Architecture | Studio City, go to page for more details",student project / exhibition
+65c31663-c4a3-4a1e-a832-82a0add2b868,DE,Stuttgart University of Applied Sciences,Master Architecture | Living at Tempelhof,student project / exhibition
+13e81733-239d-48be-8e20-6d24cbfdb3f0,DE,Stuttgart University of Applied Sciences,"Master Architecture | Living at Tempelhof, go to page for more details",student project / exhibition
+8d238717-5acd-450e-8f4e-17dae66012bb,DE,Academy of Fine Arts in Munich,Master 23 | Architecture and Art,student project / exhibition
+ce1badeb-63c3-4a22-98ac-857926ec8449,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Build Back Pharping - A City Becomes Resilient,student project / exhibition
+043a12b8-e5e2-49fb-8b53-43967284529d,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Build Back Pharping - A City Becomes Resilient to the page for more details,student project / exhibition
+1380b108-b713-4c2e-9fcd-5952393244db,DE,Stuttgart University of Applied Sciences,"Master Urban Planning | Alliance Beautiful Botnang ""Together We Create Climate Neutrality!""",student project / exhibition
+1b917402-1878-45f1-8d3b-b14efaf306a1,DE,Stuttgart University of Applied Sciences,"Master Urban Planning | Alliance Beautiful Botnang ""Together We Create Climate Neutrality!"" to the page for more details",student project / exhibition
+496d3cef-3d01-46ee-9492-6a044f5e7002,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Cannstatt Lives - Connected with Heart and Mind,student project / exhibition
+0557bb4e-595f-4fc0-bea2-d507dcc9e655,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Cannstatt Lives - Connected with Heart and Mind to the page for more details,student project / exhibition
+47b2758c-295a-4766-9ba1-d79b042d7f63,DE,Stuttgart University of Applied Sciences,Master Urban Planning | CONNECT 714 – URBAN PERSPECTIVE VAIHINGEN,student project / exhibition
+799feb04-d009-4294-97df-4f2469b95fdc,DE,Stuttgart University of Applied Sciences,Master Urban Planning | CONNECT 714 – URBAN PERSPECTIVE VAIHINGEN to the page for more details,student project / exhibition
+3024a4a9-62f1-4de2-b3e4-e4dbb508db02,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Entre-Lacs – An Open Chapter in Urban Space,student project / exhibition
+ccb55ca6-d458-41c2-aa13-127504bf00bc,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Entre-Lacs – An Open Chapter in Urban Space to the page for more details,student project / exhibition
+1b3f2439-d7a8-443a-ad8c-7164f766a8ed,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Co-productive City,student project / exhibition
+811d0617-ef05-4169-811a-6a7d4b339252,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Co-productive City to the page for more details,student project / exhibition
+2d3fa810-7108-4709-9ba7-cca3f7003983,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Level Up,student project / exhibition
+1d8c8f1f-6b77-489d-99d7-d36fb591a1b2,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Level Up to the page for more details,student project / exhibition
+92c45ed9-3bf0-4c9e-bada-f527ea01746e,DE,Stuttgart University of Applied Sciences,"Master Urban Planning | MobiQ ""110 Meters of Fleiner Future"" | Summer Semester",student project / exhibition
+319cb895-f34f-4319-8ea6-2d1bd3a37df6,DE,Stuttgart University of Applied Sciences,"Master Urban Planning | MobiQ ""110 Meters of Fleiner Future"" | Summer Semester 2022 to the page for more details",student project / exhibition
+d5e795eb-344e-4dca-902d-af8483e4451a,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Mühlbach Quarter Endersbach,student project / exhibition
+789056a2-ed34-40b3-8a43-ea1d697ad967,DE,SRH Berlin School of Popular Arts,MBA,not a title
+de245156-3750-40c0-b9bf-fde47ded0001,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Mühlbach Quarter Endersbach to the page for more details,student project / exhibition
+a201712c-c354-4ac4-a234-632d265e38d4,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Munich Neuperlach | Winter Semester 21/22,student project / exhibition
+e54cda8b-dd97-421c-a331-6df6fd7f8ffb,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Munich Neuperlach | Winter Semester 21/22 to the page for more details,student project / exhibition
+1932f563-757d-4587-b64c-bde7061e962a,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Next Generation,student project / exhibition
+8e6d9410-4580-4567-a42e-ea9f600de55b,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Oberlohnt sich! to the page for more details,student project / exhibition
+fe1fa848-b80d-4c0b-a874-6b7cbf0b8ebf,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Next Generation to the page for more details,student project / exhibition
+e04c0e6b-e487-4f6b-850a-25487fd108b0,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Next Stop: Leonberg,student project / exhibition
+64069886-195b-4576-a6b2-175a9d2bcc5f,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Next Stop: Leonberg to the page for more details,student project / exhibition
+6cec9f0b-66b9-4d51-9cc3-acd5cd5f83be,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Just a Wave?,student project / exhibition
+ddfc8b86-6a6d-4a9c-b4ed-88a6817597e0,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Just a Wave? to the page for more details,student project / exhibition
+92ebe121-e0a6-41b5-a587-00f2b52c07c2,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Oberlohnt sich!,student project / exhibition
+8d71ef9e-7c8b-4075-bc31-20682b733f7f,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Rooted 18 | Protect the Soul - Chance the system,student project / exhibition
+b361b456-1283-4fad-b8d7-ff8b350b960f,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Rooted 18 | Protect the Soul - Chance the system to the page for more details,student project / exhibition
+368418e0-be3c-4e40-b035-0f1f0636a9ab,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Schlaun Competition,student project / exhibition
+10a53db9-679a-4401-9328-c21114ba6b3c,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Schlaun Competition to the page for more details,student project / exhibition
+18f5f808-e94e-463a-8c07-d571e111579a,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Learning City - Education as a Catalyst for an Urban District in Böblingen,student project / exhibition
+f620c576-ec4a-4710-9405-64026791750e,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Learning City - Education as a Catalyst for an Urban District in Böblingen to the page for more details,student project / exhibition
+91b98560-d525-438c-9dd0-323d722fcc79,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Urban Renewal,student project / exhibition
+e545f9c8-103b-49bb-bdcb-a298a7ae9f27,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Urban Renewal Langwasser,student project / exhibition
+61915052-6bef-4cbc-a698-1fb63b9b8a5c,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Urban Renewal Langwasser to the page for more details,student project / exhibition
+a5950afc-5eb0-4868-a108-65ef731b6204,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Urban Renewal Lörrach | SS 22,student project / exhibition
+139ec6ed-a06a-4fe3-8cc3-fb622f988fb3,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Urban Renewal Lörrach | SS 22 to the page for more details,student project / exhibition
+75e65ced-b74f-46b1-a9d6-e425a8bda4d2,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Urban Renewal to the page for more details,student project / exhibition
+574ad940-10fe-4a79-9d42-df463501d5d7,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Workshop Oberstatt | A Suitcase Full of Possibilities,student project / exhibition
+eff3ffdb-9608-4d07-a3c9-11141adaf22f,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Workshop Oberstatt | A Suitcase Full of Possibilities to the page for more details,student project / exhibition
+74ab238e-a23d-42be-b232-cd5b00218ea9,DE,Academy of Fine Arts in Munich,Master 23 | Interior Architecture,student project / exhibition
+86afb466-eff2-4692-ab4a-819d9ce3ddab,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Line Break,student project / exhibition
+6f330067-9eb1-4886-9f61-3f8de506bdb6,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Line Break to the page for more details,student project / exhibition
+ef688ac6-d529-4614-9cfe-54b2b781b40c,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Between Heritage and Future,student project / exhibition
+d6caf076-faf0-440d-a5d0-405b1a1877a0,DE,Stuttgart University of Applied Sciences,Master Urban Planning | Between Heritage and Future to the page for more details,student project / exhibition
+aaf9d26d-c147-4e7c-9397-8fcc6011e9f0,DE,Technical University of Munich,"Degree Programmes Bachelor's Programmes (B.Sc.) Master's Programmes (M.Sc.) Teacher Training Programmes (State Examination, B.Ed., M.Ed.) Doctoral Studies",menu / navigation text
+c063d8cf-14d9-4e82-b0f6-9f9f68bc48b9,DE,Technical University of Munich,"Degree Programmes at a Glance Bachelor's Programmes (B.Sc.) Master's Programmes (M.Sc.) Teacher Training Programmes (State Examination, B.Ed., M.Ed.)",menu / navigation text
+86e1fa4f-55ad-4d4f-be42-15aa20ce3887,DE,Technische Hochschule Mittelhessen,Info Session | Studying a Bachelor in English: International Business and Leadership (B. Sc.),event / info session
+035859f9-c7e9-4356-a075-0318e1b977e0,DE,NORDAKADEMIE University of Applied Sciences,MBA,not a title
+559cf89c-7f7d-4ed8-bf68-57039744b841,DE,GISMA Business School,Master Thesis,document / portal text
+990c5cef-b0a6-40aa-ae6d-b70e1f23dbc8,DE,GISMA Business School,Master Thesis,document / portal text
+737abff2-382b-499c-a63f-b2c733a697a9,DE,GISMA Business School,Master Thesis,document / portal text
+12395a84-37ea-489b-aa44-2e639110a847,DE,GISMA Business School,Master Thesis,document / portal text
+be9086ff-d3dd-4e31-b025-de9b27a588e0,DE,GISMA Business School,Master Thesis,document / portal text
+ae2741df-f1e8-4c5e-83d3-868ace66450c,DE,GISMA Business School,Master Thesis,document / portal text
+eb00ea71-9d2c-4d61-b5e8-32eef378359a,DE,GISMA Business School,Master Thesis,document / portal text
+5a3a3ed9-dd41-4822-a6c4-263ddca09930,DE,GISMA Business School,Master Thesis,document / portal text
+decb1ac6-2552-4ccb-b7b4-82390ecb1bc4,DE,University of Applied Sciences - Bonn,specific regulations of the Finance (B.Sc.) degree programme,document / portal text
+7f4e6478-702f-4494-865c-fd648b7e79ae,DE,GU - Deutsche Hochschule für angewandte Wissenschaften,MBA,not a title
+2c822079-9ac3-443b-b9b8-7aa4afb49c0d,AU,Rural Clinical School of Western Australia,MBA,not a title
+40c2f91e-79b5-4713-b73b-8c00006d88ce,DE,Academy of Fine Arts in Munich,Master 24 | Visual Arts and Therapy,student project / exhibition
+112a065e-9e7d-4395-8de7-1c769896ca15,DE,Reutlingen University,MBA,not a title
+01fceaf5-e051-4c6a-aed5-33eae735e472,DE,Reutlingen University,MBA,not a title
+0a1da3ed-4ab7-459d-9bab-11b8ee8aea11,DE,University of Hagen,Bachelor Cultural Studies...,truncated title
+56622422-bbf1-4050-95f9-a1fce7359b4f,DE,University of Hagen,Master Philosophy - Philosoph...,truncated title
+e8a4109e-a15b-4a77-b969-241bc2b4b7ab,DE,University of Hagen,Master Environmental Sciences (I...,truncated title
+06230a8d-6f3c-445d-b82e-0c51d9269627,DE,University of Hagen,Master's degree programme Data Protection La...,truncated title
+c72071d9-71b6-46e7-be7a-7e30e0324e2b,AU,Sports Medicine Australia,Bachelor of Science (Chiropractic) Bachelor of Science (Osteopathy) Bachelor of Exercise and,truncated title
+36b02598-b3bf-4cf4-adf2-0eedec5711dd,GB,The University of Westminster,MBA,not a title
+26aa3169-8440-4f1b-b5d7-5303e2d21bb7,AU,TAFE SA,Certificate IV in Marketing and Communication before starting this course OR,truncated title
+a7e1c4b1-ad29-43bb-bb1b-92acfd4080e0,AU,Torrens University Australia,MBA,not a title
+232e7d98-7b39-4d1a-984f-acff66170dc9,DE,SRH Wilhelm Löhe Hochschule,MBA,not a title
+319c3d24-f71a-49b9-ab27-285c7fe0de78,AU,University of Adelaide,MBA,not a title
+6cdadf53-1b09-4d5e-8286-39d3ea231640,AU,University of Canberra,Graduate Certificate or Graduate Diploma (AQF Level 8) in any discipline; or,truncated title
+1d6a830c-06e3-456c-9f11-5e682a79b09b,DE,Hamburg University of Technology,MBA,not a title
+3cce64fa-a281-42ca-88ac-3f0c79fd08d0,AU,University of Canberra Discipline of Nursing,Graduate Certificate or Graduate Diploma (AQF Level 8) in any discipline; or,truncated title
+01b2f82a-b266-4f8c-9bd9-2afdb8708c75,DE,Technische Fachhochschule Berlin,MBA,not a title
+6ae54b8d-5564-40e5-aac4-3d9cdf388445,DE,IU International University of Applied Sciences,MBA,not a title
+a1c5fdaa-a7af-4ea2-9d69-519153ddbd33,DE,Trier University of Applied Sciences,Master craftsman training or,truncated title
+2a28627b-6717-4c68-b0b5-89b83898ac99,DE,Hochschule für Gesellschaftsgestaltung,MBA,not a title
+b3970a4d-ec47-437c-ada0-fb13aa6f2268,AU,University of Western Australia Discipline of Accounting and Finance,MBA,not a title
+3e18799d-2fd0-42c7-9081-319ac02d837c,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+4b5b152e-378a-4f81-8a04-9f1b73a06754,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+7c8aed18-db7f-42d9-b4d1-f9cd7c1e3eae,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+1a2e749f-bac8-4a0f-a0ef-5242683b78a2,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+5985d3d5-1b54-447c-b556-61a93ba28408,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+4488293b-6267-453b-b53c-44481d5f1833,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+cf80f421-dd6c-4908-97d6-c6c21a5b12a2,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+b6a592f4-1113-465e-a973-310a6787023c,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+627df2e1-5fee-4b80-82f6-84682ca15de3,DE,University of Applied Sciences - Bonn,Evgeniya Samarina | Dipl.-Päd. (B.Sc.),staff / contact entry
+770a13e9-bbb9-4606-bf6a-d48f5e7fc9c2,DE,University of Applied Sciences Esslingen,MBA,not a title
+143e841f-2915-4ac1-940a-e90cce78b3b4,DE,University of Applied Sciences Europe (Campus Hamburg),MBA,not a title
+6b84ac80-27a1-44b0-819c-89d77973a91a,AU,University of Western Sydney Academic Program of Marketing and International Business,Master of Creative Music Therapy: our reimagined professional program commencing in,truncated title
+06071981-63f5-4396-8905-ed24e8628344,AU,UQ Business School,Master of Commerce or,truncated title
+86af501d-8bc2-4aa2-a9ea-27aaac83689f,AU,UQ Business School,MBA,not a title
+c6bb63ed-d02b-41d8-a2b1-50beb758c2c3,DE,University of Applied Sciences Saarbrücken,Master craftsman's examination or,truncated title
+c08c2beb-4626-45af-a784-ca5dae604d03,AU,UQ Business School,MBA students – contact our dedicated MBA Team at mba@business.uq.edu.au.,staff / contact entry
+6a54e8cc-7d54-415c-9dd5-6d722a00f039,FR,ESLSCA Business School,MBA,not a title
+b63e9b04-57b9-44f0-9e24-3aee182771a0,FR,ESLSCA Business School,MBA,not a title
+ace725b7-7d44-4d8e-a9e5-316ecce2664c,FR,ESLSCA Business School,MBA,not a title
+1dabd255-b176-4853-9ab7-b801de3e0bb3,FR,ESLSCA Business School,MBA,not a title
+62bbf897-17fd-4376-ba94-0ffe9da04e56,FR,ESLSCA Business School,MBA,not a title
+89427b03-e1ae-4e5b-b0f0-07b5c3fd1778,FR,ESLSCA Business School,MBA,not a title
+84a25efe-c999-4f60-8966-9365710a566d,FR,ESLSCA Business School,MBA,not a title
+922085e1-bf11-4ba9-914d-b5b99ee7bcac,AU,(VIT) Victorian Institute of Technology,MBA,not a title
+6e8aaade-a100-4a72-89ba-595e42b2cd2c,DE,University of Greifswald,(B.A.),not a title
+e23a1879-0f43-4de7-bdab-443cc3f89de5,DE,University of Greifswald,(B.A.),not a title
+d9661352-4027-405f-886d-687af9e6d51a,DE,University of Greifswald,(B.A.),not a title
+b608f1a2-66a5-488f-9025-64b81a9b6df1,FR,ESLSCA Business School,MBA,not a title
+60c58b48-16f3-479d-8d97-fa838ccf3170,FR,ESLSCA Business School,MBA,not a title
+acce2866-0fe3-41dd-8895-5c3910854c2d,AU,Western Sydney University,Master of Creative Music Therapy: our reimagined professional program commencing in,truncated title
+a53889b8-0725-4206-9e08-efacb9419707,FR,ESLSCA Business School,MBA,not a title
+ace75525-31ba-45ab-9119-078f9623db19,FR,ESLSCA Business School,MBA,not a title
+e99790eb-09f0-4151-a11c-44aecfc6f0df,FR,ESLSCA Business School,MBA,not a title
+e4a08e79-438d-47d2-a5cd-0565ebf38199,DE,University of Hildesheim,master program application portal,document / portal text
+a5fd45cc-a397-4ca8-9580-485ecc5c9a64,FR,ESLSCA Business School,MBA,not a title
+0ac3e3e8-b032-45d6-8c96-8cb6c7b86867,FR,ESLSCA Business School,MBA,not a title
+5470600a-0273-4658-82a5-75054b63a025,FR,ESLSCA Business School,MBA,not a title
+3708b5ee-195d-4502-a98f-0e2b5cf061f5,FR,ESLSCA Business School,MBA,not a title
+5762e993-091d-437d-abdd-6a3eece36f8d,FR,ESLSCA Business School,MBA,not a title
+6a51ca0e-b232-4a03-aef7-6aef1e23cbeb,FR,ESLSCA Business School,MBA,not a title
+142247a6-4670-4609-a5ed-31d06dd122c2,FR,ESLSCA Business School,MBA,not a title
+1fda6658-6475-4bc5-a4ed-1df1c172310d,FR,ESLSCA Business School,MBA,not a title
+15e67889-ad29-493c-b6fc-9a244022f9e1,FR,ESLSCA Business School,MBA,not a title
+aec1e18d-3057-4d18-9503-5a2b6579977f,FR,ESLSCA Business School,MBA,not a title
+604a9dfb-f63d-4d68-81d4-337cde02c814,FR,ESLSCA Business School,MBA,not a title
+2aaa4ce5-1019-47ce-a6ed-e1f134cbd8bf,FR,ESLSCA Business School,MBA,not a title
+fec9d118-9f15-4761-add5-413b8a58f8e8,FR,ESLSCA Business School,MBA,not a title
+0c2fd9ba-2edd-4513-98e1-3d178533518b,FR,ESLSCA Business School,MBA,not a title
+a73ae0c5-0754-40d7-b1ef-6d21a287c9b1,FR,ESLSCA Business School,MBA,not a title
+46d0523e-5b6c-4540-bd3f-32cedcf08be6,FR,ESLSCA Business School,MBA,not a title
+1b55b387-7857-4d3b-9fc5-5a85e66038e3,GB,AA School of Architecture,uxs9pui04sjspo2u387vl0oi,not a title
+65b9486b-2481-4c5a-abf9-90496da53c20,GB,Bishop Grosseteste University,MBA,not a title
+44d6def5-c981-45ee-bdc4-2f8c799755ee,DE,Heilbronn University of Applied Sciences,Master Thesis,document / portal text
+6e546b48-447c-4cf8-bdf4-b9ae5c1b1d25,DE,Heilbronn University of Applied Sciences,Master Thesis,document / portal text
+29aa46a4-d231-49cb-ba65-fc121383b28d,GB,The University of York,MBA,not a title
+eff0a944-0fee-4ae3-9806-7bdc0b062998,GB,University of Plymouth,MBA,not a title
+f24c36fc-17c0-4dc9-a097-20c78ac49714,FR,Université Polytechnique Hauts-de-France,Master AI and Data Computing 03 27 51 12 34 master-info @ uphf.fr,staff / contact entry
+b9f1a1ef-7fee-4edc-92e1-1d952359f211,FR,American Graduate School in Paris,MBA,not a title
+2bd48c66-eaeb-43ff-97a1-66778516d723,FR,University of Lorraine,Master Process and Bioprocess Engineering PT Chemical Engineering Process and...,truncated title
+7496f1f4-cd72-43a4-a760-196a65efb438,FR,Brest Business School,MBA,not a title
+d5b9281c-0aed-4abd-9c75-8293b3cf2dba,DE,Hertie School of Governance,Master of,truncated title
+1df167cc-8847-4737-8405-910b58dd8e66,FR,ESLSCA Business School,HOME,not a title
+b4b01e00-1c19-4f77-b12a-ae43bca025ff,FM,College of Micronesia-FSM,Associate of arts degrees are offered in,truncated title
+acae4b42-57c1-404f-af54-45a51949d6fe,FM,College of Micronesia-FSM,Associate of science degrees are offered in,truncated title
+7d170aa6-7224-40e3-8bc7-43f1a1754ee0,ES,Cardenal Herrera-CEU University,Master Thesis,document / portal text
+7322bd71-8c0c-449e-aa1e-7c6d6655e2a4,DE,HHL Leipzig Graduate School of Management,MBA,not a title
+240d97f0-1f3d-4502-b66f-a14b71c49bc1,ES,Centro Universitario de Tecnología y Arte Digital,+212 (MA),not a title
+aaef33ab-014f-4dab-a281-1ec891d7e390,ES,Centro Universitario de Tecnología y Arte Digital,+212 (MA),not a title
+cb6f963a-69b6-4449-990e-0c7907a2b605,ES,Centro Universitario de Tecnología y Arte Digital,+212 (MA),not a title
+80a35221-b909-4e9f-86a2-0a3d997cb297,ES,Centro Universitario de Tecnología y Arte Digital,+212 (MA),not a title
+90404266-44fd-4ac6-a16f-313155c58c4e,ES,Centro Universitario de Tecnología y Arte Digital,+212 (MA),not a title
+e770e242-0189-49b3-a576-8e8f028d2f0e,ES,Centro Universitario de Tecnología y Arte Digital,+387 (BA),not a title
+04de6fdb-007c-4a23-9357-c5ab212b50f8,ES,Centro Universitario de Tecnología y Arte Digital,+387 (BA),not a title
+90208d09-fc10-4092-a4ac-599619a5a277,ES,Centro Universitario de Tecnología y Arte Digital,+387 (BA),not a title
+6b5bea23-50b6-4a1c-b274-660d7d3dde8e,ES,Centro Universitario de Tecnología y Arte Digital,+387 (BA),not a title
+c392eff4-7d98-4799-aa43-5c5ddf59d5bc,ES,Centro Universitario de Tecnología y Arte Digital,+387 (BA),not a title
+8a3c3933-802f-4f32-adec-8229bda8eb55,ES,Centro Universitario de Tecnología y Arte Digital,+387 (BA),not a title
+fe72ec3e-9b45-4c71-8f3b-44942c929d48,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+f13d22f7-94cd-4abc-a572-0ab7c6995afa,ES,National University of Distance Education,Double Degree in Political Science...,truncated title
+a0cf0d4c-3424-4d23-acc4-443460703c16,ES,EAE Business School,MBA,not a title
+1725c646-3c0b-4cc1-b6e5-30dddb7b9bdf,ES,EAE Business School,MBA,not a title
+6c972585-33cc-4358-9bc4-2b46844bcec5,FR,EMLV Business School,MBA,not a title
+0c1f5638-9a8c-4d06-8789-fb77b3fee514,ES,ENAE Business School,MBA,not a title
+1811fd0a-c90e-4d7a-a508-7c3b2d4359e8,ES,ENYD Business and Management School,MBA,not a title
+376fea39-b248-4629-a45f-7afdccdecb9b,ES,ESDEN Business School,MBA,not a title
+2443e05d-3dcf-4df0-9ba0-7e6e046e0fe0,ES,ESDEN Business School,MBA,not a title
+cce3d87e-6139-41b5-a98f-a3080a4363f0,ES,ESDEN Business School,MBA,not a title
+6ac7db73-6558-4290-885b-0fc4960f1b09,ES,ESDEN Business School,MBA,not a title
+43db7798-d4b6-4e57-9d66-2ea4118e0017,ES,ESDEN Business School,MBA,not a title
+0d06b66e-5365-489e-aec9-fcf57904ea1b,ES,ESDEN Business School,MBA,not a title
+9e723c6f-061b-4bc9-9baa-757d139f5973,ES,ESDEN Business School,MBA,not a title
+78354ec9-69a1-46d3-bf23-8fe9d481be66,ES,ESDEN Business School,MBA,not a title
+4e4de34c-1622-43e9-b95d-1ccacec1e10c,ES,ESDEN Business School,MBA,not a title
+967b2340-8635-4a8d-b30b-3c4a354787c5,ES,ESDEN Business School,MBA,not a title
+4255b3b5-9847-451a-95fd-afb07d719cfd,ES,ESDEN Business School,MBA,not a title
+000c86bb-c929-4bec-a330-ae9f1e76e57c,ES,ESDEN Business School,MBA,not a title
+abdc50d8-1dcf-48e7-b592-783c2da7431f,FR,EM Lyon Business School,MBA,not a title
+06f192dd-af69-4f54-8f43-82e4b57303d7,FR,EM Lyon Business School,MBA,not a title
+fba8f62b-ac1e-4bd8-8811-9ce5ea15f90a,ES,ESERP Business School,MBA,not a title
+d9929c74-b6f3-4c1e-8d8e-95e00fe40500,ES,ESERP Business School,MBA,not a title
+b134243f-4812-4a6b-bf31-e03fe6de8484,ES,Euroinnova Business School USA,MBA,not a title
+c45721ba-75ca-4970-8763-84980c272d03,ES,Euroinnova Business School USA,MBA,not a title
+b82ad96e-aa60-42e0-9e41-030392cd3b00,ES,IEBS,MBA,not a title
+61a9b5f9-e41e-41db-bc2c-4d9570fc3d32,NZ,Te Wānanga o Aotearoa,Certificate in Rongoā Level 4 or NZ Certificate in Tikanga (Rongoā) Level 4 OR,truncated title
+de405940-f6f8-4cbd-99b6-f38f447dcf27,FR,ESCAET - School Of Tourism,MBA,not a title
+35024cc3-0e11-4967-8821-7a4799ddaf53,FR,ESCAET - School Of Tourism,MBA,not a title
+c35bdbf8-8e1b-4b2a-9b9a-521df0b10bdb,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+3091d0fb-6704-4694-877e-2eb84f027cb1,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+e82ae3a7-e960-4f2d-998e-2351c71413a8,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+e9dfae0c-6236-48a8-ae73-b8652dc12d57,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+73a95e16-f955-4894-89fe-27d5397b91ed,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+9cb7ff4d-df0c-490a-8496-d00c47c1e859,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+c7aaeda2-5b43-440d-9163-908550601924,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+d4ae5c23-3e63-41b2-baa0-22a0ccda148e,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+1739306d-9944-4b48-81e5-aa0f141ebbe5,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+a5c71f8e-ca03-43f6-9faf-b67dc908985a,ES,Les Roches Marbella International School of Hotel Management,MBA,not a title
+19d913ae-e811-42c9-a0cc-d4beaf39212c,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+1ccbdd94-b529-4d0f-b528-282dfcc99e96,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+96d47554-ce50-4863-87cd-7a433191ebc0,AU,Blue Mountains International Hotel Management School,MBA,not a title
+a7793719-81d2-4ca9-8b7d-886e1ead03f1,ES,National University of Distance Education,Double Degree in Law and...,truncated title
+d8f9349d-9be9-484d-807f-9b6865ad1e51,ES,"National University of Medical Sciences, Spain",MBA,not a title
+583d06c8-2eb3-4ff9-94d5-7f6e3aa52757,ES,Nebrija University,Master in...,truncated title
+09e61f29-ba7b-43fa-b52a-62d631cc7fc2,ES,Nebrija University,Master of...,truncated title
+951725e7-0313-4646-9850-7f172a42e59f,ES,Nebrija University,MBA,not a title
+5996864a-b714-49d6-9345-40b219158408,ES,Nebrija University,MBA Tech...,truncated title
+6807acc8-0355-4582-8262-9967268539da,FR,ESGCI Paris,MBA,not a title
+574cef88-5473-4aa5-b1f7-d1b7ae610086,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+314a3eef-6306-4fdc-b766-12bf977569cd,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+7851d3e8-bdc9-45fc-8830-00a5b3e12f50,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+88ea8cd8-1986-4de4-b75c-e709fe98a5ad,DE,accadis Hochschule Bad Homburg (Priv. FH),Bachelor Exchange | Erasmus+,menu / navigation text
+f50fcdb3-cfba-4733-a791-41995ba8474c,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+480a4bab-a778-4adf-b368-59296c14bfc5,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+9dd47cd5-2e35-4566-ae1c-3e5c07b1ec9c,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+57dbe8cc-eba8-45f3-9435-5e0177a89427,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+fe8b209e-e097-4cd4-802a-66162a238c6a,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+d29468cc-47d5-467a-b8b8-62a5dfb43a23,DE,AKAD University of Applied Sciences Stuttgart,MBA,not a title
+6f446798-da7d-4203-9c71-43bd38fd1014,DE,Albstadt-Sigmaringen University,MBA,not a title
+d41c2156-4665-49da-b85a-deb1431b5c62,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+df3c168d-7d32-4c46-8a5f-6a3f579cad60,DE,Bauhaus-Universität Weimar,Certificate of qualification for university entrance | copy,menu / navigation text
+93a76531-0fb4-4ef2-8ee9-99dc840a5355,DE,Bauhaus-Universität Weimar,MBA,not a title
+01913b8b-e13c-4b52-8987-f37b3a04a1a6,DE,Berlin International University of Applied Sciences,MBA,not a title
+bfde42f7-2f10-4c91-832d-9c4fea10c7ad,DE,Berlin School of Creative Leadership,MBA,not a title
+13adfae5-19da-42d0-8f63-8387fc5eb394,DE,BiTS - Business and Information Technology School gGmbH,MBA,not a title
+b05744e2-a949-4c7a-a9e3-929eefb325b4,DE,Brand Academy - Hochschule für Design und Kommunikation,MBA,not a title
+0e252263-6b04-482b-8eca-12cd7a525494,DE,Brand Academy - Hochschule für Design und Kommunikation,MBA Info Event,event / info session
+98599b82-dffd-43d5-8209-c8b7850e39f5,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+6beb7f04-241d-4fa6-9d06-1cc8120b4e71,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+8d3ff7fd-84ec-4fd0-9cc7-36314690a545,DE,BTK University of Applied Sciences,MBA,not a title
+43feddbd-f6c6-4c0e-80d7-b7b5d80c3a77,DE,Bundeswehr University Munich,Master Thesis,document / portal text
+a7318294-4e10-400b-9a48-223a6a484a42,DE,Coburg University of Applied Sciences,Master Thesis,document / portal text
+2c32afe6-74b6-4d8e-8add-25965c07a942,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+bdfc26e3-2e12-4b48-b256-92086ae8e9c5,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+ad2e83c0-4fc2-4019-95c1-71bd5c16c69f,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+fa11468a-6c78-46ea-aebf-d128eaae63df,DE,CODE University of Applied Sciences,MBA,not a title
+a60f2cf9-81f7-40f2-83fd-a8cb60840c19,FR,ESLSCA Business School,MBA,not a title
+46f09318-4b7d-4dcc-8686-b88e8f1340a7,FR,ESLSCA Business School,MBA,not a title
+73c73e51-8524-441e-9f73-53b508a01b16,FR,ESLSCA Business School,MBA,not a title
+bf1aef0e-12f5-4fa2-b18b-eaf4b686df22,FR,ESLSCA Business School,MBA,not a title
+627613bb-20a8-4fb2-814e-d7bd81d92347,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+c87b0b35-eec2-4ab8-bfad-36653327f7bb,DE,HHL Leipzig Graduate School of Management,MBA Programs MBA Programs Full-time MBA Full-time MBA | Finance Full-time MBA | AI Part-time MBA,menu / navigation text
+1960aa60-1041-4d1b-9f37-b7753bc26879,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+07aed85f-f853-4de3-895b-f5610dcadd34,DE,Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH),Master Thesis,document / portal text
+f9003c18-ce53-4f2d-8658-fbf67afc67da,DE,Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH),Master Thesis,document / portal text
+41ea5672-a5c1-4328-bc3d-a6e2017e8fcd,DE,Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH),Master Thesis,document / portal text
+68287c60-cdac-48c5-bacd-4ac4c156a52b,DE,Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH),Master Thesis,document / portal text
+c991370a-8ce3-44e9-a6fa-e4702be168bb,DE,Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH),MBA,not a title
+6689fa50-5b13-41a6-8be5-97051c67e488,DE,Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH),MBA,not a title
+e7ad4c56-8764-4e80-9f1a-dcfde100eda8,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programs MBA Programs Overview MBA Program One-Year MBA Program,menu / navigation text
+4e32b75e-f679-43b6-a0d7-06141200a220,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programs MBA Programs Overview MBA Program One-Year MBA Program,menu / navigation text
+f9c719bc-d865-45d2-aa7d-54ab47093554,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programs MBA Programs Overview MBA Program One-Year MBA Program,menu / navigation text
+f9e5634a-cd23-4b7f-8f1a-d3b2b4793cf2,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programs MBA Programs Overview MBA Program One-Year MBA Program,menu / navigation text
+b5270ad4-60ff-46ca-add7-2920c4c6a62e,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programs MBA Programs Overview MBA Program One-Year MBA Program,menu / navigation text
+ed82404b-abae-46c4-bae1-9b12dddc2593,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+cbb90427-4d00-4e00-83a6-7b80154ec860,DE,Deggendorf Institute of Technology,MBA,not a title
+41adbed9-33fa-4ac1-8013-1dbacccc2f5d,DE,Deggendorf Institute of Technology,MBA,not a title
+1a142b7a-3742-4bda-9c2b-b79fb2cb2e20,DE,Digital Business University of Applied Sciences,MBA,not a title
+da55d9c1-c15f-4a34-899d-2bbd5d643b9b,ES,National University of Distance Education,Double Degree in Economics and...,truncated title
+95454f02-97ed-48e9-b374-2ec1e9d6eb33,ES,National University of Distance Education,Double Degree in Psychology and...,truncated title
+f0bcbec5-634c-4ed5-90d5-46a11b8ee5a8,FR,Université Polytechnique Hauts-de-France,Master IT4SSM (EUNICE Alliance) 03 27 51 12 34 master-it4ssm @ uphf.fr,staff / contact entry
+d2de2ff8-0336-42b7-8948-b33df0be564b,DE,Erfurt University of Applied Sciences,Master Thesis,document / portal text
+dedb755e-ab80-47cd-b040-68e01ee6dea2,DE,ESB Business School,MBA,not a title
+6688edb2-223d-4c9b-83a4-b126eb36f43b,DE,ESB Business School,MBA,not a title
+285daefe-4e77-4de7-96be-c8a357abf912,DE,ESCP-EAP European School of Management,MBA,not a title
+4631f3bf-388c-457c-bcb7-2ed46b871dd9,DE,ESCP-EAP European School of Management,MBA,not a title
+12204fc9-8995-4f4e-9148-6dc736f1b29d,DE,ESCP-EAP European School of Management,MBA,not a title
+86896188-6298-4448-b0cc-1a23b5b2a635,DE,"EU Business School, Munich",MBA,not a title
+f813d6ad-1882-4277-b1a4-2bee7336f79e,DE,Europäische Betriebswirtschafts-Akademie,MBA,not a title
+97305e1b-ad88-40c9-acd9-94ca135ed44d,DE,University of Mannheim,MBA,not a title
+6201bde2-8708-40aa-8d9b-218d0f1e5eab,DE,"European School of Management and Technology, Berlin",Master programs ·,menu / navigation text
+f963e8a7-24f0-4746-b29a-0fd6a68664fd,DE,"European School of Management and Technology, Berlin",Master Thesis,document / portal text
+62bea67b-7cdc-46ae-aebb-eff2fa344ecb,DE,"European School of Management and Technology, Berlin",Master thesis,document / portal text
+afb347da-39c7-4235-b78f-d3e5e48d76f9,DE,"European School of Management and Technology, Berlin",Master thesis,document / portal text
+c78eb607-8735-4fda-a6a4-79f91ebd8150,DE,"European School of Management and Technology, Berlin",MBA,not a title
+e5d840d7-0ca6-4416-b1e2-983bbbafec26,DE,"European School of Management and Technology, Berlin",MBA,not a title
+959b824a-1be8-4ec6-b527-b43d97aa0620,DE,European University of Applied Sciences,Master Thesis,document / portal text
+b5b75cc1-3a2c-4ea4-b7b5-342b3ba26bf3,DE,European University of Applied Sciences,Master Thesis,document / portal text
+b1005654-7f5f-4bd6-9c67-f8eba14cc995,DE,European University of Applied Sciences,Master Thesis,document / portal text
+f6dc8546-7cb1-441f-9a64-2490b45d0db1,DE,European University of Applied Sciences,Master Thesis,document / portal text
+91a1b37b-1dec-4830-aa37-fce405916547,DE,European University of Applied Sciences,MBA,not a title
+6b681a30-7d23-4b09-b98c-37d99c0b4378,DE,European University of Applied Sciences,MBA,not a title
+45b88f79-0bf3-4b46-9166-16445eb3b2b7,DE,Constructor University Bremen gGmbH (Priv. U),MBA Programmes MBA Programmes Overview MBA Programme One-Year MBA Programme,menu / navigation text
+cd6af7ff-260a-4612-b989-452120bb0fd5,DE,Fachhochschule Dresden (Priv. FH),"Prof Dr Katrin Pittius, Programme Director Social Education & Management (B.A.) Full-time",staff / contact entry
+8d693553-7610-4598-9d05-4f5c4e763c1b,DE,University of Trier,master thesis,document / portal text
+5b3402f1-4fc4-4615-978e-341c18a40ec1,DE,Fachhochschule Heidelberg,MBA,not a title
+22ff41a9-b57e-4e88-935f-9d66899aa691,DE,Fachhochschule Koblenz,MBA,not a title
+fec728b1-48ab-427c-9fdd-8ee18bdd724b,ES,National University of Distance Education,"Bachelor's Degree in Philosophy, Politics and...",truncated title
+2c2b0a0b-20ce-4e34-a542-79bf9b008dda,DE,"Fachhochschule Rosenheim, Hochschule für Technik und Wirtschaft",Susanne Hoffmann Studiengangskoordinatorin Betriebswirtschaft (B.A.) Fakultät CTW +49 (0)8031 / 805 - 4047 susanne.hoffmann@th-rosenheim.de,staff / contact entry
+95d77b3a-5b7b-4275-a773-3ff61fe2b938,DE,Fachhochschule Schmalkalden,Master Thesis,document / portal text
+ddaf10a4-08fa-404c-8931-bd734c9ba039,DE,Folkwang University of the Arts,Master Thesis,document / portal text
+2107434e-185f-4f7d-978a-231bf5d927c4,DE,Folkwang University of the Arts,Study courses Dance (B.A.) Dance Composition (M.A.) Dance Pedagogy (M.A.),menu / navigation text
+6d555b9e-4a72-4b0e-bdc5-e283e9fc63b1,DE,Folkwang University of the Arts,Study courses Musicology Music Teaching Music pedagogy Integrative Music Theory Photography Studies and Research Art and Design Science (M.A.),menu / navigation text
+2dc7fa50-a6d1-4f6d-ba25-1652c2866389,DE,Folkwang University of the Arts,Study courses Voice | Music Theatre (B.Mus) Musical Physical Theatre Directing Acting Voice | Music Theatre (M.Mus.),menu / navigation text
+73bd3764-95d5-4eb6-9025-3a3839da572e,DE,Frankfurt School of Finance & Management-HfB (Priv. H),MASTER CONTRIBUTES TO UN SDGS,document / portal text
+b5fad331-73e6-41d8-9e29-2126a3141ccb,RU,Plekhanov Russian University of Economics,MBA,not a title
+49901374-25be-4b4c-a239-a80f1f7bbae5,DE,Freie Hochschule für Grafik-Design & Bildende Kunst Freiburg,MBA,not a title
+9af0d790-b11d-438f-af38-f2bcaa617367,AU,ACAP University College,MBA,not a title
+4815abad-7356-4ed1-a43d-b3076bae1d2f,ES,Centro Universitario de Tecnología y Arte Digital,Double Degree in,truncated title
+63384377-b6cc-4cf6-9033-cc94e80d577d,ES,Centro Universitario de Tecnología y Arte Digital,Double Degree in,truncated title
+6cb039ae-3239-40a1-9542-44985ee949d0,ES,Centro Universitario de Tecnología y Arte Digital,Double Degree in,truncated title
+0ec727a4-d3ff-4a3d-a952-ab37835ff7e3,ES,Centro Universitario de Tecnología y Arte Digital,Double Degree in,truncated title
+8b229bee-9a11-4368-88b6-5f44b0d82d10,ES,Centro Universitario de Tecnología y Arte Digital,Master's Degree in,truncated title
+8bb225ee-501c-4e1a-8636-0fe94b798d08,ES,Francisco de Vitoria University,DOUBLE DEGREE IN,truncated title
+259483ad-a771-4333-a121-acd5f9e22058,DE,SRH University Berlin,MBA,not a title
+43a4f77e-9cc7-4beb-9497-93593d1dd27a,FR,ESLSCA Business School,MBA,not a title
+fbe49418-3beb-49aa-965c-773426a2f9ff,FR,ESLSCA Business School,MBA,not a title
+9c372905-1f1b-412e-97a5-1e75c4dfbfa6,DE,IU Internationale Hochschule GmbH,MBA,not a title
+c8e0d69b-ccc7-417d-9743-a24288b55463,DE,IU Internationale Hochschule GmbH,MBA,not a title
+64db22f7-0c44-4b44-9bc7-6bcd9df3ec56,DE,Magdeburg-Stendal University of Applied Sciences,Master Thesis,document / portal text
+7a5cce5f-c18b-4034-a244-3f53b0118ddf,DE,NORDAKADEMIE University of Applied Sciences,Master Application Portal,document / portal text
+0caa5400-8002-4da9-ba57-9c0fde2a7d9a,DE,Nordhausen University of Applied Sciences,Bachelor thesis and,truncated title
+ec6607dc-94d2-41a2-93f1-2aa260c39a3d,DE,praxisHochschule Köln (Priv. FH),Master Thesis,document / portal text
+5a540d63-09b3-49f1-991e-c0e2d80884f3,DE,Private Fachhochschule der Wirtschaft Paderborn,MBA,not a title
+d4d8fc91-7fbd-4dc5-88dd-9dffd6352052,DE,Academy of Fine Arts in Munich,Master 24 | Architecture and Art,student project / exhibition
+81bc1a71-49b9-42d8-a3d7-55f52b64876d,DE,Academy of Fine Arts in Munich,Master 24 | Interior Architecture,student project / exhibition
+b9ab4bd9-5599-483c-a9c4-eed5548bd478,DE,Rosenheim University of Applied Sciences,Susanne Hoffmann Studiengangskoordinatorin Betriebswirtschaft (B.A.) Fakultät CTW +49 (0)8031 / 805 - 4047 susanne.hoffmann@th-rosenheim.de,staff / contact entry
+083967d5-085a-45ed-997b-4e8efbd4b0c2,DE,SRH Fernhochschule Riedlingen,MBA,not a title
+a1336d39-7a78-4339-9323-b5032bd453f6,DE,SRH Fernhochschule – The Mobile University,MBA,not a title
+1a80828f-63cc-4766-9551-bf7e86974c11,DE,SRH Hochschule für Logistik und Wirtschaft Hamm (Priv. FH),MBA,not a title
+14259fac-89b4-40e3-89cb-d466454254c3,DE,SRH University of Applied Sciences Gera,MBA,not a title
