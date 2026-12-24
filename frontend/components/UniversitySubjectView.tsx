@@ -10,8 +10,8 @@ import SpecializationGrid from "@/components/SpecializationGrid";
 import SubjectIcon from "@/components/SubjectIcon";
 import SubNav from "@/components/SubNav";
 import { focusName, type Focus } from "@/components/StudyAbroadFromView";
-import { DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/ui";
-import { getCourses, getCourseTotals, getStudyLevels, getSubjects } from "@/lib/api";
+import { DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight } from "@/components/ui";
+import { getCourses, getCourseTotals, getStudyLevels, getSubjects, getUniversityProfile } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import { plainText } from "@/lib/plain-text";
 import { focusPath, loadUniversityPage, universityCrumbs, uniBase } from "@/lib/university-page";
@@ -32,8 +32,8 @@ export async function universitySubjectMetadata(slug: string, focus: Focus, coun
 // Body of /universities/<slug>/<subject>[/<specialization>][/<level>] and, with `country`, of
 // /study-abroad/<country>/universities/<slug>/<subject>/<specialization or level>[/<level>]:
 // one subject (or specialization / level of it) at one university.
-// What exists is real (university, subject, specializations, levels). Fees, entry requirements, courses and
-// scholarships per university are not collected yet, so they are [BRACKET] placeholders (see DUMMY_DATA_LOG.md).
+// Everything shown is real: university, subject, its courses here, and the university facts from GET /universities/<slug>/profile
+// (official-page text, country facts labelled as such). A fact nobody published shows "Not available - Contact a consultant".
 export default async function UniversitySubjectView({ slug, focus: f, country }: { slug: string; focus: Focus; country?: string }) {
   const d = await loadUniversityPage(slug, { country, focus: f });
   if (!d?.focus) notFound();
@@ -52,6 +52,16 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
   const description = plainText(spec?.description ?? level?.description ?? subject.description);
   const showSpecs = !spec && subject.specializations.length > 0;
   const showLevels = !level;
+  const p = await getUniversityProfile(u.slug);
+  const NA = <NotAvailable inline />;
+  // tuition: the fee of this subject's own listed course (named, so it is never passed off as the subject's average)
+  const feeCourse = courses.items.find((c) => c.fee);
+  // intakes: months of this subject's courses, else the university's
+  const intakeMonths = [...new Set(courses.items.flatMap((c) => c.intake))];
+  const intakes = intakeMonths.length ? intakeMonths : p?.intakes ?? [];
+  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const now = new Date().getMonth();
+  const nextIntake = [...intakes].sort((a, b) => ((MONTHS.indexOf(a) - now + 12) % 12) - ((MONTHS.indexOf(b) - now + 12) % 12))[0];
 
   // Only what this university really has courses in (courses + course_subjects / course_specializations + study level):
   // the subject's own specializations and the study levels (including ones the subject does not list, e.g. Graduate Certificate / Diploma).
@@ -75,9 +85,12 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
           ) : (
             <p>{description || `Explore studying ${focus} at ${u.name}: what you can specialize in, the levels on offer, fees, entry requirements and scholarships.`}</p>
           )}
-          <p className="muted">
-            <Ph>{`DESCRIPTION: what ${focus} looks like at ${u.name}, department strengths, faculty and facilities`}</Ph>
-          </p>
+          {courses.total > 0 && (
+            <p className="muted">
+              {u.name} has {courses.total.toLocaleString("en")} {focus} course{courses.total === 1 ? "" : "s"} listed on Universta
+              {intakes.length ? `, with intakes in ${intakes.join(", ")}` : ""}.
+            </p>
+          )}
         </div>
       ),
     },
@@ -138,9 +151,9 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
                 <Link key={c.id} href={courseHref(c)}>
                   {c.name}
                 </Link>,
-                c.study_level || "-",
-                c.duration ?? "-",
-                c.intake.length ? c.intake.join(", ") : "-",
+                c.study_level || "Not available",
+                c.duration ?? "Not available",
+                c.intake.length ? c.intake.join(", ") : "Not available",
               ])}
             />
             {courses.total > courses.items.length && (
@@ -164,9 +177,9 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
           <InfoTable
             head={["Fee", "Amount"]}
             rows={[
-              [`${focus} tuition / year`, <Ph key="1">FEE</Ph>],
-              ["Application fee", <Ph key="2">FEE</Ph>],
-              [`Living costs / year${u.city ? ` (${u.city})` : ""}`, <Ph key="3">COST</Ph>],
+              [`${focus} tuition`, feeCourse ? `${feeCourse.fee} (${feeCourse.name})` : NA],
+              ["Application fee", p?.application_fee ?? NA],
+              [`Living costs in ${p?.country_name ?? u.country_name}`, p?.country_living_costs.length ? p.country_living_costs.join(" ") : NA],
             ]}
           />
           <p className="small muted mt-4">
@@ -182,11 +195,17 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
         <InfoTable
           head={["Requirement", "Details"]}
           rows={[
-            ["Academic requirements", <Ph key="1">GRADES / SUBJECTS REQUIRED FOR {focus.toUpperCase()}</Ph>],
-            ["English tests accepted", <Ph key="2">IELTS / TOEFL / PTE SCORES</Ph>],
-            ["Other tests", <Ph key="3">GRE / GMAT / SAT, IF ANY</Ph>],
-            ["Intakes", <Ph key="4">INTAKE MONTHS</Ph>],
-            ["Application deadline", <Ph key="5">DEADLINE</Ph>],
+            ["Academic requirements", p?.entry_requirements ?? NA],
+            [
+              "English tests",
+              p?.english_tests?.length
+                ? `Minimum scores asked on the university's pages: ${p.english_tests.join(", ")}`
+                : p?.country_language_tests.length
+                  ? `Not published by the university. Tests commonly asked in ${p.country_name}: ${p.country_language_tests.join(", ")}.`
+                  : NA,
+            ],
+            ["Intakes", intakes.length ? intakes.join(", ") : NA],
+            ["Application deadline", NA],
           ]}
         />
       ),
@@ -195,10 +214,26 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
       id: "scholarships",
       title: `${short} scholarships at ${u.name}`,
       children: (
-        <DataTable
-          head={["Scholarship", "Amount", "Who can apply", "Deadline"]}
-          rows={[1, 2].map((n) => [<Ph key="a">SCHOLARSHIP {n}</Ph>, <Ph key="b">AMOUNT</Ph>, <Ph key="c">ELIGIBILITY</Ph>, <Ph key="d">DEADLINE</Ph>])}
-        />
+        <>
+          <InfoTable head={["Scholarship", "Details"]} rows={[[`Scholarships at ${u.name}`, p?.scholarships ?? NA]]} />
+          {p && p.country_scholarships.length > 0 && (
+            <div className="mt-6">
+              <DataTable
+                head={[`National scholarships for study in ${p.country_name}`, "Official page"]}
+                rows={p.country_scholarships.map((x) => [
+                  <strong key="t">{x.title}</strong>,
+                  x.url ? (
+                    <a key="u" href={x.url} target="_blank" rel="noopener noreferrer">
+                      Visit website
+                    </a>
+                  ) : (
+                    "Not available"
+                  ),
+                ])}
+              />
+            </div>
+          )}
+        </>
       ),
     },
     {
@@ -240,9 +275,9 @@ export default async function UniversitySubjectView({ slug, focus: f, country }:
           { icon: Building2, label: "University", value: u.name },
           { icon: BookOpen, label: "Specializations", value: showSpecs ? shownSpecs.length : subject.specializations.length },
           { icon: Layers, label: "Levels", value: showLevels ? shownLevels.length : levels.length },
-          { icon: GraduationCap, label: "Courses", value: courses.total ? String(courses.total) : "-" },
-          { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
-          { icon: Calendar, label: "Next intake", value: <Ph>MONTH</Ph> },
+          { icon: GraduationCap, label: "Courses", value: courses.total ? String(courses.total) : <NotAvailable /> },
+          { icon: Award, label: "Scholarships", value: p?.scholarships ? <a className="fact-link" href="#scholarships">Offered</a> : <NotAvailable /> },
+          { icon: Calendar, label: "Next intake", value: nextIntake ?? <NotAvailable /> },
         ]}
       />
       <SubNav items={coursesSecond(nav)} />

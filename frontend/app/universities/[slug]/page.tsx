@@ -12,8 +12,8 @@ import { onlyOfferedSpecializations } from "@/lib/university-page";
 import UniversityLevels from "@/components/UniversityLevels";
 import { CtaChip, EligibilityCard, ExpertCard, GuideCard, IntakeStrip } from "@/components/UniversityCtas";
 import { UniversityListCard } from "@/components/UniversityCards";
-import { Band, DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, Ph, Section, Ticks, withHighlight } from "@/components/ui";
-import { getCourse, getSubjects, getUniversities, getUniversity, getUniversityCourses, type Subject, type University, type UniversityCourse, getStudyLevels } from "@/lib/api";
+import { Band, DataTable, DetailHero, Faq, InfoTable, LeadBand, NextStepsBand, Note, NotAvailable, Section, withHighlight } from "@/components/ui";
+import { getCourse, getSubjects, getUniversities, getUniversity, getUniversityCourses, getUniversityProfile, type Subject, type University, type UniversityCourse, getStudyLevels } from "@/lib/api";
 import { upcomingIntakes } from "@/components/site-config";
 import { withUtm } from "@/lib/utm";
 import { coursesSecond } from "@/lib/section-order";
@@ -34,9 +34,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 // /universities/<slug> : the page of one university.
-// What the dataset has (name, place, type, students, website...) is real. Everything shown as [BRACKETS] is a placeholder for
-// data that is not collected yet (description, ranking, fees, courses, admission, scholarships, campus, contact):
-// replace each with the real field when it exists and remove its line from DUMMY_DATA_LOG.md.
+// Every value is real: the university row, its courses, the official-page text stored with them (GET .../profile) and, clearly
+// labelled as such, facts about its country. A field nobody has published shows "Not available - Contact a consultant";
+// those fields are listed per university in the crawler worklist (backend/Universities data/exports/university_missing_data_*.xlsx).
 export default async function UniversityPage({ params }: Props) {
   const u = await getUniversity((await params).slug);
   if (!u) notFound();
@@ -51,6 +51,10 @@ export default async function UniversityPage({ params }: Props) {
 
   // Courses table of this university and the courses matched to each subject (courses + course_subjects). Empty if none or the API fails.
   const uc = await getUniversityCourses(u.slug, 10, 5);
+  // Admission, scholarships, intakes, English tests, contact ... from the stored official-page text; country facts for costs.
+  const p = await getUniversityProfile(u.slug);
+  const NA = <NotAvailable inline />;
+  const country = p?.country_name ?? u.country_name;
   const levels = await getStudyLevels().catch(() => []); // the course rows carry the level name only; its slug is part of the course address
   // Fee statements of the university (course_fee_text / university_fee_text on its courses, "||"-separated, one audience each).
   const feeSource = uc.courses.find((c) => c.fee);
@@ -58,9 +62,11 @@ export default async function UniversityPage({ params }: Props) {
   const feeLines = (() => {
     const texts = (feeDetail?.course_fee_text || feeDetail?.university_fee_text || "").split("||").map((t) => t.trim());
     const aud = (feeDetail?.university_fee_audience || feeDetail?.course_fee_audience || "").split("||").map((t) => t.trim());
+    const money = /(?:€|£|\$|EUR|AUD|NZD|USD|GBP|CHF)\s?\d|\d[\d.,\s]*\s?(?:€|EUR|euros?|AUD|NZD|USD|GBP)\b/i;
     return texts
       .map((t, i) => ({ t: t.replace(/â€“|â€”|�/g, "–"), a: aud[i] || aud[0] || "" }))
-      .filter((x) => x.t)
+      .filter((x) => x.t && money.test(x.t)) // only statements that state an amount (not funding / policy text)
+      .map((x) => ({ ...x, a: /\bCSP\b|commonwealth supported|domestic|home students|EU students/i.test(x.t) ? "domestic" : x.a }))
       .sort((x, y) => Number(/international/i.test(y.a)) - Number(/international/i.test(x.a)));
   })();
   // Each course opens its own page (/universities/<slug>/courses/<level>/<course>); the university's official page is linked from there.
@@ -89,6 +95,18 @@ export default async function UniversityPage({ params }: Props) {
     ["Public / private", realType(u.ownership)],
     ["Founded", u.founded_year],
   ]);
+
+  // "About" text written only from facts we hold for this university (no invented history or claims).
+  const kind = realType(u.ownership) ?? realType(u.institution_type);
+  const about = [
+    `${u.name}${u.acronym ? ` (${u.acronym})` : ""} is ${kind ? `a ${kind.toLowerCase()} ${realType(u.institution_type) && kind !== realType(u.institution_type) ? realType(u.institution_type)!.toLowerCase() : "institution"}` : "a higher-education institution"} in ${placeOf(u)}${u.founded_year ? `, founded in ${u.founded_year}` : ""}.`,
+    u.total_students ? `It has about ${number(u.total_students)} students${u.international_students ? `, including about ${number(u.international_students)} international students` : ""}.` : "",
+    u.other_campus_cities ? `Besides ${u.city ?? "its main campus"}, it also teaches in ${u.other_campus_cities}.` : "",
+    u.qs_rank ? `It is ranked #${u.qs_rank} in the QS World University Rankings${u.qs_year ? ` ${u.qs_year}` : ""}.` : "",
+    p && p.courses_total > 0
+      ? `Universta lists ${number(p.courses_total)} of its courses${p.levels.length ? ` at ${p.levels.length === 1 ? "the" : ""} ${p.levels.slice(0, 5).join(", ").toLowerCase()} level${p.levels.length > 1 ? "s" : ""}` : ""}${p.subjects_total ? `, across ${p.subjects_total} subject areas` : ""}.`
+      : "",
+  ].filter(Boolean).join(" ");
 
   const students = real([
     ["Total students", number(u.total_students)],
@@ -169,13 +187,17 @@ export default async function UniversityPage({ params }: Props) {
         lead={placeOf(u)}
         destination={u.country_slug ? u.country_name : undefined}
         facts={[
-          { icon: Building2, label: "Type", value: realType(u.ownership) ?? realType(u.institution_type) ?? "-" },
-          { icon: Award, label: "Scholarships", value: <Ph>N</Ph> },
-          { icon: Trophy, label: "World rank", value: <Ph>RANK</Ph> },
-          { icon: Medal, label: "QS rank", value: u.qs_rank ? `#${u.qs_rank}${u.qs_year ? ` (${u.qs_year})` : ""}` : <Ph>RANK</Ph> },
-          { icon: Calendar, label: "Established in", value: u.founded_year ?? "-" },
-          { icon: GraduationCap, label: "International students", value: number(u.international_students) ?? "-" },
-          { icon: Percent, label: "Acceptance rate", value: <Ph>RATE</Ph> },
+          { icon: Building2, label: "Type", value: realType(u.ownership) ?? realType(u.institution_type) ?? <NotAvailable /> },
+          {
+            icon: Award,
+            label: "Scholarships",
+            value: p?.scholarships ? <a className="fact-link" href="#scholarships">Offered</a> : <NotAvailable />,
+          },
+          { icon: Trophy, label: "Courses", value: p?.courses_total ? number(p.courses_total) : <NotAvailable /> },
+          { icon: Medal, label: "QS world rank", value: u.qs_rank ? `#${u.qs_rank}${u.qs_year ? ` (${u.qs_year})` : ""}` : <NotAvailable /> },
+          { icon: Calendar, label: "Established in", value: u.founded_year ?? <NotAvailable /> },
+          { icon: GraduationCap, label: "International students", value: number(u.international_students) ?? <NotAvailable /> },
+          { icon: Percent, label: "Acceptance rate", value: <NotAvailable /> },
         ]}
       />
 
@@ -185,9 +207,7 @@ export default async function UniversityPage({ params }: Props) {
         <Band>
           <Section id="overview" title={`About ${u.name}`}>
             {u.needs_verification && <Note>Some details of this university are still being verified. Check the official website before you apply.</Note>}
-            <p className="mt-4">
-              <Ph>UNIVERSITY DESCRIPTION: 2-3 paragraphs on history, strengths and what the university is known for</Ph>
-            </p>
+            <p className="mt-4">{about}</p>
             <div className="mt-6">
               <InfoTable rows={details} />
             </div>
@@ -205,7 +225,7 @@ export default async function UniversityPage({ params }: Props) {
               <>
                 <DataTable
                   head={["Course", "Level", "Duration", "Intake", "Tuition / year"]}
-                  rows={uc.courses.map((c) => [courseName(c), c.level ?? "-", c.duration ?? "-", c.intake.length ? c.intake.join(", ") : "-", c.fee ?? "-"])}
+                  rows={uc.courses.map((c) => [courseName(c), c.level ?? "Not available", c.duration ?? "Not available", c.intake.length ? c.intake.join(", ") : "Not available", c.fee ?? "Not available"])}
                 />
                 {uc.total > uc.courses.length && (
                   <div className="band-foot">
@@ -217,20 +237,18 @@ export default async function UniversityPage({ params }: Props) {
                 )}
               </>
             ) : (
-              <>
-                <DataTable
-                  head={["Course", "Level", "Duration", "Tuition / year"]}
-                  rows={[1, 2, 3].map((n) => [
-                    <Ph key="a">COURSE NAME {n}</Ph>,
-                    <Ph key="b">BACHELOR / MASTER</Ph>,
-                    <Ph key="c">DURATION</Ph>,
-                    <Ph key="d">FEE</Ph>,
-                  ])}
-                />
-                <p className="mt-4">
-                  <Ph>LINK: view all courses of this university</Ph>
-                </p>
-              </>
+              <Note>
+                The course list of {u.name} is not available yet. <a href="#advice">Contact a consultant</a> for the courses, fees and intakes
+                {u.website ? (
+                  <>
+                    {" "}or check the{" "}
+                    <a href={withUtm(u.website)} target="_blank" rel="noopener noreferrer">
+                      official website
+                    </a>
+                  </>
+                ) : null}
+                .
+              </Note>
             )}
             <GuideCard uni={u.name} />
           </Section>
@@ -278,15 +296,13 @@ export default async function UniversityPage({ params }: Props) {
                   /international/i.test(f.a) ? "International students" : /domestic/i.test(f.a) ? "Domestic students" : "Tuition",
                   <span key={i}>{f.t.length > 400 ? `${f.t.slice(0, 400)}…` : f.t}</span>,
                 ]),
-                ...(feeLines.length === 0
-                  ? ([
-                      ["Undergraduate tuition / year", <Ph key="1">FEE</Ph>],
-                      ["Postgraduate tuition / year", <Ph key="2">FEE</Ph>],
-                    ] as [string, React.ReactNode][])
-                  : []),
-                ["Application fee", <Ph key="3">FEE</Ph>],
-                ["Living costs / year (city)", <Ph key="4">COST</Ph>],
-                ["On-campus accommodation", <Ph key="5">YES / NO</Ph>],
+                ...(feeLines.length === 0 ? ([["Tuition", NA]] as [string, React.ReactNode][]) : []),
+                ["Application fee", p?.application_fee ?? NA],
+                [
+                  `Living costs in ${country}`,
+                  p?.country_living_costs.length ? <span key="lc">{p.country_living_costs.join(" ")}</span> : NA,
+                ],
+                ["On-campus accommodation", NA],
               ]}
             />
             <p className="small muted mt-4">
@@ -300,10 +316,22 @@ export default async function UniversityPage({ params }: Props) {
             <InfoTable
               head={["Requirement", "Details"]}
               rows={[
-                ["Entry requirements", <Ph key="1">ACADEMIC REQUIREMENTS</Ph>],
-                ["English tests accepted", <Ph key="2">IELTS / TOEFL / PTE SCORES</Ph>],
-                ["Intakes", <Ph key="3">INTAKE MONTHS</Ph>],
-                ["Acceptance rate", <Ph key="4">PERCENT</Ph>],
+                ["Entry requirements", p?.entry_requirements ?? NA],
+                [
+                  "English tests",
+                  p?.english_tests?.length ? (
+                    `Minimum scores asked on its pages: ${p.english_tests.join(", ")}`
+                  ) : p?.country_language_tests.length ? (
+                    <span key="lt">
+                      Not published by the university. Tests commonly asked in {country}: {p.country_language_tests.join(", ")}.
+                    </span>
+                  ) : (
+                    NA
+                  ),
+                ],
+                ["Intakes", p?.intakes.length ? p.intakes.join(", ") : NA],
+                ...(p?.how_to_apply ? ([["How to apply", p.how_to_apply]] as [string, React.ReactNode][]) : []),
+                ["Acceptance rate", NA],
               ]}
             />
             <EligibilityCard uni={u.name} />
@@ -316,15 +344,15 @@ export default async function UniversityPage({ params }: Props) {
             <InfoTable
               head={["Ranking", "Position"]}
               rows={[
-                ["QS World University Rankings", u.qs_rank ? `#${u.qs_rank}${u.qs_year ? ` (QS ${u.qs_year})` : ""}` : <Ph key="1">RANK</Ph>],
-                ["Times Higher Education", <Ph key="2">RANK</Ph>],
-                ["National ranking", <Ph key="3">RANK</Ph>],
+                ["QS World University Rankings", u.qs_rank ? `#${u.qs_rank}${u.qs_year ? ` (QS ${u.qs_year})` : ""}` : NA],
+                ["Times Higher Education", NA],
+                ["National ranking", NA],
                 [
-                  "Accreditation",
-                  u.official_register_id || u.international_students_status ? (
-                    [u.official_register_id && `Register ID ${u.official_register_id}`, u.international_students_status].filter(Boolean).join(". ")
+                  "Official registration",
+                  u.official_register_id || u.official_category ? (
+                    [u.official_category, u.official_register_id && `Register ID ${u.official_register_id}`].filter(Boolean).join(". ")
                   ) : (
-                    <Ph key="4">ACCREDITING BODY</Ph>
+                    NA
                   ),
                 ],
               ]}
@@ -335,25 +363,41 @@ export default async function UniversityPage({ params }: Props) {
         <Band>
           <Section id="scholarships" title="Scholarships and funding">
             <CtaChip text="See which scholarships you may qualify for" />
-            <DataTable
-              head={["Scholarship", "Amount", "Who can apply", "Deadline"]}
-              rows={[1, 2].map((n) => [<Ph key="a">SCHOLARSHIP {n}</Ph>, <Ph key="b">AMOUNT</Ph>, <Ph key="c">ELIGIBILITY</Ph>, <Ph key="d">DEADLINE</Ph>])}
+            <InfoTable
+              head={["Scholarship", "Details"]}
+              rows={[[`Scholarships at ${u.name}`, p?.scholarships ?? NA]]}
             />
+            {p && p.country_scholarships.length > 0 && (
+              <div className="mt-6">
+                <DataTable
+                  head={[`National scholarships for study in ${country}`, "Official page"]}
+                  rows={p.country_scholarships.map((s) => [
+                    <strong key="t">{s.title}</strong>,
+                    s.url ? (
+                      <a key="u" href={withUtm(s.url)} target="_blank" rel="noopener noreferrer">
+                        Visit website
+                      </a>
+                    ) : (
+                      "Not available"
+                    ),
+                  ])}
+                />
+              </div>
+            )}
           </Section>
         </Band>
 
         <Band>
           <Section id="campus" title="Campus and student life">
-            <Ticks
-              items={[
-                <Ph key="1">CAMPUS FACILITY: library, labs, sports</Ph>,
-                <Ph key="2">STUDENT SERVICES: international office, housing, career centre</Ph>,
-                <Ph key="3">CLUBS AND SOCIETIES</Ph>,
+            <InfoTable
+              head={["Campus", "Details"]}
+              rows={[
+                ["Main campus", placeOf(u)],
+                ...(u.other_campus_cities ? ([["Other campuses", u.other_campus_cities]] as [string, React.ReactNode][]) : []),
+                ["Facilities (library, labs, sports)", NA],
+                ["Student services and housing", NA],
               ]}
             />
-            <p className="mt-6">
-              <Ph>PHOTO GALLERY / VIRTUAL TOUR</Ph>
-            </p>
           </Section>
         </Band>
 
@@ -368,10 +412,19 @@ export default async function UniversityPage({ params }: Props) {
             <InfoTable
               head={["Contact", "Details"]}
               rows={[
-                ["Address", <Ph key="1">ADDRESS</Ph>],
-                ["Admissions email", <Ph key="2">EMAIL</Ph>],
-                ["Phone", <Ph key="3">PHONE</Ph>],
-                ...(u.website ? ([["Website", <a key="w" href={withUtm(u.website)} target="_blank" rel="noopener noreferrer">Website link</a>]] as [string, React.ReactNode][]) : []),
+                ["Location", placeOf(u)],
+                ["Admissions email", p?.email ? <a key="e" href={`mailto:${p.email}`}>{p.email}</a> : NA],
+                ["Phone", p?.phone ?? NA],
+                [
+                  "Website",
+                  u.website ? (
+                    <a key="w" href={withUtm(u.website)} target="_blank" rel="noopener noreferrer">
+                      Website link
+                    </a>
+                  ) : (
+                    NA
+                  ),
+                ],
               ]}
             />
             <ExpertCard uni={u.name} />

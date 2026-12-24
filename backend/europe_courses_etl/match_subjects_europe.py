@@ -67,6 +67,18 @@ def load_fees():
             uni_cav[uid] = cav.get(idx, "")
         for idx, why in d.get("not_found", {}).items():
             uni_nf[need[int(idx)]["id"]] = why
+    # second round: France / United Kingdom / Russia (top-200 run) - same format, own need list
+    n2f = config.DATA_DIR / "fee_need_list2.json"
+    if n2f.exists():
+        need2 = json.loads(n2f.read_text(encoding="utf-8"))
+        for p in sorted((config.DATA_DIR / "fee_parts2").glob("fee_part_*.json")):
+            d = json.loads(p.read_text(encoding="utf-8"))
+            for idx, ents in d.get("found", {}).items():
+                uid = need2[int(idx)]["id"]
+                uni_fee[uid] = [e for e in ents if e.get("text") and str(e.get("url", "")).startswith("http")]
+                uni_cav[uid] = d.get("caveats", {}).get(idx, "")
+            for idx, why in d.get("not_found", {}).items():
+                uni_nf[need2[int(idx)]["id"]] = why
     return course_fees, uni_fee, uni_nf, uni_cav, need
 
 
@@ -161,6 +173,8 @@ def main():
             st = "Not found - course page shared with other courses"
         elif f.get("status") == "no_fee_on_page":
             st = "Not found - no fee printed on course page"
+        elif r[uid_col] in uni_nf and "budget" in uni_nf[r[uid_col]].lower():
+            st = "Not found - not searched / page not readable"
         elif r[uid_col] in uni_nf:
             st = "Not found - no credible university fee information"
         else:

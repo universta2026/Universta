@@ -1,0 +1,44 @@
+﻿id,country,university,old name,new name,other columns filled
+52002fde-4909-4678-862d-8980ef6e9197,DE,Protestant Fachhochschule Berlin,Bachelor dual: Bachelor of Nursing,Bachelor of Nursing,study_mode=Dual
+dc584f79-6fc5-4266-afab-5b73cf899460,GB,The University of Strathclyde,Advanced Computer Science (January start) (MSc),Advanced Computer Science (MSc),start_dates=January
+48efe397-0387-485e-8c0d-49d753ca820a,GB,The University of Strathclyde,Advanced Computer Science with Cyber Security (January start) (MSc),Advanced Computer Science with Cyber Security (MSc),start_dates=January
+9beed8a6-c1dc-4200-acf7-c22aa0d310df,GB,The University of Strathclyde,Advanced Computer Science with Data Science (January start) (MSc),Advanced Computer Science with Data Science (MSc),start_dates=January
+fb7832f0-ca64-43a4-aa0a-3657b24bf3fb,GB,The University of Strathclyde,Advanced Computer Science with Software Engineering (January start) (MSc),Advanced Computer Science with Software Engineering (MSc),start_dates=January
+40fdffa7-6a26-43f6-a446-4d74c59dd0cf,AU,"International College of Management, Sydney",Bachelor of Business: Your Most Versatile Degree,Bachelor of Business,
+768d93e1-2b85-42f8-895f-1de79dd76afa,DE,Allensbach University,Master Finance (M.Sc.) – Your Career Booster for the Finance Industry,Master Finance (M.Sc.),
+e97f8bcf-eff9-4ed7-8b8f-9717c137cab8,DE,DIPLOMA Hochschule,New: Tourism and Event Management (B.A.),Tourism and Event Management (B.A.),
+6fc71b34-1208-40ca-a325-b58308766c10,DE,"Evangelische Fachhochschule Berlin, Fachhochschule für Sozialarbeit und Sozialpädagogik",Bachelor dual: Midwifery Science,Midwifery Science,study_mode=Dual
+feccdd34-c46f-4248-9519-2a023ce0a6a9,DE,Hochschule für Gesundheit und Sport Berlin (Priv. FH),Your Study Content in Sports and Exercise Therapy (B.Sc.),Sports and Exercise Therapy (B.Sc.),
+cb50ba7e-fd58-442a-9b9a-6d1bdea03130,DE,Hochschule für Gesundheit und Sport Berlin (Priv. FH),Your Study Content in Sports and Pain Therapy (M.Sc.),Sports and Pain Therapy (M.Sc.),
+5654a721-2a13-42c4-80a2-7a2cf4664b04,DE,Hochschule für Gesundheit und Sport Berlin (Priv. FH),Your Study Content in Training and Coaching (B.A.),Training and Coaching (B.A.),
+5e94ac6d-3a08-42b4-944c-794124f2fcbf,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Civil Engineering (B.Eng.),Civil Engineering (B.Eng.),study_mode=Dual
+b0f10451-f228-4f35-81e3-cc536f840db6,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Business Administration (B.A.),Business Administration (B.A.),study_mode=Dual
+1fa09e30-0f2b-4429-a924-752ba24da9bb,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Business Administration - Specialisation in Retail Management (B.A.),Business Administration - Specialisation in Retail Management (B.A.),study_mode=Dual
+b27107d1-a3e8-4ffb-b90e-4151ecf2eb2b,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Business Administration - Specialisation in International Management (B.A.),Business Administration - Specialisation in International Management (B.A.),study_mode=Dual
+7548e54f-7086-41ef-9026-8edf428cf56c,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Business Administration - Specialisation in Logistics Management (B.A.),Business Administration - Specialisation in Logistics Management (B.A.),study_mode=Dual
+3d5372f0-87a4-46e7-82e8-35b5adad0b90,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Business Administration - Specialisation in Tax Consulting (B.A.),Business Administration - Specialisation in Tax Consulting (B.A.),study_mode=Dual
+1ec429b6-fd24-4912-9836-82385966f22e,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Business Administration – Specialisation in Accounting & Controlling (B.A.),Business Administration – Specialisation in Accounting & Controlling (B.A.),study_mode=Dual
+1aefd890-d801-4e2c-aa94-4af407d41765,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Health Management (B.A.),Health Management (B.A.),study_mode=Dual
+95e47352-e081-4686-ae20-da8396069aed,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Computer Science (B.Sc.),Computer Science (B.Sc.),study_mode=Dual
+a6b757b9-a46d-464b-8783-600d445b2461,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Marketing (B.A.),Marketing (B.A.),study_mode=Dual
+f832fd2f-8458-4a68-9511-93280dd95d38,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual myStudium Media Design (B.A.),Media Design (B.A.),study_mode=Dual
+8073c1dd-343c-48e6-97d5-afdebb0f83b0,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Civil Engineering (B.Eng.),Civil Engineering (B.Eng.),study_mode=Dual
+6cee968a-46d0-4a83-959c-d7f772811ac2,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Health Management (B.A.),Health Management (B.A.),study_mode=Dual
+e715519c-31e2-4a64-ae2d-5ae820de91c2,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Computer Science (B.Sc.),Computer Science (B.Sc.),study_mode=Dual
+c3ffa4bf-36d7-4460-98bb-f939127ff866,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Childhood Education (B.A.),Childhood Education (B.A.),study_mode=Dual
+62c1bb29-af72-4b94-86ea-c76b3c6131b8,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Marketing (B.A.),Marketing (B.A.),study_mode=Dual
+31e96ca7-d9e3-4637-8c66-957a536db292,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Media Design (B.A.),Media Design (B.A.),study_mode=Dual
+e4773ab1-5dba-454d-a54f-47abaf917b05,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Human Resource Management (B.A.),Human Resource Management (B.A.),study_mode=Dual
+f68a5283-cbf1-448b-825c-700a7314b952,DE,Hochschule für internationale Wirtschaft und Logistik,Your Dual Study Programme in Social Work (B.A.),Social Work (B.A.),study_mode=Dual
+fd56b90e-ec99-4d0e-863e-3f8f04a2fe1a,DE,Hochschule für internationale Wirtschaft und Logistik,Your Virtual Dual Study Programme in Health Management (B.A.),Health Management (B.A.),study_mode=Dual
+7cf1969b-59ab-4057-bbf3-3ad95feaaaa3,DE,Hochschule für internationale Wirtschaft und Logistik,Your Virtual Dual Study Programme in Computer Science (B.Sc.),Computer Science (B.Sc.),study_mode=Dual
+80bf6fea-17b8-4cdf-9c63-63c3df0fa20b,DE,Pädagogische Hochschule Erfurt/Mühlhausen,Master Health Communication as a Starting Point for Your Career in Healthcare Marketing,Master Health Communication,
+4ea89ecc-aac0-4b62-a846-43470064be1b,DE,Private Fachhochschule der Wirtschaft Paderborn,Master Business Informatics Your Career Boost for IT,Master Business Informatics,
+292571bb-3562-44d5-8159-17cc293255e2,DE,Private Fachhochschule der Wirtschaft Paderborn,Master's in Business Informatics Your career boost for IT,Master's in Business Informatics,
+817a3360-62fc-45dc-98f6-52e23dbaf9aa,DE,Protestant Fachhochschule Berlin,Bachelor dual: Midwifery Science,Midwifery Science,study_mode=Dual
+2e9d1654-4516-4fc6-921a-4a245dd6f961,DE,University of Erfurt,Master Health Communication as a Starting Point for Your Career in Healthcare Marketing,Master Health Communication,
+41ac1a2f-cc5d-4a5a-a011-be372a41e2d0,DE,Carl Remigius Medical School,Your Physician Assistance (M.Sc.),Physician Assistance (M.Sc.),
+c67fd6ca-ec8f-4196-a398-70893621e48f,AU,The College of Law,Graduate Certificate in Applied Law (Customise Your Program),Graduate Certificate in Applied Law,
+3f64bed6-1418-4109-9918-5a615be2e6ad,AU,The College of Law,Graduate Diploma of Applied Law (Customise Your Program),Graduate Diploma of Applied Law,
+1a2882a4-0217-47c9-a58c-f1ecacb3236b,DE,TH Bingen University of Applied Sciences,Our Master's offering at TH Bingen: Synthetic Biotechnology (M.Sc.),Synthetic Biotechnology (M.Sc.),
+826a3986-9678-40ed-b901-3877a860968a,DE,"Evangelische Fachhochschule Berlin, Fachhochschule für Sozialarbeit und Sozialpädagogik",Bachelor dual: Bachelor of Nursing,Bachelor of Nursing,study_mode=Dual

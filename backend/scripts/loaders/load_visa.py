@@ -1,4 +1,7 @@
-"""Load data/reference/visa_data_per_country.xlsx (sheet "Visa data") into visa_guides and visa_pairs.
+"""SUPERSEDED: the visa data now lives in data/visa_data.xlsx (template format) and is loaded with
+load_visa_template.py. Re-running this script brings back the long research texts and the "research lead" placeholders.
+
+Load data/reference/visa_data_per_country.xlsx (sheet "Visa data") into visa_guides and visa_pairs.
 
     python load_visa.py [--dry-run] [--status draft|pending_review|published]
 

@@ -5,8 +5,8 @@ import { CountryTile } from "@/components/PlaceTile";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubjectsGrid from "@/components/SubjectsGrid";
 import SubNav from "@/components/SubNav";
-import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
-import { getPageContent, getSubjects, getUniversity, getUniversityCourses, text } from "@/lib/api";
+import { DetailHero, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/ui";
+import { getPageContent, getSubjects, getUniversity, getUniversityCourses, getUniversityProfile, text } from "@/lib/api";
 import { fill } from "@/lib/eligibility";
 import { onlyOfferedSpecializations } from "@/lib/university-page";
 
@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function UniversitySubjectsPage({ params }: Props) {
   const u = await getUniversity((await params).slug);
   if (!u) notFound();
+  const p = await getUniversityProfile(u.slug); // scholarships fact in the hero
   const [linked, content, uc] = await Promise.all([
     getSubjects(undefined, u.slug).catch(() => []),
     getPageContent("university-subjects").catch(() => ({})),
@@ -74,8 +75,8 @@ export default async function UniversitySubjectsPage({ params }: Props) {
         facts={[
           { icon: BookOpen, label: "Subjects", value: String(subjects.length) },
           { icon: GraduationCap, label: "Specializations", value: String(specCount) },
-          { icon: Landmark, label: "Courses", value: uc.total ? String(uc.total) : "-" },
-          { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
+          { icon: Landmark, label: "Courses", value: uc.total ? String(uc.total) : <NotAvailable /> },
+          { icon: Award, label: "Scholarships", value: p?.scholarships ? <a className="fact-link" href={`/universities/${u.slug}#scholarships`}>Offered</a> : <NotAvailable /> },
         ]}
       />
       <SubNav items={nav} />

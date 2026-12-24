@@ -5,9 +5,9 @@ import { CountryTile } from "@/components/PlaceTile";
 import SectionBands from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
 import UniversityCourseList from "@/components/UniversityCourseList";
-import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
+import { DetailHero, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/ui";
 import UniversityLevels from "@/components/UniversityLevels";
-import { getCourses, getStudyLevels, getUniversity, getUniversityCourses } from "@/lib/api";
+import { getCourses, getStudyLevels, getUniversity, getUniversityCourses, getUniversityProfile } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function UniversityCoursesPage({ params }: Props) {
   const u = await getUniversity((await params).slug);
   if (!u) notFound();
+  const p = await getUniversityProfile(u.slug); // scholarships fact in the hero
   const [first, levels, uc] = await Promise.all([getCourses({ university_slug: u.slug, page_size: 24 }), getStudyLevels(), getUniversityCourses(u.slug, 1, 1)]);
   const flag = u.country_code.length === 2 ? u.country_code : null;
   const levelNames = new Set(first.items.map((c) => c.study_level_slug)); // fallback if the level list is empty
@@ -42,10 +43,10 @@ export default async function UniversityCoursesPage({ params }: Props) {
         title={withHighlight(`Courses at {${u.name.replace(/[{}]/g, "")}}`)}
         lead={`Browse every course ${u.name} offers. Pick one to see its level, duration, fees and how to apply.`}
         facts={[
-          { icon: GraduationCap, label: "Courses", value: first.total ? first.total.toLocaleString("en-US") : "-" },
-          { icon: BookOpen, label: "Subjects", value: uc.subjects.length ? String(uc.subjects.length) : "-" },
+          { icon: GraduationCap, label: "Courses", value: first.total ? first.total.toLocaleString("en-US") : <NotAvailable /> },
+          { icon: BookOpen, label: "Subjects", value: uc.subjects.length ? String(uc.subjects.length) : <NotAvailable /> },
           { icon: Landmark, label: "Country", value: u.country_name },
-          { icon: Award, label: "Scholarships", value: <Ph>NUMBER</Ph> },
+          { icon: Award, label: "Scholarships", value: p?.scholarships ? <a className="fact-link" href={`/universities/${u.slug}#scholarships`}>Offered</a> : <NotAvailable /> },
         ]}
       />
       <SubNav items={[{ id: "all-courses", label: "All courses" }, { id: "study-levels", label: "Study levels" }]} />

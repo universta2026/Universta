@@ -228,6 +228,18 @@ export function Faq({ items }: { items: { q: string; a: ReactNode }[] }) {
   );
 }
 
+// Value for a fact the university has not published (never a bare "-" or a [PLACEHOLDER]): always offers a way to get the answer.
+export function NotAvailable({ inline = false }: { inline?: boolean }) {
+  return (
+    <span style={{ fontSize: inline ? undefined : 14, lineHeight: inline ? undefined : "20px", fontWeight: inline ? undefined : 600 }}>
+      Not available{" "}
+      <a className="fact-link" href="#advice" style={{ color: "var(--blue)", fontWeight: 500, display: inline ? "inline" : "block" }}>
+        {inline ? "- contact a consultant" : "Contact a consultant"}
+      </a>
+    </span>
+  );
+}
+
 export function Note({ children }: { children: ReactNode }) {
   return (
     <div className="note">
