@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Check, ExternalLink, X } from "lucide-react";
 import LeadForm, { type LeadContext } from "./LeadForm";
 import { withUtm } from "@/lib/utm";
@@ -19,7 +19,20 @@ const safeUrl = (u: string | null | undefined): string | null => {
   }
 };
 
-export default function UniversityWebsiteLink({ name, url, lead }: { name: string; url: string | null; lead?: LeadContext }) {
+// The consultant cards use the same pop-up with their own button and sentence (`button`, `intro`).
+export default function UniversityWebsiteLink({
+  name,
+  url,
+  lead,
+  button,
+  intro,
+}: {
+  name: string;
+  url: string | null;
+  lead?: LeadContext;
+  button?: { className: string; children: ReactNode };
+  intro?: string;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   const [count, setCount] = useState<number | null>(null); // null = form not sent yet; 3, 2, 1, then 0 = opening
   const [blocked, setBlocked] = useState(false); // the browser refused the new tab: the visitor uses the link
@@ -65,9 +78,15 @@ export default function UniversityWebsiteLink({ name, url, lead }: { name: strin
 
   return (
     <>
+      {button ? (
+        <button type="button" className={button.className} onClick={open}>
+          {button.children}
+        </button>
+      ) : (
       <button type="button" className="link" style={{ display: "flex", alignItems: "center", gap: 3, marginTop: 0, background: "none", border: 0, padding: 0, cursor: "pointer", color: "var(--blue)", fontSize: 12, fontWeight: 400, lineHeight: 1.4 }} onClick={open}>
         Official website <ExternalLink className="ico" aria-hidden style={{ width: 11, height: 11 }} />
       </button>
+      )}
       <dialog
         ref={ref}
         className="lead-modal"
@@ -122,7 +141,7 @@ export default function UniversityWebsiteLink({ name, url, lead }: { name: strin
               <h3 id="uni-site-title" className="t-h3 mt-2">
                 Before you visit {name}
               </h3>
-              <p className="muted small mt-2">Tell us a little about you. We will recommend the right intake and scholarships for you, then take you to the university&apos;s website.</p>
+              <p className="muted small mt-2">{intro ?? "Tell us a little about you. We will recommend the right intake and scholarships for you, then take you to the university's website."}</p>
               <LeadForm context={lead} cta={`Continue to ${name}`} onSubmitted={go} />
             </>
           )}

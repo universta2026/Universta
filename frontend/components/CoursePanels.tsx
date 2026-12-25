@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Check } from "lucide-react";
+import { Check, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 // Boxes of the single course page, in the same look as the rest of the site (.card, .ico-tile, .info-card, .rich-panel).
@@ -38,14 +38,15 @@ export function NumberedCards({ items }: { items: { title: string; text?: ReactN
   );
 }
 
-// Checklist as cards, a tick tile in front of each line.
-export function CheckCards({ items }: { items: string[] }) {
+// Checklist as cards, a tick tile in front of each line (tone "warn": a red cross).
+export function CheckCards({ items, tone = "ok" }: { items: string[]; tone?: "ok" | "warn" }) {
+  const Icon = tone === "ok" ? Check : X;
   return (
     <div className="grid g-3">
       {items.map((t) => (
         <div className="card check-card" key={t}>
-          <span className="ico-tile ico-tile-ok">
-            <Check className="ico" aria-hidden />
+          <span className={`ico-tile ico-tile-${tone}`}>
+            <Icon className="ico" aria-hidden />
           </span>
           <span>{t}</span>
         </div>

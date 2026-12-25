@@ -453,6 +453,7 @@ export type UniversityCourse = {
   slug?: string;
   name: string;
   level: string | null;
+  study_level_slug?: string; // absent on older API versions
   duration: string | null;
   intake: string[];
   fee: string | null;
