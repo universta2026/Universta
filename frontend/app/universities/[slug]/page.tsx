@@ -55,7 +55,7 @@ export default async function UniversityPage({ params }: Props) {
   const p = await getUniversityProfile(u.slug);
   const NA = <NotAvailable inline />;
   const country = p?.country_name ?? u.country_name;
-  const levels = await getStudyLevels().catch(() => []); // the course rows carry the level name only; its slug is part of the course address
+  const levels = await getStudyLevels().catch(() => []); // for an older API, whose course rows carry only the level name
   // Fee statements of the university (course_fee_text / university_fee_text on its courses, "||"-separated, one audience each).
   const feeSource = uc.courses.find((c) => c.fee);
   const feeDetail = feeSource ? await getCourse(feeSource.id).catch(() => null) : null;
@@ -71,7 +71,7 @@ export default async function UniversityPage({ params }: Props) {
   })();
   // Each course opens its own page (/universities/<slug>/courses/<level>/<course>); the university's official page is linked from there.
   const courseName = (c: UniversityCourse) => (
-    <Link key={c.id} href={courseHref({ ...c, university_slug: u.slug, study_level_slug: levels.find((l) => l.name === c.level)?.slug })}>
+    <Link key={c.id} href={courseHref({ ...c, university_slug: u.slug, study_level_slug: c.study_level_slug || levels.find((l) => l.name.replace("'s", "") === c.level)?.slug })}>
       {c.name}
     </Link>
   );

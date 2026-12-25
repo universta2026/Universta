@@ -332,6 +332,7 @@ class UniversityCourse(BaseModel):
     slug: str = ""
     name: str
     level: str | None = None
+    study_level_slug: str = ""  # part of the course page address; "" when the course has no study level
     duration: str | None = None
     intake: list[str] = []
     fee: str | None = None  # text as published: the course's own fee, else the university's fee for that level

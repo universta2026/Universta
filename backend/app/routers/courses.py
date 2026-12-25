@@ -246,9 +246,10 @@ def slug_of(c: Course, university_slug: str, repeated: set[tuple]) -> str:
 
 
 def _row(c: Course, university_slug: str = "", repeated: set[tuple] = frozenset()) -> schemas.UniversityCourse:
+    lslug = level_slug_of(c.name, c.level)
     return schemas.UniversityCourse(
-        id=c.id, slug=slug_of(c, university_slug, repeated) if university_slug else "", name=c.name, level=c.level, duration=c.duration, intake=intake_months(c.start_dates),
-        fee=_card_fee(c.course_fee_text, c.university_fee_text, c.university_fee_audience, level_slug_of(c.name, c.level), c.name), course_url=c.course_url,
+        id=c.id, slug=slug_of(c, university_slug, repeated) if university_slug else "", name=c.name, level=c.level, study_level_slug=lslug, duration=c.duration, intake=intake_months(c.start_dates),
+        fee=_card_fee(c.course_fee_text, c.university_fee_text, c.university_fee_audience, lslug, c.name), course_url=c.course_url,
     )
 
 
