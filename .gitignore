@@ -75,6 +75,3 @@ deploy/backups/
 # Local archive of old zips / superseded copies
 archive/
 backend/archive/
-
-# consultant preview data (phone numbers): generated from the Excel files, stands in until the backend serves it
-frontend/.preview/
