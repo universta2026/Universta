@@ -4797,3 +4797,19 @@ a.ucta-pill:hover {
 .redirect-bar { height: 6px; margin: 22px auto 0; max-width: 320px; border-radius: 99px; background: var(--blue-100); overflow: hidden; }
 .redirect-bar span { display: block; height: 100%; background: var(--blue); border-radius: 99px; transition: width 1s linear; }
 @media (prefers-reduced-motion: reduce) { .redirect-num, .redirect-bar span { transition: none; } }
+
+/* ---------- /consultants finder ---------- */
+.cons { display: grid; gap: 40px; }
+.cons > * { min-width: 0; }
+.cons-panel { scroll-margin-top: 140px; display: grid; gap: 24px; padding: 20px; border: 1px solid var(--line); border-radius: var(--r-card); background: var(--white); }
+.cons-back { display: inline-flex; align-items: center; gap: 6px; justify-self: start; }
+.cons-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
+.cons-tile { display: flex; align-items: flex-start; gap: 10px; padding: 14px; text-align: left; font: inherit; cursor: pointer; }
+.cons-tile > .ico { flex: none; width: 18px; height: 18px; margin-top: 3px; color: var(--blue); }
+.cons-tile strong, .cons-tile .caption { display: block; overflow-wrap: anywhere; }
+.cons-tiles > .btn { align-self: center; justify-self: start; }
+.cons-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.cons-foot { gap: 8px; }
+.cons-foot .btn { flex: 1 1 auto; justify-content: center; white-space: nowrap; padding-inline: 10px; }
+.ico-tile-warn { background: var(--cloud); color: var(--error); }
+@media (max-width: 560px) { .cons-panel { padding: 16px; } .cons-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .cons-tile { padding: 12px; } }

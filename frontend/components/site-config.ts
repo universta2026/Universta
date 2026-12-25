@@ -35,8 +35,11 @@ export const NAV: NavItem[] = [
   { key: "exams", name: "Exams", long: "Exams", href: "/exams", icon: FileCheck, desc: "IELTS, TOEFL, PTE, GRE, GMAT and SAT - formats, fees and scores.", live: false },
   { key: "student-visa", name: "Visa", long: "Student visa", href: "/visa", icon: Plane, desc: "Step-by-step visa guides, document checklists and timelines.", live: true },
   { key: "coaching", name: "Coaching", long: "Coaching", href: "/coaching", icon: Presentation, desc: "Test-prep centres near you or online, with real student reviews.", live: false },
-  { key: "consultants", name: "Consultants", long: "Study abroad consultants", href: "/consultants", icon: MessageCircle, desc: "Verified advisers for shortlisting, applications and visas.", live: false },
+  { key: "consultants", name: "Consultants", long: "Study abroad consultants", href: "/consultants", icon: MessageCircle, desc: "Find advisers near you, by state, city and area.", live: true },
 ];
+
+// Universta's helpline, shown on the consultant cards.
+export const HELPLINE = { display: "+91 89209 19090", tel: "+918920919090" };
 
 export const navHref = (item: NavItem) => (item.live ? item.href : "#");
 
