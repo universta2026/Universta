@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import ConsultantView from "@/components/ConsultantView";
-import { getConsultant } from "@/lib/consultants";
+import { getConsultant } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -22,5 +22,6 @@ export default async function Page({ params }: Props) {
   const { slug } = await params;
   const c = await getConsultant(slug);
   if (!c) notFound();
+  if (c.slug !== slug) permanentRedirect(`/consultants/${c.slug}`); // found by its id after a rename
   return <ConsultantView c={c} />;
 }

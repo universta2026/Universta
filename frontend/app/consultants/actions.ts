@@ -1,6 +1,7 @@
 "use server";
 
-import { nearestConsultants, searchByText, searchConsultants, type ConsultantQuery, type ConsultantSearch, type NameSearch, type Nearby } from "@/lib/consultants";
+import { nearestConsultants, searchByText, searchConsultants } from "@/lib/api";
+import type { ConsultantQuery, ConsultantSearch, NameSearch, Nearby } from "@/lib/consultants";
 
 const clean = (v: unknown) => (typeof v === "string" && /^[a-z0-9-]{1,80}$/.test(v) ? v : undefined);
 

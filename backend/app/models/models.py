@@ -20,7 +20,9 @@ from sqlalchemy import (
     CheckConstraint,
     Date,
     DateTime,
+    Float,
     ForeignKey,
+    Identity,
     Index,
     Integer,
     String,
@@ -1107,3 +1109,76 @@ class Redirect(Base):
     source: Mapped[str] = mapped_column(String(20), nullable=False, default="manual", server_default="manual")
     note: Mapped[Optional[str]] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+
+
+# -------------------------------------------------------------------
+# STUDY-ABROAD CONSULTANTS (/consultants)
+# -------------------------------------------------------------------
+
+class Consultant(Base):
+    """One office of a study-abroad consultant in India (one row per office, so names repeat). Loaded from the state
+    directories and data/consultant_details_template.xlsx by scripts/loaders/load_consultants.py.
+    id = the template's Listing ID; the page URL is /consultants/<slug(name)>-<id>, so it survives a rename.
+    Phones and email are kept for the team and are never sent by the API (the site shows Universta's number)."""
+
+    __tablename__ = "consultants"
+
+    id: Mapped[int] = mapped_column(Integer, Identity(always=False), primary_key=True)
+    name: Mapped[str] = mapped_column(String(300), nullable=False)
+    state: Mapped[str] = mapped_column(String(100), nullable=False)
+    city: Mapped[str] = mapped_column(String(150), nullable=False)
+    area: Mapped[Optional[str]] = mapped_column(String(200))  # local area / landmark inside the city
+    address: Mapped[str] = mapped_column(Text, nullable=False)
+    district: Mapped[Optional[str]] = mapped_column(String(150))
+    pincode: Mapped[Optional[str]] = mapped_column(String(20))
+    latitude: Mapped[Optional[float]] = mapped_column(Float)  # of the city, for "consultants near you"
+    longitude: Mapped[Optional[float]] = mapped_column(Float)
+    website: Mapped[Optional[str]] = mapped_column(String(500))
+    map_url: Mapped[Optional[str]] = mapped_column(String(500))  # Google Maps listing
+    email: Mapped[Optional[str]] = mapped_column(String(300))  # internal
+    phones: Mapped[Optional[list]] = mapped_column(JSONB)  # internal: [text]
+    has_branches: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default=text("false"))
+    study_abroad_confirmed: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default=text("false"))
+    # where the office was found: both (website + Google Maps), maps, website, partial, directory
+    found_in: Mapped[str] = mapped_column(String(20), nullable=False, default="directory", server_default="directory")
+    directory_source_url: Mapped[Optional[str]] = mapped_column(String(1000))
+    researched_on: Mapped[Optional[date]] = mapped_column(Date)
+
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    details: Mapped[Optional["ConsultantDetails"]] = relationship(back_populates="consultant", uselist=False)
+
+    __table_args__ = (
+        CheckConstraint("status IN ('draft', 'pending_review', 'published', 'archived')", name="ck_consultants_status"),
+        CheckConstraint("found_in IN ('both', 'maps', 'website', 'partial', 'directory')", name="ck_consultants_found_in"),
+        Index("ix_consultants_state_city", "state", "city"),
+    )
+
+
+class ConsultantDetails(Base):
+    """What a consultant offers (one row per consultant): the editable columns of data/consultant_details_template.xlsx.
+    Empty column = that section is hidden on the consultant's page. List columns are JSONB arrays shaped as noted."""
+
+    __tablename__ = "consultant_details"
+
+    consultant_id: Mapped[int] = mapped_column(Integer, ForeignKey("consultants.id", ondelete="CASCADE"), primary_key=True)
+    destinations: Mapped[Optional[list]] = mapped_column(JSONB)  # [country name]
+    about: Mapped[Optional[str]] = mapped_column(Text)  # plain text, 2 to 4 sentences
+    services: Mapped[Optional[list]] = mapped_column(JSONB)  # [text], fixed words (see the template)
+    partner_universities: Mapped[Optional[list]] = mapped_column(JSONB)  # [{name, country}]
+    coaching: Mapped[Optional[list]] = mapped_column(JSONB)  # [test or language]
+    gallery: Mapped[Optional[list]] = mapped_column(JSONB)  # [https URL]
+    source_url: Mapped[Optional[str]] = mapped_column(String(1000))
+    checked_on: Mapped[Optional[date]] = mapped_column(Date)
+
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    consultant: Mapped["Consultant"] = relationship(back_populates="details")
+
+    __table_args__ = (
+        CheckConstraint("status IN ('draft', 'pending_review', 'published', 'archived')", name="ck_consultant_details_status"),
+    )

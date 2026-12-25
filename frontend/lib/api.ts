@@ -3,6 +3,7 @@
 // see frontend/.env.example. It is only used on the server (pages and API helpers run server-side), so it needs no NEXT_PUBLIC_ prefix.
 import { draftMode } from "next/headers";
 import { encodeMarker, type MarkedCollection, type MarkedField } from "@/lib/stega";
+import type { Consultant, ConsultantQuery, ConsultantSearch, ConsultantStats, NameSearch, Nearby } from "@/lib/consultants";
 import type { VisaGuide, VisaPair } from "@/lib/visa";
 
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000/api";
@@ -696,3 +697,37 @@ export async function getVisaHub(): Promise<VisaHub | null> {
     return null;
   }
 }
+
+// ---------- Study-abroad consultants (/consultants). Types and the query shape: lib/consultants.ts ----------
+// Each returns null when the API has no answer, so the page says "Not available" instead of failing.
+async function getJson<T>(path: string): Promise<T | null> {
+  try {
+    const res = await get(path);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+const consultantQuery = (q: Record<string, string | number | undefined>) => {
+  const p = new URLSearchParams();
+  for (const [k, v] of Object.entries(q)) if (v !== undefined && v !== "") p.set(k, String(v));
+  const s = p.toString();
+  return s ? `?${s}` : "";
+};
+
+// The finder: state -> city -> area, filtered by destination.
+export const searchConsultants = (q: ConsultantQuery) => getJson<ConsultantSearch>(`/consultants${consultantQuery(q)}`);
+
+// The search box: name, area, city, state or address.
+export const searchByText = (text: string, page = 1) => getJson<NameSearch>(`/consultants/search${consultantQuery({ q: text, page })}`);
+
+// Six consultants nearest to the visitor. The position is rounded to about 10 km: enough to pick the city, and it is all
+// that reaches the API and its cache.
+export const nearestConsultants = (lat: number, lon: number) =>
+  getJson<Nearby>(`/consultants/nearby${consultantQuery({ lat: lat.toFixed(1), lon: lon.toFixed(1) })}`);
+
+export const getConsultantStats = () => getJson<ConsultantStats>("/consultants/stats");
+
+// One consultant by <name>-<id>; the returned slug is the current one (redirect when it differs).
+export const getConsultant = (slug: string) => getJson<Consultant>(`/consultants/${encodeURIComponent(slug)}`);
