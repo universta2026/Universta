@@ -433,3 +433,86 @@ class VisaHubOut(BaseModel):
     guides_ready: int  # destinations with a published guide
     last_checked: str | None = None  # latest last_verified among them
     countries: list[VisaCountryRow]
+
+
+# ---------- Study-abroad consultants (shape = frontend/lib/consultants.ts) ----------
+
+class ConsultantOffice(BaseModel):
+    area: str = ""
+    address: str
+    source: str  # both | maps | website | partial | directory
+    map: str = ""  # Google Maps listing; "" on cards
+
+
+class PartnerUniversity(BaseModel):
+    name: str
+    country: str | None = None
+
+
+class ConsultantCardOut(BaseModel):
+    id: int
+    slug: str  # <name>-<id>
+    name: str
+    state: str
+    city: str
+    website: str = ""  # "" on cards
+    multi: bool
+    focus: bool
+    destinations: list[str] = []
+    offices: list[ConsultantOffice]
+
+
+class ConsultantOut(ConsultantCardOut):
+    """One consultant page. The detail fields are empty until consultant_details is filled (the sections stay hidden)."""
+    about: str | None = None
+    services: list[str] = []
+    partners: list[PartnerUniversity] = []
+    coaching: list[str] = []
+    gallery: list[str] = []
+    source_url: str | None = None
+    checked_on: str | None = None
+
+
+class ConsultantOption(BaseModel):
+    value: str
+    label: str
+    count: int
+
+
+class ConsultantQueryOut(BaseModel):
+    state: str | None = None
+    city: str | None = None
+    area: str | None = None
+    destination: str | None = None
+    page: int = 1
+
+
+class ConsultantSearchOut(BaseModel):
+    query: ConsultantQueryOut
+    states: list[ConsultantOption]
+    cities: list[ConsultantOption]
+    areas: list[ConsultantOption]
+    destinations: list[ConsultantOption]
+    items: list[ConsultantCardOut]
+    total: int
+    page: int
+    pages: int
+
+
+class ConsultantNameSearchOut(BaseModel):
+    items: list[ConsultantCardOut]
+    total: int
+    page: int
+    pages: int
+
+
+class ConsultantNearbyOut(BaseModel):
+    city: str
+    items: list[ConsultantCardOut]
+
+
+class ConsultantStatsOut(BaseModel):
+    researched: str | None = None
+    consultants: int
+    states: int
+    cities: int

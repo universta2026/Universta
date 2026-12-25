@@ -4,8 +4,8 @@ import { CheckCards, NumberedCards } from "@/components/CoursePanels";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
 import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight } from "@/components/ui";
-import { getCountries, getSubjects } from "@/lib/api";
-import { getConsultantStats, type ConsultantSearch } from "@/lib/consultants";
+import { getConsultantStats, getCountries, getSubjects } from "@/lib/api";
+import type { ConsultantSearch } from "@/lib/consultants";
 import { codeForName } from "@/lib/flags";
 
 // /consultants : pick state -> city -> area and see the consultants there, then how to choose one.
@@ -15,7 +15,7 @@ export default async function ConsultantsView({ search }: { search: ConsultantSe
   const bySlug = new Map(countries.map((c) => [c.name, c]));
   const names = new Set([...countries.map((c) => c.name), ...(search?.destinations.map((d) => d.label) ?? [])]);
   const places = [...names].map((name) => ({ name, slug: bySlug.get(name)?.slug ?? "", code: bySlug.get(name)?.country_code ?? codeForName(name) }));
-  const month = stats && new Date(stats.researched).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+  const month = stats?.researched && new Date(stats.researched).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
 
   const items: (BandItem & { tab: string })[] = [
     {

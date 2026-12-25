@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.cors.config import settings
 from app.db.visibility import is_preview
 from app.routers import (
+    consultants,
     countries,
     courses,
     enquireies,
@@ -36,7 +37,7 @@ async def no_store_for_previews(request: Request, call_next):
     return response
 
 
-for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities, courses, international_student, visa, redirects):
+for module in (subjects, specializations, studylevels, countries, pages, enquireies, universities, courses, international_student, visa, consultants, redirects):
     app.include_router(module.router, prefix="/api")
 
 

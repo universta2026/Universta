@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Award, Building2, CircleCheck, Compass, FileCheck, Globe, Landmark, MapPin, Phone, Plane } from "lucide-react";
-import { Panel } from "@/components/CoursePanels";
+import { CheckCards, Panel } from "@/components/CoursePanels";
 import { Flag } from "@/components/Flag";
 import SectionBands, { type BandItem } from "@/components/SectionBands";
 import SubNav from "@/components/SubNav";
@@ -10,9 +10,10 @@ import { DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighl
 import { getCountries, getSubjects } from "@/lib/api";
 import { slug, type Consultant } from "@/lib/consultants";
 import { codeForName } from "@/lib/flags";
+import { safeHref } from "@/lib/url";
 
-// /consultants/<slug> : one consultant. Only what the directory holds is stated; services, partner universities and coaching
-// are not in it yet, so those sections are hidden (`hidden` below) until the data arrives. Never call a listing verified or recommended.
+// /consultants/<slug> : one consultant. Only what the directory and consultant_details hold is stated; a details section with
+// no data (services, partner universities, coaching, gallery) is hidden. Never call a listing verified or recommended.
 export default async function ConsultantView({ c }: { c: Consultant }) {
   const [subjects, countries] = await Promise.all([getSubjects().catch(() => []), getCountries().catch(() => [])]);
   const lead = { subjects: subjects.map((s) => ({ name: s.name, specializations: s.specializations.map((x) => x.name) })) };
@@ -21,6 +22,12 @@ export default async function ConsultantView({ c }: { c: Consultant }) {
   const place = [office.area, c.city, c.state].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
   const stateHref = `/consultants?state=${slug(c.state)}`;
   const cityHref = `${stateHref}&city=${slug(c.city)}`;
+  const services = c.services ?? [];
+  const partners = c.partners ?? [];
+  const coaching = c.coaching ?? [];
+  const gallery = (c.gallery ?? []).map((u) => safeHref(u)).filter((u): u is string => Boolean(u));
+  const source = safeHref(c.source_url);
+  const checked = c.checked_on && new Date(c.checked_on).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
   // The exact Google Maps listing when we have it, otherwise a search for the name and address.
   const cid = office.map.match(/[?&]cid=(\d+)/)?.[1];
@@ -43,11 +50,22 @@ export default async function ConsultantView({ c }: { c: Consultant }) {
       children: (
         <>
           <Panel>
+            {c.about && <p>{c.about}</p>}
             <p>
               {c.name} is listed as a study abroad consultant in {place}.{c.multi && " It also has branches in other places."}
               {c.destinations.length > 0 && ` We found ${c.destinations.length === 1 ? "one study destination" : `${c.destinations.length} study destinations`} named for it.`}
               {!c.focus && " We could not confirm that this office offers study abroad services, so ask before you visit."}
             </p>
+            {(checked || source) && (
+              <p className="caption">
+                {checked && `Details checked on ${checked}.`}{" "}
+                {source && (
+                  <a href={source} target="_blank" rel="noopener noreferrer nofollow">
+                    Source
+                  </a>
+                )}
+              </p>
+            )}
           </Panel>
           <div className="mt-6">
             <Note>We have not vetted or rated this consultant, and a listing is not a recommendation.</Note>
@@ -86,11 +104,43 @@ export default async function ConsultantView({ c }: { c: Consultant }) {
           <NotAvailable />
         ),
     },
-    // Places kept for data we do not have yet: fill in the content and remove `hidden`.
-    { id: "services", tab: "Services", title: "Services they provide", children: null, hidden: true },
-    { id: "partners", tab: "Partner universities", title: "Partner universities", children: null, hidden: true },
-    { id: "coaching", tab: "Coaching", title: "Coaching they provide", children: null, hidden: true },
-    { id: "gallery", tab: "Gallery", title: "Gallery", children: null, hidden: true },
+    // From consultant_details: each section shows only when it has data.
+    { id: "services", tab: "Services", title: "Services they provide", children: <CheckCards items={services} />, hidden: services.length === 0 },
+    {
+      id: "partners",
+      tab: "Partner universities",
+      title: "Partner universities",
+      intro: "Universities the consultant names publicly as partners. We have not confirmed these partnerships.",
+      children: (
+        <div className="cons-tiles">
+          {partners.map((p) => (
+            <div className="card cons-tile" style={{ cursor: "default" }} key={`${p.name}|${p.country}`}>
+              <Flag code={p.country ? (countries.find((x) => x.name === p.country)?.country_code ?? codeForName(p.country)) : undefined} w={28} h={20} />
+              <span>
+                <strong>{p.name}</strong>
+                {p.country && <span className="caption" style={{ display: "block" }}>{p.country}</span>}
+              </span>
+            </div>
+          ))}
+        </div>
+      ),
+      hidden: partners.length === 0,
+    },
+    { id: "coaching", tab: "Coaching", title: "Coaching they provide", children: <CheckCards items={coaching} />, hidden: coaching.length === 0 },
+    {
+      id: "gallery",
+      tab: "Gallery",
+      title: "Gallery",
+      children: (
+        <div className="cons-tiles">
+          {gallery.map((src, i) => (
+            // eslint-disable-next-line @next/next/no-img-element -- photos come from many hosts
+            <img className="card cons-photo" src={src} alt={`${c.name}, photo ${i + 1}`} loading="lazy" key={src} />
+          ))}
+        </div>
+      ),
+      hidden: gallery.length === 0,
+    },
     {
       id: "contact",
       tab: "Contact",
