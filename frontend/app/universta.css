@@ -4814,3 +4814,25 @@ a.ucta-pill:hover {
 .cons-foot .btn { flex: 1 1 auto; justify-content: center; white-space: nowrap; padding-inline: 10px; }
 .ico-tile-warn { background: var(--cloud); color: var(--error); }
 @media (max-width: 560px) { .cons-panel { padding: 16px; } .cons-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .cons-tile { padding: 12px; } }
+
+/* ---------- Exam cards (components/ExamCard.tsx) ---------- */
+.exam-table .tbl { min-width: 0; } /* two columns: wraps on phones instead of scrolling sideways */
+.exam-meta { display: grid; gap: 6px; font-size: 13.5px; color: var(--slate-600, #4a5068); }
+.exam-meta span { display: flex; align-items: flex-start; gap: 8px; }
+.exam-meta .ico { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--blue); }
+
+/* ---------- Full exam guide (components/ExamGuide.tsx) ---------- */
+.exam-sub { margin-top: 40px; }
+.exam-guide .rich-panel p + p { margin-top: 12px; }
+@media (max-width: 640px) {
+  .exam-table .tbl { font-size: 14px; }
+  .exam-table .tbl th, .exam-table .tbl td { padding: 10px; }
+}
+.exam-section { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.exam-section > .card-title { margin: 28px 0 12px; }
+.exam-section .card .card-title, .exam-dl { margin-bottom: 12px; }
+.exam-list { padding-left: 20px; list-style: disc; display: grid; gap: 8px; }
+.exam-dl { display: grid; gap: 8px; margin-top: 12px; }
+.exam-dl > div { display: flex; justify-content: space-between; gap: 16px; }
+.exam-dl dt { color: var(--slate-600, #4a5068); }
+.exam-dl dd { margin: 0; font-weight: 600; text-align: right; }

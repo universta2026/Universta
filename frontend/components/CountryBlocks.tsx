@@ -59,6 +59,9 @@ const ICONS: Record<string, LucideIcon> = {
   search: Search,
   popular: Sparkles,
   results: Landmark,
+  syllabus: BookOpen,
+  english: FileCheck,
+  language: Globe,
 };
 
 // Sections that list "top ..." items get a wide, centred "View all" button at the bottom of the section.
