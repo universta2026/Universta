@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Award, BookOpen, FileCheck, GraduationCap, Landmark, MessageCircle, Plane } from "lucide-react";
-import { PairTile } from "@/components/PlaceTile";
-import SectionBands, { type BandItem } from "@/components/SectionBands";
-import SubjectsGrid from "@/components/SubjectsGrid";
-import SubNav from "@/components/SubNav";
-import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/ui";
+import { PairTile } from "@/components/shared/PlaceTile";
+import SectionBands, { type BandItem } from "@/components/shared/SectionBands";
+import SubjectsGrid from "@/components/subjects/SubjectsGrid";
+import SubNav from "@/components/shared/SubNav";
+import { DetailHero, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/shared/ui";
 import { getCountries, getPageContent, getSubjects, text } from "@/lib/api";
 import { fill } from "@/lib/eligibility";
 

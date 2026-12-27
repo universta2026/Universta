@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import InternationalCountryView, { internationalCountryMetadata } from "@/components/InternationalCountryView";
+import InternationalCountryView, { internationalCountryMetadata } from "@/components/international/InternationalCountryView";
 import { getSubject } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 

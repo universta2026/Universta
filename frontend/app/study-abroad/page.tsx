@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import ContinentCards from "@/components/ContinentCards";
-import PopularCountries from "@/components/PopularCountries";
+import ContinentCards from "@/components/shared/ContinentCards";
+import PopularCountries from "@/components/shared/PopularCountries";
 import { Award, Globe, GraduationCap, Landmark } from "lucide-react";
-import Ph from "@/components/Ph";
-import { WorldTile } from "@/components/PlaceTile";
-import SaveButton from "@/components/SaveButton";
-import { DetailHero, LeadBand, Note, SecHead, withHighlight } from "@/components/ui";
+import Ph from "@/components/shared/Ph";
+import { WorldTile } from "@/components/shared/PlaceTile";
+import SaveButton from "@/components/shared/SaveButton";
+import { DetailHero, LeadBand, Note, SecHead, withHighlight } from "@/components/shared/ui";
 import { getCountries, getCourseTotal, getStudyAbroadContent, getSubjects, text } from "@/lib/api";
 import { continentSlug, groupByContinent, popularCountries } from "@/lib/continents";
 

@@ -1,4 +1,4 @@
-import InternationalCountryView, { internationalCountryMetadata } from "@/components/InternationalCountryView";
+import InternationalCountryView, { internationalCountryMetadata } from "@/components/international/InternationalCountryView";
 
 type Props = { params: Promise<{ slug: string; country: string }> };
 

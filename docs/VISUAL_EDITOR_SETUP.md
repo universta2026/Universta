@@ -31,7 +31,7 @@ Restart uvicorn after pulling (or run it with `--reload`) so `/api/pages` return
 |---|---|
 | `frontend/package.json` | new dependency `@directus/visual-editing` (^2.1.0) |
 | `frontend/lib/visual-editing.ts` (new) | helpers `editAttr`, `pageEdit`, `itemEdit` that build the `data-directus` attribute |
-| `frontend/components/VisualEditingInit.tsx` (new) | client component: calls `apply()` only when the site runs inside an iframe, removes overlays on navigation |
+| `frontend/components/layout/VisualEditingInit.tsx` (new) | client component: calls `apply()` only when the site runs inside an iframe, removes overlays on navigation |
 | `frontend/app/layout.tsx` | mounts `<VisualEditingInit />` |
 | `frontend/lib/api.ts` | `getPageContent` keeps the row ids under the reserved section `__ids` as `{"section.key": id}` so the existing `text()` calls are unchanged |
 | `frontend/.env.local` (not committed) | `NEXT_PUBLIC_DIRECTUS_URL=http://localhost:8055` |
@@ -50,7 +50,7 @@ field names. No content or secrets.
 
 ### What is clickable automatically (preview mode, step 5)
 In preview mode (the Visual Editor opens `/api/draft`) `lib/api.ts` appends an invisible marker (`lib/stega.ts`, 74 zero-width
-characters at the END of the string) to every editable text it receives from FastAPI, and `components/VisualEditingInit.tsx`
+characters at the END of the string) to every editable text it receives from FastAPI, and `components/layout/VisualEditingInit.tsx`
 turns each marker into `data-directus` on the element that shows the text. So without any change in a page component these
 are clickable:
 

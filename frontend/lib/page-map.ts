@@ -1,4 +1,4 @@
-// The "page map" button (components/PageMap.tsx): every page template of the website with a working example link.
+// The "page map" button (components/layout/PageMap.tsx): every page template of the website with a working example link.
 // Change SAMPLE to try other data. Add a line here when a new page template is added under app/.
 export const SAMPLE = {
   country: "australia",

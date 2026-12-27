@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { BookOpen, GraduationCap, Landmark, Layers } from "lucide-react";
-import SubjectsExplorer from "@/components/SubjectsExplorer";
-import { BandSection } from "@/components/CountryBlocks";
-import { DetailHero, LeadBand, Ph, withHighlight } from "@/components/ui";
-import { WorldTile } from "@/components/PlaceTile";
-import { LEVEL_GUIDE } from "@/components/site-config";
+import SubjectsExplorer from "@/components/subjects/SubjectsExplorer";
+import { BandSection } from "@/components/shared/CountryBlocks";
+import { DetailHero, LeadBand, Ph, withHighlight } from "@/components/shared/ui";
+import { WorldTile } from "@/components/shared/PlaceTile";
+import { LEVEL_GUIDE } from "@/components/shared/site-config";
 import { getPageContent, getSubjects, getUniversityFilters, text } from "@/lib/api";
 
 // Server component: runs on the Next.js server, calls FastAPI, sends ready HTML to the browser.

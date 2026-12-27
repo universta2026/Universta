@@ -1,4 +1,4 @@
-// International students per destination, from official statistics. Shown on the country cards (components/ContinentCards.tsx).
+// International students per destination, from official statistics. Shown on the country cards (components/shared/ContinentCards.tsx).
 // Only add a country with a published source. `growth` = % change on the year before; leave it out when numbers did not grow.
 // Definitions differ per country (e.g. the US count includes graduates on OPT), so do not rank countries by these.
 // Update once a year. Last checked: 2026-12-24.

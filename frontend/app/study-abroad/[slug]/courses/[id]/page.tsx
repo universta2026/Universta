@@ -1,4 +1,4 @@
-import CourseView, { courseMetadata } from "@/components/CourseView";
+import CourseView, { courseMetadata } from "@/components/courses/CourseView";
 
 type Props = { params: Promise<{ slug: string; id: string }> };
 

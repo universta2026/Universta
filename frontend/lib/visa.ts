@@ -1,6 +1,6 @@
 // Data of the visa pages: /visa, /visa/<country>, /visa/<country>/<home>.
 // THIS FILE IS THE CONTRACT: every field is one box on the page. A field that is missing shows a [PLACEHOLDER] in its box
-// (components/VisaView.tsx), so a country can be filled one field at a time. The same list, with examples, is in
+// (components/visa/VisaView.tsx), so a country can be filled one field at a time. The same list, with examples, is in
 // docs/visa-data-needed.md. The data comes from the backend (tables visa_guides / visa_pairs, API /api/visa/...): getVisaGuide and
 // getVisaPair are in lib/api.ts and re-exported here, so the pages keep importing them from this file.
 export { getVisaGuide, getVisaPair, getVisaHub } from "@/lib/api";

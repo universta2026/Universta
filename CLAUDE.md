@@ -24,7 +24,7 @@ Study-abroad website. It is one design system, not a set of separate pages.
 
 ## Do
 
-- Reuse shared components before writing markup: `components/ui.tsx` (`Band`, `DataTable`, `Faq`, `Note`, `NotAvailable`, `StatCards`), `SectionBands`, `CoursePanels` (`FactGrid`, `Panel`), `Flag`, `VisaSummary`. Extend one if it lacks something.
+- Reuse shared components before writing markup: `components/shared/ui.tsx` (`Band`, `DataTable`, `Faq`, `Note`, `NotAvailable`, `StatCards`), `SectionBands`, `CoursePanels` (`FactGrid`, `Panel`), `Flag`, `VisaSummary`. Extend one if it lacks something.
 - Use the styles in `app/universta.css`.
 - Keep code minimal and limited to the task.
 - Load the changed page and check it before calling it done, at desktop and phone width for UI work. Say what you did not verify.

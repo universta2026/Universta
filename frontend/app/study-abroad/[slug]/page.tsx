@@ -1,4 +1,4 @@
-import StudyAbroadView, { studyAbroadMetadata } from "@/components/StudyAbroadView";
+import StudyAbroadView, { studyAbroadMetadata } from "@/components/study-abroad/StudyAbroadView";
 
 type Props = { params: Promise<{ slug: string }> };
 

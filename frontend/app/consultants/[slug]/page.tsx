@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import ConsultantView from "@/components/ConsultantView";
+import ConsultantView from "@/components/consultants/ConsultantView";
 import { getConsultant } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string }> };

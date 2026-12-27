@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ExamView from "@/components/ExamView";
+import ExamView from "@/components/exams/ExamView";
 import { getExam } from "@/lib/exams";
 
 type Props = { params: Promise<{ slug: string }> };

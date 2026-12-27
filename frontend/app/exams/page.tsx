@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ExamsView from "@/components/ExamsView";
+import ExamsView from "@/components/exams/ExamsView";
 
 // /exams : exams for studying abroad. noindex until the backend serves the list.
 export const metadata: Metadata = {

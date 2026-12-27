@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import LevelPageView from "@/components/LevelPageView";
-import SpecializationView from "@/components/SpecializationView";
+import LevelPageView from "@/components/subjects/LevelPageView";
+import SpecializationView from "@/components/subjects/SpecializationView";
 import { getLevelSections, getSpecializationSections, getSubject, getSubjects } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import { getScopedPlace, subjectHref } from "@/lib/place";
