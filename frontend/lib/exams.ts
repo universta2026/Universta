@@ -5,7 +5,6 @@
 import { EXAM_DETAILS, type ExamDetails } from "./exam-details";
 import { EXAM_PLACES } from "./exam-places";
 
-export type ExamGoal = "bachelors" | "masters" | "mba" | "health" | "law";
 export type ExamCategory = "undergraduate" | "postgraduate" | "english" | "language" | "health" | "law";
 
 type Row = {
@@ -13,7 +12,6 @@ type Row = {
   name: string;
   use: string; // "Mainly used for"
   category: ExamCategory;
-  goals: ExamGoal[];
   countries: string[]; // named in the PDF
   more?: boolean; // also used in places the PDF does not name
   match?: RegExp; // how the country sheet names it
@@ -24,23 +22,14 @@ export type Exam = Omit<Row, "match" | "countries"> & { places: string[]; durati
 
 export const EXAMS_UPDATED = "December 2026";
 
-export const EXAM_GOALS: { value: ExamGoal; label: string; typical: string }[] = [
-  { value: "bachelors", label: "Bachelor's", typical: "English test, plus the SAT or ACT for some universities" },
-  { value: "masters", label: "Master's or PhD", typical: "English test, plus the GRE if the program asks for it" },
-  { value: "mba", label: "MBA", typical: "English test, plus the GMAT or GRE" },
-  { value: "health", label: "Medicine and health", typical: "English test, plus the subject exam for that country" },
-  { value: "law", label: "Law", typical: "English test, plus the subject exam for that country" },
-];
-
 const US = "United States", UK = "United Kingdom", CA = "Canada", AU = "Australia", NZ = "New Zealand", IE = "Ireland";
 const EUROPE = [UK, IE, "Germany", "France", "Italy", "Spain", "Portugal"]; // the PDF only says "Europe"
-const ANY: ExamGoal[] = EXAM_GOALS.map((g) => g.value);
 
-const rows = (category: ExamCategory, goals: ExamGoal[], list: (Omit<Row, "category" | "goals"> & Partial<Row>)[]): Row[] => list.map((e) => ({ category, goals, ...e }));
+const rows = (category: ExamCategory, list: Omit<Row, "category">[]): Row[] => list.map((e) => ({ category, ...e }));
 const tests = (language: string, list: [slug: string, name: string][]) => list.map(([slug, name]) => ({ slug, name, language, use: `Proof of ${language} for courses taught in ${language}`, countries: [] }));
 
 const ROWS: Row[] = [
-  ...rows("undergraduate", ["bachelors"], [
+  ...rows("undergraduate", [
     { slug: "sat", name: "SAT", use: "USA, plus some universities elsewhere", countries: [US], more: true, match: /\bSAT\b/ },
     { slug: "act", name: "ACT", use: "USA (alternative to the SAT)", countries: [US], match: /\bACT\b/ },
     { slug: "ap", name: "AP", use: "USA and Canada; college credit or a stronger application", countries: [US, CA] },
@@ -54,13 +43,13 @@ const ROWS: Row[] = [
     { slug: "pce-unedasiss", name: "PCE (UNEDasiss)", use: "Spain", countries: ["Spain"] },
     { slug: "csca", name: "CSCA", use: "China (new; check whether your university needs it)", countries: ["China"] },
   ]),
-  ...rows("postgraduate", ["masters"], [
-    { slug: "gre", name: "GRE General", use: "Master's and PhD, and many MBA programs", countries: [], more: true, goals: ["masters", "mba"], match: /\bGRE\b/ },
+  ...rows("postgraduate", [
+    { slug: "gre", name: "GRE General", use: "Master's and PhD, and many MBA programs", countries: [], more: true, match: /\bGRE\b/ },
     { slug: "gre-subject", name: "GRE Subject", use: "Maths, physics and psychology", countries: [], more: true },
-    { slug: "gmat", name: "GMAT", use: "MBA and business master's", countries: [], more: true, goals: ["masters", "mba"], match: /\bGMAT\b/ },
-    { slug: "executive-assessment", name: "Executive Assessment (EA)", use: "Executive MBA", countries: [], more: true, goals: ["mba"] },
+    { slug: "gmat", name: "GMAT", use: "MBA and business master's", countries: [], more: true, match: /\bGMAT\b/ },
+    { slug: "executive-assessment", name: "Executive Assessment (EA)", use: "Executive MBA", countries: [], more: true },
   ]),
-  ...rows("english", ANY, [
+  ...rows("english", [
     { slug: "ielts", name: "IELTS Academic", use: "Accepted almost everywhere", countries: [], more: true, match: /\bEnglish\b/ },
     { slug: "ielts-ukvi", name: "IELTS for UKVI", use: "UK visas that need a Secure English Language Test", countries: [UK] },
     { slug: "toefl", name: "TOEFL iBT", use: "USA, Canada, Europe, Australia and others", countries: [US, CA, AU, ...EUROPE], more: true },
@@ -70,12 +59,12 @@ const ROWS: Row[] = [
     { slug: "c2-proficiency", name: "Cambridge C2 Proficiency", use: "UK, Europe, Australia", countries: [AU, ...EUROPE] },
     { slug: "languagecert", name: "LanguageCert", use: "UK and some other countries", countries: [UK], more: true },
     { slug: "cael", name: "CAEL", use: "Canada", countries: [CA] },
-    { slug: "oet", name: "OET", use: "Healthcare courses and registration", countries: [], more: true, goals: ["health"] },
+    { slug: "oet", name: "OET", use: "Healthcare courses and registration", countries: [], more: true },
     { slug: "oxford-ellt", name: "Oxford ELLT", use: "Selected universities, mostly in the UK", countries: [UK] },
     { slug: "password", name: "Password", use: "Selected universities, mostly in the UK", countries: [UK] },
     { slug: "kaplan-kite", name: "Kaplan (KITE)", use: "Selected universities, mostly in the UK", countries: [UK] },
   ]),
-  ...rows("language", ANY, [
+  ...rows("language", [
     ...tests("German", [["testdaf", "TestDaF"], ["dsh", "DSH"], ["goethe-zertifikat", "Goethe-Zertifikat"], ["telc", "telc"], ["osd", "ÖSD"]]),
     ...tests("French", [["delf", "DELF"], ["dalf", "DALF"], ["tcf", "TCF"], ["tef", "TEF"]]),
     ...tests("Spanish", [["dele", "DELE"], ["siele", "SIELE"]]),
@@ -86,7 +75,7 @@ const ROWS: Row[] = [
     ...tests("Russian", [["torfl", "TORFL"]]),
     ...tests("Portuguese", [["caple", "CAPLE"], ["celpe-bras", "CELPE-Bras"]]),
   ]),
-  ...rows("health", ["health"], [
+  ...rows("health", [
     { slug: "mcat", name: "MCAT", use: "Medicine in the USA and Canada", countries: [US, CA], match: /\bMCAT\b/ },
     { slug: "ucat", name: "UCAT", use: "Medicine and dentistry in the UK, Australia and New Zealand", countries: [UK, AU, NZ] },
     { slug: "gamsat", name: "GAMSAT", use: "Graduate-entry medicine in Australia, the UK and Ireland", countries: [AU, UK, IE] },
@@ -94,7 +83,7 @@ const ROWS: Row[] = [
     { slug: "dat", name: "DAT", use: "Dentistry in the USA (Canada has its own version)", countries: [US] },
     { slug: "oat", name: "OAT", use: "Optometry in the USA and Canada", countries: [US, CA] },
   ]),
-  ...rows("law", ["law"], [
+  ...rows("law", [
     { slug: "lsat", name: "LSAT", use: "USA and Canada", countries: [US, CA] },
     { slug: "lnat", name: "LNAT", use: "Selected UK universities", countries: [UK] },
   ]),

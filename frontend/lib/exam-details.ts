@@ -104,13 +104,13 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   "pce-unedasiss": {
     full: "Pruebas de Competencias Específicas", by: "UNED",
     about: "Subject exams for students with a foreign school qualification who apply to Spanish universities. You choose subjects that fit your degree.",
-    usd: "About US$40 to 150", feeNote: "Reported as €35 for one subject, up to €140 for six. UNEDasiss charges a separate fee to accredit your school qualification, and exam centres outside Spain can add their own.", sources: ["https://unedasiss.uned.es/", "https://practicapce.com/en/unedasiss/"],
+    validity: "3 academic years", duration: "90 min for maths", usd: "About US$40 to 150", feeNote: "Reported as €35 for one subject, up to €140 for six. UNEDasiss charges a separate fee to accredit your school qualification, and exam centres outside Spain can add their own.", sources: ["https://unedasiss.uned.es/", "https://practicapce.com/en/unedasiss/"],
   },
   csca: {
     full: "China Scholastic Competency Assessment",
-    about: "A new exam for international applicants to bachelor's degrees in China. Your university says which subjects you need.",
+    about: "A new exam for international applicants to bachelor's degrees in China. Your university says which subjects you need: Chinese, maths, physics or chemistry.",
     parts: [["Mathematics", "Multiple choice, in Chinese or English", "48 questions, 60 minutes"], ["Other subjects", "Professional Chinese, physics and chemistry, as your course asks", "Depends on the subject"]],
-    duration: "60 min for maths", usd: "About US$65 for one subject", fee: "RMB 450 for one subject", feeNote: "RMB 700 for two or more subjects.", score: "0 to 100 for maths",
+    duration: "60 to 90 min per subject", validity: "2 years", by: "China Scholarship Council", usd: "About US$65 for one subject", fee: "RMB 450 for one subject", feeNote: "RMB 700 for two or more subjects.", score: "0 to 100 for maths",
     note: "These details come from Shanghai government and Chinese university pages, because the official site could not be read. Confirm them on csca.cn.",
     sources: ["https://www.csca.cn/", "https://english.shanghai.gov.cn/en-FAQs-StudyinShanghai/20251218/134bb78943f640519e2185ff83051f5d.html"],
   },
@@ -155,7 +155,7 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
     about: "The same test as IELTS, with the same content and scoring, taken at a centre approved by the UK Home Office with extra security. Check whether your visa needs this version before you book.",
     parts: [["Listening", "Two conversations and two monologues", "40 questions, about 30 minutes"], ["Reading", "Academic texts", "40 questions, 60 minutes"], ["Writing", "Academic writing", "60 minutes"], ["Speaking", "A spoken interview", "11 to 14 minutes"]],
     duration: "2 h 45 min", mode: "At an approved test centre", score: "Bands 0 to 9",
-    usd: "About US$255 to 295", feeNote: "Based on prices at a few test centres. It usually costs more than the standard IELTS.", sources: ["https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-types/ielts-ukvi-selt", "https://ielts.org/test-centres/british-council-international-house-quito-ih-quito"],
+    validity: "2 years", usd: "About US$255 to 295", feeNote: "Based on prices at a few test centres. It usually costs more than the standard IELTS.", sources: ["https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-types/ielts-ukvi-selt", "https://ielts.org/test-centres/british-council-international-house-quito-ih-quito"],
   },
   toefl: {
     full: "Test of English as a Foreign Language, internet-based test", by: "ETS",
@@ -178,12 +178,12 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   "c1-advanced": {
     by: "Cambridge English", about: "A certificate of advanced English at level C1.",
     parts: [["Reading and Use of English", "Texts, grammar and vocabulary", "56 questions, 1 h 30 min"], ["Writing", "Two texts", "1 h 30 min"], ["Listening", "Understanding spoken English", "30 questions, about 40 minutes"], ["Speaking", "With one or two other candidates", "15 minutes per pair"]],
-    duration: "About 4 hours", mode: "Digital or on paper", score: "180 to 199 on the Cambridge English Scale is level C1", usd: "About US$205 to 280", feeNote: "Your exam centre sets the price. Centres we checked in Greece, Cyprus, Spain and the UK charge €190 to €238, or £220.", sources: ["https://www.cambridgeenglish.org/exams-and-tests/advanced/exam-format/", "https://www.ihlondon.com/new-price-list/exams/", "https://exams-catalunya.com/en/how-to-register/registration-fees-for-exams-and-tests/"],
+    duration: "About 4 hours", mode: "Digital or on paper", score: "180 to 199 on the Cambridge English Scale is level C1", validity: "No end date; some universities want a recent one", usd: "About US$205 to 280", feeNote: "Your exam centre sets the price. Centres we checked in Greece, Cyprus, Spain and the UK charge €190 to €238, or £220.", sources: ["https://www.cambridgeenglish.org/exams-and-tests/advanced/exam-format/", "https://www.ihlondon.com/new-price-list/exams/", "https://exams-catalunya.com/en/how-to-register/registration-fees-for-exams-and-tests/"],
   },
   "c2-proficiency": {
     by: "Cambridge English", about: "Cambridge's highest certificate, at level C2.",
     parts: [["Reading and Use of English", "Texts, grammar and vocabulary", "53 questions, 1 h 30 min"], ["Writing", "Two texts", "1 h 30 min"], ["Listening", "Understanding spoken English", "30 questions, about 40 minutes"], ["Speaking", "With one or two other candidates", "16 minutes per pair"]],
-    duration: "About 4 hours", mode: "Digital or on paper", usd: "About US$225 to 290", feeNote: "Your exam centre sets the price. Centres we checked in Greece, Cyprus, Spain and the UK charge €210 to €248, or £226.", sources: ["https://www.cambridgeenglish.org/exams-and-tests/proficiency/exam-format/", "https://www.ihlondon.com/new-price-list/exams/", "https://exams-catalunya.com/en/how-to-register/registration-fees-for-exams-and-tests/"],
+    duration: "About 4 hours", mode: "Digital or on paper", validity: "No end date; some universities want a recent one", usd: "About US$225 to 290", feeNote: "Your exam centre sets the price. Centres we checked in Greece, Cyprus, Spain and the UK charge €210 to €248, or £226.", sources: ["https://www.cambridgeenglish.org/exams-and-tests/proficiency/exam-format/", "https://www.ihlondon.com/new-price-list/exams/", "https://exams-catalunya.com/en/how-to-register/registration-fees-for-exams-and-tests/"],
   },
   languagecert: {
     full: "LanguageCert Academic", by: "LanguageCert", about: "Tests academic English from level B1 to C2.",
@@ -211,7 +211,7 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   "kaplan-kite": {
     full: "Kaplan International Tools for English", by: "Kaplan", about: "An online test that adapts to your level. Speaking and writing are marked by a person.",
     parts: [["Listening, Reading and Grammar", "Each part ends when the test knows your level", "No fixed time"], ["Writing", "Written tasks", ""], ["Speaking", "Recorded answers", ""]],
-    mode: "Online", usd: "About US$150", feeNote: "Based on a reported price of £118. Check it with Kaplan or your university.", sources: ["https://www.kaplaninternational.com/", "https://www.findaphd.com/advice/blog/11770/what-you-need-to-know-about-kaplan-test-of-english"],
+    mode: "Online", validity: "2 years", usd: "About US$150", feeNote: "Based on a reported price of £118. Check it with Kaplan or your university.", sources: ["https://www.kaplaninternational.com/", "https://www.findaphd.com/advice/blog/11770/what-you-need-to-know-about-kaplan-test-of-english"],
   },
   // ---- other languages
   testdaf: {
@@ -222,27 +222,27 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
     full: "Deutsche Sprachprüfung für den Hochschulzugang", by: "German universities", about: "A German test run by universities themselves. The written part comes first; if you pass it, you take the oral part. Times and fees depend on the university.",
     parts: [["Reading and academic language", "Understanding a text and its grammar", "Depends on the university"], ["Listening", "Understanding a talk", "Depends on the university"], ["Writing", "Writing a text", "Depends on the university"], ["Oral exam", "A short talk and a conversation", "Up to 20 minutes"]],
     score: "DSH-1 (57%), DSH-2 (67%) or DSH-3 (82%)", note: "These details come from German university pages. Check the page of the university where you will take it.",
-    usd: "About US$85 to 215", feeNote: "Each university sets its own fee, usually €80 to €200.", sources: ["https://www.uni-due.de/dsh-info/pruefungsverlaufdsh.php", "https://www.uni-regensburg.de/zentrum-sprache-kommunikation/angebote/sprachpruefungen/dsh"],
+    duration: "About 4 h written, plus the oral part", usd: "About US$85 to 215", feeNote: "Each university sets its own fee, usually €80 to €200.", sources: ["https://www.uni-due.de/dsh-info/pruefungsverlaufdsh.php", "https://www.uni-regensburg.de/zentrum-sprache-kommunikation/angebote/sprachpruefungen/dsh"],
   },
   "goethe-zertifikat": {
     by: "Goethe-Institut", about: "German certificates, one for each level. You can take the four modules together or one by one.", level: "level C1",
-    parts: FOUR("65 minutes", "About 40 minutes", "75 minutes", "About 20 minutes per pair"), duration: "About 3 h 20 min (C1)", usd: "About US$375 for C1", feeNote: "€349 for level C1 in Germany, or €114 for one module. Lower levels and other countries have other prices.", sources: ["https://www.goethe.de/en/spr/prf.html", "https://www.goethe.de/ins/be/en/spr/prf/gzc1/w24.html", "https://www.goethe.de/ins/de/en/m/prf/pre.html"],
+    parts: FOUR("65 minutes", "About 40 minutes", "75 minutes", "About 20 minutes per pair"), duration: "About 3 h 20 min (C1)", validity: "No end date; some universities want a recent one", usd: "About US$375 for C1", feeNote: "€349 for level C1 in Germany, or €114 for one module. Lower levels and other countries have other prices.", sources: ["https://www.goethe.de/en/spr/prf.html", "https://www.goethe.de/ins/be/en/spr/prf/gzc1/w24.html", "https://www.goethe.de/ins/de/en/m/prf/pre.html"],
   },
   telc: {
     by: "telc", about: "Language certificates. telc Deutsch C1 Hochschule is the version for university.", level: "telc Deutsch C1 Hochschule",
-    parts: FOUR("90 minutes, with language elements", "About 40 minutes", "70 minutes", "About 16 minutes per pair"), duration: "3 h 40 min written (C1)", usd: "About US$205 to 260", feeNote: "Your exam centre sets the price. Centres we checked in Germany charge €190 to €242 for telc Deutsch C1 Hochschule.", sources: ["https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-c1-university/", "https://www.uni-regensburg.de/zentrum-sprache-kommunikation/angebote/sprachpruefungen/telc-deutsch"],
+    parts: FOUR("90 minutes, with language elements", "About 40 minutes", "70 minutes", "About 16 minutes per pair"), duration: "3 h 40 min written (C1)", validity: "No end date; some universities want a recent one", usd: "About US$205 to 260", feeNote: "Your exam centre sets the price. Centres we checked in Germany charge €190 to €242 for telc Deutsch C1 Hochschule.", sources: ["https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-c1-university/", "https://www.uni-regensburg.de/zentrum-sprache-kommunikation/angebote/sprachpruefungen/telc-deutsch"],
   },
   osd: {
     full: "Österreichisches Sprachdiplom Deutsch", by: "ÖSD", about: "Austrian German certificates, one for each level. The written and oral parts can be taken separately.", level: "level C1",
-    parts: FOUR("90 minutes", "About 40 minutes", "90 minutes", "15 to 20 minutes"), duration: "About 4 hours (C1)", mode: "On paper or digital", usd: "About US$235 to 280", feeNote: "Your exam centre sets the price. Centres we checked in Austria charge €220 to €260 for level C1.", sources: ["https://osd.at/en/portfolio-item/osd-zertifikat-c1-zc1/", "https://sprachenzentrum.univie.ac.at/osd", "https://www.cib.or.at/oesd-c1-pruefung/zertifikat-c1/"],
+    parts: FOUR("90 minutes", "About 40 minutes", "90 minutes", "15 to 20 minutes"), duration: "About 4 hours (C1)", mode: "On paper or digital", validity: "No end date; some universities want a recent one", usd: "About US$235 to 280", feeNote: "Your exam centre sets the price. Centres we checked in Austria charge €220 to €260 for level C1.", sources: ["https://osd.at/en/portfolio-item/osd-zertifikat-c1-zc1/", "https://sprachenzentrum.univie.ac.at/osd", "https://www.cib.or.at/oesd-c1-pruefung/zertifikat-c1/"],
   },
   delf: {
     full: "Diplôme d'études en langue française", by: "France Éducation international", about: "French diplomas for levels A1 to B2, one exam per level.", level: "level B2",
-    parts: FOUR("1 hour", "30 minutes", "1 hour", "20 minutes"), duration: "2 h 30 min, plus speaking (B2)", score: "50 out of 100 to pass, with at least 5 out of 25 in each part", usd: "About US$190 for B2", feeNote: "The 2026 price at one centre in the USA (Seattle). Your exam centre sets the price, and lower levels cost less.", sources: ["https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2", "https://www.afseattle.org/exam-center/diplomas/"],
+    parts: FOUR("1 hour", "30 minutes", "1 hour", "20 minutes"), duration: "2 h 30 min, plus speaking (B2)", score: "50 out of 100 to pass, with at least 5 out of 25 in each part", validity: "No end date", usd: "About US$190 for B2", feeNote: "The 2026 price at one centre in the USA (Seattle). Your exam centre sets the price, and lower levels cost less.", sources: ["https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2", "https://www.afseattle.org/exam-center/diplomas/"],
   },
   dalf: {
     full: "Diplôme approfondi de langue française", by: "France Éducation international", about: "French diplomas for levels C1 and C2, one exam per level.", level: "level C1",
-    parts: FOUR("50 minutes", "40 minutes", "2 h 30 min", "30 minutes"), duration: "4 hours, plus speaking (C1)", score: "50 out of 100 to pass, with at least 5 out of 25 in each part", usd: "About US$245 for C1", feeNote: "The 2026 price at one centre in the USA (Seattle). Your exam centre sets the price.", sources: ["https://www.france-education-international.fr/en/article/dalf-c1", "https://www.afseattle.org/exam-center/diplomas/"],
+    parts: FOUR("50 minutes", "40 minutes", "2 h 30 min", "30 minutes"), duration: "4 hours, plus speaking (C1)", score: "50 out of 100 to pass, with at least 5 out of 25 in each part", validity: "No end date", usd: "About US$245 for C1", feeNote: "The 2026 price at one centre in the USA (Seattle). Your exam centre sets the price.", sources: ["https://www.france-education-international.fr/en/article/dalf-c1", "https://www.afseattle.org/exam-center/diplomas/"],
   },
   tcf: {
     full: "Test de connaissance du français", by: "France Éducation international", about: "One test that shows your level of French. Speaking and writing are optional.",
@@ -252,11 +252,11 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   tef: {
     full: "Test d'évaluation de français", by: "CCI Paris Ile-de-France", about: "Shows your level of French. You take one to five parts, depending on why you need it.",
     parts: [["Reading", "Understanding written French", ""], ["Listening", "Understanding spoken French", ""], ["Vocabulary and syntax", "Words and grammar", ""], ["Written expression", "Writing", ""], ["Oral expression", "Speaking", ""]],
-    validity: "2 years", usd: "About US$270 to 350", feeNote: "For the full exam at centres in Canada and the USA. Your exam centre sets the price, and taking fewer parts costs less.", sources: ["https://www.lefrancaisdesaffaires.fr/en/tests-diplomas/test-for-evaluating-french-tef/", "https://www.afcalgary.ca/examinations/tef-and-tef-canada", "https://frenchlibrary.org/?p=3737"],
+    validity: "2 years", usd: "About US$270 to 450", feeNote: "For the full exam at centres in Canada and the USA. Your exam centre sets the price, and taking fewer parts costs less.", sources: ["https://www.lefrancaisdesaffaires.fr/en/tests-diplomas/test-for-evaluating-french-tef/", "https://www.afcalgary.ca/examinations/tef-and-tef-canada", "https://frenchlibrary.org/?p=3737"],
   },
   dele: {
     full: "Diplomas de Español como Lengua Extranjera", by: "Instituto Cervantes", about: "Spanish diplomas for levels A1 to C2, one exam per level.", level: "level B2",
-    parts: FOUR("36 items, 70 minutes", "30 items, 40 minutes", "2 tasks, 80 minutes", "3 tasks, 20 minutes"), duration: "3 h 30 min (B2)", when: "Several dates a year", usd: "About US$220 for B2", feeNote: "€204 for level B2 in Spain. The price depends on the level and country.", sources: ["https://examenes.cervantes.es/en/dele/what", "https://londres.cervantes.es/en/courses_spanish/students_spanish/dele_diplomas_info/exam_format.htm", "https://uc3m.es/languages/official-certificates-spanish-language/diploma-espanol-lengua-extranjera-dele"],
+    parts: FOUR("36 items, 70 minutes", "30 items, 40 minutes", "2 tasks, 80 minutes", "3 tasks, 20 minutes"), duration: "3 h 30 min (B2)", when: "Several dates a year", validity: "No end date", usd: "About US$220 for B2", feeNote: "€204 for level B2 in Spain. The price depends on the level and country.", sources: ["https://examenes.cervantes.es/en/dele/what", "https://londres.cervantes.es/en/courses_spanish/students_spanish/dele_diplomas_info/exam_format.htm", "https://uc3m.es/languages/official-certificates-spanish-language/diploma-espanol-lengua-extranjera-dele"],
   },
   siele: {
     full: "Servicio Internacional de Evaluación de la Lengua Española", about: "One online exam that covers all levels of Spanish. You can take all four tests (SIELE Global) or some of them.", level: "SIELE Global",
@@ -265,7 +265,7 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   cils: {
     full: "Certificazione di Italiano come Lingua Straniera", by: "University for Foreigners of Siena", about: "Italian certificates, one exam per level. B2 is often the level for university.", level: "level B2",
     parts: [["Listening", "Understanding spoken Italian", "About 30 minutes"], ["Reading", "Three tasks", "50 minutes"], ["Writing and language structures", "Written tasks and grammar", ""], ["Speaking", "A dialogue and a monologue", "10 to 15 minutes"]],
-    when: "Usually June and December", usd: "About US$110 for B2", feeNote: "€105 at one centre in Italy (Ca' Foscari, Venice). Your exam centre sets the price.", sources: ["https://cils.unistrasi.it/", "https://www.unive.it/web/en/15359/international-certification-cils"],
+    when: "Usually June and December", validity: "No end date; some universities want a recent one", duration: "About 3 h 30 min, plus speaking (B2)", usd: "About US$110 for B2", feeNote: "€105 at one centre in Italy (Ca' Foscari, Venice). Your exam centre sets the price.", sources: ["https://cils.unistrasi.it/", "https://www.unive.it/web/en/15359/international-certification-cils"],
   },
   celi: {
     full: "Certificazione della Lingua Italiana", by: "University for Foreigners of Perugia", about: "Italian certificates, one exam per level. CELI 3 is level B2.", level: "CELI 3 (B2)",
@@ -277,24 +277,24 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   jlpt: {
     full: "Japanese-Language Proficiency Test", about: "Five levels, from N5 (easiest) to N1. There is no speaking or writing part.", level: "levels N1 and N2",
     parts: [["Vocabulary, grammar and reading", "Language knowledge and reading", "N1: 110 minutes. N2: 105 minutes"], ["Listening", "Understanding spoken Japanese", "N1: 55 minutes. N2: 50 minutes"]],
-    duration: "About 2 h 45 min (N1)", score: "0 to 180. Pass mark: 100 for N1, 90 for N2, with a minimum in each part", usd: "About US$45 to 135", feeNote: "US$135 for N1 to N3 in the USA and JPY 7,500 in Japan (December 2025). Each country sets its own price.", sources: ["https://www.jlpt.jp/e/", "https://www.jlpt.jp/e/guideline/results.html", "https://aatj.org/jlpt-us", "https://www.lingobright.com/statistics/jlpt-fees-compared-across-countries/"],
+    duration: "About 2 h 45 min (N1)", score: "0 to 180. Pass mark: 100 for N1, 90 for N2, with a minimum in each part", validity: "No end date; some universities want a recent one", by: "Japan Foundation and JEES", usd: "About US$45 to 135", feeNote: "US$135 for N1 to N3 in the USA and JPY 7,500 in Japan (December 2025). Each country sets its own price.", sources: ["https://www.jlpt.jp/e/", "https://www.jlpt.jp/e/guideline/results.html", "https://aatj.org/jlpt-us", "https://www.lingobright.com/statistics/jlpt-fees-compared-across-countries/"],
   },
   topik: {
     full: "Test of Proficiency in Korean", by: "NIIED", about: "TOPIK I is for beginners. TOPIK II, for higher levels, is the one universities usually look at.", level: "TOPIK II on a computer (IBT)",
     parts: [["Listening", "Understanding spoken Korean", "35 minutes"], ["Reading", "Understanding written Korean", "40 minutes"], ["Writing", "Written answers", "50 minutes"]],
     duration: "2 h 5 min (TOPIK II, computer)", mode: "On paper or on a computer", note: "The times are from the Hong Kong exam authority's guide to the computer test. The paper test is longer.",
-    usd: "About US$40 to 110", feeNote: "For TOPIK II: KRW 55,000 on paper or KRW 95,000 on a computer in Korea, and HK$850 on a computer in Hong Kong. Each country sets its own price.", sources: ["https://www.topik.go.kr/", "https://www.hkeaa.edu.hk/en/IPE/TOPIK/TOPIK.html", "https://seoulstart.com/guides/topik-registration-guide"],
+    validity: "2 years", usd: "About US$40 to 110", feeNote: "For TOPIK II: KRW 55,000 on paper or KRW 95,000 on a computer in Korea, and HK$850 on a computer in Hong Kong. Each country sets its own price.", sources: ["https://www.topik.go.kr/", "https://www.hkeaa.edu.hk/en/IPE/TOPIK/TOPIK.html", "https://seoulstart.com/guides/topik-registration-guide"],
   },
   hsk: {
-    full: "Hanyu Shuiping Kaoshi", by: "Chinese Testing International", about: "China's Chinese test. It is moving from six levels to a new nine-level version (HSK 3.0), so check which version your university wants.",
-    validity: "2 years", usd: "About US$50 to 95", feeNote: "For levels 4 and 5 at centres in the UK and Hong Kong. The speaking test can cost extra.", sources: ["https://www.chinesetest.cn/HSK", "https://english.beijing.gov.cn/studyinginbeijing/news/202512/t20251222_4355931.html", "https://confucius.leeds.ac.uk/what-we-offer/exams/hsk/", "https://www.yccla.cuhk.edu.hk/hsk"],
+    full: "Hanyu Shuiping Kaoshi", by: "Chinese Testing International", about: "China's Chinese test. A new version with nine levels, HSK 3.0, began in December 2026, so check which version your university wants.",
+    validity: "2 years", duration: "About 80 to 105 min, plus speaking (levels 4 and 5)", usd: "About US$50 to 90, plus speaking", feeNote: "For levels 4 and 5 at centres in the UK and Hong Kong. The speaking test can cost extra.", sources: ["https://www.chinesetest.cn/HSK", "https://english.beijing.gov.cn/studyinginbeijing/news/202512/t20251222_4355931.html", "https://confucius.leeds.ac.uk/what-we-offer/exams/hsk/", "https://www.yccla.cuhk.edu.hk/hsk"],
   },
   torfl: {
     full: "Test of Russian as a Foreign Language (TRKI)", about: "Russian certificates, one exam per level, each with five parts.",
     parts: [["Vocabulary and grammar", "Words and grammar", ""], ["Reading", "Understanding written Russian", ""], ["Listening", "Understanding spoken Russian", ""], ["Writing", "Writing in Russian", ""], ["Speaking", "Speaking in Russian", ""]],
-    score: "66% in each part to pass", note: "These details come from a university test centre. Times and fees depend on the level and centre.", usd: "About US$85 to 130", feeNote: "CAD 120 to 185, by level, at one centre in Canada. Each centre sets its own price.", sources: ["https://hcmc.uvic.ca/torfl/whatIsTested.php", "https://hcmc.uvic.ca/torfl/howMuch.php"],
+    score: "66% in each part to pass", note: "These details come from a university test centre. Times and fees depend on the level and centre.", duration: "3 h 50 min (B1), 4 h 40 min (B2)", usd: "About US$85 to 130", feeNote: "CAD 120 to 185, by level, at one centre in Canada. Each centre sets its own price.", sources: ["https://hcmc.uvic.ca/torfl/whatIsTested.php", "https://hcmc.uvic.ca/torfl/howMuch.php"],
   },
-  caple: { full: "Centro de Avaliação e Certificação de Português Língua Estrangeira", by: "University of Lisbon", about: "European Portuguese certificates, one exam per level. DIPLE is level B2.", usd: "About US$145 for B2", feeNote: "€135 for DIPLE (B2), €115 for B1 and €95 for A2 at a centre in Portugal.", sources: ["https://caple.letras.ulisboa.pt/", "https://esght.ualg.pt/en/caple-exams"] },
+  caple: { full: "Centro de Avaliação e Certificação de Português Língua Estrangeira", by: "University of Lisbon", about: "European Portuguese certificates, one exam per level. DIPLE is level B2.", validity: "No end date; some universities want a recent one", duration: "About 3 h 10 min, plus speaking (B2)", usd: "About US$145 for B2", feeNote: "€135 for DIPLE (B2), €115 for B1 and €95 for A2 at a centre in Portugal.", sources: ["https://caple.letras.ulisboa.pt/", "https://esght.ualg.pt/en/caple-exams"] },
   "celpe-bras": {
     by: "Inep", about: "Brazil's official Portuguese test. One exam covers all levels.",
     parts: [["Written part", "Four writing tasks, based on a video, an audio and two texts", "3 hours"], ["Oral part", "A face-to-face conversation", "20 minutes"]],
@@ -310,7 +310,7 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   ucat: {
     full: "University Clinical Aptitude Test", by: "UCAT Consortium", about: "Tests thinking skills and judgement, not science knowledge. There is no negative marking.",
     parts: [["Verbal Reasoning", "Reading and judging information", "44 questions, 22 minutes"], ["Decision Making", "Logic and decisions", "35 questions, 37 minutes"], ["Quantitative Reasoning", "Working with numbers", "36 questions, 26 minutes"], ["Situational Judgement", "Choosing the right behaviour", "69 questions, 26 minutes"]],
-    duration: "Just under 2 hours", mode: "On a computer", score: "900 to 2700, plus a Situational Judgement band 1 to 4", usd: "About US$150 outside the UK", feeNote: "2026 prices: £115 outside the UK and £70 in the UK. For Australia and New Zealand it is AU$335 there, or AU$405 overseas. The 2027 fees are expected around March 2027.", sources: ["https://www.ucat.ac.uk/about-ucat/test-format/", "https://www.ucat.ac.uk/faqs/", "https://ucat.edu.au/about-ucat/ucat-anz-test-cycle"],
+    duration: "Just under 2 hours", mode: "On a computer", score: "900 to 2700, plus a Situational Judgement band 1 to 4", validity: "That year's applications only", usd: "About US$145 outside the UK", feeNote: "2026 prices: £115 outside the UK and £70 in the UK. For Australia and New Zealand it is AU$335 there, or AU$405 overseas. The 2027 fees are expected around March 2027.", sources: ["https://www.ucat.ac.uk/about-ucat/test-format/", "https://www.ucat.ac.uk/faqs/", "https://ucat.edu.au/about-ucat/ucat-anz-test-cycle"],
   },
   gamsat: {
     full: "Graduate Medical School Admissions Test", by: "ACER", about: "For graduates applying to medicine and other health courses. You take it over two sittings.",
@@ -319,12 +319,12 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   },
   imat: {
     full: "International Medical Admissions Test", by: "Italian Ministry of Universities (MUR)", about: "One exam a year for medicine taught in English at Italian public universities. It covers reasoning, biology, chemistry, physics and maths.",
-    duration: "1 h 40 min", when: "Once a year", note: "We only confirmed the duration on preparation websites. The rules change each year, so read the ministry's decree on Universitaly.", usd: "About US$140", feeNote: "Based on the €130 fee reported for 2025. The exact fee appears on Universitaly when you register.", sources: ["https://www.universitaly.it/", "https://leapscholar.com/blog/imat-exam-fees/"],
+    duration: "1 h 40 min", when: "Once a year", note: "We only confirmed the duration on preparation websites. The rules change each year, so read the ministry's decree on Universitaly.", validity: "That year's applications only", usd: "About US$140", feeNote: "Based on the €130 fee reported for 2025. The exact fee appears on Universitaly when you register.", sources: ["https://www.universitaly.it/", "https://leapscholar.com/blog/imat-exam-fees/"],
   },
   dat: {
     full: "Dental Admission Test", by: "American Dental Association", about: "Accepted by all US dental schools and some in Canada.",
     parts: [["Survey of the Natural Sciences", "Biology and chemistry", "100 questions"], ["Perceptual Ability", "Shapes and space", "90 questions"], ["Reading Comprehension", "Understanding scientific texts", "50 questions"], ["Quantitative Reasoning", "Maths", "40 questions"]],
-    duration: "5 h 15 min in total", mode: "At a Prometric test centre", when: "All year", usd: "US$580 (2026)", feeNote: "The 2027 fee is in the 2027 candidate guide.", score: "200 to 600", sources: ["https://www.ada.org/education/testing/exams/dental-admission-test-dat"],
+    duration: "5 h 15 min in total", mode: "At a Prometric test centre", when: "All year", usd: "US$600 (2027, reported)", feeNote: "The 2027 fee is in the 2027 candidate guide.", score: "200 to 600", sources: ["https://www.ada.org/education/testing/exams/dental-admission-test-dat"],
   },
   oat: {
     full: "Optometry Admission Test", by: "American Dental Association", about: "For applicants to optometry schools in the USA and Canada.",
@@ -341,6 +341,6 @@ export const EXAM_DETAILS: Record<string, ExamDetails> = {
   lnat: {
     full: "National Admissions Test for Law", by: "LNAT Consortium", about: "Tests reading and argument, not knowledge of law. Universities also see your essay.",
     parts: [["Section A", "Multiple choice on 12 passages", "42 questions, 95 minutes"], ["Section B", "One essay from three topics; not scored", "40 minutes"]],
-    duration: "2 h 15 min", mode: "On a computer at a Pearson VUE centre", when: "From 1 September each year; universities set deadlines", usd: "About US$155 outside the UK and EU", fee: "£120 outside the UK and EU", feeNote: "£75 at UK and EU test centres. It depends on the test centre, not your nationality.", score: "Out of 42", sources: ["https://lnat.ac.uk/what-is-lnat/test-format/", "https://lnat.ac.uk/registration/paying-for-your-test/"],
+    duration: "2 h 15 min", mode: "On a computer at a Pearson VUE centre", when: "From 1 September each year; universities set deadlines", validity: "That year's applications only", usd: "About US$155 outside the UK and EU", fee: "£120 outside the UK and EU", feeNote: "£75 at UK and EU test centres. It depends on the test centre, not your nationality.", score: "Out of 42", sources: ["https://lnat.ac.uk/what-is-lnat/test-format/", "https://lnat.ac.uk/registration/paying-for-your-test/"],
   },
 };

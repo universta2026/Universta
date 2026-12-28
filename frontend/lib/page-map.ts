@@ -119,7 +119,7 @@ export const PAGE_MAP: MapGroup[] = [
     group: "Exams",
     pages: [
       { name: "Exams", path: "/exams" },
-      { name: "Exams + Level + Country", path: "/exams?goal=masters&country=germany" },
+      { name: "Exams + Country", path: "/exams?country=germany" },
       { name: "Exam", path: "/exams/ielts" },
     ],
   },

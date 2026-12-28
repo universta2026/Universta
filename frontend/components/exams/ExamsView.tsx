@@ -1,28 +1,21 @@
 import { Award, CalendarClock, FileCheck, Globe, Languages, MessageCircle, Plane } from "lucide-react";
 import { NumberedCards, Panel } from "@/components/shared/CoursePanels";
 import ExamCard from "@/components/exams/ExamCard";
-import ExamFinder, { GoalLink } from "@/components/exams/ExamFinder";
+import ExamFinder from "@/components/exams/ExamFinder";
 import SectionBands, { type BandItem } from "@/components/shared/SectionBands";
 import SubNav from "@/components/shared/SubNav";
-import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/shared/ui";
-import { getCountries, getSubjects } from "@/lib/api";
+import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/shared/ui";
+import { getSubjects } from "@/lib/api";
 import { EXAM_PLACES } from "@/lib/exam-places";
-import { EXAM_CATEGORIES, EXAM_GOALS, EXAM_NOTES, EXAMS_UPDATED, getExams, type ExamCategory } from "@/lib/exams";
-import { codeForName } from "@/lib/flags";
+import { EXAM_CATEGORIES, EXAM_NOTES, EXAMS_UPDATED, getExams, type ExamCategory } from "@/lib/exams";
 
 const NOTES: Partial<Record<ExamCategory, string[]>> = { english: [EXAM_NOTES.migration], health: [EXAM_NOTES.neet, EXAM_NOTES.licensing] };
 
 // /exams : overview, search, then one section of exam cards per category. A card opens /exams/<slug> (ExamView).
 export default async function ExamsView() {
-  const [subjects, countries] = await Promise.all([getSubjects().catch(() => []), getCountries()]);
-  const byName = new Map(countries.map((c) => [c.name, c]));
+  const subjects = await getSubjects().catch(() => []);
   const exams = getExams();
-  const places = [...EXAM_PLACES]
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map((p) => {
-      const c = byName.get(p.name);
-      return { ...p, code: c?.country_code ?? codeForName(p.name), href: c ? `/study-abroad/${c.slug}` : null };
-    });
+  const places = EXAM_PLACES.map((p) => p.name);
 
   const items: (BandItem & { tab: string })[] = [
     {
@@ -30,24 +23,19 @@ export default async function ExamsView() {
       tab: "Overview",
       title: "Exams for studying abroad",
       children: (
-        <>
-          <Panel>
-            <p>
-              Most students need one language test, and some courses also ask for an admission exam. Which ones depends on your level, your subject and the country. Your university has the final word, so check its page before you book.
-            </p>
-          </Panel>
-          <div className="mt-6">
-            <DataTable head={["What you want to study", "Typical exams"]} rows={EXAM_GOALS.map((g) => [<GoalLink key="g" goal={g.value} label={g.label} />, g.typical])} />
-          </div>
-        </>
+        <Panel>
+          <p>
+            Most students need one language test, and some courses also ask for an admission exam. Which ones depends on your level, your subject and the country. Your university has the final word, so check its page before you book.
+          </p>
+        </Panel>
       ),
     },
     {
       id: "search",
       tab: "Search",
       title: "Find the exams you need",
-      intro: "Search for an exam, or tell us what and where you want to study.",
-      children: <ExamFinder exams={exams} goals={EXAM_GOALS} places={places} notes={EXAM_NOTES} />,
+      intro: "Search by exam, country or language.",
+      children: <ExamFinder exams={exams} places={places} notes={EXAM_NOTES} />,
     },
     ...EXAM_CATEGORIES.map(({ id, tab, title, intro }) => ({
       id,
