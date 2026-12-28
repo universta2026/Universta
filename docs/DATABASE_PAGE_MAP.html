@@ -242,7 +242,7 @@ const PAGES = [
    ["Hero title, intro, search labels","page_content","page_key = subjects"],
    ["Subject cards (name, icon)","subjects","published, ordered by display_order"],
    ["Specialization chips on each card","specializations","joined by subject_id, published only"]]},
- {id:"subject", route:"/subjects/[slug]", comp:"components/SubjectView.tsx",
+ {id:"subject", route:"/subjects/[slug]", comp:"components/subjects/SubjectView.tsx",
   api:["GET /subjects/{slug}?country=","GET /pages/subject-detail","GET /universities?subject=","GET /countries/{from}/sections (only when ?from=country)"],
   tables:["subjects","specializations","subject_study_levels","study_levels","subject_sections","page_content","universities","university_subjects","country_sections","countries"],
   blocks:[
@@ -286,14 +286,14 @@ const PAGES = [
    ["Popular countries","countries","is_popular = true"],
    ["Countries grouped by continent","countries","grouped in the frontend (lib/continents.ts), no table"],
    ["Subject picker","subjects","published subjects"]]},
- {id:"sa-continent", route:"/study-abroad/[continent]  e.g. europe", comp:"components/StudyAbroadContinentView.tsx",
+ {id:"sa-continent", route:"/study-abroad/[continent]  e.g. europe", comp:"components/study-abroad/StudyAbroadContinentView.tsx",
   api:["GET /pages/study-abroad:{continent}","GET /countries","GET /subjects"],
   tables:["page_content","countries","subjects"],
   blocks:[
    ["Text (can override the default)","page_content","page_key = study-abroad:europe, merged over study-abroad"],
    ["Country cards of the continent","countries","filtered in the frontend by continent list"],
    ["Subjects","subjects","all published"]]},
- {id:"sa-country", route:"/study-abroad/[country]  e.g. germany", comp:"components/StudyAbroadCountryView.tsx",
+ {id:"sa-country", route:"/study-abroad/[country]  e.g. germany", comp:"components/study-abroad/StudyAbroadCountryView.tsx",
   api:["GET /countries","GET /countries/{slug}/sections","GET /universities?country=&sort=popular&page_size=6","GET /pages/study-abroad:{country}","GET /subjects"],
   tables:["countries","country_sections","universities","page_content","subjects","specializations"],
   blocks:[
@@ -318,14 +318,14 @@ const PAGES = [
    ["Same layout as the subject pages","subjects, subject_sections, ...","identical to the /subjects/... pages above"],
    ["Country flavour","subject_sections.country_id","rows tagged with this country replace the generic blocks of the same type"],
    ["Scholarships","country_sections","section = scholarship of this country"]]},
- {id:"sa-intl-landing", route:"/study-abroad/[country]/international-students", comp:"components/StudyAbroadInternationalView.tsx",
+ {id:"sa-intl-landing", route:"/study-abroad/[country]/international-students", comp:"components/study-abroad/StudyAbroadInternationalView.tsx",
   api:["GET /countries","GET /pages/study-abroad:{country}","GET /subjects","GET /study-levels"],
   tables:["countries","page_content","subjects","study_levels"],
   blocks:[
    ["Hero and intro text","page_content","study-abroad(:country)"],
    ["Home-country picker (popular first)","countries","is_popular, grouped by continent"],
    ["Subject and level pickers","subjects, study_levels","published rows"]]},
- {id:"sa-from", route:"/study-abroad/[country]/international-students/[home] (+ subject / spec / level)", comp:"components/StudyAbroadFromView.tsx",
+ {id:"sa-from", route:"/study-abroad/[country]/international-students/[home] (+ subject / spec / level)", comp:"components/study-abroad/StudyAbroadFromView.tsx",
   api:["GET /international-student/{dest}/{subject}/{home}","GET /countries/{dest}/sections","GET /pages/study-abroad:{dest}","GET /subjects/... sections (for spec/level)"],
   tables:["international_student","countries","subjects","country_sections","subject_sections","specializations","study_levels","page_content"],
   blocks:[

@@ -1,4 +1,4 @@
-import CourseView, { courseMetadata } from "@/components/CourseView";
+import CourseView, { courseMetadata } from "@/components/courses/CourseView";
 import { courseSlugFromPath } from "@/lib/course-route";
 
 type Props = { params: Promise<{ slug: string; level: string; course: string }> };

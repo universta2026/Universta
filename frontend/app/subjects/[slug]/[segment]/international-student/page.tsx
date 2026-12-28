@@ -1,4 +1,4 @@
-import InternationalLandingView, { internationalLandingMetadata } from "@/components/InternationalLandingView";
+import InternationalLandingView, { internationalLandingMetadata } from "@/components/international/InternationalLandingView";
 
 type Props = { params: Promise<{ slug: string; segment: string }> };
 

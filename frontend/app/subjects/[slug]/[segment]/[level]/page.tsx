@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import LevelPageView from "@/components/LevelPageView";
+import LevelPageView from "@/components/subjects/LevelPageView";
 import { getSpecializationLevelSections, getSubject, getSubjects } from "@/lib/api";
 import { getLevels } from "@/lib/levels";
 import { getPlace, withFrom, type SearchParams } from "@/lib/place";

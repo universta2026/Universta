@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Globe } from "lucide-react";
-import SubjectIcon from "@/components/SubjectIcon";
-import { Crumbs, CtaBand, Note, SecHead, withHighlight } from "@/components/ui";
+import SubjectIcon from "@/components/shared/SubjectIcon";
+import { Crumbs, CtaBand, Note, SecHead, withHighlight } from "@/components/shared/ui";
 import { getPageContent, getSubjects, text } from "@/lib/api";
 import { internationalHref } from "@/lib/eligibility";
 

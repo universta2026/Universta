@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import VisaView from "@/components/VisaView";
+import VisaView from "@/components/visa/VisaView";
 import { getCountries } from "@/lib/api";
 import { getVisaGuide } from "@/lib/visa";
 

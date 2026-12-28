@@ -3055,7 +3055,7 @@ html.modal-open {
 
 
 /* =========================================================
-   Scroll reveal (see components/ScrollReveal.tsx)
+   Scroll reveal (see components/layout/ScrollReveal.tsx)
    Hidden only while JS is running; the animation does not keep
    a transform afterwards, so card hover effects still work.
    ========================================================= */
@@ -4350,7 +4350,7 @@ section[data-section] { scroll-margin-top: var(--section-gap, 0px); } /* --secti
   }
 }
 
-/* ---------- Page map (components/PageMap.tsx): team shortcut, bottom-left corner ---------- */
+/* ---------- Page map (components/layout/PageMap.tsx): team shortcut, bottom-left corner ---------- */
 .pagemap-toggle {
   position: fixed;
   left: 16px;
@@ -4434,7 +4434,7 @@ section[data-section] { scroll-margin-top: var(--section-gap, 0px); } /* --secti
   word-break: break-all;
 }
 
-/* ---------- University page call-to-actions (components/UniversityCtas.tsx) ---------- */
+/* ---------- University page call-to-actions (components/universities/UniversityCtas.tsx) ---------- */
 .ucta-dev {
   position: absolute;
   top: -9px;
@@ -4696,7 +4696,7 @@ a.ucta-pill:hover {
 .uni-filters.course-filters { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
 .course-filters .field:first-child { grid-column: auto; }
 
-/* ---------- Drop-down with flags (components/FlagSelect.tsx) ---------- */
+/* ---------- Drop-down with flags (components/shared/FlagSelect.tsx) ---------- */
 .fsel { position: relative; width: 100%; }
 .fsel-btn {
   display: flex; align-items: center; gap: 10px; width: 100%; height: 48px; padding: 0 12px 0 14px;
@@ -4733,7 +4733,7 @@ a.ucta-pill:hover {
 .aside-cta .fsel-btn { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .18); color: var(--white); }
 .aside-cta .fsel-chev { color: var(--white); }
 
-/* ---------- Subject cards of a university (components/SubjectsGrid.tsx) ---------- */
+/* ---------- Subject cards of a university (components/subjects/SubjectsGrid.tsx) ---------- */
 .subj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }
 .subj-card {
   position: relative; display: flex; flex-direction: column; gap: 14px; padding: 22px;
@@ -4761,12 +4761,12 @@ a.ucta-pill:hover {
 .subj-card:hover .subj-card-go .ico { transform: translateX(4px); }
 @media (prefers-reduced-motion: reduce) { .subj-card, .subj-card-go .ico { transition: none; } .subj-card:hover { transform: none; } }
 
-/* ---------- International student count on a country card (CountryRow in components/ContinentCards.tsx) ---------- */
+/* ---------- International student count on a country card (CountryRow in components/shared/ContinentCards.tsx) ---------- */
 .country-stat { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin-top: 2px; font-size: 13px; line-height: 1.5; color: var(--slate-600); }
 .country-growth { display: inline-flex; align-items: center; gap: 3px; font-weight: 600; color: var(--success); }
 .country-growth .ico { width: 14px; height: 14px; }
 
-/* ---------- Single course page boxes (components/CoursePanels.tsx) ---------- */
+/* ---------- Single course page boxes (components/shared/CoursePanels.tsx) ---------- */
 .fact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 16px; }
 .fact-card { display: flex; align-items: center; gap: 14px; padding: 18px 20px; }
 .fact-card-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
@@ -4786,7 +4786,7 @@ a.ucta-pill:hover {
 .course-actions { display: flex; gap: 10px; }
 .course-actions .btn { flex: 1; justify-content: center; }
 
-/* Official-website pop-up after the form is sent: "Submitted successfully" and a 3, 2, 1 countdown (components/UniversityWebsiteLink.tsx) */
+/* Official-website pop-up after the form is sent: "Submitted successfully" and a 3, 2, 1 countdown (components/leads/UniversityWebsiteLink.tsx) */
 .redirect-box { text-align: center; padding: 24px 8px 8px; }
 .redirect-box .ico-tile { margin: 0 auto; }
 .redirect-count { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 20px; }
@@ -4814,3 +4814,25 @@ a.ucta-pill:hover {
 .cons-foot .btn { flex: 1 1 auto; justify-content: center; white-space: nowrap; padding-inline: 10px; }
 .ico-tile-warn { background: var(--cloud); color: var(--error); }
 @media (max-width: 560px) { .cons-panel { padding: 16px; } .cons-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .cons-tile { padding: 12px; } }
+
+/* ---------- Exam cards (components/exams/ExamCard.tsx) ---------- */
+.exam-table .tbl { min-width: 0; } /* two columns: wraps on phones instead of scrolling sideways */
+.exam-meta { display: grid; gap: 6px; font-size: 13.5px; color: var(--slate-600, #4a5068); }
+.exam-meta span { display: flex; align-items: flex-start; gap: 8px; }
+.exam-meta .ico { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--blue); }
+
+/* ---------- Full exam guide (components/exams/ExamGuide.tsx) ---------- */
+.exam-sub { margin-top: 40px; }
+.exam-guide .rich-panel p + p { margin-top: 12px; }
+@media (max-width: 640px) {
+  .exam-table .tbl { font-size: 14px; }
+  .exam-table .tbl th, .exam-table .tbl td { padding: 10px; }
+}
+.exam-section { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.exam-section > .card-title { margin: 28px 0 12px; }
+.exam-section .card .card-title, .exam-dl { margin-bottom: 12px; }
+.exam-list { padding-left: 20px; list-style: disc; display: grid; gap: 8px; }
+.exam-dl { display: grid; gap: 8px; margin-top: 12px; }
+.exam-dl > div { display: flex; justify-content: space-between; gap: 16px; }
+.exam-dl dt { color: var(--slate-600, #4a5068); }
+.exam-dl dd { margin: 0; font-weight: 600; text-align: right; }

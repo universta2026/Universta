@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Globe, Landmark, MapPin } from "lucide-react";
-import InternationalUniversities from "@/components/InternationalUniversities";
-import UniversityBrowser from "@/components/UniversityBrowser";
-import { BandSection } from "@/components/CountryBlocks";
-import { DetailHero, LeadBand, withHighlight } from "@/components/ui";
-import { WorldTile } from "@/components/PlaceTile";
+import InternationalUniversities from "@/components/universities/InternationalUniversities";
+import UniversityBrowser from "@/components/universities/UniversityBrowser";
+import { BandSection } from "@/components/shared/CountryBlocks";
+import { DetailHero, LeadBand, withHighlight } from "@/components/shared/ui";
+import { WorldTile } from "@/components/shared/PlaceTile";
 import { getCountries, getPageContent, getUniversities, getUniversityCities, getUniversityFilters, getSubject, text, type UniversityQuery } from "@/lib/api";
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };

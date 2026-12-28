@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import VisaHubView from "@/components/VisaHubView";
+import VisaHubView from "@/components/visa/VisaHubView";
 import { getCountries, getVisaHub } from "@/lib/api";
 
 // /visa : the visa hub. noindex until the visa data is real (the pages still show [PLACEHOLDER] boxes).

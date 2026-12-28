@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ConsultantsView from "@/components/ConsultantsView";
+import ConsultantsView from "@/components/consultants/ConsultantsView";
 import { findConsultants } from "./actions";
 
 // /consultants : study-abroad consultants in India by state, city and area. noindex until the backend serves the listings.

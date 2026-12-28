@@ -309,7 +309,7 @@ Fields `subjects.description`, `specializations.description`, `subject_sections.
 
 ### 9.5 Design system
 `app/universta.css` (loaded from `globals.css`, inside `@layer components`) defines CSS variables (`--blue #033EFF`, `--ink`, `--amber`, `--cloud`, `--slate-*`, `--line`...) and classes such as `.card`, `.tag`, `.btn`, `.grid g-2/g-3/g-4`, `.page-hero`, `.section`, `.shell`, `.lead`, `.muted`, `.small`. Tailwind utility classes can still be combined with them.
-Shared building blocks live in `components/ui.tsx`.
+Shared building blocks live in `components/shared/ui.tsx`.
 
 ---
 

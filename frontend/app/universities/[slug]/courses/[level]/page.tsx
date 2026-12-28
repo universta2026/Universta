@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Award, Building2, GraduationCap, Globe, Landmark, MessageCircle, Timer } from "lucide-react";
-import { CountryTile } from "@/components/PlaceTile";
-import SectionBands from "@/components/SectionBands";
-import SubNav from "@/components/SubNav";
-import UniversityCourseList from "@/components/UniversityCourseList";
-import UniversityLevels from "@/components/UniversityLevels";
-import { DetailHero, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/ui";
+import { CountryTile } from "@/components/shared/PlaceTile";
+import SectionBands from "@/components/shared/SectionBands";
+import SubNav from "@/components/shared/SubNav";
+import UniversityCourseList from "@/components/universities/UniversityCourseList";
+import UniversityLevels from "@/components/universities/UniversityLevels";
+import { DetailHero, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/shared/ui";
 import { getCourses, getStudyLevels, getUniversity, getUniversityProfile } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string; level: string }> };

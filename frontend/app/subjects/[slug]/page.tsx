@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import SubjectView from "@/components/SubjectView";
+import SubjectView from "@/components/subjects/SubjectView";
 import { getSubject } from "@/lib/api";
 import { getPlace, type SearchParams } from "@/lib/place";
 

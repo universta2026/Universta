@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 
 import openpyxl
 
-# icon_key values the website knows (see components/SubjectIcon.tsx). Others show a book icon.
+# icon_key values the website knows (see components/shared/SubjectIcon.tsx). Others show a book icon.
 ICONS = {
     "Computing & Information Technology": "code",
     "Business & Management": "briefcase",

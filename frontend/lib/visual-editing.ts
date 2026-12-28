@@ -3,7 +3,7 @@
 // The attribute value is the same string @directus/visual-editing's setAttr() produces. It is built here
 // so server components can use it without importing a browser-only package.
 // The attributes carry only collection / row id / field names (no content, no secrets), and the overlay only
-// starts when the page runs inside Directus (see components/VisualEditingInit.tsx).
+// starts when the page runs inside Directus (see components/layout/VisualEditingInit.tsx).
 import type { PageSections } from "@/lib/api";
 
 type Mode = "drawer" | "modal" | "popover";

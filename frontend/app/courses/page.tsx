@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { GraduationCap, Landmark, Layers } from "lucide-react";
-import CourseBrowser from "@/components/CourseBrowser";
-import { DetailHero, LeadBand, withHighlight } from "@/components/ui";
-import { WorldTile } from "@/components/PlaceTile";
+import CourseBrowser from "@/components/courses/CourseBrowser";
+import { DetailHero, LeadBand, withHighlight } from "@/components/shared/ui";
+import { WorldTile } from "@/components/shared/PlaceTile";
 import { getCourses, getPageContent, getStudyLevels, getSubjects, getUniversityCities, getUniversityFilters, text, type CourseQuery } from "@/lib/api";
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };

@@ -1,5 +1,5 @@
 import { getCountries, getSubjects, getUniversity, type Subject, type UniversitySubjectCourses } from "@/lib/api";
-import { resolveFocus, type Focus } from "@/components/StudyAbroadFromView";
+import { resolveFocus, type Focus } from "@/components/study-abroad/StudyAbroadFromView";
 
 // Shared by every /universities/<slug>/... and /study-abroad/<country>/universities/<slug>/... page.
 // `country` (a slug) is the study-abroad version of the page: the university must be in that country.

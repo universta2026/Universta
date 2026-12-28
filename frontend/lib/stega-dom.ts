@@ -1,5 +1,5 @@
 // Browser side of lib/stega.ts: finds the invisible markers in the page and puts data-directus on the element that shows the
-// text. Plain DOM code (no React) so it can be tested on its own; used by components/VisualEditingInit.tsx.
+// text. Plain DOM code (no React) so it can be tested on its own; used by components/layout/VisualEditingInit.tsx.
 import { decodeMarkers, START } from "@/lib/stega";
 import { editAttr } from "@/lib/visual-editing";
 

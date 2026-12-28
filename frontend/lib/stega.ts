@@ -2,7 +2,7 @@
 //
 // Only used while an editor previews the site (Next.js draft mode, see app/api/draft/route.ts): lib/api.ts appends a marker to
 // the strings that are editable (page_content texts, names and descriptions of subjects, specializations, universities,
-// countries). components/VisualEditingInit.tsx finds the markers in the page, puts data-directus on the element that shows
+// countries). components/layout/VisualEditingInit.tsx finds the markers in the page, puts data-directus on the element that shows
 // the text and starts the overlay. Visitors never receive a marker.
 //
 // A marker is 74 zero-width characters: START, 72 base-4 digits (collection, field, 16 bytes of the row's uuid), END.

@@ -1,4 +1,4 @@
-import CountryUniversitiesView, { countryUniversitiesMetadata } from "@/components/CountryUniversitiesView";
+import CountryUniversitiesView, { countryUniversitiesMetadata } from "@/components/universities/CountryUniversitiesView";
 
 type Props = { params: Promise<{ slug: string }> };
 

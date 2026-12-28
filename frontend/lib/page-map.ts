@@ -1,4 +1,4 @@
-// The "page map" button (components/PageMap.tsx): every page template of the website with a working example link.
+// The "page map" button (components/layout/PageMap.tsx): every page template of the website with a working example link.
 // Change SAMPLE to try other data. Add a line here when a new page template is added under app/.
 export const SAMPLE = {
   country: "australia",
@@ -113,6 +113,14 @@ export const PAGE_MAP: MapGroup[] = [
       { name: "Country + University + Specialization + Level", path: `${cUni}/${s}/${sp}/${l}` },
       { name: "Country + University + Specialization + Level + International students", path: `${cUni}/${s}/${sp}/${l}/international-students` },
       { name: "Country + University + Specialization + Level + Home country", path: `${cUni}/${s}/${sp}/${l}/international-students/${h}` },
+    ],
+  },
+  {
+    group: "Exams",
+    pages: [
+      { name: "Exams", path: "/exams" },
+      { name: "Exams + Country", path: "/exams?country=germany" },
+      { name: "Exam", path: "/exams/ielts" },
     ],
   },
   {

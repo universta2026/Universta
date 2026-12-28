@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { Inter, Montserrat } from "next/font/google";
-import SiteFooter from "@/components/SiteFooter";
-import PageMap from "@/components/PageMap";
-import PreviewBanner from "@/components/PreviewBanner";
-import ScrollReveal from "@/components/ScrollReveal";
-import { SideTab } from "@/components/UniversityCtas";
-import SiteHeader from "@/components/SiteHeader";
-import VisualEditingInit from "@/components/VisualEditingInit";
+import SiteFooter from "@/components/layout/SiteFooter";
+import PageMap from "@/components/layout/PageMap";
+import PreviewBanner from "@/components/layout/PreviewBanner";
+import ScrollReveal from "@/components/layout/ScrollReveal";
+import { SideTab } from "@/components/universities/UniversityCtas";
+import SiteHeader from "@/components/layout/SiteHeader";
+import VisualEditingInit from "@/components/layout/VisualEditingInit";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
