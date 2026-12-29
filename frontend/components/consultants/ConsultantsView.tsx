@@ -1,14 +1,14 @@
 import { Award, CalendarClock, FileCheck, Globe, Landmark, MapPin, Plane, Users } from "lucide-react";
 import ConsultantFinder from "@/components/consultants/ConsultantFinder";
-import { CheckCards, NumberedCards } from "@/components/shared/CoursePanels";
+import { CheckCards } from "@/components/shared/CoursePanels";
 import SectionBands, { type BandItem } from "@/components/shared/SectionBands";
 import SubNav from "@/components/shared/SubNav";
-import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight } from "@/components/shared/ui";
+import { DetailHero, Faq, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/shared/ui";
 import { getConsultantStats, getCountries, getSubjects } from "@/lib/api";
 import type { ConsultantSearch } from "@/lib/consultants";
 import { codeForName } from "@/lib/flags";
 
-// /consultants : pick state -> city -> area and see the consultants there, then how to choose one.
+// /consultants : pick state -> city -> area and see the consultants there, then the warning signs to watch for.
 // Listings are found, not vetted: never call them "verified" here, and show no ratings or scores (we have none).
 export default async function ConsultantsView({ search }: { search: ConsultantSearch | null }) {
   const [subjects, countries, stats] = await Promise.all([getSubjects().catch(() => []), getCountries(), getConsultantStats()]);
@@ -26,24 +26,6 @@ export default async function ConsultantsView({ search }: { search: ConsultantSe
       children: search ? <ConsultantFinder initial={search} places={places.filter((p) => p.slug || p.code)} /> : <NotAvailable />,
     },
     {
-      id: "choose",
-      tab: "How to choose",
-      title: "How to choose a consultant",
-      intro: "Meet two or three before you decide, and ask each one the same questions.",
-      children: (
-        <NumberedCards
-          items={[
-            { title: "Visit or video call first", text: "See the office or meet the adviser who will handle your file, not only a salesperson." },
-            { title: "Ask who pays them", text: "Many consultants earn a commission from universities. Ask which ones, and whether they will also suggest others." },
-            { title: "Get the fees in writing", text: "Ask what is free, what is charged, and what is refunded if you are refused a place or a visa." },
-            { title: "Compare the shortlist", text: "A good shortlist fits your marks, budget and goals. Ask why each university is on it." },
-            { title: "Check on official sites", text: "Confirm fees, deadlines and visa rules on the university and government websites yourself." },
-            { title: "Keep your own logins", text: "Use your own email for applications, and keep copies of everything sent in your name." },
-          ]}
-        />
-      ),
-    },
-    {
       id: "warning",
       tab: "Warning signs",
       title: "Warning signs to walk away from",
@@ -59,31 +41,6 @@ export default async function ConsultantsView({ search }: { search: ConsultantSe
             "Keeps your original passport or certificates without a clear reason",
           ]}
         />
-      ),
-    },
-    {
-      id: "listings",
-      tab: "About the listings",
-      title: "Where these listings come from",
-      intro: "So you know what we checked, and what we did not.",
-      children: (
-        <>
-          <DataTable
-            head={["Source", "What it means"]}
-            rows={[
-              [<strong key="a">Google Maps</strong>, "The office has a business listing on Google Maps."],
-              [<strong key="b">Own website</strong>, "The consultant has its own website that we could match to the office."],
-              [<strong key="c">Online directory</strong>, "Found only in a directory. It may have moved or closed, so check before you visit."],
-              [<strong key="d">Destinations</strong>, "Countries named on the consultant's website. Many consultants do not list any."],
-            ]}
-          />
-          <div className="mt-6">
-            <Note>
-              We have not vetted or rated these consultants, and a listing is not a recommendation. The list is not complete
-              {month ? ` and was last researched in ${month}` : ""}.
-            </Note>
-          </div>
-        </>
       ),
     },
     {
