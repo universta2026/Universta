@@ -309,14 +309,6 @@ function ConsultantCard({ c, places }: { c: Consultant; places: Place[] }) {
         {c.destinations.length > 5 && <span className="tag tag-cloud">+{c.destinations.length - 5} more</span>}
       </div>
 
-      <div className="uni-campus">
-        <MapPin className="ico" aria-hidden />
-        <p>
-          {office.area && <strong>{office.area}</strong>}
-          <span style={{ display: "block" }}>{office.address}</span>
-        </p>
-      </div>
-
       <div className="uni-foot cons-foot">
         {shown ? (
           <a className="btn btn-primary btn-sm" href={`tel:${HELPLINE.tel}`}>
