@@ -4820,6 +4820,7 @@ a.ucta-pill:hover {
 .exam-meta { display: grid; gap: 6px; font-size: 13.5px; color: var(--slate-600, #4a5068); }
 .exam-meta span { display: flex; align-items: flex-start; gap: 8px; }
 .exam-meta .ico { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--blue); }
+.exam-meta img { margin-top: 4px; }
 
 /* ---------- Full exam guide (components/exams/ExamGuide.tsx) ---------- */
 .exam-sub { margin-top: 40px; }

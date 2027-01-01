@@ -1,104 +1,116 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ArrowLeft, Building2, LocateFixed, MapPin, Phone, Search } from "lucide-react";
-import { findConsultants, findNearby, searchName } from "@/app/consultants/actions";
-import type { Consultant, ConsultantQuery, ConsultantSearch, NameSearch, Nearby, Option } from "@/lib/consultants";
+import { findNearby, searchName } from "@/app/consultants/actions";
+import { placeHref, placeNames, type Consultant, type ConsultantQuery, type ConsultantSearch, type NameSearch, type Nearby, type Option } from "@/lib/consultants";
 import { Flag } from "@/components/shared/Flag";
 import { HELPLINE } from "@/components/shared/site-config";
 import { initials } from "@/components/universities/UniversityCards";
 import { Pager } from "@/components/universities/UniversityBrowser";
 
 const SHOWN = 12; // options shown before "Show all"
+const TOP = 6; // "Top consultants" of a place: the first ones of its list, shown above the picker
 const num = (n: number) => n.toLocaleString("en-US");
+// The position is rounded to about 10 km, so the distance is too.
+const away = (km: number) => (km < 10 ? "less than 10 km away" : `about ${num(km < 100 ? Math.round(km / 5) * 5 : Math.round(km / 10) * 10)} km away`);
 const people = (n: number) => `${num(n)} consultant${n === 1 ? "" : "s"}`;
 
 export type Place = { name: string; slug: string; code: string | null };
 
-// Search box, then six consultants near the visitor, then state -> city -> area one tap at a time.
-// Lists come from server actions; the address bar keeps the chosen place so it can be shared.
-export default function ConsultantFinder({ initial, places }: { initial: ConsultantSearch; places: Place[] }) {
-  const [data, setData] = useState(initial);
-  const [loading, setLoading] = useState(false);
-  const [failed, setFailed] = useState(false);
-  const seq = useRef(0);
-  const top = useRef<HTMLDivElement>(null);
+// /consultants: search box, six consultants near the visitor, then the states. A place page (state -> city -> area): the next
+// step as links to the pages below it, the destination filter and the list. Everything chosen is in the address.
+export default function ConsultantFinder({ search, places }: { search: ConsultantSearch; places: Place[] }) {
+  const router = useRouter();
+  const [loading, startLoading] = useTransition();
   const results = useRef<HTMLDivElement>(null);
 
-  const { query, states, cities, areas, destinations, items, total, page, pages } = data;
-
-  async function go(next: ConsultantQuery) {
-    const mine = ++seq.current;
-    setLoading(true);
-    setFailed(false);
-    const r = await findConsultants(next).catch(() => null);
-    if (mine !== seq.current) return; // a newer choice is on its way
-    setLoading(false);
-    if (!r) return setFailed(true);
-    setData(r);
-    const params = new URLSearchParams();
-    for (const [k, v] of Object.entries(r.query)) if (v && !(k === "page" && v === 1)) params.set(k, String(v));
-    const qs = params.toString();
-    window.history.replaceState(window.history.state, "", qs ? `/consultants?${qs}` : "/consultants");
-  }
-
-  // Choosing or leaving a place: the panel changes under the visitor's finger, so bring its top back into view if it scrolled away.
-  function place(next: ConsultantQuery) {
-    void go({ destination: query.destination, ...next }).then(() => {
-      if ((top.current?.getBoundingClientRect().top ?? 0) < 0) top.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  }
-
+  const { query, states, cities, areas, destinations, items, total, page, pages } = search;
   const { state, city, area, destination } = query;
-  const label = (options: Option[], value?: string) => options.find((o) => o.value === value)?.label ?? value ?? "";
-  const names = { state: label(states, state), city: label(cities, city), area: label(areas, area), destination: label(destinations, destination) };
-  const here = names.area === "Other areas" ? `other parts of ${names.city || names.state}` : names.area || names.city || names.state;
+  const names = placeNames(search);
+  const { here } = names;
+  const top = state && page === 1 ? items.slice(0, TOP) : [];
+  const rest = items.slice(top.length);
   const guide = places.find((p) => p.name === names.destination);
 
+  // A new page of the list: start at its top (after it has loaded, because the top six above it are only on page 1).
+  const lastPage = useRef(page);
+  useEffect(() => {
+    if (lastPage.current === page) return;
+    lastPage.current = page;
+    results.current?.scrollIntoView({ block: "start" });
+  }, [page]);
+
+  // Filter and page of the same place; a new filter starts at page 1.
+  const go = (next: ConsultantQuery) => startLoading(() => router.push(placeHref({ ...query, page: 1, ...next }), { scroll: false }));
+
   // Back one level from the deepest choice.
-  const back = area ? () => place({ state, city }) : city ? () => place({ state }) : () => place({});
+  const back = area
+    ? { label: `All areas in ${names.city || names.state}`, href: placeHref({ state, city, destination }) }
+    : city
+      ? { label: `All cities in ${names.state}`, href: placeHref({ state, destination }) }
+      : { label: "All states", href: placeHref({ destination }) };
 
   const step = !state
-    ? { key: "state", title: "Choose your state", options: states, pick: (v: string) => place({ state: v }) }
+    ? { title: "Choose your state", options: states, href: (v: string) => placeHref({ state: v, destination }) }
     : cities.length > 0 && !city
-      ? { key: `city-${state}`, title: `Choose your city in ${names.state}`, options: cities, pick: (v: string) => place({ state, city: v }) }
+      ? { title: `Choose your city in ${names.state}`, options: cities, href: (v: string) => placeHref({ state, city: v, destination }) }
       : areas.length > 0 && !area
-        ? { key: `area-${state}-${city}`, title: `Choose your area in ${names.city || names.state}`, options: areas, pick: (v: string) => place({ state, city, area: v }) }
+        ? { title: `Choose your area in ${names.city || names.state}`, options: areas, href: (v: string) => placeHref({ state, city, area: v, destination }) }
         : null;
 
   return (
     <div className="cons" aria-busy={loading}>
-      <NameResults places={places} />
-      <NearbyList places={places} />
+      {!state && (
+        <>
+          <NameResults places={places} />
+          <NearbyList places={places} />
+        </>
+      )}
+      {top.length > 0 && (
+        <div>
+          <h3 className="t-h3">
+            Top consultants in {here}
+            {names.destination && ` for ${names.destination}`}
+          </h3>
+          <p className="small muted mt-2">Picked by how complete the listing is, not by ratings.</p>
+          <div className="grid g-3 mt-4">
+            {top.map((c) => (
+              <ConsultantCard key={c.id} c={c} places={places} />
+            ))}
+          </div>
+        </div>
+      )}
 
-      <div ref={top} className="cons-panel">
+      <div className="cons-panel">
         {state && (
-          <button type="button" className="link cons-back" onClick={back}>
-            <ArrowLeft className="ico ico-sm" aria-hidden /> {area || city ? "Back" : "All states"}
-          </button>
+          <Link className="link cons-back" href={back.href}>
+            <ArrowLeft className="ico ico-sm" aria-hidden /> {back.label}
+          </Link>
         )}
 
         {step && (
-          <Options key={step.key} title={step.title} options={step.options}>
+          <Options title={step.title} options={step.options}>
             {(o) => (
-              <button key={o.value} type="button" className="card is-link cons-tile" onClick={() => step.pick(o.value)}>
+              <Link key={o.value} className="card is-link cons-tile" href={step.href(o.value)}>
                 <MapPin className="ico" aria-hidden />
                 <span>
                   <strong>{o.label}</strong>
                   <span className="caption muted">{people(o.count)}</span>
                 </span>
-              </button>
+              </Link>
             )}
           </Options>
         )}
 
         {(destinations.length > 0 || destination) && (
-          <Options title="Where do you want to study?" options={destinations} selected={destination} chips>
+          <Options title="Where do you want to study?" options={destinations} selected={destination ?? undefined} chips>
             {(o) => {
               const on = o.value === destination;
               return (
-                <button key={o.value} type="button" aria-pressed={on} className={`chip${on ? " is-on" : ""}`} onClick={() => go({ ...query, page: 1, destination: on ? undefined : o.value })}>
+                <button key={o.value} type="button" aria-pressed={on} className={`chip${on ? " is-on" : ""}`} onClick={() => go({ destination: on ? undefined : o.value })}>
                   <Flag code={places.find((p) => p.name === o.label)?.code} w={20} h={14} />
                   {o.label}
                 </button>
@@ -121,13 +133,13 @@ export default function ConsultantFinder({ initial, places }: { initial: Consult
       <div ref={results} style={{ scrollMarginTop: 140 }}>
         <div className="uni-results-head">
           <h3 className="t-h3" aria-live="polite">
-            {failed ? "Could not load consultants. Please try again." : state ? `${people(total)} in ${here}` : ""}
+            {state ? `${people(total)} in ${here}` : ""}
           </h3>
-          {state && total > 0 && <p className="small muted">Most complete listings first</p>}
+          {state && total > 0 && <p className="small muted">{top.length > 0 ? (rest.length > 0 ? `The top ${top.length} are above, the rest follow` : "All shown above") : "Most complete listings first"}</p>}
         </div>
-        {items.length > 0 && (
+        {rest.length > 0 && (
           <div className="grid g-2" style={{ opacity: loading ? 0.55 : 1, transition: "opacity .15s" }}>
-            {items.map((c) => (
+            {rest.map((c) => (
               <ConsultantCard key={c.id} c={c} places={places} />
             ))}
           </div>
@@ -135,7 +147,7 @@ export default function ConsultantFinder({ initial, places }: { initial: Consult
         {state && total === 0 && (
           <div className="empty">
             <p>No consultant in {here} names this destination on its website.</p>
-            <button type="button" className="btn btn-outline btn-sm" onClick={() => go({ ...query, page: 1, destination: undefined })}>
+            <button type="button" className="btn btn-outline btn-sm" onClick={() => go({ destination: undefined })}>
               Show all consultants in {here}
             </button>
           </div>
@@ -145,8 +157,7 @@ export default function ConsultantFinder({ initial, places }: { initial: Consult
             page={page}
             pages={pages}
             onPage={(n) => {
-              void go({ ...query, page: n });
-              results.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+              go({ page: n });
             }}
           />
         )}
@@ -241,7 +252,7 @@ function NearbyList({ places }: { places: Place[] }) {
           : status === "off"
             ? "Turn on location to see consultants near you, or choose your state below."
             : data?.items.length
-              ? `Nearest to you: ${data.city}. Picked by distance and how complete the listing is, not by ratings.`
+              ? `Your nearest consultants are in ${data.city}${data.items[0].km === undefined ? "" : `, ${away(data.items[0].km)}`}. Picked by distance and how complete the listing is, not by ratings.`
               : "We could not find a listed consultant near you. Choose your state below."}
       </p>
       {status === "off" && (
@@ -277,7 +288,7 @@ function Options({ title, options, selected, chips, children }: { title: string;
   );
 }
 
-function ConsultantCard({ c, places }: { c: Consultant; places: Place[] }) {
+function ConsultantCard({ c, places }: { c: Consultant & { km?: number }; places: Place[] }) {
   const [office] = c.offices;
   const [shown, setShown] = useState(false); // the number shows after a click on "Universta"
   return (
@@ -290,7 +301,7 @@ function ConsultantCard({ c, places }: { c: Consultant; places: Place[] }) {
           <h3 className="card-title">
             <Link href={`/consultants/${c.slug}`}>{c.name}</Link>
           </h3>
-          <p className="uni-country">{[office.area, c.city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ")}</p>
+          <p className="uni-country">{[office.area, c.city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ")}{c.km !== undefined && ` · ${away(c.km)}`}</p>
         </div>
       </div>
 

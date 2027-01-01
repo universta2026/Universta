@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
+import { permanentRedirect } from "next/navigation";
+import type { Query } from "@/components/consultants/ConsultantPlacePage";
 import ConsultantsView from "@/components/consultants/ConsultantsView";
-import { findConsultants } from "./actions";
+import { searchConsultants } from "@/lib/api";
+import { placeHref } from "@/lib/consultants";
 
-// /consultants : study-abroad consultants in India by state, city and area. noindex until the backend serves the listings.
+// /consultants : search, consultants near the visitor, and the states. Each state, city and area has its own page below this one.
 export const metadata: Metadata = {
   title: "Study abroad consultants in India by state and area | Universta",
   description: "Find study abroad consultants near you in India. Pick your state, city and area, then filter by the country you want to study in.",
@@ -10,7 +13,8 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
-  const { state, city, area, destination, page } = await searchParams;
-  return <ConsultantsView search={await findConsultants({ state, city, area, destination, page: Number(page) || 1 })} />;
+export default async function Page({ searchParams }: { searchParams: Query }) {
+  const { state, city, area, destination } = await searchParams;
+  if (state) permanentRedirect(placeHref({ state, city, area, destination })); // the old ?state= links
+  return <ConsultantsView search={await searchConsultants({ destination })} />;
 }
