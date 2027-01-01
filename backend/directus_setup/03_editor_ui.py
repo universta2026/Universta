@@ -3,7 +3,7 @@ database schema. Idempotent.
 
     python directus_setup/03_editor_ui.py          (admin credentials, see common.py)
 
-  1. Sidebar: collections sorted into folders (Study Destinations, Subjects & Levels, Universities, Site Text, Leads),
+  1. Sidebar: collections sorted into folders (Study Destinations, Subjects & Levels, Universities, Exams, Site Text, Leads),
      friendly names, icons, notes and display templates; technical tables (alembic_version, join tables) hidden.
   2. Fields (page_content.content_value became TEXT in migration j1f8b6c2e5a9): interface for every field that had none, one status look everywhere (coloured labels), notes on slugs,
      `universities` split into collapsible groups, `enquiries` readable, `page_content` edited as plain text (it was a raw
@@ -32,13 +32,14 @@ STATUS_CHOICES = [
     {"text": "Archived", "value": "archived", "foreground": "#991B1B", "background": "#FECACA"},
 ]
 STATUS_COLLECTIONS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-                      "study_levels", "subjects", "subject_sections", "universities", "courses", "visa_guides", "visa_pairs"]
+                      "study_levels", "subjects", "subject_sections", "universities", "courses", "visa_guides", "visa_pairs", "exams"]
 
 # folder id -> (label, icon, note)
 FOLDERS = {
     "grp_destinations": ("Study Destinations", "public", "Country pages and the 'students from X studying in Y' pages."),
     "grp_subjects": ("Subjects & Levels", "school", "Subjects, specializations, study levels and the blocks on their pages."),
     "grp_universities": ("Universities", "account_balance", "University profiles."),
+    "grp_exams": ("Exams", "quiz", "Study-abroad exams: the /exams page and one page per exam."),
     "grp_site": ("Site Text", "article", "Texts that appear on the website pages and the popular searches."),
     "grp_leads": ("Leads", "contact_mail", "Enquiries sent by visitors. Personal data: reviewers only."),
 }
@@ -55,13 +56,17 @@ COLLECTIONS = {
     "subject_sections": ("grp_subjects", "Subject page block", "Subject page blocks", "view_agenda", "Blocks and cards on subject, level and specialization pages.", "{{section}} - {{title}}"),
     "universities": ("grp_universities", "University", "Universities", "school", "University profiles. Use the bookmarks to find the ones that need checking.", "{{name}} ({{city}}, {{country_name}})"),
     "courses": ("grp_universities", "Course", "Courses", "menu_book", "Courses crawled from official university sites. Draft until a reviewer checks the name, level, subjects and fees against the source page.", "{{name}} ({{level}})"),
+    "exams": ("grp_exams", "Exam", "Exams", "quiz", "One exam: its card on /exams and its page /exams/<slug>. Sections and the countries where it is used are edited inside the exam. An empty fact shows 'Not available': never fill one by guessing.", "{{name}}"),
+    "exam_sections": ("grp_exams", "Exam section", "Exam sections", "segment", "The sections (papers) of an exam: one tab each in the Syllabus of the exam page. Easiest to edit from the exam itself.", "{{exam_slug.name}} · {{name}}"),
+    "exam_categories": ("grp_exams", "Exam group", "Exam groups", "category", "The six groups of exams (tabs on /exams). Reviewers only.", "{{tab_label}}"),
+    "exam_places": ("grp_exams", "Exam country", "Exam countries", "public", "Countries and territories for 'search by country' on /exams: the languages universities ask for and the entrance exam. The name must be spelled as in Countries. Reviewers only.", "{{name}}"),
     "page_content": ("grp_site", "Page text", "Page text", "article", "Texts on the pages (headings, buttons, intros). The three key fields only say WHERE a text appears: do not change them.", "{{page_key}} / {{section_key}} / {{content_key}}"),
     "popular_searches": ("grp_site", "Popular search", "Popular searches", "trending_up", "Suggested searches shown on the site.", "{{label}}"),
     "redirects": ("grp_site", "Redirect", "Redirects", "alt_route", "Old address to new address. Created automatically when a slug changes; reviewers can add more (for example for a campaign link).", "{{from_path}} → {{to_path}}"),
     "enquiries": ("grp_leads", "Enquiry", "Enquiries", "mail", "Messages from visitors. Personal data: handle with care.", "{{full_name}} · {{email}}"),
 }
 HIDDEN = ["alembic_version", "subject_study_levels", "university_specializations", "university_study_levels", "university_subjects",
-          "course_subjects", "course_specializations"]
+          "course_subjects", "course_specializations", "exam_place_map"]
 
 SLUG_NOTE = "Part of the page address. Changing it breaks existing links to the page: ask a reviewer."
 
@@ -180,6 +185,8 @@ def main() -> None:
                 "translations": [{"language": "en-US", "translation": many, "singular": one, "plural": many}]}
         if c in ("country_sections", "subject_sections"):
             meta["sort_field"] = "display_order"
+        if c in ("exams", "exam_sections", "exam_categories"):
+            meta["sort_field"] = "sort_order"
         call("PATCH", f"/collections/{c}", {"meta": meta}, token)
     for c in HIDDEN:
         call("PATCH", f"/collections/{c}", {"meta": {"hidden": True, "group": None}}, token)
@@ -310,7 +317,8 @@ def main() -> None:
             "universities": ["name", "country_name", "city", "qs_rank", "status"],
             "courses": ["name", "level", "university_id.name", "fee_status", "status"],
             "visa_guides": ["country_id.name", "visa_name", "last_verified", "is_reviewed", "status"],
-            "visa_pairs": ["destination_country_id.name", "home_country_id.name", "last_verified", "is_reviewed", "status"]}
+            "visa_pairs": ["destination_country_id.name", "home_country_id.name", "last_verified", "is_reviewed", "status"],
+            "exams": ["name", "category_id.tab_label", "fee_usd", "details_checked_on", "status"]}
     for c in STATUS_COLLECTIONS:
         bookmark(c, "Pending review", {"_and": [{"status": {"_eq": "pending_review"}}]}, "rate_review", "#F59E0B", cols[c])
         bookmark(c, "Drafts", {"_and": [{"status": {"_eq": "draft"}}]}, "edit_note", "#6B7280", cols[c])
@@ -382,7 +390,8 @@ def main() -> None:
 
     queue = [("Subjects", "subjects"), ("Subject blocks", "subject_sections"), ("Specializations", "specializations"),
              ("Country blocks", "country_sections"), ("Home to destination", "international_student"),
-             ("Page text", "page_content"), ("Universities", "universities"), ("Courses", "courses"), ("Countries", "countries")]
+             ("Page text", "page_content"), ("Universities", "universities"), ("Courses", "courses"), ("Countries", "countries"),
+             ("Exams", "exams")]
     dashboard("Review queue", "rate_review", "#F59E0B", "Content waiting for a reviewer.",
               [{"name": f"{label}: pending review", "collection": c, "filter": {"status": {"_eq": "pending_review"}}} for label, c in queue])
 

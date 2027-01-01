@@ -1,118 +1,91 @@
-// Study-abroad exams (/exams and /exams/<slug>).
-// The list comes from data/study-abroad-exams.pdf (December 2026), the places from data/Study abroad tests by country.xlsx
-// (lib/exam-places.ts) and the syllabus, duration and fees from the exam bodies (lib/exam-details.ts).
-// TEMPORARY: it lives here until the backend serves it. Pages only use getExams / getExam / EXAM_PLACES, so only those change then.
-import { EXAM_DETAILS, type ExamDetails } from "./exam-details";
-import { EXAM_PLACES } from "./exam-places";
+// Study-abroad exams (/exams and /exams/<slug>): the shapes the API returns (backend/app/routers/exams.py).
+// The data lives in the database (exams, exam_sections, exam_places, ...), loaded from data/exams_data.xlsx by
+// backend/dev/scripts/loaders/load_exams.py. Fetch it with getExamList / getExamPage in lib/api.ts.
+// null = not confirmed: the page shows "Not available", never a guess.
 
 export type ExamCategory = "undergraduate" | "postgraduate" | "english" | "language" | "health" | "law";
 
-type Row = {
+// What cards and the finder need. `places` = where it is used, in page order.
+export type Exam = {
   slug: string;
   name: string;
   use: string; // "Mainly used for"
   category: ExamCategory;
-  countries: string[]; // named in the PDF
-  more?: boolean; // also used in places the PDF does not name
-  match?: RegExp; // how the country sheet names it
-  language?: string;
+  language: string | null; // only for tests of a language other than English
+  more: boolean; // also used in places not listed
+  places: string[];
+  duration: string | null;
+  fee: string; // in US dollars, as text ("About ...", ranges)
 };
-// What cards and the finder need. `places` = the PDF's countries plus the ones the country sheet names it for.
-export type Exam = Omit<Row, "match" | "countries"> & { places: string[]; duration?: string; fee: string }; // fee in US dollars
+
+export type ExamCategoryInfo = { id: ExamCategory; tab: string; title: string; intro: string };
+export type ExamPlace = { name: string; languages: string; entrance: string };
+export type ExamList = { categories: ExamCategoryInfo[]; exams: Exam[]; places: ExamPlace[] };
+
+// The short facts at the top of an exam page.
+export type ExamDetails = {
+  full: string | null; // full name
+  by: string | null; // who runs it
+  about: string | null;
+  duration: string | null;
+  usd: string; // fee in US dollars, as on the cards
+  validity: string | null;
+  official: string | null; // official website
+  checked: string; // date the short facts were checked
+};
+
+export type GuideSection = {
+  id: string;
+  name: string;
+  time: string;
+  questions: string;
+  summary: string;
+  parts: { part: string; what: string; amount: string }[];
+  types: { type: string; task: string }[]; // question types, or what a task can ask
+  criteria: { name: string; meaning: string }[]; // how an examiner marks it (empty = marked right or wrong)
+  marking: string | null; // how the examiner's points become the section's score
+  rules: string[]; // what costs you marks
+  study: string[];
+  practise: string[];
+  example: { title: string; text: string[]; answer: string | null } | null; // our own text, not a real test question
+};
+
+export type ScoreTable = { title: string; text: string | null; head: string[]; rows: string[][]; note: string | null };
+
+export type ExamGuide = {
+  intro: string[];
+  need: { situation: string; answer: string }[];
+  versions: { name: string; who: string; differs: string }[];
+  sections: GuideSection[];
+  schedule: { order: string; section: string; time: string; work: string | null }[];
+  scheduleNote: string;
+  ways: { name: string; where: string; how: string; results: string }[];
+  waysNote: string | null;
+  testDay: string[];
+  feesIntro: string;
+  fees: { where: string; local: string; usd: string }[];
+  feesNote: string;
+  extraFees: { what: string; when: string | null; price: string }[];
+  extraFeesNote: string | null;
+  scoreSteps: { title: string; text: string }[];
+  scoreTables: ScoreTable[];
+  levels: { score: string; level: string; meaning: string }[];
+  targets: { where: string; score: string; detail: string; source: string }[];
+  after: { title: string; text: string }[];
+  steps: { title: string; text: string }[];
+  faq: { q: string; a: string }[];
+};
+
+export type ExamPage = { exam: Exam; details: ExamDetails; guide: ExamGuide };
 
 export const EXAMS_UPDATED = "December 2026";
 
-const US = "United States", UK = "United Kingdom", CA = "Canada", AU = "Australia", NZ = "New Zealand", IE = "Ireland";
-const EUROPE = [UK, IE, "Germany", "France", "Italy", "Spain", "Portugal"]; // the PDF only says "Europe"
-
-const rows = (category: ExamCategory, list: Omit<Row, "category">[]): Row[] => list.map((e) => ({ category, ...e }));
-const tests = (language: string, list: [slug: string, name: string][]) => list.map(([slug, name]) => ({ slug, name, language, use: `Proof of ${language} for courses taught in ${language}`, countries: [] }));
-
-const ROWS: Row[] = [
-  ...rows("undergraduate", [
-    { slug: "sat", name: "SAT", use: "USA, plus some universities elsewhere", countries: [US], more: true, match: /\bSAT\b/ },
-    { slug: "act", name: "ACT", use: "USA (alternative to the SAT)", countries: [US], match: /\bACT\b/ },
-    { slug: "ap", name: "AP", use: "USA and Canada; college credit or a stronger application", countries: [US, CA] },
-    { slug: "esat", name: "ESAT", use: "Engineering and science at selected UK universities", countries: [UK] },
-    { slug: "tmua", name: "TMUA", use: "Maths, computing and economics at selected UK universities", countries: [UK] },
-    { slug: "tara", name: "TARA", use: "Selected courses at some UK universities", countries: [UK] },
-    { slug: "testas", name: "TestAS", use: "Germany (international applicants)", countries: ["Germany"] },
-    { slug: "eju", name: "EJU", use: "Japan", countries: ["Japan"] },
-    { slug: "tolc-cent-s", name: "TOLC / CEnT-S", use: "Italy", countries: ["Italy"] },
-    { slug: "tr-yos", name: "TR-YÖS", use: "Turkey", countries: ["Turkey"] },
-    { slug: "pce-unedasiss", name: "PCE (UNEDasiss)", use: "Spain", countries: ["Spain"] },
-    { slug: "csca", name: "CSCA", use: "China (new; check whether your university needs it)", countries: ["China"] },
-  ]),
-  ...rows("postgraduate", [
-    { slug: "gre", name: "GRE General", use: "Master's and PhD, and many MBA programs", countries: [], more: true, match: /\bGRE\b/ },
-    { slug: "gre-subject", name: "GRE Subject", use: "Maths, physics and psychology", countries: [], more: true },
-    { slug: "gmat", name: "GMAT", use: "MBA and business master's", countries: [], more: true, match: /\bGMAT\b/ },
-    { slug: "executive-assessment", name: "Executive Assessment (EA)", use: "Executive MBA", countries: [], more: true },
-  ]),
-  ...rows("english", [
-    { slug: "ielts", name: "IELTS Academic", use: "Accepted almost everywhere", countries: [], more: true, match: /\bEnglish\b/ },
-    { slug: "ielts-ukvi", name: "IELTS for UKVI", use: "UK visas that need a Secure English Language Test", countries: [UK] },
-    { slug: "toefl", name: "TOEFL iBT", use: "USA, Canada, Europe, Australia and others", countries: [US, CA, AU, ...EUROPE], more: true },
-    { slug: "pte", name: "PTE Academic / PTE Academic UKVI", use: "Australia, UK, New Zealand, Canada", countries: [AU, UK, NZ, CA], more: true },
-    { slug: "duolingo-english-test", name: "Duolingo English Test (DET)", use: "Many universities, especially in the USA; often not accepted for visas", countries: [US], more: true },
-    { slug: "c1-advanced", name: "Cambridge C1 Advanced", use: "UK, Europe, Australia", countries: [AU, ...EUROPE] },
-    { slug: "c2-proficiency", name: "Cambridge C2 Proficiency", use: "UK, Europe, Australia", countries: [AU, ...EUROPE] },
-    { slug: "languagecert", name: "LanguageCert", use: "UK and some other countries", countries: [UK], more: true },
-    { slug: "cael", name: "CAEL", use: "Canada", countries: [CA] },
-    { slug: "oet", name: "OET", use: "Healthcare courses and registration", countries: [], more: true },
-    { slug: "oxford-ellt", name: "Oxford ELLT", use: "Selected universities, mostly in the UK", countries: [UK] },
-    { slug: "password", name: "Password", use: "Selected universities, mostly in the UK", countries: [UK] },
-    { slug: "kaplan-kite", name: "Kaplan (KITE)", use: "Selected universities, mostly in the UK", countries: [UK] },
-  ]),
-  ...rows("language", [
-    ...tests("German", [["testdaf", "TestDaF"], ["dsh", "DSH"], ["goethe-zertifikat", "Goethe-Zertifikat"], ["telc", "telc"], ["osd", "ÖSD"]]),
-    ...tests("French", [["delf", "DELF"], ["dalf", "DALF"], ["tcf", "TCF"], ["tef", "TEF"]]),
-    ...tests("Spanish", [["dele", "DELE"], ["siele", "SIELE"]]),
-    ...tests("Italian", [["cils", "CILS"], ["celi", "CELI"], ["plida", "PLIDA"]]),
-    ...tests("Japanese", [["jlpt", "JLPT"]]),
-    ...tests("Korean", [["topik", "TOPIK"]]),
-    ...tests("Chinese", [["hsk", "HSK"]]),
-    ...tests("Russian", [["torfl", "TORFL"]]),
-    ...tests("Portuguese", [["caple", "CAPLE"], ["celpe-bras", "CELPE-Bras"]]),
-  ]),
-  ...rows("health", [
-    { slug: "mcat", name: "MCAT", use: "Medicine in the USA and Canada", countries: [US, CA], match: /\bMCAT\b/ },
-    { slug: "ucat", name: "UCAT", use: "Medicine and dentistry in the UK, Australia and New Zealand", countries: [UK, AU, NZ] },
-    { slug: "gamsat", name: "GAMSAT", use: "Graduate-entry medicine in Australia, the UK and Ireland", countries: [AU, UK, IE] },
-    { slug: "imat", name: "IMAT", use: "English-taught medicine in Italy", countries: ["Italy"] },
-    { slug: "dat", name: "DAT", use: "Dentistry in the USA (Canada has its own version)", countries: [US] },
-    { slug: "oat", name: "OAT", use: "Optometry in the USA and Canada", countries: [US, CA] },
-  ]),
-  ...rows("law", [
-    { slug: "lsat", name: "LSAT", use: "USA and Canada", countries: [US, CA] },
-    { slug: "lnat", name: "LNAT", use: "Selected UK universities", countries: [UK] },
-  ]),
-];
-
-export const EXAM_CATEGORIES: { id: ExamCategory; tab: string; title: string; intro: string }[] = [
-  { id: "undergraduate", tab: "Bachelor's admission", title: "Admission exams for a bachelor's degree", intro: "Many are used in one country only, so start with where you want to study." },
-  { id: "postgraduate", tab: "Master's, MBA, PhD", title: "Admission exams for a master's, MBA or PhD", intro: "Not every program asks for one. Check your program's page first." },
-  { id: "english", tab: "English tests", title: "English language tests", intro: "Most students need one of these, whatever they study." },
-  { id: "language", tab: "Other languages", title: "Tests for other languages", intro: "For courses that are not taught in English." },
-  { id: "health", tab: "Medicine and health", title: "Exams for medicine, dentistry and other health courses", intro: "The exam depends on the country and the course." },
-  { id: "law", tab: "Law", title: "Exams for law", intro: "The exam depends on the country." },
-];
-
-// Exams students ask about that are not used for degree admission. The finder's search shows these lines too.
+// Exams students ask about that are not used for degree admission. Page text: page_content "exams" / "notes"
+// (editable in Directus); these are the fallbacks when there are no rows.
 export const EXAM_NOTES = {
   migration: "IELTS General Training, PTE Core and CELPIP are mainly for migration or work, not degree admission.",
   neet: "Indian students: NEET-UG is generally required if you want to study MBBS abroad and later practise in India.",
   licensing: "Licensing exams (to practise, not for admission): USMLE (USA), PLAB/UKMLA (UK), AMC (Australia), NCLEX (nursing), FMGE/NExT (India).",
   ended: "BMAT, PCAT and SAT Subject Tests have ended, though older lists may still show them.",
 };
-
-const EXAMS: Exam[] = ROWS.map(({ match, countries, ...e }) => {
-  const named = EXAM_PLACES.filter((p) => (e.language ? p.languages.includes(e.language) : e.category === "english" ? match?.test(p.languages) : match?.test(p.entrance)));
-  return { ...e, places: [...new Set([...countries, ...named.map((p) => p.name)])], duration: EXAM_DETAILS[e.slug].duration, fee: EXAM_DETAILS[e.slug].usd };
-});
-
-export const getExams = (): Exam[] => EXAMS;
-export function getExam(slug: string): { exam: Exam; details: ExamDetails } | null {
-  const exam = EXAMS.find((e) => e.slug === slug);
-  return exam ? { exam, details: EXAM_DETAILS[slug] } : null;
-}
+export type ExamNotes = typeof EXAM_NOTES;

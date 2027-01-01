@@ -2,9 +2,9 @@ import type { ReactNode } from "react";
 import ChipTabs from "@/components/exams/ChipTabs";
 import { NumberedCards, Panel } from "@/components/shared/CoursePanels";
 import { DataTable, Faq, Note, Ticks } from "@/components/shared/ui";
-import type { ExamGuide } from "@/lib/exam-guides";
+import type { ExamGuide } from "@/lib/exams";
 
-const Sub = ({ title, text, children }: { title: string; text?: string; children: ReactNode }) => (
+const Sub = ({ title, text, children }: { title: string; text?: string | null; children: ReactNode }) => (
   <div className="exam-sub">
     <h3 className="t-h3">{title}</h3>
     {text && <p className="muted mt-2">{text}</p>}
@@ -19,7 +19,7 @@ const Table = ({ head, rows }: { head: string[]; rows: string[][] }) => (
   </div>
 );
 
-// The bodies of the exam page's sections (by section id) for an exam that has a full guide (lib/exam-guides).
+// The bodies of the exam page's sections, by section id, from the exam's guide (GET /api/exams/<slug>).
 export function guideBodies(name: string, g: ExamGuide): Record<string, { intro: string | null; children: ReactNode }> {
   const marked = g.sections.filter((s) => s.marking);
   return {
@@ -116,7 +116,7 @@ export function guideBodies(name: string, g: ExamGuide): Record<string, { intro:
       intro: "How long each part takes, and what happens on the day.",
       children: (
         <>
-          <Table head={["Section", "Time", "What you do"]} rows={g.schedule.map((s) => [`${s.order}. ${s.section}`, s.time, s.work])} />
+          <Table head={["Section", "Time", "What you do"]} rows={g.schedule.map((s) => [`${s.order}. ${s.section}`, s.time, s.work ?? ""])} />
           <p className="mt-4">{g.scheduleNote}</p>
           {g.ways.length > 0 && (
             <Sub title={`Ways to take ${name}`}>
@@ -156,7 +156,7 @@ export function guideBodies(name: string, g: ExamGuide): Record<string, { intro:
           <p className="source mt-4">{g.feesNote} Confirm the price when you book.</p>
           {g.extraFees.length > 0 && (
             <Sub title="Other costs you may meet" text={`You only pay these if you need them. ${g.extraFeesNote ?? ""}`}>
-              <Table head={["What", "When you need it", "Price"]} rows={g.extraFees.map((f) => [f.what, f.when, f.price])} />
+              <Table head={["What", "When you need it", "Price"]} rows={g.extraFees.map((f) => [f.what, f.when ?? "", f.price])} />
             </Sub>
           )}
         </>

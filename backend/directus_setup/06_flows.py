@@ -17,6 +17,7 @@ Flows
   9. Published content edited an EDITOR changes an item that is published (it goes live at once, by design) -> notification for
                               reviewers and administrators: who, which fields changed (old -> new), link. Silent for reviewers' / admins' own edits, drafts, and
                               repeat saves of the same item within 10 minutes (the Visual Editor saves field by field).
+                              Sections and places of an exam have no status: they count as live when their exam is published.
 
 The cache secret is not stored in the flow: it is read from the container environment (REVALIDATE_SECRET, see docker-compose.yml
 FLOWS_ENV_ALLOW_LIST). Email is not part of this step: it needs SMTP (step 7); add a "Send Email" operation to flows 2 and 4 then.
@@ -26,8 +27,11 @@ import json
 from common import call, login, q
 
 STATUS_COLLECTIONS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-                      "study_levels", "subjects", "subject_sections", "universities", "visa_guides", "visa_pairs"]
-PLAIN_COLLECTIONS = ["subject_study_levels", "university_specializations", "university_study_levels", "university_subjects", "popular_searches"]
+                      "study_levels", "subjects", "subject_sections", "universities", "visa_guides", "visa_pairs", "exams"]
+PLAIN_COLLECTIONS = ["subject_study_levels", "university_specializations", "university_study_levels", "university_subjects", "popular_searches",
+                     "exam_sections", "exam_place_map", "exam_categories", "exam_places"]
+# parts of an exam page without a status of their own: live when their exam is published (flow 9)
+EXAM_PARTS = ["exam_sections", "exam_place_map"]
 ALL_CONTENT = STATUS_COLLECTIONS + PLAIN_COLLECTIONS
 
 TEAM_FILTER = {"_and": [{"status": {"_eq": "active"}}, {"role": {"name": {"_in": ["Reviewer", "Administrator"]}}}]}
@@ -195,12 +199,16 @@ module.exports = function (data) {
         "name": "Published content edited", "icon": "edit_notifications", "color": "#F59E0B",
         "description": "An editor changed a published item. It is live already: tell the reviewers WHAT changed (field, old value -> new value) so they can check it or undo it in Revisions.",
         "trigger": "event", "accountability": None,
-        "options": {"type": "action", "scope": ["items.update"], "collections": STATUS_COLLECTIONS},
+        "options": {"type": "action", "scope": ["items.update"], "collections": STATUS_COLLECTIONS + EXAM_PARTS},
         "ops": [
             {"key": "editor_role", "name": "Editor role", "type": "item-read", "next": "current", "options": {
                 "collection": "directus_roles", "permissions": "$full", "emitEvents": False, "query": {"filter": {"name": {"_eq": "Editor"}}, "fields": ["id"], "limit": 1}}},
-            {"key": "current", "name": "The item after the change", "type": "item-read", "next": "actor", "options": {
+            {"key": "current", "name": "The item after the change", "type": "item-read", "next": "parent", "options": {
                 "collection": "{{$trigger.collection}}", "permissions": "$full", "emitEvents": False, "key": "{{$trigger.keys}}", "query": {"fields": ["*"]}}},
+            # a section or place of an exam has no status: it is live when its exam is published (nothing is found for other collections)
+            {"key": "parent", "name": "The exam it belongs to", "type": "item-read", "next": "actor", "options": {
+                "collection": "exams", "permissions": "$full", "emitEvents": False,
+                "query": {"filter": {"slug": {"_eq": "{{current.exam_slug}}"}}, "fields": ["slug", "name", "status"], "limit": 1}}},
             {"key": "actor", "name": "Who edited", "type": "item-read", "next": "history", "options": {
                 "collection": "directus_users", "permissions": "$full", "emitEvents": False, "key": "{{$accountability.user}}",
                 "query": {"fields": ["id", "first_name", "last_name", "email"]}}},
@@ -223,10 +231,12 @@ module.exports = function (data) {
   const item = [].concat(data.current || [])[0] || {};
   const user = [].concat(data.actor || [])[0] || {};
   const byEditor = !!(role && data.$accountability && data.$accountability.role === role.id);
-  const live = item.status === 'published';
+  const exam = (data.parent || [])[0];
+  const live = item.status === 'published' || (!('status' in item) && !!exam && exam.status === 'published');
   const fresh = !(data.recent || []).length;
   const actor = data.$accountability && data.$accountability.user;
-  const label = item.name || item.title || (item.page_key ? item.page_key + ' / ' + item.content_key : '') || String(item.id || '');
+  const own = item.name || item.title || (item.page_key ? item.page_key + ' / ' + item.content_key : '') || item.place_name || String(item.id || '');
+  const label = exam && !('status' in item) ? exam.name + ' · ' + own : own;
   const who = ((user.first_name || '') + ' ' + (user.last_name || '')).trim() || user.email || 'An editor';
 
   // WHAT changed: the event carries the new values, the history entry before this change carries the old ones
@@ -261,7 +271,8 @@ module.exports = function (data) {
   return {
     notify: byEditor && live && fresh,
     recipients: (data.find_team || []).map((u) => u.id).filter((id) => id !== actor),
-    item: String(item.id || ''),
+    // exams are keyed by slug, not id
+    item: String(item.id || item.slug || (data.$trigger.keys || [])[0] || ''),
     message: message,
   };
 };"""}},

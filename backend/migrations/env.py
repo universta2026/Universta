@@ -3,15 +3,14 @@ from logging.config import fileConfig
 from alembic import context
 from sqlalchemy import engine_from_config, pool
 
+from app.cors.config import settings
 from app.models.models import Base   # adjust to your actual import path
 
 config = context.config
 
-config.set_main_option(
-    "sqlalchemy.url",
-    "postgresql+psycopg://abroad:abroad_pw@127.0.0.1:5433/abroad",
-)
-print("USING URL:", config.get_main_option("sqlalchemy.url"))
+# Same database as the API: DATABASE_URL from the environment or backend/.env (production sets it in docker compose).
+# "%" must be doubled because alembic passes the value through ConfigParser.
+config.set_main_option("sqlalchemy.url", settings.database_url.replace("%", "%%"))
 
 if config.config_file_name is not None:
     fileConfig(config.config_file_name)
