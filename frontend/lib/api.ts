@@ -5,6 +5,7 @@ import { draftMode } from "next/headers";
 import { encodeMarker, type MarkedCollection, type MarkedField } from "@/lib/stega";
 import type { Consultant, ConsultantQuery, ConsultantSearch, ConsultantStats, NameSearch, Nearby } from "@/lib/consultants";
 import type { VisaGuide, VisaPair } from "@/lib/visa";
+import { EXAM_NOTES, type ExamList, type ExamNotes, type ExamPage } from "@/lib/exams";
 
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000/api";
 // Server-to-server secret that lets FastAPI return draft / pending_review items (must equal PREVIEW_TOKEN of the backend).
@@ -731,3 +732,26 @@ export const getConsultantStats = () => getJson<ConsultantStats>("/consultants/s
 
 // One consultant by <name>-<id>; the returned slug is the current one (redirect when it differs).
 export const getConsultant = (slug: string) => getJson<Consultant>(`/consultants/${encodeURIComponent(slug)}`);
+
+// ---------- Study-abroad exams (/exams, /exams/<slug>). Types: lib/exams.ts ----------
+// The API failing throws (error page, nothing cached); an unknown slug is null (404 page).
+export async function getExamList(): Promise<ExamList> {
+  const res = await get("/exams");
+  if (!res.ok) throw new Error(`GET /exams failed with status ${res.status}`);
+  return res.json();
+}
+
+export async function getExamPage(slug: string): Promise<ExamPage | null> {
+  const res = await get(`/exams/${encodeURIComponent(slug)}`);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`GET /exams/${slug} failed with status ${res.status}`);
+  return res.json();
+}
+
+// The notes of /exams (page_content "exams" / "notes"), each with its code fallback.
+export async function getExamNotes(): Promise<ExamNotes> {
+  const sections = await getPageContent("exams").catch(() => ({}) as PageSections);
+  const notes = { ...EXAM_NOTES };
+  for (const key of Object.keys(notes) as (keyof ExamNotes)[]) notes[key] = text(sections, "notes", key, notes[key]);
+  return notes;
+}

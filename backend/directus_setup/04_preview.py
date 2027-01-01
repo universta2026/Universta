@@ -40,6 +40,8 @@ PREVIEW_URLS = {
     "international_student": draft("/study-abroad/{{destination_country_id.slug}}/international-students/{{home_country_id.slug}}"),
     "visa_guides": draft("/visa/{{country_id.slug}}"),
     "visa_pairs": draft("/visa/{{destination_country_id.slug}}/{{home_country_id.slug}}"),
+    "exams": draft("/exams/{{slug}}"),
+    "exam_sections": draft("/exams/{{exam_slug.slug}}#syllabus"),
     "page_content": draft("/{{page_key}}"),
 }
 

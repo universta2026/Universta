@@ -19,10 +19,14 @@ DRAFT_STATES = ["draft", "pending_review"]
 
 # collections that have a `status` column
 STATUS = ["countries", "country_sections", "international_student", "page_content", "specializations",
-          "study_levels", "subjects", "subject_sections", "universities", "courses", "visa_guides", "visa_pairs"]
+          "study_levels", "subjects", "subject_sections", "universities", "courses", "visa_guides", "visa_pairs", "exams"]
 # reference / join tables without status: editors manage them freely
 PLAIN = ["subject_study_levels", "university_specializations", "university_study_levels", "university_subjects", "popular_searches",
-         "course_subjects", "course_specializations"]
+         "course_subjects", "course_specializations",
+         # parts of an exam page (no status of their own: the exam's status decides whether the page is shown)
+         "exam_sections", "exam_place_map"]
+# lookup lists used by many rows: editors read them, reviewers manage them (a wrong change shows on many pages)
+REFERENCE = ["exam_categories", "exam_places"]
 # editors may not create these (structural: admin or reviewer adds them)
 NO_EDITOR_CREATE = {"study_levels"}
 # editors may delete drafts of these
@@ -82,6 +86,11 @@ def main() -> None:
             spec.append(perm(ed, c, a))
             spec.append(perm(rv, c, a))
 
+    for c in REFERENCE:
+        spec.append(perm(ed, c, "read"))
+        for a in ("read", "create", "update", "delete"):
+            spec.append(perm(rv, c, a))
+
     # redirects: editors may look, reviewers manage them (a wrong redirect takes a page off the site)
     spec.append(perm(ed, "redirects", "read"))
     for a in ("read", "create", "update", "delete"):
@@ -107,8 +116,8 @@ def main() -> None:
         # error pop-up ("You don't have permission to access collection directus_versions"). Content versioning is not used here,
         # so this only lets the question be answered. History is limited to content: revisions hold full copies of rows, and the
         # enquiries table holds visitors' personal data.
-        perm(ed, "directus_versions", "read", filt={"collection": {"_in": STATUS + PLAIN}}),
-        perm(ed, "directus_revisions", "read", filt={"collection": {"_in": STATUS + PLAIN}}),
+        perm(ed, "directus_versions", "read", filt={"collection": {"_in": STATUS + PLAIN + REFERENCE}}),
+        perm(ed, "directus_revisions", "read", filt={"collection": {"_in": STATUS + PLAIN + REFERENCE}}),
         # reviewer: same system access, plus history
         perm(rv, "directus_files", "read"),
         perm(rv, "directus_files", "create"),

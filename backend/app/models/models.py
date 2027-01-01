@@ -1182,3 +1182,133 @@ class ConsultantDetails(Base):
     __table_args__ = (
         CheckConstraint("status IN ('draft', 'pending_review', 'published', 'archived')", name="ck_consultant_details_status"),
     )
+
+
+# -------------------------------------------------------------------
+# STUDY-ABROAD EXAMS (/exams and /exams/<slug>)
+# Loaded from data/exams_data.xlsx by scripts/loaders/load_exams.py. The sheet's 28 tables are kept as 5: lists that are
+# only ever read whole for one exam (or one section) are JSONB arrays, in page order, with the sheet's column names as
+# keys. Prices, times and scores are text on purpose (ranges, "About ..."). NULL / empty = not confirmed: the page shows
+# "Not available", so never fill one by guessing.
+# -------------------------------------------------------------------
+
+class ExamCategory(Base):
+    """The six groups of exams (tabs and headings on /exams)."""
+
+    __tablename__ = "exam_categories"
+
+    id: Mapped[str] = mapped_column(String(30), primary_key=True)  # used in the address: /exams#<id>
+    sort_order: Mapped[int] = mapped_column(Integer, nullable=False)
+    tab_label: Mapped[str] = mapped_column(String(255), nullable=False)
+    title: Mapped[str] = mapped_column(String(255), nullable=False)
+    intro: Mapped[str] = mapped_column(Text, nullable=False)
+
+
+class ExamPlace(Base):
+    """A country or territory for "search by country": the languages its universities ask for and its entrance exam.
+    name is spelled as in countries.name where the country exists there."""
+
+    __tablename__ = "exam_places"
+
+    name: Mapped[str] = mapped_column(String(120), primary_key=True)
+    languages: Mapped[str] = mapped_column(Text, nullable=False)
+    entrance: Mapped[Optional[str]] = mapped_column(Text)
+
+
+class Exam(Base):
+    """One exam: its card on /exams and the top of /exams/<slug>, plus the lists of its page sections."""
+
+    __tablename__ = "exams"
+
+    slug: Mapped[str] = mapped_column(String(60), primary_key=True)
+    sort_order: Mapped[int] = mapped_column(Integer, nullable=False)
+    name: Mapped[str] = mapped_column(String(255), nullable=False)
+    full_name: Mapped[Optional[str]] = mapped_column(String(255))  # kept for reference, not shown now
+    category_id: Mapped[str] = mapped_column(String(30), ForeignKey("exam_categories.id"), nullable=False, index=True)
+    language: Mapped[Optional[str]] = mapped_column(String(40))  # only for tests of a language other than English
+    used_for: Mapped[str] = mapped_column(Text, nullable=False)
+    used_in_more_places: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default=text("false"))
+    run_by: Mapped[Optional[str]] = mapped_column(String(255))
+    about: Mapped[Optional[str]] = mapped_column(Text)
+    duration: Mapped[Optional[str]] = mapped_column(String(255))
+    fee_usd: Mapped[str] = mapped_column(String(255), nullable=False)
+    validity: Mapped[Optional[str]] = mapped_column(String(255))
+    official_url: Mapped[Optional[str]] = mapped_column(Text)
+    schedule_note: Mapped[str] = mapped_column(Text, nullable=False)
+    ways_note: Mapped[Optional[str]] = mapped_column(Text)
+    fees_intro: Mapped[str] = mapped_column(Text, nullable=False)
+    fees_note: Mapped[str] = mapped_column(Text, nullable=False)
+    extra_fees_note: Mapped[Optional[str]] = mapped_column(Text)
+    details_checked_on: Mapped[str] = mapped_column(String(255), nullable=False)
+
+    # page lists, each a JSONB array of objects in page order (one-column lists too: [{"text": ...}])
+    intro: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{text}] paragraphs
+    need: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{situation, answer}]
+    versions: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{name, who, differs}]
+    schedule: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{section, time_text, work}]
+    ways: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{name, where_text, how, results}]
+    test_day: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{text}] tips
+    fees: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{what, local_price, usd_price}]
+    extra_fees: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{what, when_needed, price}]
+    score_steps: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{title, text}]
+    # [{title, intro, note, heads: [text], rows: [[text]]}]
+    score_tables: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))
+    levels: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{score, level, meaning}]
+    targets: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{where_text, score, detail, source_url}]
+    after_result: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{title, text}]
+    booking_steps: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{title, text}]
+    faq: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{question, answer}]
+    sources: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # internal: [{url}], never returned
+
+    status: Mapped[str] = mapped_column(String(30), nullable=False, default="draft", server_default="draft")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, server_default=func.now())
+    updated_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), onupdate=func.now())
+
+    __table_args__ = (
+        CheckConstraint("status IN ('draft', 'pending_review', 'published', 'archived')", name="ck_exams_status"),
+    )
+
+
+class ExamPlaceMap(Base):
+    """Where an exam is used (exam page "Where it is used" and /exams search by country).
+    id is a plain primary key because Directus cannot edit tables with a composite one; the pair is unique."""
+
+    __tablename__ = "exam_place_map"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid())
+    exam_slug: Mapped[str] = mapped_column(String(60), ForeignKey("exams.slug", ondelete="CASCADE"), nullable=False)
+    place_name: Mapped[str] = mapped_column(
+        String(120), ForeignKey("exam_places.name", ondelete="CASCADE", onupdate="CASCADE"), nullable=False, index=True
+    )
+    sort_order: Mapped[int] = mapped_column(Integer, nullable=False)  # order on the exam page (the sheet's row order)
+
+    __table_args__ = (UniqueConstraint("exam_slug", "place_name", name="uq_exam_place_map_pair"),)
+
+
+class ExamSection(Base):
+    """One section (paper) of an exam: a tab of the exam page's Syllabus. Its lists are JSONB arrays in page order.
+    id is a plain primary key because Directus cannot edit tables with a composite one; (exam_slug, section_id) is unique."""
+
+    __tablename__ = "exam_sections"
+
+    id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4, server_default=func.gen_random_uuid())
+    exam_slug: Mapped[str] = mapped_column(String(60), ForeignKey("exams.slug", ondelete="CASCADE"), nullable=False, index=True)
+    section_id: Mapped[str] = mapped_column(String(80), nullable=False)  # unique inside one exam
+    sort_order: Mapped[int] = mapped_column(Integer, nullable=False)
+    name: Mapped[str] = mapped_column(String(255), nullable=False)
+    time_text: Mapped[str] = mapped_column(String(255), nullable=False)
+    questions_text: Mapped[str] = mapped_column(String(255), nullable=False)
+    summary: Mapped[str] = mapped_column(Text, nullable=False)
+    marking: Mapped[Optional[str]] = mapped_column(Text)  # empty = answers are right or wrong
+    example_title: Mapped[Optional[str]] = mapped_column(String(255))  # empty = no example
+    example_answer: Mapped[Optional[str]] = mapped_column(Text)
+
+    parts: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{part, what_happens, amount}]
+    types: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{type, task}]
+    criteria: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{name, meaning}]
+    study: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{text}]
+    practise: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{text}]
+    rules: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{text}] ("Be careful")
+    example_text: Mapped[list] = mapped_column(JSONB, nullable=False, server_default=text("'[]'::jsonb"))  # [{text}] paragraphs, our own text
+
+    __table_args__ = (UniqueConstraint("exam_slug", "section_id", name="uq_exam_sections_exam_section"),)
