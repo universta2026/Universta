@@ -1,6 +1,6 @@
 """Study-abroad exams: /exams (cards, groups and search by country) and /exams/<slug> (one exam page).
 
-Reads exam_categories, exam_places, exams, exam_place_map and exam_sections (loaded by scripts/loaders/load_exams.py).
+Reads exam_categories, exam_places, exams, exam_place_map and exam_sections (loaded by backend/dev/scripts/loaders/load_exams.py).
 The JSON has the shapes of frontend/lib/exams.ts (Exam) and frontend/lib/exam-guides/build.ts (ExamGuide). Lists are
 returned in page order. exams.sources is for checking only and never returned. Only exams that `visible()` allows are
 served (published; drafts too in preview). The notes of /exams are page text: GET /api/pages/exams.

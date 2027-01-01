@@ -44,7 +44,7 @@ def main():
     ap.add_argument("--country", default="")
     ap.add_argument("--restore", metavar="STAMP")
     a = ap.parse_args()
-    eng = create_engine(dotenv_values(ROOT / ".env")["DATABASE_URL"])
+    eng = create_engine(dotenv_values(ROOT.parent / ".env")["DATABASE_URL"])
 
     if a.restore:
         s = a.restore

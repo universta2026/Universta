@@ -17,7 +17,7 @@ from openpyxl import load_workbook
 from openpyxl.styles import Alignment
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[4]
 XLSX = ROOT / "data" / "reference" / "visa_data_per_country.xlsx"
 NA = "Not available"
 EMPTY = re.compile(r"^\s*(not found|not covered|not available|n/?a\b)", re.I)

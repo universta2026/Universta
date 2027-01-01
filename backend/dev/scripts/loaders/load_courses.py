@@ -26,8 +26,8 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from app.models.models import Course, course_specializations, course_subjects
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-BASE = Path(__file__).resolve().parents[2]  # backend/
-sys.path.insert(0, str(BASE))  # so `import app...` works when run from anywhere
+BASE = Path(__file__).resolve().parents[2]  # backend/dev/
+sys.path.insert(0, str(BASE.parent))  # so `import app...` works when run from anywhere
 DATA = BASE / "Universities data"
 SETS = {
     "oceania": ("Oceania_courses_ETL.xlsx", "Oceania_courses_subject_matches.xlsx", "Oceania_courses_fees.xlsx"),
@@ -75,7 +75,7 @@ def main():
     fee_by_key = {} if aligned else {(r[f["University ID (DB)"]], r[f["Course"]], r[f["Course URL"]]): r for r in frows}
     print("fee rows aligned with ETL rows:", aligned)
 
-    engine = create_engine(dotenv_values(BASE / ".env")["DATABASE_URL"], connect_args={"connect_timeout": 15})
+    engine = create_engine(dotenv_values(BASE.parent / ".env")["DATABASE_URL"], connect_args={"connect_timeout": 15})
     with engine.connect() as c:
         subj_id = {r.name: r.id for r in c.execute(text("select id, name from subjects"))}
         spec_id = {(r.sn, r.name): r.id for r in c.execute(text(

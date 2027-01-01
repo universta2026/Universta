@@ -1186,7 +1186,7 @@ class ConsultantDetails(Base):
 
 # -------------------------------------------------------------------
 # STUDY-ABROAD EXAMS (/exams and /exams/<slug>)
-# Loaded from data/exams_data.xlsx by scripts/loaders/load_exams.py. The sheet's 28 tables are kept as 5: lists that are
+# Loaded from data/exams_data.xlsx by backend/dev/scripts/loaders/load_exams.py. The sheet's 28 tables are kept as 5: lists that are
 # only ever read whole for one exam (or one section) are JSONB arrays, in page order, with the sheet's column names as
 # keys. Prices, times and scores are text on purpose (ranges, "About ..."). NULL / empty = not confirmed: the page shows
 # "Not available", so never fill one by guessing.

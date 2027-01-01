@@ -19,8 +19,8 @@ from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # backend/
-sys.path.insert(0, HERE)
-ROOT = os.path.dirname(HERE)  # repo root
+sys.path.insert(0, os.path.dirname(HERE))
+ROOT = os.path.dirname(os.path.dirname(HERE))  # repo root
 QS_FILE_DIR = os.path.join(ROOT, "data", "reference")
 QS_FILE = os.path.join(QS_FILE_DIR, "2027 QS World University Rankings 1.1 (For qs.com).xlsx")
 LOG_FILE = os.path.join(ROOT, "data", "logs", "DATA_LOG.xlsx")
@@ -111,7 +111,7 @@ def read_qs():
 
 
 def main(apply: bool):
-    load_dotenv(os.path.join(HERE, ".env"))
+    load_dotenv(os.path.join(os.path.dirname(HERE), ".env"))
     eng = create_engine(os.environ["DATABASE_URL"])
     qs = read_qs()
     print(f"QS rows: {len(qs)}")

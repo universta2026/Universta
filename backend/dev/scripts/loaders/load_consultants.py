@@ -31,7 +31,7 @@ from psycopg.types.json import Jsonb
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BACKEND = Path(__file__).resolve().parents[2]
-DATA = BACKEND.parent / "data"
+DATA = BACKEND.parent.parent / "data"
 STATUSES = {"draft", "pending_review", "published", "archived"}
 SERVICES = {
     "University shortlisting", "Application help", "SOP and LOR help", "Visa help", "Scholarship help",
@@ -215,7 +215,7 @@ def main() -> None:
              "source_url", "checked_on"]
     wrap = lambda v: Jsonb(v) if isinstance(v, (list, dict)) else v  # noqa: E731
 
-    url = dotenv_values(BACKEND / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
+    url = dotenv_values(BACKEND.parent / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
     conn = psycopg.connect(url, connect_timeout=15)
     with conn.cursor() as cur:
         cur.execute("SELECT id FROM consultants")

@@ -1,20 +1,21 @@
-"""Central settings for the Oceania courses ETL pipeline."""
+"""Central settings for the Europe (top inbound-student countries) courses ETL pipeline."""
 from pathlib import Path
 
 PIPELINE_DIR = Path(__file__).resolve().parent
 BACKEND_DIR = PIPELINE_DIR.parent
-ENV_FILE = BACKEND_DIR / ".env"                      # holds DATABASE_URL
+ENV_FILE = BACKEND_DIR.parent / ".env"                      # holds DATABASE_URL
 
 OUTPUT_DIR = BACKEND_DIR / "Universities data"       # Excel output lives here
-OUTPUT_XLSX = OUTPUT_DIR / "Oceania_courses_ETL.xlsx"
+OUTPUT_XLSX = OUTPUT_DIR / "Europe_courses_ETL.xlsx"
 
 DATA_DIR = PIPELINE_DIR / "data"
 CHECKPOINT_DIR = DATA_DIR / "checkpoints"            # one JSON per batch (resume support)
 RAW_DIR = DATA_DIR / "raw"                           # optional gzip'd HTML (--save-raw)
 
 # --- scope -------------------------------------------------------------
-CONTINENT = "Oceania"                                # value of universities.continent
-EXCLUDED_COUNTRY_CODES = {"AU"}                      # Australia is skipped unless --include-australia
+CONTINENT = "Europe"                                 # value of universities.continent
+# Top-5 European countries by inbound students (Project Atlas 2024), processed in this order = fewest universities first.
+COUNTRY_ORDER = ["ES", "DE", "RU", "GB", "FR"]       # Spain 650, Germany 1012, Russia 1258, United Kingdom 1429, France 1590
 BATCH_SIZE = 50
 OVERRIDES_FILE = Path(__file__).resolve().parent / "data" / "website_overrides.json"
 

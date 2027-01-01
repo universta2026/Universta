@@ -148,7 +148,7 @@ def main():
     ap.add_argument("--sample", type=int, default=0, help="print N random extractions with their source snippet")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    eng = create_engine(dotenv_values(ROOT / ".env")["DATABASE_URL"])
+    eng = create_engine(dotenv_values(ROOT.parent / ".env")["DATABASE_URL"])
     OUT.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
 

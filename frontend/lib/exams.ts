@@ -1,6 +1,6 @@
 // Study-abroad exams (/exams and /exams/<slug>): the shapes the API returns (backend/app/routers/exams.py).
 // The data lives in the database (exams, exam_sections, exam_places, ...), loaded from data/exams_data.xlsx by
-// backend/scripts/loaders/load_exams.py. Fetch it with getExamList / getExamPage in lib/api.ts.
+// backend/dev/scripts/loaders/load_exams.py. Fetch it with getExamList / getExamPage in lib/api.ts.
 // null = not confirmed: the page shows "Not available", never a guess.
 
 export type ExamCategory = "undergraduate" | "postgraduate" | "english" | "language" | "health" | "law";

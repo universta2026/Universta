@@ -24,7 +24,7 @@ from openpyxl import load_workbook
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BACKEND = Path(__file__).resolve().parents[2]
-ROOT = BACKEND.parent
+ROOT = BACKEND.parent.parent
 TEMPLATE = ROOT / "data" / "visa_data_template.xlsx"
 OUT = ROOT / "data" / "visa_data.xlsx"
 HERE = Path(__file__).resolve().parent / "visa_restructure"
@@ -39,7 +39,7 @@ def load_module(name):
 
 
 def db_rows():
-    url = dotenv_values(BACKEND / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
+    url = dotenv_values(BACKEND.parent / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
     cur = psycopg2.connect(url, connect_timeout=15).cursor()
     cur.execute("SELECT slug, name FROM countries ORDER BY slug")
     names = dict(cur.fetchall())

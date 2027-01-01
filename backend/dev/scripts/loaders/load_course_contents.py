@@ -19,8 +19,8 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from app.models.models import CourseContent
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-BASE = Path(__file__).resolve().parents[2]  # backend/
-sys.path.insert(0, str(BASE))  # so `import app...` works when run from anywhere
+BASE = Path(__file__).resolve().parents[2]  # backend/dev/
+sys.path.insert(0, str(BASE.parent))  # so `import app...` works when run from anywhere
 CHUNK = 1000
 
 
@@ -42,7 +42,7 @@ def main():
     rows = [r for r in it if r[h["Course Name"]]]
     print("excel rows:", len(rows))
 
-    engine = create_engine(dotenv_values(BASE / ".env")["DATABASE_URL"], connect_args={"connect_timeout": 15})
+    engine = create_engine(dotenv_values(BASE.parent / ".env")["DATABASE_URL"], connect_args={"connect_timeout": 15})
     with engine.connect() as c:
         ids = defaultdict(list)
         for r in c.execute(text("select c.id, u.name un, c.name, c.level, c.course_url "

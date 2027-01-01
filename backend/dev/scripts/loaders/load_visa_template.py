@@ -25,7 +25,7 @@ from psycopg2.extras import Json
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BACKEND = Path(__file__).resolve().parents[2]
-DEFAULT = BACKEND.parent / "data" / "visa_data.xlsx"
+DEFAULT = BACKEND.parent.parent / "data" / "visa_data.xlsx"
 
 GUIDE_COLS = {  # column -> varchar size (None = text / date)
     "visa_name": 200, "code": 100, "authority": 200, "authority_url": 500, "portal": 200, "last_verified": None,
@@ -84,7 +84,7 @@ def main():
     args = ap.parse_args()
 
     wb = load_workbook(args.file, data_only=True)
-    url = dotenv_values(BACKEND / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
+    url = dotenv_values(BACKEND.parent / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
     conn = psycopg2.connect(url, connect_timeout=15)
     cur = conn.cursor()
     cur.execute("SELECT slug, id FROM countries")

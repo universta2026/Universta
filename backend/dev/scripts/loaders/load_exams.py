@@ -31,7 +31,7 @@ from openpyxl import load_workbook
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BACKEND = Path(__file__).resolve().parents[2]
-DATA = BACKEND.parent / "data"
+DATA = BACKEND.parent.parent / "data"
 STATUSES = {"draft", "pending_review", "published", "archived"}
 POINT_KINDS = {"study": "study", "practise": "practise", "rule": "rules"}  # sheet kind -> exam_sections column
 
@@ -371,7 +371,7 @@ def main():
         sql = f"INSERT INTO {table} ({names}) VALUES ({marks}) ON CONFLICT ({', '.join(key)}) DO UPDATE SET {update}"
         cur.executemany(sql, [tuple(wrap(r[c]) for c in cols) + ((extra_insert,) if extra_insert else ()) for r in rows])
 
-    url = dotenv_values(BACKEND / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
+    url = dotenv_values(BACKEND.parent / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
     conn = psycopg.connect(url, connect_timeout=15)
     with conn.cursor() as cur:
         cur.execute("SELECT name FROM countries")

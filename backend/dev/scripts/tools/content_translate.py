@@ -43,7 +43,7 @@ def is_foreign(t: str) -> bool:
 
 
 def engine():
-    return create_engine(dotenv_values(ROOT / ".env")["DATABASE_URL"])
+    return create_engine(dotenv_values(ROOT.parent / ".env")["DATABASE_URL"])
 
 
 def done_ids() -> set[str]:

@@ -31,7 +31,7 @@ from sqlalchemy import text
 from app.db.database import engine
 
 BACKEND = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.insert(0, BACKEND)
+sys.path.insert(0, os.path.dirname(BACKEND))
 BASE = os.path.join(BACKEND, "Universities data")
 
 COLUMNS = [

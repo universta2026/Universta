@@ -33,7 +33,7 @@ from datetime import date
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-ROOT = Path(__file__).resolve().parents[3]  # repo root
+ROOT = Path(__file__).resolve().parents[4]  # repo root
 SECTION_KEYS = ["why", "subjects", "courses", "universities", "exams", "scholarships", "visa", "applications", "intakes", "costs", "eligibility"]
 CONTENT_FIELDS = ["about", "eligibility", "intakes", "scholarships", "documents", "admission"]
 FACTS = ["duration", "intake", "start_dates", "application_deadline", "credits", "study_mode", "language_of_instruction", "course_fee_text", "university_fee_text"]

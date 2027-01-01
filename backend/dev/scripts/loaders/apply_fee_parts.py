@@ -18,8 +18,8 @@ from dotenv import dotenv_values
 from sqlalchemy import create_engine, text
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-BASE = Path(__file__).resolve().parents[2]  # backend/
-sys.path.insert(0, str(BASE))  # so `import app...` works when run from anywhere
+BASE = Path(__file__).resolve().parents[2]  # backend/dev/
+sys.path.insert(0, str(BASE.parent))  # so `import app...` works when run from anywhere
 PIPE = {"oceania": BASE / "oceania_courses_etl", "europe": BASE / "europe_courses_etl"}
 LEVEL_GROUP = {"Bachelor": "undergraduate", "Associate Degree": "undergraduate",
                "Master": "postgraduate coursework", "Graduate Certificate": "postgraduate coursework",
@@ -43,7 +43,7 @@ def main():
         nf.update(part.get("not_found", {}))
     print(f"universities with fee info: {len(found)} | not found: {len(nf)}")
 
-    engine = create_engine(dotenv_values(BASE / ".env")["DATABASE_URL"], connect_args={"connect_timeout": 15})
+    engine = create_engine(dotenv_values(BASE.parent / ".env")["DATABASE_URL"], connect_args={"connect_timeout": 15})
     updated = by_status = 0
     stat = {OFFICIAL: 0, ESTIMATE: 0}
     with engine.begin() as conn:

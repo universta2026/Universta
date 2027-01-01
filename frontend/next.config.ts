@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Small self-contained server for the production Docker image (frontend/Dockerfile). `npm run dev` is not affected.
+  output: "standalone",
   // The study abroad pages moved from /studyabroad to /study-abroad: keep old links and bookmarks working.
   async redirects() {
     return [

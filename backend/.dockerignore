@@ -6,14 +6,10 @@ __pycache__/
 .env
 .env.*
 !.env.example
-Universities data/
 *.xlsx
 *.zip
 *.onetoc2
 backend_update/
-europe_courses_etl/
-oceania_courses_etl/
-country_content_gen/
-sql/
+dev/
 directus_setup/.credentials.txt
 directus_setup/.users.txt

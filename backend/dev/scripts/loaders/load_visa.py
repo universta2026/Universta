@@ -26,7 +26,7 @@ from psycopg2.extras import Json
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BASE = Path(__file__).resolve().parents[2]  # backend/
-XLSX = BASE.parent / "data" / "reference" / "visa_data_per_country.xlsx"
+XLSX = BASE.parent.parent / "data" / "reference" / "visa_data_per_country.xlsx"
 
 NOT_FOUND = re.compile(r"^\s*(not found|not covered|not available|n/?a\b|-+\s*$)", re.I)
 
@@ -144,7 +144,7 @@ def main():
     rows = [r for r in it if r[h["Destination country"]]]
     print("excel rows:", len(rows))
 
-    url = dotenv_values(BASE / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
+    url = dotenv_values(BASE.parent / ".env")["DATABASE_URL"].replace("postgresql+psycopg://", "postgresql://")
     conn = psycopg2.connect(url, connect_timeout=15)
     cur = conn.cursor()
     cur.execute("SELECT name, id FROM countries")

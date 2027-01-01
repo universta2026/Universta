@@ -35,7 +35,7 @@ from sqlalchemy import create_engine, text
 from app.cors.config import settings
 
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # backend/
-sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.dirname(HERE))
 CACHE_DIR = os.path.join(HERE, "Universities data", "openalex_cache")
 CACHE = os.path.join(CACHE_DIR, "institutions.jsonl")
 CROSSWALK = os.path.join(HERE, "scripts", "tools", "openalex_crosswalk.csv")

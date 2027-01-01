@@ -188,7 +188,7 @@ def main():
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--restore", metavar="BACKUP_CSV")
     a = ap.parse_args()
-    eng = create_engine(dotenv_values(ROOT / ".env")["DATABASE_URL"])
+    eng = create_engine(dotenv_values(ROOT.parent / ".env")["DATABASE_URL"])
     OUT.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
 
