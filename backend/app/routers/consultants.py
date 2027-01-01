@@ -22,7 +22,6 @@ router = APIRouter(tags=["consultants"])
 
 PAGE_SIZE = 12
 NEARBY = 6
-FAR_KM = 200  # further than this from any listed city: the visitor is not in our coverage
 OTHER = "Other areas"  # offices with no recorded area
 
 
@@ -163,12 +162,15 @@ def search_by_text(q: str = Query(min_length=2, max_length=80), page: int = 1, d
 
 @router.get("/consultants/nearby", response_model=schemas.ConsultantNearbyOut)
 def nearby(lat: float = Query(ge=-90, le=90), lon: float = Query(ge=-180, le=180), db: Session = Depends(get_db)):
-    """Six consultants closest to a position: nearest city first, then the next ones. Only confirmed study-abroad offices.
+    """Six consultants closest to a position, however far: nearest city first, then the next ones, each with its distance.
+    Only confirmed study-abroad offices.
     The position is not stored."""
     listings = [c for c in _listings(db) if c["focus"] and c["_point"]]
 
     def km(p):
-        return 111 * math.hypot(p[0] - lat, (p[1] - lon) * math.cos(math.radians(lat)))
+        a, b = math.radians(lat), math.radians(p[0])
+        h = math.sin((b - a) / 2) ** 2 + math.cos(a) * math.cos(b) * math.sin(math.radians(p[1] - lon) / 2) ** 2
+        return 12742 * math.asin(math.sqrt(min(1.0, h)))  # great circle: 2 x the Earth's radius
 
     by_city: dict[tuple[str, str], list[dict]] = {}
     for c in listings:
@@ -178,12 +180,12 @@ def nearby(lat: float = Query(ge=-90, le=90), lon: float = Query(ge=-180, le=180
     items: list[dict] = []
     city = ""
     for distance, key in near:
-        if distance > FAR_KM or len(items) == NEARBY:
+        if len(items) == NEARBY:
             break
         here = sorted(by_city[key], key=_by_completeness)
         city = city or key[1]
-        items += here[: NEARBY - len(items)]
-    return {"city": city, "items": [_card(c) for c in items]}
+        items += [{**_card(c), "km": round(distance)} for c in here[: NEARBY - len(items)]]
+    return {"city": city, "items": items}
 
 
 @router.get("/consultants/stats", response_model=schemas.ConsultantStatsOut)

@@ -116,6 +116,21 @@ export const PAGE_MAP: MapGroup[] = [
     ],
   },
   {
+    group: "Scholarships",
+    pages: [
+      { name: "Scholarships", path: "/scholarships" },
+      { name: "Scholarships + Country", path: `/scholarships/${c}` },
+      { name: "Scholarships + Country + Home country", path: `/scholarships/${c}/${h}` },
+      { name: "Scholarships + Study level", path: "/scholarships/undergraduate" },
+      { name: "Scholarships + Home country", path: `/scholarships/international-students/${h}` },
+      { name: "Scholarships + Funding type", path: "/scholarships/fully-funded" },
+      { name: "Scholarships + Funding type + Home country", path: `/scholarships/fully-funded/${h}` },
+      { name: "Scholarships + Provider type", path: "/scholarships/government" },
+      { name: "Scholarships + Provider type + Home country", path: `/scholarships/government/${h}` },
+      { name: "Scholarship", path: "/scholarships/chevening" },
+    ],
+  },
+  {
     group: "Exams",
     pages: [
       { name: "Exams", path: "/exams" },

@@ -30,7 +30,7 @@ export type Consultant = {
   checked_on?: string | null; // YYYY-MM-DD
 };
 
-export type ConsultantQuery = { state?: string; city?: string; area?: string; destination?: string; page?: number };
+export type ConsultantQuery = { state?: string | null; city?: string | null; area?: string | null; destination?: string | null; page?: number };
 export type Option = { value: string; label: string; count: number };
 export type ConsultantSearch = {
   query: ConsultantQuery; // the filters that matched something; an unknown value from the address bar is dropped
@@ -44,7 +44,7 @@ export type ConsultantSearch = {
   pages: number;
 };
 export type NameSearch = { items: Consultant[]; total: number; page: number; pages: number };
-export type Nearby = { city: string; items: Consultant[] };
+export type Nearby = { city: string; items: (Consultant & { km?: number })[] }; // km: from the visitor to the consultant's city
 export type ConsultantStats = { researched: string | null; consultants: number; states: number; cities: number };
 
 // Same as slug() in backend/app/routers/consultants.py.
@@ -55,3 +55,23 @@ export const slug = (s: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+
+// The page of a place: /consultants/<state>/<city>/<area> (a state with a single city has no city in it), plus the filter and page.
+export function placeHref({ state, city, area, destination, page }: ConsultantQuery): string {
+  const path = ["/consultants", state, city, area].filter(Boolean).join("/");
+  const q = new URLSearchParams();
+  if (destination) q.set("destination", destination);
+  if (page && page > 1) q.set("page", String(page));
+  return q.size > 0 ? `${path}?${q}` : path;
+}
+
+// Names of the chosen place. here = the deepest one, full = with its city and state ("Andheri, Mumbai, Maharashtra").
+export function placeNames({ query, states, cities, areas, destinations }: ConsultantSearch) {
+  const label = (options: Option[], value?: string | null) => options.find((o) => o.value === value)?.label ?? "";
+  const state = label(states, query.state);
+  const city = label(cities, query.city);
+  const areaLabel = label(areas, query.area);
+  const area = areaLabel === "Other areas" ? `other parts of ${city || state}` : areaLabel;
+  const parts = (areaLabel === "Other areas" ? [area, city && state] : [area, city, state]).filter((x, i, a) => x && a.indexOf(x) === i);
+  return { state, city, area, here: parts[0] ?? "", parts, full: parts.join(", "), destination: label(destinations, query.destination) };
+}

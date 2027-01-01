@@ -8,7 +8,7 @@ import UniversityWebsiteLink from "@/components/leads/UniversityWebsiteLink";
 import { HELPLINE } from "@/components/shared/site-config";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, NotAvailable, withHighlight, withLeadOptions } from "@/components/shared/ui";
 import { getCountries, getSubjects } from "@/lib/api";
-import { slug, type Consultant } from "@/lib/consultants";
+import { placeHref, slug, type Consultant } from "@/lib/consultants";
 import { codeForName } from "@/lib/flags";
 import { safeHref } from "@/lib/url";
 
@@ -20,8 +20,8 @@ export default async function ConsultantView({ c }: { c: Consultant }) {
   const websiteLead = await withLeadOptions(lead);
   const [office] = c.offices;
   const place = [office.area, c.city, c.state].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
-  const stateHref = `/consultants?state=${slug(c.state)}`;
-  const cityHref = `${stateHref}&city=${slug(c.city)}`;
+  const stateHref = placeHref({ state: slug(c.state) });
+  const cityHref = placeHref({ state: slug(c.state), city: slug(c.city) });
   const services = c.services ?? [];
   const partners = c.partners ?? [];
   const coaching = c.coaching ?? [];

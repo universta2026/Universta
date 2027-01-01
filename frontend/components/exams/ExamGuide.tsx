@@ -32,9 +32,6 @@ export function guideBodies(name: string, g: ExamGuide): Record<string, { intro:
               <p key={p}>{p}</p>
             ))}
           </Panel>
-          <Sub title={`Do you need ${name}?`}>
-            <Table head={["Your situation", "What to do"]} rows={g.need.map((n) => [n.situation, n.answer])} />
-          </Sub>
           {g.versions.length > 0 && (
             <Sub title="Which version is yours?" text="They have similar names, so check before you book.">
               <Table head={["Test", "Who it is for", "What is different"]} rows={g.versions.map((v) => [v.name, v.who, v.differs])} />

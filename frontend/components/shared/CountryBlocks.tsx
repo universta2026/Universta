@@ -62,6 +62,17 @@ const ICONS: Record<string, LucideIcon> = {
   syllabus: BookOpen,
   english: FileCheck,
   language: Globe,
+  "who-can-apply": Users,
+  destination: Globe,
+  nationalities: Globe,
+  coverage: Award,
+  funding: Wallet,
+  deadline: CalendarDays,
+  "how-to-apply": ClipboardList,
+  selection: Search,
+  conditions: ShieldCheck,
+  "official-links": Landmark,
+  related: Award,
 };
 
 // Sections that list "top ..." items get a wide, centred "View all" button at the bottom of the section.
@@ -72,7 +83,6 @@ const VIEW_ALL: Record<string, string> = {
   universities: "universities",
   scholarships: "scholarships",
   exams: "exams",
-  visa: "student-visa",
   destinations: "study-abroad",
 };
 
@@ -83,7 +93,6 @@ const VIEW_ALL_NOUN: Record<string, string> = {
   universities: "universities",
   scholarships: "scholarships",
   exams: "exams",
-  visa: "visa guides",
   destinations: "destinations",
 };
 
@@ -109,12 +118,12 @@ export function BandSection({
   id: string;
   title: string;
   intro?: string | null;
-  from?: string; // country slug: "View all" subjects then opens that country's own subjects page
+  from?: string; // country slug: "View all" subjects / scholarships then opens that country's own page
   viewAll?: string | false; // overrides where "View all" goes; false = no link
   children: ReactNode;
 }) {
   const Icon = sectionIcon(id);
-  const all = viewAll === false ? null : viewAll ?? (id === "subjects" && from ? `/study-abroad/${from}/subjects` : viewAllHref(id));
+  const all = viewAll === false ? null : viewAll ?? (id === "subjects" && from ? `/study-abroad/${from}/subjects` : id === "scholarships" && from ? `/scholarships/${from}` : viewAllHref(id));
   return (
     <section id={id} data-section className="band-section">
       <div className="band-head">

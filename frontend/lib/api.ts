@@ -709,9 +709,9 @@ async function getJson<T>(path: string): Promise<T | null> {
   }
 }
 
-const consultantQuery = (q: Record<string, string | number | undefined>) => {
+const consultantQuery = (q: Record<string, string | number | null | undefined>) => {
   const p = new URLSearchParams();
-  for (const [k, v] of Object.entries(q)) if (v !== undefined && v !== "") p.set(k, String(v));
+  for (const [k, v] of Object.entries(q)) if (v != null && v !== "") p.set(k, String(v));
   const s = p.toString();
   return s ? `?${s}` : "";
 };

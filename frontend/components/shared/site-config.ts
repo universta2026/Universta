@@ -31,7 +31,7 @@ export const NAV: NavItem[] = [
   { key: "study-abroad", name: "Study abroad", long: "Study abroad", href: "/study-abroad", icon: Globe, desc: "Compare countries by cost, intakes, work rights and lifestyle.", live: true },
   { key: "universities", name: "Universities", long: "Universities", href: "/universities", icon: Landmark, desc: "Profiles, fees, entry requirements and student life.", live: true },
   { key: "courses", name: "Courses", long: "Courses", href: "/courses", icon: GraduationCap, desc: "Search programmes by level, intake, duration and budget.", live: true },
-  { key: "scholarships", name: "Scholarships", long: "Scholarships", href: "/scholarships", icon: Award, desc: "Government, university and private funding - with real deadlines.", live: false },
+  { key: "scholarships", name: "Scholarships", long: "Scholarships", href: "/scholarships", icon: Award, desc: "Government, university and private funding - with real deadlines.", live: true },
   { key: "exams", name: "Exams", long: "Exams", href: "/exams", icon: FileCheck, desc: "IELTS, TOEFL, PTE, GRE, GMAT, SAT and more - by course and country.", live: true },
   { key: "student-visa", name: "Visa", long: "Student visa", href: "/visa", icon: Plane, desc: "Step-by-step visa guides, document checklists and timelines.", live: true },
   { key: "coaching", name: "Coaching", long: "Coaching", href: "/coaching", icon: Presentation, desc: "Test-prep centres near you or online, with real student reviews.", live: false },

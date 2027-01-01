@@ -74,6 +74,7 @@ export async function DetailHero({
   tile,
   title,
   lead,
+  extra,
   facts,
   aside,
   destination,
@@ -82,6 +83,7 @@ export async function DetailHero({
   tile?: ReactNode;
   title: ReactNode;
   lead?: string | null;
+  extra?: ReactNode; // shown under the lead, e.g. a status and a button
   actions?: ReactNode; // ignored, kept so existing pages still compile
   facts?: Fact[];
   aside?: ReactNode;
@@ -109,6 +111,7 @@ export async function DetailHero({
               <div className="head-main">
                 <h1 className="t-h1 mt-0">{title}</h1>
                 {lead && <p className="lead">{lead}</p>}
+                {extra}
               </div>
             </div>
           </div>

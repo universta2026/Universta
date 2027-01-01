@@ -506,9 +506,13 @@ class ConsultantNameSearchOut(BaseModel):
     pages: int
 
 
+class ConsultantNearbyItem(ConsultantCardOut):
+    km: int  # straight line from the visitor to the consultant's city
+
+
 class ConsultantNearbyOut(BaseModel):
     city: str
-    items: list[ConsultantCardOut]
+    items: list[ConsultantNearbyItem]
 
 
 class ConsultantStatsOut(BaseModel):

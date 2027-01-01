@@ -5,25 +5,28 @@ import SectionBands, { type BandItem } from "@/components/shared/SectionBands";
 import SubNav from "@/components/shared/SubNav";
 import { DetailHero, Faq, LeadBand, NextStepsBand, NotAvailable, withHighlight } from "@/components/shared/ui";
 import { getConsultantStats, getCountries, getSubjects } from "@/lib/api";
-import type { ConsultantSearch } from "@/lib/consultants";
+import { placeHref, placeNames, type ConsultantSearch } from "@/lib/consultants";
 import { codeForName } from "@/lib/flags";
 
-// /consultants : pick state -> city -> area and see the consultants there, then the warning signs to watch for.
+// /consultants, and the page of each state, city and area (when `search` has a state): the consultants there, then the warning
+// signs to watch for.
 // Listings are found, not vetted: never call them "verified" here, and show no ratings or scores (we have none).
 export default async function ConsultantsView({ search }: { search: ConsultantSearch | null }) {
   const [subjects, countries, stats] = await Promise.all([getSubjects().catch(() => []), getCountries(), getConsultantStats()]);
   const bySlug = new Map(countries.map((c) => [c.name, c]));
-  const names = new Set([...countries.map((c) => c.name), ...(search?.destinations.map((d) => d.label) ?? [])]);
-  const places = [...names].map((name) => ({ name, slug: bySlug.get(name)?.slug ?? "", code: bySlug.get(name)?.country_code ?? codeForName(name) }));
+  const countryNames = new Set([...countries.map((c) => c.name), ...(search?.destinations.map((d) => d.label) ?? [])]);
+  const places = [...countryNames].map((name) => ({ name, slug: bySlug.get(name)?.slug ?? "", code: bySlug.get(name)?.country_code ?? codeForName(name) }));
   const month = stats?.researched && new Date(stats.researched).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+
+  const names = search?.query.state ? placeNames(search) : null;
 
   const items: (BandItem & { tab: string })[] = [
     {
       id: "find",
       tab: "Find a consultant",
-      title: "Study abroad consultants near you",
-      intro: "Search by name or place, see who is near you, or choose your state and city.",
-      children: search ? <ConsultantFinder initial={search} places={places.filter((p) => p.slug || p.code)} /> : <NotAvailable />,
+      title: names ? `Study abroad consultants in ${names.here}` : "Study abroad consultants near you",
+      intro: names ? null : "Search by name or place, see who is near you, or choose your state and city.",
+      children: search ? <ConsultantFinder search={search} places={places.filter((p) => p.slug || p.code)} /> : <NotAvailable />,
     },
     {
       id: "warning",
@@ -63,17 +66,45 @@ export default async function ConsultantsView({ search }: { search: ConsultantSe
 
   return (
     <main>
-      <DetailHero
-        crumbs={[{ label: "Home", href: "/" }, { label: "Study abroad consultants" }]}
-        title={withHighlight("Find {study abroad consultants} near you in {India}")}
-        lead="Start with your state, go down to your own area, and see who can help you study abroad close to home."
-        facts={[
-          { icon: Users, label: "Consultants listed", value: stats ? stats.consultants.toLocaleString("en-US") : <NotAvailable /> },
-          { icon: MapPin, label: "States and territories", value: stats ? String(stats.states) : <NotAvailable /> },
-          { icon: Landmark, label: "Cities and towns", value: stats ? String(stats.cities) : <NotAvailable /> },
-          { icon: CalendarClock, label: "Last researched", value: month ?? <NotAvailable /> },
-        ]}
-      />
+      {names && search ? (
+        <DetailHero
+          crumbs={[
+            { label: "Home", href: "/" },
+            { label: "Study abroad consultants", href: "/consultants" },
+            { label: names.state, href: placeHref({ state: search.query.state }) },
+            ...(names.city ? [{ label: names.city, href: placeHref({ state: search.query.state, city: search.query.city }) }] : []),
+            ...(names.area ? [{ label: names.area }] : []),
+          ].map((c, i, all) => (i === all.length - 1 ? { label: c.label } : c))}
+          title={withHighlight(`{Study abroad consultants} in ${names.parts.map((p) => `{${p}}`).join(", ")}`)}
+          lead={
+            names.area
+              ? "See who is here, and filter by the country you want to study in."
+              : `See who is here, or pick your ${search.cities.length > 0 && !names.city ? "city" : "area"} to find someone closer to home.`
+          }
+          facts={[
+            { icon: Users, label: names.destination ? `Consultants for ${names.destination}` : "Consultants listed", value: search.total.toLocaleString("en-US") },
+            search.cities.length > 0 && !names.city
+              ? { icon: Landmark, label: "Cities and towns", value: String(search.cities.length) }
+              : search.areas.length > 0 && !names.area
+                ? { icon: MapPin, label: "Areas", value: String(search.areas.filter((a) => a.label !== "Other areas").length) }
+                : { icon: MapPin, label: "Location", value: names.parts.slice(1).join(", ") || names.state },
+            { icon: Globe, label: "Countries they help with", value: search.destinations.length > 0 ? String(search.destinations.length) : <NotAvailable /> },
+            { icon: CalendarClock, label: "Last researched", value: month ?? <NotAvailable /> },
+          ]}
+        />
+      ) : (
+        <DetailHero
+          crumbs={[{ label: "Home", href: "/" }, { label: "Study abroad consultants" }]}
+          title={withHighlight("Find {study abroad consultants} near you in {India}")}
+          lead="Start with your state, go down to your own area, and see who can help you study abroad close to home."
+          facts={[
+            { icon: Users, label: "Consultants listed", value: stats ? stats.consultants.toLocaleString("en-US") : <NotAvailable /> },
+            { icon: MapPin, label: "States and territories", value: stats ? String(stats.states) : <NotAvailable /> },
+            { icon: Landmark, label: "Cities and towns", value: stats ? String(stats.cities) : <NotAvailable /> },
+            { icon: CalendarClock, label: "Last researched", value: month ?? <NotAvailable /> },
+          ]}
+        />
+      )}
       <SubNav items={items.map((s) => ({ id: s.id, label: s.tab }))} />
       <SectionBands items={items} about="study abroad" />
       <NextStepsBand

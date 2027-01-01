@@ -16,7 +16,6 @@ import { EXAM_GUIDES } from "@/lib/exam-guides";
 import { EXAM_PLACES } from "@/lib/exam-places";
 import { EXAM_CATEGORIES, getExams, type Exam } from "@/lib/exams";
 import { codeForName } from "@/lib/flags";
-import { withUtm } from "@/lib/utm";
 
 const PLACES_SHOWN = 24;
 
@@ -25,14 +24,6 @@ export default async function ExamView({ exam: e, details: d }: { exam: Exam; de
   const [subjects, countries] = await Promise.all([getSubjects().catch(() => []), getCountries()]);
   const category = EXAM_CATEGORIES.find((c) => c.id === e.category)!;
   const similar = getExams().filter((x) => x.slug !== e.slug && x.category === e.category && x.language === e.language);
-  const official = d.sources?.[0];
-  const officialLink = official && (
-    <p className="mt-6">
-      <a className="btn btn-primary" href={withUtm(official)} target="_blank" rel="noopener noreferrer">
-        Official website
-      </a>
-    </p>
-  );
   const NA = <NotAvailable />;
   const forLevel = d.level ? ` These are for ${d.level}.` : "";
   // popular destinations first when an exam is used in very many places
@@ -184,16 +175,13 @@ export default async function ExamView({ exam: e, details: d }: { exam: Exam; de
       tab: "How to book",
       title: `How to book ${e.name}`,
       children: (
-        <>
-          <NumberedCards
-            items={[
-              { title: "Check that you need it", text: "Read your course page and the visa rules. Note the score they ask for and the last date they accept." },
-              { title: "Choose a date", text: "Leave time for your results to arrive before the application deadline, and for a second try if you need one." },
-              { title: "Book on the official website", text: "Use the same name as in your passport, and check which ID you must bring." },
-            ]}
-          />
-          {officialLink}
-        </>
+        <NumberedCards
+          items={[
+            { title: "Check that you need it", text: "Read your course page and the visa rules. Note the score they ask for and the last date they accept." },
+            { title: "Choose a date", text: "Leave time for your results to arrive before the application deadline, and for a second try if you need one." },
+            { title: "Book on the official website", text: "Use the same name as in your passport, and check which ID you must bring." },
+          ]}
+        />
       ),
     },
     ...(similar.length > 0
@@ -231,12 +219,12 @@ export default async function ExamView({ exam: e, details: d }: { exam: Exam; de
     },
   ];
 
-  // an exam with a full guide shows it in the same sections; the official website button stays under "How to book"
+  // an exam with a full guide shows it in the same sections
   const guide = EXAM_GUIDES[e.slug] && guideBodies(e.name, EXAM_GUIDES[e.slug]);
   const items = sections.map((s) => {
     const full = guide?.[s.id];
     if (!full) return s;
-    return { ...s, ...full, children: <div className="exam-guide">{full.children}{s.id === "register" && officialLink}</div> };
+    return { ...s, ...full, children: <div className="exam-guide">{full.children}</div> };
   });
 
   return (
