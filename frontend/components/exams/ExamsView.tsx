@@ -5,17 +5,14 @@ import ExamFinder from "@/components/exams/ExamFinder";
 import SectionBands, { type BandItem } from "@/components/shared/SectionBands";
 import SubNav from "@/components/shared/SubNav";
 import { DetailHero, Faq, LeadBand, NextStepsBand, Note, withHighlight } from "@/components/shared/ui";
-import { getSubjects } from "@/lib/api";
-import { EXAM_PLACES } from "@/lib/exam-places";
-import { EXAM_CATEGORIES, EXAM_NOTES, EXAMS_UPDATED, getExams, type ExamCategory } from "@/lib/exams";
-
-const NOTES: Partial<Record<ExamCategory, string[]>> = { english: [EXAM_NOTES.migration], health: [EXAM_NOTES.neet, EXAM_NOTES.licensing] };
+import { getExamList, getExamNotes, getSubjects } from "@/lib/api";
+import { EXAMS_UPDATED, type ExamCategory } from "@/lib/exams";
 
 // /exams : overview, search, then one section of exam cards per category. A card opens /exams/<slug> (ExamView).
 export default async function ExamsView() {
-  const subjects = await getSubjects().catch(() => []);
-  const exams = getExams();
-  const places = EXAM_PLACES.map((p) => p.name);
+  const [subjects, { categories, exams, places: placeRows }, notes] = await Promise.all([getSubjects().catch(() => []), getExamList(), getExamNotes()]);
+  const places = placeRows.map((p) => p.name);
+  const NOTES: Partial<Record<ExamCategory, string[]>> = { english: [notes.migration], health: [notes.neet, notes.licensing] };
 
   const items: (BandItem & { tab: string })[] = [
     {
@@ -35,9 +32,9 @@ export default async function ExamsView() {
       tab: "Search",
       title: "Find the exams you need",
       intro: "Search by exam, country or language.",
-      children: <ExamFinder exams={exams} places={places} notes={EXAM_NOTES} />,
+      children: <ExamFinder exams={exams} places={places} notes={notes} />,
     },
-    ...EXAM_CATEGORIES.map(({ id, tab, title, intro }) => ({
+    ...categories.map(({ id, tab, title, intro }) => ({
       id,
       tab,
       title,
@@ -67,7 +64,7 @@ export default async function ExamsView() {
         <NumberedCards
           items={[
             { title: "Check the official websites", text: "Requirements change often. Check the university and visa websites first." },
-            { title: "Watch out for old lists", text: EXAM_NOTES.ended },
+            { title: "Watch out for old lists", text: notes.ended },
             { title: "Ask about the university's own test", text: "This list covers the major exams, not every university's own test." },
           ]}
         />

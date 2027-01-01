@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 // /universities/<slug> : the page of one university.
 // Every value is real: the university row, its courses, the official-page text stored with them (GET .../profile) and, clearly
 // labelled as such, facts about its country. A field nobody has published shows "Not available - Contact a consultant";
-// those fields are listed per university in the crawler worklist (backend/Universities data/exports/university_missing_data_*.xlsx).
+// those fields are listed per university in the crawler worklist (backend/dev/Universities data/exports/university_missing_data_*.xlsx).
 export default async function UniversityPage({ params }: Props) {
   const u = await getUniversity((await params).slug);
   if (!u) notFound();

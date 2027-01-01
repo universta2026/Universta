@@ -50,9 +50,15 @@ Log in again as `deploy`. Optionally disable password and root SSH login (`Permi
 ## 4. Get the code
 ```bash
 sudo mkdir -p /opt/universta && sudo chown deploy /opt/universta
-git clone <your repository> /opt/universta      # a private repository needs a deploy key
-cd /opt/universta/deploy
+# sparse + partial clone: leaves out backend/dev/ (data spreadsheets, crawlers, loader scripts; about 430 MB that production never uses)
+git clone --filter=blob:none --no-checkout <your repository> /opt/universta   # a private repository needs a deploy key
+cd /opt/universta
+git sparse-checkout set --no-cone '/*' '!/backend/dev/'
+git checkout main
+cd deploy
 ```
+
+`git pull` keeps honouring the sparse rules, so `backend/dev/` never appears on the server. Run loaders and tools from your own computer, not the Droplet.
 
 ## 5. Settings
 ```bash
@@ -77,6 +83,17 @@ scp abroad.dump deploy@<ip>:/opt/universta/deploy/
 cd /opt/universta/deploy && ./restore.sh abroad.dump
 ```
 (An empty database is not a supported starting point: Directus would not know your tables. Use the dump.)
+
+**Uploaded files.** The CMS images and the logo are not in the database; they sit in the Docker volume `uploads` of your development Directus. Without them the restored CMS shows broken images. Skip this step if the files are already in a DigitalOcean Space.
+```bash
+# on your own computer (check the volume name first: docker volume ls; it is <folder>_uploads, e.g. backend_uploads)
+docker run --rm -v backend_uploads:/u -v "$PWD":/out alpine tar czf /out/uploads.tgz -C /u .
+scp uploads.tgz deploy@<ip>:/opt/universta/deploy/
+
+# on the Droplet (the prod volume is universta_uploads; Directus runs as user 1000)
+docker volume create universta_uploads
+docker run --rm -v universta_uploads:/u -v "$PWD":/in alpine sh -c 'tar xzf /in/uploads.tgz -C /u && chown -R 1000:1000 /u'
+```
 
 ## 8. Start everything
 ```bash

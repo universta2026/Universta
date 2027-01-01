@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ExamView from "@/components/exams/ExamView";
-import { getExam } from "@/lib/exams";
+import { getExamPage } from "@/lib/api";
 
 type Props = { params: Promise<{ slug: string }> };
 
-// /exams/<slug> : one exam. noindex until the backend serves the list.
+// /exams/<slug> : one exam. noindex until the fees are re-checked (DUMMY_DATA_LOG.md).
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const found = getExam((await params).slug);
+  const found = await getExamPage((await params).slug);
   if (!found) return {};
   const { name, slug } = found.exam;
   return {
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  const found = getExam((await params).slug);
+  const found = await getExamPage((await params).slug);
   if (!found) notFound();
   return <ExamView {...found} />;
 }

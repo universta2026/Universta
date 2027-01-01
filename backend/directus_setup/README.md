@@ -22,8 +22,11 @@ Generated admin passwords go to `.credentials.txt` (git-ignored).
 | `06c_edit_notice_check.py` | Tests the 'Published content was edited' notification (about 30 s) |
 | `international_student.py` | Editing screen of the `international_student` collection |
 | `visa.py` | Editing screens of `visa_guides` and `visa_pairs` (student visa pages): grouped fields, list editors |
+| `exams.py` | Editing screens of the exam collections (`/exams`, `/exams/<slug>`): one form per exam with a group per page section, list editors, sections and countries edited inside the exam. Run after `03_editor_ui.py`, then run `02_permissions.py` again |
 
 Rules: one policy per role. Editors set status only to draft / pending_review; only Reviewers publish.
+
+Exams: `exams` has a status like other content. `exam_sections` and `exam_place_map` have none: they are live when their exam is published, editors may change them, and flow 9 tells reviewers when an editor changes one of a published exam. `exam_categories` and `exam_places` are reviewer-only lookup lists. Directus cannot edit tables with a composite primary key, so both child tables have a uuid `id`. After a migration creates or recreates tables, clear the Directus system cache (`POST /utils/cache/clear?system=true`) or Directus does not see them.
 
 Planned: 07 production config.
 

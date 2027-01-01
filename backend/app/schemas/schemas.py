@@ -516,3 +516,185 @@ class ConsultantStatsOut(BaseModel):
     consultants: int
     states: int
     cities: int
+
+
+# ---------- Study-abroad exams (/exams, /exams/<slug>) ----------
+# The shapes of frontend/lib/exams.ts (Exam) and frontend/lib/exam-guides/build.ts (ExamGuide), so the pages need no
+# mapping. null = not confirmed: the page shows "Not available". Sources (exams.sources) are never returned.
+
+class ExamCategoryOut(BaseModel):
+    id: str
+    tab: str
+    title: str
+    intro: str
+
+
+class ExamPlaceOut(BaseModel):
+    name: str
+    languages: str
+    entrance: str = ""
+
+
+class ExamCardOut(BaseModel):
+    slug: str
+    name: str
+    use: str  # "Mainly used for"
+    category: str
+    language: str | None = None
+    more: bool  # also used in places not listed
+    places: list[str]
+    duration: str | None = None
+    fee: str  # in US dollars, as text
+
+
+class ExamsOut(BaseModel):
+    categories: list[ExamCategoryOut]
+    exams: list[ExamCardOut]
+    places: list[ExamPlaceOut]
+
+
+class ExamDetailsOut(BaseModel):
+    full: str | None = None
+    by: str | None = None
+    about: str | None = None
+    duration: str | None = None
+    usd: str
+    validity: str | None = None
+    official: str | None = None  # official website
+    checked: str  # date the short facts were checked
+
+
+class ExamPartOut(BaseModel):
+    part: str
+    what: str
+    amount: str
+
+
+class ExamTypeOut(BaseModel):
+    type: str
+    task: str
+
+
+class ExamCriterionOut(BaseModel):
+    name: str
+    meaning: str
+
+
+class ExamExampleOut(BaseModel):
+    title: str
+    text: list[str]
+    answer: str | None = None
+
+
+class ExamSectionOut(BaseModel):
+    id: str
+    name: str
+    time: str
+    questions: str
+    summary: str
+    parts: list[ExamPartOut]
+    types: list[ExamTypeOut]
+    criteria: list[ExamCriterionOut]
+    marking: str | None = None
+    rules: list[str]
+    study: list[str]
+    practise: list[str]
+    example: ExamExampleOut | None = None
+
+
+class ExamNeedOut(BaseModel):
+    situation: str
+    answer: str
+
+
+class ExamVersionOut(BaseModel):
+    name: str
+    who: str
+    differs: str
+
+
+class ExamScheduleOut(BaseModel):
+    order: str
+    section: str
+    time: str
+    work: str | None = None
+
+
+class ExamWayOut(BaseModel):
+    name: str
+    where: str
+    how: str
+    results: str
+
+
+class ExamFeeOut(BaseModel):
+    where: str
+    local: str
+    usd: str
+
+
+class ExamExtraFeeOut(BaseModel):
+    what: str
+    when: str | None = None
+    price: str
+
+
+class ExamStepOut(BaseModel):
+    title: str
+    text: str
+
+
+class ExamScoreTableOut(BaseModel):
+    title: str
+    text: str | None = None
+    head: list[str]
+    rows: list[list[str]]
+    note: str | None = None
+
+
+class ExamLevelOut(BaseModel):
+    score: str
+    level: str
+    meaning: str
+
+
+class ExamTargetOut(BaseModel):
+    where: str
+    score: str
+    detail: str
+    source: str
+
+
+class ExamFaqOut(BaseModel):
+    q: str
+    a: str
+
+
+class ExamGuideOut(BaseModel):
+    intro: list[str]
+    need: list[ExamNeedOut]
+    versions: list[ExamVersionOut]
+    sections: list[ExamSectionOut]
+    schedule: list[ExamScheduleOut]
+    scheduleNote: str
+    ways: list[ExamWayOut]
+    waysNote: str | None = None
+    testDay: list[str]
+    feesIntro: str
+    fees: list[ExamFeeOut]
+    feesNote: str
+    extraFees: list[ExamExtraFeeOut]
+    extraFeesNote: str | None = None
+    scoreSteps: list[ExamStepOut]
+    scoreTables: list[ExamScoreTableOut]
+    levels: list[ExamLevelOut]
+    targets: list[ExamTargetOut]
+    after: list[ExamStepOut]
+    steps: list[ExamStepOut]
+    faq: list[ExamFaqOut]
+
+
+class ExamPageOut(BaseModel):
+    exam: ExamCardOut
+    details: ExamDetailsOut
+    guide: ExamGuideOut
