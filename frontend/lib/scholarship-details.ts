@@ -87,7 +87,7 @@ export const SCHOLARSHIP_DETAILS: Record<string, Details> = {
     duration: "One to two academic years",
     conditions: ["You study in more than one country", "You must finish your bachelor's degree before the master's starts", "Each program sets its own rules, documents and date"],
   },
-  "eiffel-excellence": {
+  "france-excellence-eiffel-scholarship": {
     students: "Foreign students proposed by a French institution",
     covers: { living: ["€1,200 a month for a master's, €2,000 a month for a PhD", "Help with housing and cultural activities"], travel: ["International and national transport"], health: ["Health insurance"] },
     method: "nominated", cycle: "2027 campaign",

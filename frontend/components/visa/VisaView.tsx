@@ -56,8 +56,6 @@ export default async function VisaView({ country, home, guide, pair, countries }
 
   const banner = !guide ? (
     <Note>Layout preview: the boxes marked [LIKE THIS] are filled from the visa data for {C} once it is added. The list of data each box needs is in docs/visa-data-needed.md.</Note>
-  ) : !(p.last_verified ?? g.last_verified) ? (
-    <Note>Indicative information: these figures were collected from public sources and have not yet been checked against the official immigration authority. Fees, funds and processing times change often and sources can disagree, so confirm on the official site before you apply.</Note>
   ) : null;
 
   // ---- boxes shared by both pages --------------------------------------------------------------------------------------
@@ -85,6 +83,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
           ))}
         </ul>
       </Panel>
+      {guide && <p className="caption mt-4">Rules and fees change often: confirm on the official immigration site before you apply.</p>}
       </div>
       <div className="course-block">
       <h3 className="card-title course-block-title">What you can do on this visa</h3>
@@ -116,6 +115,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
           ))}
         </div>
       </div>
+      {(!na || !!g.updates?.length) && (
       <div className="course-block">
       <h3 className="card-title course-block-title">Latest rule changes</h3>
       <div className="grid g-2">
@@ -134,6 +134,7 @@ export default async function VisaView({ country, home, guide, pair, countries }
         ))}
       </div>
       </div>
+      )}
     </>
   );
 

@@ -1,0 +1,6 @@
+# pages and working files: rebuilt by the pipeline
+cache/
+logs/
+*.sqlite
+output/backups/
+venv/

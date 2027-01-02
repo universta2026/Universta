@@ -1,0 +1,1286 @@
+{
+ "batch": 2,
+ "name": "Aruba to Belgium",
+ "start_date": "2027-01-01",
+ "coverage": {
+  "AW": {
+   "status": "In Progress",
+   "note": "State study loan. Left: University of Aruba, private funds"
+  },
+  "AU": {
+   "status": "In Progress",
+   "note": "ANU and Adelaide, plus Australia Awards and RTP from batch 0. Left: Melbourne, Monash, Queensland (sites refuse automated reading), other universities"
+  },
+  "AT": {
+   "status": "In Progress",
+   "note": "Ernst Mach worldwide. Left: other OeAD grants, universities, ISTA"
+  },
+  "AZ": {
+   "status": "In Progress",
+   "note": "Heydar Aliyev grant. Left: rules in PDF, state programme for Azerbaijanis abroad, ADA University"
+  },
+  "BS": {
+   "status": "In Progress",
+   "note": "Three government awards at the University of The Bahamas. Left: national scholarships, Lyford Cay Foundations"
+  },
+  "BH": {
+   "status": "In Progress",
+   "note": "Crown Prince's programme, basics only. Left: rules, Ministry of Education"
+  },
+  "BD": {
+   "status": "In Progress",
+   "note": "Searched: science fellowship trust and Prime Minister Fellowship found, no readable official rules yet. Left: all"
+  },
+  "BB": {
+   "status": "In Progress",
+   "note": "Energy scholarship and grant. Left: National Development Scholarships (ministry site has an expired certificate), UWI Cave Hill"
+  },
+  "BY": {
+   "status": "In Progress",
+   "note": "Grants for foreigners. Left: universities, current round"
+  },
+  "BE": {
+   "status": "In Progress",
+   "note": "VLIRUOS, Master Mind, KU Leuven. Left: ARES (site certificate does not match), Ghent, UCLouvain"
+  }
+ },
+ "rejected": [
+  {
+   "name": "ARES scholarships 2027-2028",
+   "reason": "The official site has a certificate that does not match its address, so it could not be read safely. Check by hand.",
+   "url": "https://www.ares-ac.be/en/scholarships-in-belgium-call-2027-2028-0"
+  },
+  {
+   "name": "Melbourne International Excellence Scholarship",
+   "reason": "The university's site refuses automated reading. Check by hand.",
+   "url": "https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate"
+  },
+  {
+   "name": "Monash Awards",
+   "reason": "The university's site refuses automated reading. Check by hand.",
+   "url": "https://www.monash.edu/study/fees-scholarships/monash-awards"
+  },
+  {
+   "name": "National Development Scholarships (Barbados)",
+   "reason": "The ministry's site has an expired certificate. Check by hand.",
+   "url": "https://www.mes.gov.bb/News/Latest/National-Development-Scholarships-2024.aspx"
+  },
+  {
+   "name": "Science and Technology Fellowship (Bangladesh)",
+   "reason": "Rules are only in scanned Bengali documents. Check by hand.",
+   "url": "https://stft.gov.bd/"
+  }
+ ],
+ "records": [
+  {
+   "key": "arubalening",
+   "scholarship_name": "Arubalening (Aruba study loan)",
+   "provider_name": "Department of Education of Aruba (DEA)",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Other",
+   "official_source_url": "https://ea.aw/pages/?p=4696",
+   "host_country": [
+    "Aruba"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Aruba"
+   ],
+   "other_eligibility_conditions": "Dutch nationality, and proof of how long you were registered in Aruba. An acceptance letter and health insurance.",
+   "benefits_description": "A loan, not a grant. For study in the United States: a start package of up to Afl. 20,000 and up to 7 payments of up to Afl. 20,000, one every 6 months",
+   "currency": "AWG",
+   "application_start_date": "2026-10-01",
+   "application_deadline": "2026-11-30",
+   "deadline_type": "Annual",
+   "application_url": "https://www.ea.aw",
+   "application_process": "Register on the Arubalening Portal, upload the documents, then hand in two signed originals at the DEA.",
+   "academic_year": "Start in January 2027",
+   "required_documents": [
+    "Proof of Dutch nationality",
+    "Proof of personal number",
+    "Proof of address",
+    "Proof of registration period in Aruba",
+    "Certified diploma and grades",
+    "Local bank account",
+    "Proof of admission",
+    "Proof of insurance",
+    "Signed loan agreement"
+   ],
+   "information_notes": "The amounts are those for the United States: other countries can differ. Loan documents follow until 15 January 2027",
+   "evidence": [
+    {
+     "url": "https://ea.aw/pages/?p=4696",
+     "quote": "un (1) startpakket di Afl 20.000,- y shete (7) termijnuitbetaling di Afl 20.000,- cada un. Esaki ta wordo paga cada 6 luna",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.ea.aw/pages/wp-content/uploads/2026/04/Arubalening-Checklist-Deadlines-JAN-2027.pdf",
+     "quote": "Entrante 1 di october te cu 30 di november 2026 bo mester a entrega 5 Formulario digital di aplicacion",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.ea.aw/pages/wp-content/uploads/2026/04/Arubalening-Checklist-Deadlines-JAN-2027.pdf",
+     "quote": "Upload prueba di nacionalidad Hulandes (paspoort)",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.ea.aw/pages/wp-content/uploads/2026/04/Arubalening-Checklist-Deadlines-JAN-2027.pdf",
+     "quote": "Prueba di Periodo di Inscripcion na Land Aruba",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "anu-chancellors-international",
+   "scholarship_name": "ANU Chancellor's International Scholarship",
+   "provider_name": "Australian National University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Australian National University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters"
+   ],
+   "benefits_description": "25% or 50% off the tuition fee, by citizenship and level",
+   "tuition_coverage_percentage": 50,
+   "number_of_awards": 200,
+   "application_status": "Closed",
+   "deadline_type": "Not Announced",
+   "application_process": "No application: you are considered when you apply to ANU.",
+   "selection_criteria": "Academic merit",
+   "other_eligibility_conditions": "New international students. Not for the Doctor of Medicine and Surgery or the Master of Military and Defence Studies. Not with a sponsorship that pays tuition.",
+   "renewable": "Conditional",
+   "academic_year": "2026",
+   "information_notes": "The page says it is currently unavailable",
+   "evidence": [
+    {
+     "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+     "quote": "These scholarships are distributed into 9 categories with at least one category applicable for students from anywhere in the world",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+     "quote": "Chancellor's International Scholarship - South East Asia 25% or 50%",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+     "quote": "The scholarship is currently unavailable",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+     "quote": "Up to 200 on offer",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adelaide-academic-excellence-scholarship-50",
+   "scholarship_name": "Adelaide Academic Excellence Scholarship",
+   "provider_name": "Adelaide University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Adelaide University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "50% off the tuition fee",
+   "tuition_coverage_percentage": 50,
+   "minimum_academic_requirements": "High distinction average",
+   "application_process": "Fill in the scholarship application form.",
+   "other_eligibility_conditions": "International students who start a coursework degree. Some programmes are excluded.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "additional_source_urls": [
+    "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+   ],
+   "evidence": [
+    {
+     "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+     "quote": "A prestigious scholarship rewarding international students commencing undergraduate or postgraduate coursework degrees. Recipients are offered a 50% tuition fee reduction. There are limited places for those with a high distinction average",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adelaide-emerging-leaders-award-25",
+   "scholarship_name": "Adelaide Emerging Leaders Award",
+   "provider_name": "Adelaide University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Adelaide University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "25% off the tuition fee",
+   "tuition_coverage_percentage": 25,
+   "minimum_academic_requirements": "Distinction average",
+   "application_process": "No application: you are assessed when you apply for a degree.",
+   "other_eligibility_conditions": "International students who start a coursework degree. Some programmes are excluded.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "additional_source_urls": [
+    "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+   ],
+   "evidence": [
+    {
+     "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+     "quote": "Recipients are offered a 25% tuition fee reduction and the award is automatically assessed and granted to those with a distinction average",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adelaide-merit-scholarship-15",
+   "scholarship_name": "Adelaide Merit Scholarship",
+   "provider_name": "Adelaide University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Adelaide University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "15% off the tuition fee",
+   "tuition_coverage_percentage": 15,
+   "minimum_academic_requirements": "Credit average",
+   "application_process": "No application: you are assessed when you apply for a degree.",
+   "other_eligibility_conditions": "International students who start a coursework degree. Some programmes are excluded.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "additional_source_urls": [
+    "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+   ],
+   "evidence": [
+    {
+     "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+     "quote": "Recipients are offered a 15% tuition fee reduction and the scholarship is automatically assessed and awarded to those with a credit average",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adelaide-sibling-award-10",
+   "scholarship_name": "Adelaide Sibling Award",
+   "provider_name": "Adelaide University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Adelaide University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "10% off the tuition fee",
+   "tuition_coverage_percentage": 10,
+   "minimum_academic_requirements": "A brother or sister who studies or studied at Adelaide University",
+   "application_process": "No application: you are assessed when you apply for a degree.",
+   "other_eligibility_conditions": "International students who start a coursework degree. Some programmes are excluded.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "additional_source_urls": [
+    "https://adelaide.edu.au/study/scholarships/int/adelaide-sibling-award-10/"
+   ],
+   "evidence": [
+    {
+     "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+     "quote": "Recipients are offered a 10% tuition fee reduction and the award is automatically assessed and granted to students who have a sibling",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adelaide-global-alumni-scholarship-10",
+   "scholarship_name": "Adelaide Global Alumni Scholarship",
+   "provider_name": "Adelaide University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Adelaide University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "10% off the tuition fee",
+   "tuition_coverage_percentage": 10,
+   "minimum_academic_requirements": "Earlier study at Adelaide University, the University of South Australia or the University of Adelaide",
+   "application_process": "No application: you are assessed when you apply for a degree.",
+   "other_eligibility_conditions": "International students who start a coursework degree. Some programmes are excluded.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "additional_source_urls": [
+    "https://adelaide.edu.au/study/scholarships/int/adelaide-global-alumni-scholarship-10/"
+   ],
+   "evidence": [
+    {
+     "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+     "quote": "A scholarship supporting international students who have previously studied at Adelaide University, the University of South Australia or the University of Adelaide and are commencing an undergraduate or postgraduate coursework degree. Recipients are offered a 10% tuition fee reduction",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adelaide-partner-award-10",
+   "scholarship_name": "Adelaide Partner Award",
+   "provider_name": "Adelaide University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "Adelaide University"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "10% off the tuition fee",
+   "tuition_coverage_percentage": 10,
+   "minimum_academic_requirements": "Study at an approved partner institution",
+   "application_process": "No application: you are assessed when you apply for a degree.",
+   "other_eligibility_conditions": "International students who start a coursework degree. Some programmes are excluded.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "additional_source_urls": [
+    "https://adelaide.edu.au/study/scholarships/int/adelaide-partner-award-10/"
+   ],
+   "evidence": [
+    {
+     "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+     "quote": "Recipients are offered a 10% tuition fee reduction and the award is automatically assessed and granted to students from an approved Adelaide University partner institution",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ernst-mach-worldwide",
+   "scholarship_name": "Ernst Mach Grant – Worldwide",
+   "provider_name": "OeAD – Austria's Agency for Education and Internationalisation",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Stipend",
+   "official_source_url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+   "host_country": [
+    "Austria"
+   ],
+   "study_destination": [
+    "Austria"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "PhD",
+    "Postdoctoral",
+    "Research"
+   ],
+   "age_limit": 35,
+   "other_eligibility_conditions": "You study or work at a university outside Austria, and have not lived, studied or worked in Austria in the last six months. It does not pay for a full master's or PhD in Austria.",
+   "application_deadline": "2026-12-01",
+   "deadline_type": "Fixed",
+   "application_url": "https://grants.at",
+   "academic_year": "2027/28",
+   "additional_source_urls": [
+    "https://studyinaustria.at/en/news/article/2026/08/ernst-mach-stipendium-weltweit-bewerbung-bis-1-dezember-2026"
+   ],
+   "selection_criteria": "Experts assess the applications",
+   "renewable": "No",
+   "information_notes": "Scholarship sites give €1,300 a month and stays of 1 to 9 months, but we did not find these figures on the OeAD page",
+   "evidence": [
+    {
+     "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+     "quote": "Postgraduates pursuing a doctoral/PhD programme outside Austria; Postgraduates and post-docs who want to do research in Austria",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+     "quote": "Applicants must not be older than 35 years when they start their research stay",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+     "quote": "The application deadline for this grant is December 1st, 2026, 23:59 (CET - Central European Time) for all applications for stays during the academic year 2027/28",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "heydar-aliyev-grant",
+   "scholarship_name": "Heydar Aliyev International Education Grant Program",
+   "provider_name": "Government of Azerbaijan",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "official_source_url": "https://studyinazerbaijan.edu.az/financial-support",
+   "host_country": [
+    "Azerbaijan"
+   ],
+   "study_destination": [
+    "Azerbaijan"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD",
+    "Other"
+   ],
+   "degree_type": [
+    "Bachelor's",
+    "General medicine",
+    "Master's",
+    "Medical residency",
+    "Doctoral (PhD)"
+   ],
+   "other_eligibility_conditions": "Citizens of member states of the Organization of Islamic Cooperation or the Non-Aligned Movement, small island developing states, and countries with close ties to Azerbaijan.",
+   "benefits_description": "Tuition, international flights, a monthly allowance, medical insurance, and visa and registration costs",
+   "living_allowance": "Monthly allowance. The amount is not on the page",
+   "travel_allowance": "International flights",
+   "health_insurance": "Medical insurance",
+   "other_financial_benefits": "Visa and registration costs",
+   "number_of_awards": 100,
+   "academic_year": "2026-2027",
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "additional_source_urls": [
+    "https://studyinazerbaijan.edu.az/heydar-aliyev-international-education-grant-program"
+   ],
+   "information_notes": "Runs every year for 5 years. The country groups are not listed one by one, so eligible_countries is empty. Other sites give 15 April 2026 as the last closing date: the official rules are in a PDF we could not read",
+   "evidence": [
+    {
+     "url": "https://studyinazerbaijan.edu.az/financial-support",
+     "quote": "Member states of the Organization of Islamic Cooperation Member states of the Non-Aligned Movement Small Island Developing States Countries sharing common cultural, ethnic and historical ties with Azerbaijan",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://studyinazerbaijan.edu.az/financial-support",
+     "quote": "will be provided with the following provisions: Tuition fees International flights Monthly allowance Medical insurance Visa & registration",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://studyinazerbaijan.edu.az/financial-support",
+     "quote": "100 educational grants will be provided annually",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bahamas-tertiary-grant",
+   "scholarship_name": "Bahamas Government Tertiary Grant Programme",
+   "provider_name": "Government of The Bahamas",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+   "host_country": [
+    "Bahamas"
+   ],
+   "study_destination": [
+    "Bahamas"
+   ],
+   "eligible_countries": [
+    "Bahamas"
+   ],
+   "eligible_universities": [
+    "University of The Bahamas"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "eligible_nationalities": [
+    "Bahamas"
+   ],
+   "minimum_gpa": 2.0,
+   "minimum_academic_requirements": "GPA of at least 2.00 for current students",
+   "benefits_description": "Tuition and compulsory course fees",
+   "accommodation_benefits": "Up to $500 a year for students from another island who meet the rules",
+   "other_eligibility_conditions": "At least 12 credits in the fall and spring semesters. Books, deposits and summer courses are not covered.",
+   "application_process": "One application for all grants.",
+   "renewable": "Conditional",
+   "evidence": [
+    {
+     "url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+     "quote": "funds tuition and compulsory course fees for full-time students of UB",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+     "quote": "Applicants must be Bahamian citizens and enrolled in an undergraduate degree programme. Current students must possess a minimum cumulative GPA of 2.00",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bahamas-teacher-education-stipend",
+   "scholarship_name": "Teacher Education Stipend",
+   "provider_name": "Government of The Bahamas",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+   "host_country": [
+    "Bahamas"
+   ],
+   "study_destination": [
+    "Bahamas"
+   ],
+   "eligible_countries": [
+    "Bahamas"
+   ],
+   "eligible_universities": [
+    "University of The Bahamas"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "eligible_nationalities": [
+    "Bahamas"
+   ],
+   "eligible_fields_of_study": [
+    "Teacher education"
+   ],
+   "minimum_gpa": 3.0,
+   "minimum_academic_requirements": "GPA of at least 3.00. New students: 5 BGCSE passes with C or above, with Maths and English",
+   "benefits_description": "A stipend. The amount is not on the page",
+   "other_eligibility_conditions": "Full-time students. The Ministry of Education approves each stipend.",
+   "renewable": "Conditional",
+   "evidence": [
+    {
+     "url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+     "quote": "Teacher Education Stipends are offered to eligible students who plan to enroll or who are enrolled in a Teacher Education Programme at the University. Applicants must be full-time (enrolled in 12 or more credits), Bahamian students with a minimum 3.00 grade point average (GPA)",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bahamas-nursing-stipend",
+   "scholarship_name": "Ministry of Health Nursing Education Stipend",
+   "provider_name": "Ministry of Health of The Bahamas",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+   "host_country": [
+    "Bahamas"
+   ],
+   "study_destination": [
+    "Bahamas"
+   ],
+   "eligible_countries": [
+    "Bahamas"
+   ],
+   "eligible_universities": [
+    "University of The Bahamas"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "eligible_fields_of_study": [
+    "Nursing"
+   ],
+   "degree_type": [
+    "Bachelor of Science in Nursing"
+   ],
+   "minimum_gpa": 2.75,
+   "minimum_academic_requirements": "GPA of at least 2.75 to keep it",
+   "benefits_description": "A stipend. The amount is not on the page",
+   "other_eligibility_conditions": "Full-time students with at least 12 credits. The Ministry of Health approves each stipend.",
+   "renewable": "Conditional",
+   "evidence": [
+    {
+     "url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+     "quote": "The Nursing Education Stipend is available to eligible students who are enrolled in a nursing programme at UB",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.ub.edu.bs/admissions/financial-aid-scholarships/",
+     "quote": "students must maintain a minimum cumulative GPA of 2.75 per semester",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cpisp-bahrain",
+   "scholarship_name": "Crown Prince's International Scholarship Program (CPISP)",
+   "provider_name": "Crown Prince's International Scholarship Program",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Other",
+   "official_source_url": "https://www.cpisp.bh/",
+   "host_country": [
+    "Bahrain"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Bahrain"
+   ],
+   "eligible_nationalities": [
+    "Bahrain"
+   ],
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "doubts": [
+    "The official pages with the rules did not open. Newspapers report a yearly window of 1 to 15 March for Grade 11 students"
+   ],
+   "information_notes": "Funding type is Other because the page does not say what is paid",
+   "evidence": [
+    {
+     "url": "https://www.cpisp.bh/",
+     "quote": "equipping outstanding young Bahrainis with the necessary tools to excel and achieve their aspirations",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.cpisp.bh/",
+     "quote": "was established in 1999 by His Royal Highness Prince Salman bin Hamad Al Khalifa",
+     "about": [
+      "about"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "barbados-energy-scholarship",
+   "scholarship_name": "Energy Development Scholarship",
+   "provider_name": "Ministry of Energy and Business of Barbados",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+   "education_level": [
+    "Masters"
+   ],
+   "benefits_description": "Tuition, flights, a living allowance of up to BBD 7,560 and BBD 750 for warm clothes",
+   "living_allowance": "Up to BBD 6,300 (USA), BBD 5,880 (Canada) or BBD 7,560 (United Kingdom)",
+   "currency": "BBD",
+   "travel_allowance": "Economy ticket there at the start and back at the end",
+   "other_financial_benefits": "BBD 750 for warm clothing in cold countries",
+   "other_eligibility_conditions": "Aged 21 to 50. You sign a bond: work in Barbados one year for each year paid.",
+   "information_notes": "It is a contribution: you show that you can pay the rest.",
+   "host_country": [
+    "Barbados"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Barbados"
+   ],
+   "eligible_nationalities": [
+    "Barbados"
+   ],
+   "eligible_fields_of_study": [
+    "Energy storage",
+    "Power grids",
+    "Geology and geophysics",
+    "Offshore engineering and energy",
+    "Health, safety and environment",
+    "Energy economics",
+    "Energy law",
+    "Data science in energy",
+    "Energy management",
+    "Sustainable energy transition",
+    "Electric mobility",
+    "Energy policy and regulation"
+   ],
+   "age_limit": 50,
+   "academic_year": "2026-2027",
+   "deadline_type": "Annual",
+   "application_start_date": "2026-06-22",
+   "application_deadline": "2026-07-20",
+   "application_process": "Hand in the printed form at the Ministry of Energy and Business, or send it by email.",
+   "additional_source_urls": [
+    "https://energy.gov.bb/2026-development-scholarship-and-development-grant/"
+   ],
+   "evidence": [
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "has been accepted to complete postgraduate master’s studies on a full-time basis, at an accredited international academic institution",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "Be a citizen of Barbados",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "Tuition fees, payable directly to the institution. b. One (1) direct economy class ticket to the country of study",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "$7,560.00 BBD for students pursuing studies in the United Kingdom",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "between the ages of 21 and 50 years old",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "Application Period June 22nd – July 20th 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "barbados-energy-grant",
+   "scholarship_name": "Energy Development Grant",
+   "provider_name": "Ministry of Energy and Business of Barbados",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Grant",
+   "official_source_url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+   "education_level": [
+    "PhD"
+   ],
+   "benefits_description": "One payment towards one year of tuition",
+   "other_eligibility_conditions": "Citizen of Barbados, aged 21 to 50. You present your thesis statement and findings so far.",
+   "renewable": "No",
+   "host_country": [
+    "Barbados"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Barbados"
+   ],
+   "eligible_nationalities": [
+    "Barbados"
+   ],
+   "eligible_fields_of_study": [
+    "Energy storage",
+    "Power grids",
+    "Geology and geophysics",
+    "Offshore engineering and energy",
+    "Health, safety and environment",
+    "Energy economics",
+    "Energy law",
+    "Data science in energy",
+    "Energy management",
+    "Sustainable energy transition",
+    "Electric mobility",
+    "Energy policy and regulation"
+   ],
+   "age_limit": 50,
+   "academic_year": "2026-2027",
+   "deadline_type": "Annual",
+   "application_start_date": "2026-06-22",
+   "application_deadline": "2026-07-20",
+   "application_process": "Hand in the printed form at the Ministry of Energy and Business, or send it by email.",
+   "additional_source_urls": [
+    "https://energy.gov.bb/2026-development-scholarship-and-development-grant/"
+   ],
+   "evidence": [
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "is currently fully matriculated and enrolled in a doctoral (PhD) program on a full-time or part-time basis at an accredited international or local academic institution",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "A one-time grant that will go towards one year’s Tuition fee, payable directly to the institution",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "between the ages of 21 and 50 years old",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://energy.gov.bb/wp-content/uploads/2026-Energy-Development-Scholarship-and-Energy-Development-Grant-Application-Guidelines_June-2026.pdf",
+     "quote": "Application Period June 22nd – July 20th 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "belarus-grants-foreign-citizens",
+   "scholarship_name": "Grants for Foreign Citizens to Study in Belarus",
+   "provider_name": "Government of Belarus",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://netherlands.mfa.gov.by/en/embassy/news/e9dcf5333294b113.html",
+   "host_country": [
+    "Belarus"
+   ],
+   "study_destination": [
+    "Belarus"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "language_requirements": "Teaching is in Russian",
+   "benefits_description": "A grant place, a stipend and a place in a hostel. You pay for travel, meals, insurance and the visa",
+   "accommodation_benefits": "Place in a hostel during the studies",
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "academic_year": "2025/2026",
+   "application_url": "https://www.studyinby.com",
+   "application_process": "Through the Embassy of Belarus in your country.",
+   "additional_source_urls": [
+    "https://vietnam.mfa.gov.by/en/grants"
+   ],
+   "doubts": [
+    "The last official notice we found is for 2025/2026: confirm the next round"
+   ],
+   "evidence": [
+    {
+     "url": "https://netherlands.mfa.gov.by/en/embassy/news/e9dcf5333294b113.html",
+     "quote": "applications for foreign citizens to study at the expense of grants in educational institutions of the Republic of Belarus in the academic year 2025/2026 are open. Training is carried out in the Russian language",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://netherlands.mfa.gov.by/en/embassy/news/e9dcf5333294b113.html",
+     "quote": "are awarded a scholarship, paid a supplement to the scholarship for excellence in studies, scientific and social work, and provided with accommodation in a hostel for the period of study",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vliruos-icp-connect",
+   "scholarship_name": "ICP Connect Scholarships",
+   "provider_name": "VLIRUOS",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "official_source_url": "https://www.vliruos.be/en/scholarships",
+   "host_country": [
+    "Belgium"
+   ],
+   "study_destination": [
+    "Belgium"
+   ],
+   "eligible_countries": [
+    "Benin",
+    "Burkina Faso",
+    "Burundi",
+    "Cameroon",
+    "Democratic Republic of the Congo",
+    "Ethiopia",
+    "Guinea",
+    "Kenya",
+    "Madagascar",
+    "Mozambique",
+    "Niger",
+    "Senegal",
+    "South Africa",
+    "Tanzania",
+    "Uganda",
+    "Zimbabwe",
+    "Morocco",
+    "Palestine",
+    "Bolivia",
+    "Cuba",
+    "Ecuador",
+    "Peru",
+    "Indonesia",
+    "Philippines",
+    "Vietnam"
+   ],
+   "eligible_nationalities": [
+    "Benin",
+    "Burkina Faso",
+    "Burundi",
+    "Cameroon",
+    "Democratic Republic of the Congo",
+    "Ethiopia",
+    "Guinea",
+    "Kenya",
+    "Madagascar",
+    "Mozambique",
+    "Niger",
+    "Senegal",
+    "South Africa",
+    "Tanzania",
+    "Uganda",
+    "Zimbabwe",
+    "Morocco",
+    "Palestine",
+    "Bolivia",
+    "Cuba",
+    "Ecuador",
+    "Peru",
+    "Indonesia",
+    "Philippines",
+    "Vietnam"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters"
+   ],
+   "language_requirements": "Programmes are in English",
+   "other_eligibility_conditions": "Highest age on 1 January: 35 for a bachelor's or first master's, 45 for an advanced master's. You live in one of the countries when you apply. One application a year. No earlier Belgian government scholarship.",
+   "benefits_description": "A monthly allowance that covers living costs and tuition",
+   "living_allowance": "Monthly allowance. The amount is in the scholarship framework",
+   "application_status": "Open",
+   "deadline_type": "Varies",
+   "application_process": "Apply to one of the listed programmes. Each has its own closing date.",
+   "selection_criteria": "Motivation and expected impact in the home country",
+   "academic_year": "2027-2028",
+   "information_notes": "The FAQ says Mali was added, but Mali is not in the country list. Check each programme's closing date",
+   "evidence": [
+    {
+     "url": "https://www.vliruos.be/en/scholarships",
+     "quote": "We award scholarships to applicants from 25 eligible countries in Africa, Asia and Latin America to attend one of the study programmes taught in English at one or more Flemish universities",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.vliruos.be/en/scholarships",
+     "quote": "The ICP Connect Scholarship call for the 2027–2028 academic year is open",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.vliruos.be/en/scholarships",
+     "quote": "Candidates for a bachelor or initial master programme cannot be older than 35 as of 1 January of the intake year, while candidates for an advanced master cannot be older than 45",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.vliruos.be/country-list-icp-scholarships",
+     "quote": "Benin ● Burkina Faso ● Burundi ● Cameroon ● DR Congo ● Ethiopia ● Guinea ● Kenya ● Madagascar",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.vliruos.be/get-funded/calls/icp-connect-scholarships-2026-2027",
+     "quote": "The monthly scholarship allowance covers living expenses and tuition fees",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "master-mind-flanders",
+   "scholarship_name": "Master Mind Scholarship",
+   "provider_name": "Flemish Ministry of Education and Training",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "host_country": [
+    "Belgium"
+   ],
+   "study_destination": [
+    "Belgium"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "benefits_description": "€5,375 or €10,750 a year, and you pay only the EEA tuition fee",
+   "total_funding_value": 10750,
+   "currency": "EUR",
+   "living_allowance": "€5,375 or €10,750 a year, set by the university",
+   "application_status": "Open",
+   "deadline_type": "Varies",
+   "application_process": "Apply to the host university in Flanders. Each has its own closing date.",
+   "other_eligibility_conditions": "Your last degree is not from Flanders and you do not study there already. Not with another Flemish government, Erasmus Mundus, BAEF or Fulbright scholarship.",
+   "renewable": "Conditional",
+   "academic_year": "2027-2028",
+   "additional_source_urls": [
+    "https://www.studyinflanders.be/scholarships/master-mind-scholarships/how-to-apply"
+   ],
+   "information_notes": "total_funding_value is the highest yearly amount",
+   "evidence": [
+    {
+     "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+     "quote": "awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+     "quote": "awards a grant of €5.375 or €10.750 per academic year",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+     "quote": "Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+     "quote": "The call for the academic year 2027-2028 is now open",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "science-at-leuven",
+   "scholarship_name": "Science@Leuven Scholarship",
+   "provider_name": "KU Leuven, Faculty of Science",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://wet.kuleuven.be/english/scienceatleuvenscholarship/amount",
+   "host_country": [
+    "Belgium"
+   ],
+   "study_destination": [
+    "Belgium"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "KU Leuven"
+   ],
+   "eligible_courses": [
+    "Astronomy and Astrophysics",
+    "Biophysics, Biochemistry and Biotechnology",
+    "Biology",
+    "Chemistry",
+    "Geography",
+    "Geology",
+    "Mathematics",
+    "Physics",
+    "Statistics and Data Science",
+    "Sustainable Development"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "minimum_academic_requirements": "A bachelor's degree from outside Belgium, with excellent results",
+   "language_requirements": "TOEFL 94, IELTS 7 or Cambridge 185, with minimums for each part",
+   "other_eligibility_conditions": "You have not studied or worked at KU Leuven and have no master's or PhD. Two reference letters.",
+   "benefits_description": "Up to €12,000 for one year",
+   "total_funding_value": 12000,
+   "currency": "EUR",
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "application_url": "https://wet.kuleuven.be/english/scienceatleuvenscholarship",
+   "application_process": "Apply to the master's programme, and register on the scholarship website.",
+   "scholarship_duration": "One year, a second with outstanding results",
+   "renewable": "Conditional",
+   "additional_source_urls": [
+    "https://wet.kuleuven.be/english/scienceatleuvenscholarship/programmes"
+   ],
+   "information_notes": "Closes every year on 15 February. The page has no year, and the 2026-2027 round is closed, so the date column is empty",
+   "evidence": [
+    {
+     "url": "https://wet.kuleuven.be/english/scienceatleuvenscholarship/amount",
+     "quote": "The amount of the scholarship can be up to 12.000 Euro for 1 year",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://wet.kuleuven.be/english/scienceatleuvenscholarship/admission",
+     "quote": "the applicant has a bachelor degree from a non-Belgian university that gives them access to the master programme they are applying for",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://wet.kuleuven.be/english/scienceatleuvenscholarship/timepath",
+     "quote": "before 15th of February will be considered for the scholarship",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  }
+ ]
+}

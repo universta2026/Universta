@@ -342,20 +342,7 @@ export default async function ScholarshipView({ scholarship: s }: { scholarship:
         ]}
         title={withHighlight(`{${s.name}}`)}
         lead={`Offered by ${s.by}`}
-        extra={
-          <>
-            <div className="row mt-4" style={{ gap: 10, flexWrap: "wrap", alignItems: "center" }}>
-              <StateTag round={round} />
-              <strong>{round.label}</strong>
-            </div>
-            <p className="mt-6">
-              <a className="btn btn-primary" href={official} target="_blank" rel="noopener noreferrer">
-                Visit official website <ExternalLink className="ico" aria-hidden />
-              </a>
-            </p>
-            <p className="small muted mt-4">Last verified: {SCHOLARSHIPS_CHECKED}</p>
-          </>
-        }
+        extra={<p className="small muted mt-4">Last verified: {SCHOLARSHIPS_CHECKED}</p>}
         destination={s.where.length === 1 ? s.where[0] : undefined}
         facts={[
           { icon: MapPin, label: "Study destination", value: place },

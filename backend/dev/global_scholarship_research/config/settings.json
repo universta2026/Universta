@@ -1,0 +1,8 @@
+{
+  "user_agent": "Mozilla/5.0 (compatible; ScholarshipResearchBot/1.0)",
+  "timeout_seconds": 20,
+  "delay_seconds_per_host": 2.0,
+  "retries": 2,
+  "batch_size": 10,
+  "max_text_chars": 400000
+}

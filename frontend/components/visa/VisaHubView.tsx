@@ -6,7 +6,7 @@ import { CtaStrip } from "@/components/shared/CountryBlocks";
 import SectionBands, { type BandItem } from "@/components/shared/SectionBands";
 import SubNav from "@/components/shared/SubNav";
 import { NumberedCards } from "@/components/shared/CoursePanels";
-import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Note, Ph, withHighlight } from "@/components/shared/ui";
+import { DataTable, DetailHero, Faq, LeadBand, NextStepsBand, Ph, withHighlight } from "@/components/shared/ui";
 import { getSubjects, type Country, type VisaHub } from "@/lib/api";
 import { groupByContinent } from "@/lib/continents";
 
@@ -30,9 +30,6 @@ export default async function VisaHubView({ countries, hub }: { countries: Count
       intro: "Choose your destination to see its student visa: the visa types, documents, fees and steps.",
       children: (
         <>
-          <div className="mb-6">
-            <Note>Layout preview: the guide pages show finished sections with [PLACEHOLDER] boxes until each country&apos;s visa data is added.</Note>
-          </div>
           <HomeCountryPicker pathBase="/visa" placeholder="Search a study destination" focus="" countries={countries.map((c) => ({ name: c.name, slug: c.slug, code: c.country_code }))} />
           {popular.length > 0 && (
             <div className="mt-8">

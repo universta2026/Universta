@@ -34,7 +34,8 @@ export default async function ExamsView() {
       intro: "Search by exam, country or language.",
       children: <ExamFinder exams={exams} places={places} notes={notes} />,
     },
-    ...categories.map(({ id, tab, title, intro }) => ({
+    // English tests first, because almost everyone needs one; the others keep the order of the API
+    ...[...categories].sort((a, b) => Number(b.id === "english") - Number(a.id === "english")).map(({ id, tab, title, intro }) => ({
       id,
       tab,
       title,

@@ -1,0 +1,2045 @@
+[
+ {
+  "country_id": "0222bba9-b922-4682-bce7-855326298848",
+  "country_name": "Afghanistan",
+  "slug": "afghanistan",
+  "iso2_code": "AF",
+  "iso3_code": "AFG",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "c2ef25f0-5987-46a9-9467-8b7ea98bd266",
+  "country_name": "Albania",
+  "slug": "albania",
+  "iso2_code": "AL",
+  "iso3_code": "ALB",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "7fef0015-1d97-4a33-b3aa-742f1c2cbdbd",
+  "country_name": "Algeria",
+  "slug": "algeria",
+  "iso2_code": "DZ",
+  "iso3_code": "DZA",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "0561faf5-d896-4118-8759-50db9e0a51dd",
+  "country_name": "American Samoa",
+  "slug": "american-samoa",
+  "iso2_code": "AS",
+  "iso3_code": "ASM",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "21a6c34c-4bbc-4339-989f-ff5ece671183",
+  "country_name": "Andorra",
+  "slug": "andorra",
+  "iso2_code": "AD",
+  "iso3_code": "AND",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "7cee0b01-178a-4efe-8e7a-7fdac3e3c920",
+  "country_name": "Angola",
+  "slug": "angola",
+  "iso2_code": "AO",
+  "iso3_code": "AGO",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "65bfad18-31d8-4654-bdfb-294b08317a93",
+  "country_name": "Anguilla",
+  "slug": "anguilla",
+  "iso2_code": "AI",
+  "iso3_code": "AIA",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "ac2d8248-4b87-4734-a280-4f6ba460a2ac",
+  "country_name": "Antigua and Barbuda",
+  "slug": "antigua-and-barbuda",
+  "iso2_code": "AG",
+  "iso3_code": "ATG",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "8c38e32c-2700-4848-8a50-81d026d907c6",
+  "country_name": "Argentina",
+  "slug": "argentina",
+  "iso2_code": "AR",
+  "iso3_code": "ARG",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "8c947867-14ed-4be0-872a-cfeba837d852",
+  "country_name": "Armenia",
+  "slug": "armenia",
+  "iso2_code": "AM",
+  "iso3_code": "ARM",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "961989a9-6670-400f-a59a-8b9cd932415e",
+  "country_name": "Aruba",
+  "slug": "aruba",
+  "iso2_code": "AW",
+  "iso3_code": "ABW",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "ee085922-5205-4c0e-8df1-382ef5048a24",
+  "country_name": "Australia",
+  "slug": "australia",
+  "iso2_code": "AU",
+  "iso3_code": "AUS",
+  "region": "Australia and New Zealand",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "aa28a63f-ae91-4400-80c2-d55dc39dd944",
+  "country_name": "Austria",
+  "slug": "austria",
+  "iso2_code": "AT",
+  "iso3_code": "AUT",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "67c4ea57-3e8e-4c32-8676-37c693b16348",
+  "country_name": "Azerbaijan",
+  "slug": "azerbaijan",
+  "iso2_code": "AZ",
+  "iso3_code": "AZE",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "fc4f5239-2990-4bfd-9ec5-d373370fd9a3",
+  "country_name": "Bahamas",
+  "slug": "bahamas",
+  "iso2_code": "BS",
+  "iso3_code": "BHS",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "c8dc9dbf-62b5-4bc8-ad46-bdf74a9cfa61",
+  "country_name": "Bahrain",
+  "slug": "bahrain",
+  "iso2_code": "BH",
+  "iso3_code": "BHR",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "7d03aa7c-b04b-4a0a-ba47-42012f3c04e3",
+  "country_name": "Bangladesh",
+  "slug": "bangladesh",
+  "iso2_code": "BD",
+  "iso3_code": "BGD",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "19e68efa-69c8-453f-b31d-43d4706b4a6d",
+  "country_name": "Barbados",
+  "slug": "barbados",
+  "iso2_code": "BB",
+  "iso3_code": "BRB",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "f6a279df-155e-4c0d-b422-be9a081d3555",
+  "country_name": "Belarus",
+  "slug": "belarus",
+  "iso2_code": "BY",
+  "iso3_code": "BLR",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "1e2a5901-84b5-4b17-994c-43e20d8cd8ab",
+  "country_name": "Belgium",
+  "slug": "belgium",
+  "iso2_code": "BE",
+  "iso3_code": "BEL",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "569866ba-8547-48ce-abf9-4d8b8bbeb541",
+  "country_name": "Belize",
+  "slug": "belize",
+  "iso2_code": "BZ",
+  "iso3_code": "BLZ",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "61dc61c1-4e56-4cee-a457-122f57ca9b75",
+  "country_name": "Benin",
+  "slug": "benin",
+  "iso2_code": "BJ",
+  "iso3_code": "BEN",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "249f51ab-2c30-4915-a64f-0d981b42ce13",
+  "country_name": "Bermuda",
+  "slug": "bermuda",
+  "iso2_code": "BM",
+  "iso3_code": "BMU",
+  "region": "Northern America",
+  "continent": "America"
+ },
+ {
+  "country_id": "1235efa8-c465-4ee2-b1fe-a2a62be12336",
+  "country_name": "Bhutan",
+  "slug": "bhutan",
+  "iso2_code": "BT",
+  "iso3_code": "BTN",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "c3f313b1-1c52-4237-929e-7cb1d44bb73c",
+  "country_name": "Bolivia",
+  "slug": "bolivia",
+  "iso2_code": "BO",
+  "iso3_code": "BOL",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "08d9f198-34bf-47fe-b3b4-0603c88c6ce8",
+  "country_name": "Bosnia and Herzegovina",
+  "slug": "bosnia-and-herzegovina",
+  "iso2_code": "BA",
+  "iso3_code": "BIH",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "2bc8969a-107a-4fa9-a77f-17ce238ba8b8",
+  "country_name": "Botswana",
+  "slug": "botswana",
+  "iso2_code": "BW",
+  "iso3_code": "BWA",
+  "region": "Southern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "a419b0a8-93e1-48b9-a553-d39947736052",
+  "country_name": "Brazil",
+  "slug": "brazil",
+  "iso2_code": "BR",
+  "iso3_code": "BRA",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "cd4138e4-4083-4d51-ae89-568769bd149b",
+  "country_name": "British Virgin Islands",
+  "slug": "british-virgin-islands",
+  "iso2_code": "VG",
+  "iso3_code": "VGB",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "5c2f81a6-f87a-4e77-b98e-aeff57d2dcc0",
+  "country_name": "Brunei",
+  "slug": "brunei",
+  "iso2_code": "BN",
+  "iso3_code": "BRN",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "b9d47e2c-dc4f-4fad-8212-1021bf02c458",
+  "country_name": "Bulgaria",
+  "slug": "bulgaria",
+  "iso2_code": "BG",
+  "iso3_code": "BGR",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "931af9c3-4534-401a-82ad-041d31da35b9",
+  "country_name": "Burkina Faso",
+  "slug": "burkina-faso",
+  "iso2_code": "BF",
+  "iso3_code": "BFA",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "a718a2d5-4b3c-46b2-b6d7-11a682f2a784",
+  "country_name": "Burundi",
+  "slug": "burundi",
+  "iso2_code": "BI",
+  "iso3_code": "BDI",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "fb7f1a6b-cda8-4d19-b3d5-88546c8f0d27",
+  "country_name": "Cabo Verde",
+  "slug": "cabo-verde",
+  "iso2_code": "CV",
+  "iso3_code": "CPV",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "5ea7520f-dc3f-4479-a804-eb63166613f2",
+  "country_name": "Cambodia",
+  "slug": "cambodia",
+  "iso2_code": "KH",
+  "iso3_code": "KHM",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "92047909-a191-454f-9dda-942fd248207c",
+  "country_name": "Cameroon",
+  "slug": "cameroon",
+  "iso2_code": "CM",
+  "iso3_code": "CMR",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "e7d6a55b-8a6e-4e0e-95ae-0032e060a1e8",
+  "country_name": "Canada",
+  "slug": "canada",
+  "iso2_code": "CA",
+  "iso3_code": "CAN",
+  "region": "Northern America",
+  "continent": "America"
+ },
+ {
+  "country_id": "60d90078-6c6f-448d-b260-7e18cab954b4",
+  "country_name": "Cayman Islands",
+  "slug": "cayman-islands",
+  "iso2_code": "KY",
+  "iso3_code": "CYM",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "a99ce072-6055-4a3b-88f7-1ff8bac3b154",
+  "country_name": "Central African Republic",
+  "slug": "central-african-republic",
+  "iso2_code": "CF",
+  "iso3_code": "CAF",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "248d6569-cf97-4b29-92c7-1d2dcdd704f0",
+  "country_name": "Chad",
+  "slug": "chad",
+  "iso2_code": "TD",
+  "iso3_code": "TCD",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "78a01149-182e-4123-906c-e9864036d805",
+  "country_name": "Chile",
+  "slug": "chile",
+  "iso2_code": "CL",
+  "iso3_code": "CHL",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "616fec88-05f7-4506-ae52-88019a2da377",
+  "country_name": "China",
+  "slug": "china",
+  "iso2_code": "CN",
+  "iso3_code": "CHN",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "fb1c6d90-7a27-4e3a-9ebc-582ae189a89e",
+  "country_name": "Colombia",
+  "slug": "colombia",
+  "iso2_code": "CO",
+  "iso3_code": "COL",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "81f6345b-46ca-4e49-96bb-348b541f3932",
+  "country_name": "Comoros",
+  "slug": "comoros",
+  "iso2_code": "KM",
+  "iso3_code": "COM",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "888c919b-203f-4533-9139-33a2c455fc73",
+  "country_name": "Cook Islands",
+  "slug": "cook-islands",
+  "iso2_code": "CK",
+  "iso3_code": "COK",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "4a00f1f4-9cfd-4e9c-877a-ed45eb3c1809",
+  "country_name": "Costa Rica",
+  "slug": "costa-rica",
+  "iso2_code": "CR",
+  "iso3_code": "CRI",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "a68a9102-d733-4d39-8878-630c71c200a5",
+  "country_name": "Côte d’Ivoire",
+  "slug": "cote-divoire",
+  "iso2_code": "CI",
+  "iso3_code": "CIV",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "dbaa01fa-0151-4538-ae59-5fda0ef211c5",
+  "country_name": "Croatia",
+  "slug": "croatia",
+  "iso2_code": "HR",
+  "iso3_code": "HRV",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "0afba8eb-3a43-49c6-b54c-d930a12c0c95",
+  "country_name": "Cuba",
+  "slug": "cuba",
+  "iso2_code": "CU",
+  "iso3_code": "CUB",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "5c14583f-1110-4e25-80ee-d202f825a9b2",
+  "country_name": "Curacao",
+  "slug": "curacao",
+  "iso2_code": "CW",
+  "iso3_code": "CUW",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "df723f1c-3b9a-416f-9651-6112ae921a77",
+  "country_name": "Cyprus",
+  "slug": "cyprus",
+  "iso2_code": "CY",
+  "iso3_code": "CYP",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "1e02a287-0a8e-498f-be88-2105ce655991",
+  "country_name": "Czechia",
+  "slug": "czechia",
+  "iso2_code": "CZ",
+  "iso3_code": "CZE",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "eabff2e4-d261-461d-ad6e-c6924051ac44",
+  "country_name": "Democratic Republic of the Congo",
+  "slug": "democratic-republic-of-the-congo",
+  "iso2_code": "CD",
+  "iso3_code": "COD",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "a7f6d8bf-dba9-4752-9aa5-5ae8dbf6d4d4",
+  "country_name": "Denmark",
+  "slug": "denmark",
+  "iso2_code": "DK",
+  "iso3_code": "DNK",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "c2fdce05-6ac0-44a8-954b-1464f8140cf4",
+  "country_name": "Djibouti",
+  "slug": "djibouti",
+  "iso2_code": "DJ",
+  "iso3_code": "DJI",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "ed6cc6e1-71b3-4241-8661-1d8572e9e695",
+  "country_name": "Dominica",
+  "slug": "dominica",
+  "iso2_code": "DM",
+  "iso3_code": "DMA",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "d3ab9a49-4a70-4484-a759-fc23d10bb809",
+  "country_name": "Dominican Republic",
+  "slug": "dominican-republic",
+  "iso2_code": "DO",
+  "iso3_code": "DOM",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "5b91f209-6d98-4fe9-a53f-993f33bf3a5b",
+  "country_name": "Ecuador",
+  "slug": "ecuador",
+  "iso2_code": "EC",
+  "iso3_code": "ECU",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "c909cdd8-57e4-47bb-ad26-7bf7a2a4f01d",
+  "country_name": "Egypt",
+  "slug": "egypt",
+  "iso2_code": "EG",
+  "iso3_code": "EGY",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "e48368ea-3ab1-4d9e-9600-4819947f9033",
+  "country_name": "El Salvador",
+  "slug": "el-salvador",
+  "iso2_code": "SV",
+  "iso3_code": "SLV",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "90df5c86-03d4-4bdf-a3c2-abda6aa82f4a",
+  "country_name": "Equatorial Guinea",
+  "slug": "equatorial-guinea",
+  "iso2_code": "GQ",
+  "iso3_code": "GNQ",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "9a998bde-a7a1-4279-b191-9e55c24b8e3d",
+  "country_name": "Eritrea",
+  "slug": "eritrea",
+  "iso2_code": "ER",
+  "iso3_code": "ERI",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "4caad33a-a2fb-44cb-9b9c-04a30367e093",
+  "country_name": "Estonia",
+  "slug": "estonia",
+  "iso2_code": "EE",
+  "iso3_code": "EST",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "1260b0f9-9ea5-459f-b553-2a58ff503c78",
+  "country_name": "Eswatini",
+  "slug": "eswatini",
+  "iso2_code": "SZ",
+  "iso3_code": "SWZ",
+  "region": "Southern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "4f4bf217-fd00-48f7-b700-1af94d360cb1",
+  "country_name": "Ethiopia",
+  "slug": "ethiopia",
+  "iso2_code": "ET",
+  "iso3_code": "ETH",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "95159ac4-a88a-4358-bf46-8e316526aa3a",
+  "country_name": "Faroe Islands",
+  "slug": "faroe-islands",
+  "iso2_code": "FO",
+  "iso3_code": "FRO",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "a2c7716d-7ec5-497c-9c09-1b85c4e62ab0",
+  "country_name": "Fiji",
+  "slug": "fiji",
+  "iso2_code": "FJ",
+  "iso3_code": "FJI",
+  "region": "Melanesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "4a873d49-1999-4fe8-8c0c-287a9d3fcd0a",
+  "country_name": "Finland",
+  "slug": "finland",
+  "iso2_code": "FI",
+  "iso3_code": "FIN",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "9c447f2d-bce2-4e40-b838-fa8577c00b57",
+  "country_name": "France",
+  "slug": "france",
+  "iso2_code": "FR",
+  "iso3_code": "FRA",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "6215116d-87d8-4fda-b68c-bdb9cb315360",
+  "country_name": "French Guiana",
+  "slug": "french-guiana",
+  "iso2_code": "GF",
+  "iso3_code": "GUF",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "e9b86cf2-8f28-4add-b901-a1aa03d0ce2c",
+  "country_name": "French Polynesia",
+  "slug": "french-polynesia",
+  "iso2_code": "PF",
+  "iso3_code": "PYF",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "34b34ea6-df92-4437-ac52-d23b757440b7",
+  "country_name": "Gabon",
+  "slug": "gabon",
+  "iso2_code": "GA",
+  "iso3_code": "GAB",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "94ee3d0a-5a4a-430b-b4f9-3e36565d67ec",
+  "country_name": "Gambia",
+  "slug": "gambia",
+  "iso2_code": "GM",
+  "iso3_code": "GMB",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "cb2d44ed-d3db-4427-883e-45e34f54feff",
+  "country_name": "Georgia",
+  "slug": "georgia",
+  "iso2_code": "GE",
+  "iso3_code": "GEO",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "64a20203-ad44-434f-ba4e-a8559b375c97",
+  "country_name": "Germany",
+  "slug": "germany",
+  "iso2_code": "DE",
+  "iso3_code": "DEU",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "b928cd1e-8596-494b-934a-b904e800428c",
+  "country_name": "Ghana",
+  "slug": "ghana",
+  "iso2_code": "GH",
+  "iso3_code": "GHA",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "8c0f42af-7457-4767-b4e8-a74ae2d1ec43",
+  "country_name": "Gibraltar",
+  "slug": "gibraltar",
+  "iso2_code": "GI",
+  "iso3_code": "GIB",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "18541a3a-36a1-49b3-957a-8952c1176078",
+  "country_name": "Greece",
+  "slug": "greece",
+  "iso2_code": "GR",
+  "iso3_code": "GRC",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "4429a1d9-9175-4943-b147-7c02a9feade7",
+  "country_name": "Greenland",
+  "slug": "greenland",
+  "iso2_code": "GL",
+  "iso3_code": "GRL",
+  "region": "Northern America",
+  "continent": "America"
+ },
+ {
+  "country_id": "f9cdc71f-dd95-4b0b-a2e0-ca0b755a039a",
+  "country_name": "Grenada",
+  "slug": "grenada",
+  "iso2_code": "GD",
+  "iso3_code": "GRD",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "66757402-e190-472e-8dd9-9908a8156ff1",
+  "country_name": "Guadeloupe",
+  "slug": "guadeloupe",
+  "iso2_code": "GP",
+  "iso3_code": "GLP",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "2a1d279f-9c88-4ee1-9490-bf8cfa80bae0",
+  "country_name": "Guam",
+  "slug": "guam",
+  "iso2_code": "GU",
+  "iso3_code": "GUM",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "24eebf1a-ad37-47b7-a47b-71b7d7adfea8",
+  "country_name": "Guatemala",
+  "slug": "guatemala",
+  "iso2_code": "GT",
+  "iso3_code": "GTM",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "d46737eb-3ded-46cd-a58e-db990eeb6bb3",
+  "country_name": "Guinea",
+  "slug": "guinea",
+  "iso2_code": "GN",
+  "iso3_code": "GIN",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "956ecc64-1b27-4b24-81e3-100b97ed52fd",
+  "country_name": "Guinea-Bissau",
+  "slug": "guinea-bissau",
+  "iso2_code": "GW",
+  "iso3_code": "GNB",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "aace6dd2-8563-4289-8a11-dbb6f3269a61",
+  "country_name": "Guyana",
+  "slug": "guyana",
+  "iso2_code": "GY",
+  "iso3_code": "GUY",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "d834b3db-f1cb-4648-be67-63f69f3c82b9",
+  "country_name": "Haiti",
+  "slug": "haiti",
+  "iso2_code": "HT",
+  "iso3_code": "HTI",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "a10e37d3-ca72-43a1-8e7e-5e734d73b7a2",
+  "country_name": "Honduras",
+  "slug": "honduras",
+  "iso2_code": "HN",
+  "iso3_code": "HND",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "04f49c4e-c7df-4cbb-93e9-221589eaeec8",
+  "country_name": "Hong Kong",
+  "slug": "hong-kong",
+  "iso2_code": "HK",
+  "iso3_code": "HKG",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "18a30278-ba0e-4e53-b4c8-8f01a6555fdc",
+  "country_name": "Hungary",
+  "slug": "hungary",
+  "iso2_code": "HU",
+  "iso3_code": "HUN",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "3e1b7de5-4d61-4004-b528-2cff07d8ecbc",
+  "country_name": "Iceland",
+  "slug": "iceland",
+  "iso2_code": "IS",
+  "iso3_code": "ISL",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "ad3673ab-4054-4f28-89e5-af762623ffc6",
+  "country_name": "India",
+  "slug": "india",
+  "iso2_code": "IN",
+  "iso3_code": "IND",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "ea990c18-547d-418b-ae73-2ca382a5160e",
+  "country_name": "Indonesia",
+  "slug": "indonesia",
+  "iso2_code": "ID",
+  "iso3_code": "IDN",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "7525fa34-d233-4dfa-855d-9d4de3780d91",
+  "country_name": "Iran",
+  "slug": "iran",
+  "iso2_code": "IR",
+  "iso3_code": "IRN",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "4aa8fc53-85b0-44b1-8438-5ed0e15a70cb",
+  "country_name": "Iraq",
+  "slug": "iraq",
+  "iso2_code": "IQ",
+  "iso3_code": "IRQ",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "5fe14e00-e169-46d2-9921-78ac32450285",
+  "country_name": "Ireland",
+  "slug": "ireland",
+  "iso2_code": "IE",
+  "iso3_code": "IRL",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "55311f65-5ae3-4e46-8d62-7a2756359cd8",
+  "country_name": "Isle of Man",
+  "slug": "isle-of-man",
+  "iso2_code": "IM",
+  "iso3_code": "IMN",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "158a8bad-db2f-43ad-86fb-023aa7c9ef06",
+  "country_name": "Israel",
+  "slug": "israel",
+  "iso2_code": "IL",
+  "iso3_code": "ISR",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "3983bf7d-dc06-4afc-b732-35b8a2c5cc67",
+  "country_name": "Italy",
+  "slug": "italy",
+  "iso2_code": "IT",
+  "iso3_code": "ITA",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "ce596aaa-3750-4198-82b2-1b0abf88aaf8",
+  "country_name": "Jamaica",
+  "slug": "jamaica",
+  "iso2_code": "JM",
+  "iso3_code": "JAM",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "838a67ec-f7bb-409e-ae1b-ef5cf19debcc",
+  "country_name": "Japan",
+  "slug": "japan",
+  "iso2_code": "JP",
+  "iso3_code": "JPN",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "d2d61b1b-ce69-4b77-a82d-beda0bbd64c6",
+  "country_name": "Jersey",
+  "slug": "jersey",
+  "iso2_code": "JE",
+  "iso3_code": "JEY",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "6f433bf4-efd0-4f61-bf78-ff5862808ae4",
+  "country_name": "Jordan",
+  "slug": "jordan",
+  "iso2_code": "JO",
+  "iso3_code": "JOR",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "6837fa68-1b99-4dd9-a1f8-c1651719b00d",
+  "country_name": "Kazakhstan",
+  "slug": "kazakhstan",
+  "iso2_code": "KZ",
+  "iso3_code": "KAZ",
+  "region": "Central Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "cb05f278-b1d5-4541-9b7e-4637f44e8aad",
+  "country_name": "Kenya",
+  "slug": "kenya",
+  "iso2_code": "KE",
+  "iso3_code": "KEN",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "91fdaf05-d2c0-439d-a8d4-ae55268afcfb",
+  "country_name": "Kiribati",
+  "slug": "kiribati",
+  "iso2_code": "KI",
+  "iso3_code": "KIR",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "84256107-b669-4d00-9273-6b84fc57fbd2",
+  "country_name": "Kosovo",
+  "slug": "kosovo",
+  "iso2_code": "XK",
+  "iso3_code": "XKX",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "1fe00cfc-418b-4aa7-9716-b0fe79a49fc4",
+  "country_name": "Kuwait",
+  "slug": "kuwait",
+  "iso2_code": "KW",
+  "iso3_code": "KWT",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "a318cc1f-832e-4ed8-af76-97dcab5cab81",
+  "country_name": "Kyrgyzstan",
+  "slug": "kyrgyzstan",
+  "iso2_code": "KG",
+  "iso3_code": "KGZ",
+  "region": "Central Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "a238c4c7-48ea-414d-ac8d-e0f952ac964f",
+  "country_name": "Laos",
+  "slug": "laos",
+  "iso2_code": "LA",
+  "iso3_code": "LAO",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "1635d689-a6a1-483d-ac2a-5794d3600a67",
+  "country_name": "Latvia",
+  "slug": "latvia",
+  "iso2_code": "LV",
+  "iso3_code": "LVA",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "97c3d4a1-dfde-4cfd-a673-ed65d9017a07",
+  "country_name": "Lebanon",
+  "slug": "lebanon",
+  "iso2_code": "LB",
+  "iso3_code": "LBN",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "ea63475e-ae90-4d5b-9374-4bc50074f6e5",
+  "country_name": "Lesotho",
+  "slug": "lesotho",
+  "iso2_code": "LS",
+  "iso3_code": "LSO",
+  "region": "Southern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "cff3bce9-f8a4-4f6a-bac4-47104dcf7f34",
+  "country_name": "Liberia",
+  "slug": "liberia",
+  "iso2_code": "LR",
+  "iso3_code": "LBR",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "0a93bb5c-48cc-44fb-b512-66207e6fce2d",
+  "country_name": "Libya",
+  "slug": "libya",
+  "iso2_code": "LY",
+  "iso3_code": "LBY",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "e5b21b57-5454-405c-b936-e5f01aa6e3ce",
+  "country_name": "Liechtenstein",
+  "slug": "liechtenstein",
+  "iso2_code": "LI",
+  "iso3_code": "LIE",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "7a89f34d-a6e6-4a71-9ba3-57a942e0fd2e",
+  "country_name": "Lithuania",
+  "slug": "lithuania",
+  "iso2_code": "LT",
+  "iso3_code": "LTU",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "f941ba28-3024-49e6-a98e-993a34f78b24",
+  "country_name": "Luxembourg",
+  "slug": "luxembourg",
+  "iso2_code": "LU",
+  "iso3_code": "LUX",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "44e5434a-043e-4a7b-a9f8-6559a1f39f92",
+  "country_name": "Macau",
+  "slug": "macau",
+  "iso2_code": "MO",
+  "iso3_code": "MAC",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "6550f365-4762-4a22-85d4-49b23708c261",
+  "country_name": "Madagascar",
+  "slug": "madagascar",
+  "iso2_code": "MG",
+  "iso3_code": "MDG",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "01c20e71-91b5-4b21-9554-1d42885a2afa",
+  "country_name": "Malawi",
+  "slug": "malawi",
+  "iso2_code": "MW",
+  "iso3_code": "MWI",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "f278d2e4-3b94-45ef-864f-9c60b2694dd9",
+  "country_name": "Malaysia",
+  "slug": "malaysia",
+  "iso2_code": "MY",
+  "iso3_code": "MYS",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "5417a64f-48d7-4cce-a348-713538ae6e09",
+  "country_name": "Maldives",
+  "slug": "maldives",
+  "iso2_code": "MV",
+  "iso3_code": "MDV",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "9d6eca6f-4871-4352-817c-fc9f1f44f2e1",
+  "country_name": "Mali",
+  "slug": "mali",
+  "iso2_code": "ML",
+  "iso3_code": "MLI",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "10ea62bf-e6df-4cb9-8cc1-801c68f3fc12",
+  "country_name": "Malta",
+  "slug": "malta",
+  "iso2_code": "MT",
+  "iso3_code": "MLT",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "a668e8f0-2ada-4dfe-a23e-d6ac2086367d",
+  "country_name": "Marshall Islands",
+  "slug": "marshall-islands",
+  "iso2_code": "MH",
+  "iso3_code": "MHL",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "5db2dc9b-b2dd-410b-9397-d7f56de4aa8b",
+  "country_name": "Mauritania",
+  "slug": "mauritania",
+  "iso2_code": "MR",
+  "iso3_code": "MRT",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "898990da-7811-4efc-9269-92bba4784746",
+  "country_name": "Mauritius",
+  "slug": "mauritius",
+  "iso2_code": "MU",
+  "iso3_code": "MUS",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "6e84d0b3-3910-43a5-8f0b-4b9fb10d5065",
+  "country_name": "Mayotte",
+  "slug": "mayotte",
+  "iso2_code": "YT",
+  "iso3_code": "MYT",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "fc943713-2f54-4792-a147-c2f2219ba59a",
+  "country_name": "Mexico",
+  "slug": "mexico",
+  "iso2_code": "MX",
+  "iso3_code": "MEX",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "f8c87d0b-b753-4313-8455-196e5a6834ff",
+  "country_name": "Micronesia",
+  "slug": "micronesia",
+  "iso2_code": "FM",
+  "iso3_code": "FSM",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "c8ff536b-9bae-43b3-8d3e-2a4ec4d5ee31",
+  "country_name": "Moldova",
+  "slug": "moldova",
+  "iso2_code": "MD",
+  "iso3_code": "MDA",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "8409af6c-cf90-4fdb-b805-c2d126f6a007",
+  "country_name": "Monaco",
+  "slug": "monaco",
+  "iso2_code": "MC",
+  "iso3_code": "MCO",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "b1fb3972-d3b7-4418-afd7-ef029c3cbfee",
+  "country_name": "Mongolia",
+  "slug": "mongolia",
+  "iso2_code": "MN",
+  "iso3_code": "MNG",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "77c764f1-e42c-4c75-831f-f56772df48ae",
+  "country_name": "Montenegro",
+  "slug": "montenegro",
+  "iso2_code": "ME",
+  "iso3_code": "MNE",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "658e36b3-60e0-4397-8cbf-b904faf9b35f",
+  "country_name": "Montserrat",
+  "slug": "montserrat",
+  "iso2_code": "MS",
+  "iso3_code": "MSR",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "1db50f96-8374-4396-a9d1-a286abc82c05",
+  "country_name": "Morocco",
+  "slug": "morocco",
+  "iso2_code": "MA",
+  "iso3_code": "MAR",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "b0ea2ea9-814c-471d-baf2-76174e7cdeda",
+  "country_name": "Mozambique",
+  "slug": "mozambique",
+  "iso2_code": "MZ",
+  "iso3_code": "MOZ",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "2eb78ce7-78d6-4a95-9383-24ede2b5cf68",
+  "country_name": "Myanmar",
+  "slug": "myanmar",
+  "iso2_code": "MM",
+  "iso3_code": "MMR",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "39ffc502-fde1-4b14-ae68-8314fc24bfed",
+  "country_name": "Namibia",
+  "slug": "namibia",
+  "iso2_code": "NA",
+  "iso3_code": "NAM",
+  "region": "Southern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "15b30502-b438-4031-86c7-27403a33d289",
+  "country_name": "Nauru",
+  "slug": "nauru",
+  "iso2_code": "NR",
+  "iso3_code": "NRU",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "572b2262-841f-4404-bf6e-8e5fa578c9f0",
+  "country_name": "Nepal",
+  "slug": "nepal",
+  "iso2_code": "NP",
+  "iso3_code": "NPL",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "cb0ab7bd-4ed5-47f2-afc8-01ce9344fbe7",
+  "country_name": "Netherlands",
+  "slug": "netherlands",
+  "iso2_code": "NL",
+  "iso3_code": "NLD",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "a8b4921b-ecfc-42f0-a4e9-6dde160cc1e2",
+  "country_name": "New Caledonia",
+  "slug": "new-caledonia",
+  "iso2_code": "NC",
+  "iso3_code": "NCL",
+  "region": "Melanesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "e27a742f-40fd-46fe-9086-6a8924155593",
+  "country_name": "New Zealand",
+  "slug": "new-zealand",
+  "iso2_code": "NZ",
+  "iso3_code": "NZL",
+  "region": "Australia and New Zealand",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "4f4ded12-76d9-4bfa-bb07-2a6281a5ce2b",
+  "country_name": "Nicaragua",
+  "slug": "nicaragua",
+  "iso2_code": "NI",
+  "iso3_code": "NIC",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "5f9408eb-e03f-4537-943c-b05032cae476",
+  "country_name": "Niger",
+  "slug": "niger",
+  "iso2_code": "NE",
+  "iso3_code": "NER",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "6bffb6df-ae45-42c5-bcb3-eeee8416f421",
+  "country_name": "Nigeria",
+  "slug": "nigeria",
+  "iso2_code": "NG",
+  "iso3_code": "NGA",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "b7406fe1-9200-4ea9-8009-b26b8eb22733",
+  "country_name": "Niue",
+  "slug": "niue",
+  "iso2_code": "NU",
+  "iso3_code": "NIU",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "91e3fdba-8566-42cd-9057-aa8c998b9bc7",
+  "country_name": "North Korea",
+  "slug": "north-korea",
+  "iso2_code": "KP",
+  "iso3_code": "PRK",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "b119c506-c5c4-4c91-8bbd-8051065e290f",
+  "country_name": "North Macedonia",
+  "slug": "north-macedonia",
+  "iso2_code": "MK",
+  "iso3_code": "MKD",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "25a3e679-1d4f-4646-8114-4985a161def2",
+  "country_name": "Northern Mariana Islands",
+  "slug": "northern-mariana-islands",
+  "iso2_code": "MP",
+  "iso3_code": "MNP",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "16911d9e-0e0d-4bc2-a5c2-2c3602761659",
+  "country_name": "Norway",
+  "slug": "norway",
+  "iso2_code": "NO",
+  "iso3_code": "NOR",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "2422633c-e815-4116-b3ce-b38ea96af511",
+  "country_name": "Oman",
+  "slug": "oman",
+  "iso2_code": "OM",
+  "iso3_code": "OMN",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "e8978329-3a98-4bb1-8997-024cbc38f62b",
+  "country_name": "Pakistan",
+  "slug": "pakistan",
+  "iso2_code": "PK",
+  "iso3_code": "PAK",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "2528f28d-cf91-423e-97b6-49a963eee9b1",
+  "country_name": "Palau",
+  "slug": "palau",
+  "iso2_code": "PW",
+  "iso3_code": "PLW",
+  "region": "Micronesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "470644b6-88fc-41f2-8e5d-f55933c81968",
+  "country_name": "Palestine",
+  "slug": "palestine",
+  "iso2_code": "PS",
+  "iso3_code": "PSE",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "0c265ebd-3582-4011-a591-df9477707954",
+  "country_name": "Panama",
+  "slug": "panama",
+  "iso2_code": "PA",
+  "iso3_code": "PAN",
+  "region": "Central America",
+  "continent": "America"
+ },
+ {
+  "country_id": "ec631681-94b5-4bb6-aa8b-8048c450216b",
+  "country_name": "Papua New Guinea",
+  "slug": "papua-new-guinea",
+  "iso2_code": "PG",
+  "iso3_code": "PNG",
+  "region": "Melanesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "6dbb7991-d2ba-400a-8981-43b55443e3d8",
+  "country_name": "Paraguay",
+  "slug": "paraguay",
+  "iso2_code": "PY",
+  "iso3_code": "PRY",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "20794b4f-f5de-488c-9c77-cb9a4bfc902c",
+  "country_name": "Peru",
+  "slug": "peru",
+  "iso2_code": "PE",
+  "iso3_code": "PER",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "65494ecc-f026-4793-a131-f11f322c7cb0",
+  "country_name": "Philippines",
+  "slug": "philippines",
+  "iso2_code": "PH",
+  "iso3_code": "PHL",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "f163b784-cece-45c2-ba34-2ea7f1236e48",
+  "country_name": "Poland",
+  "slug": "poland",
+  "iso2_code": "PL",
+  "iso3_code": "POL",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "89a7d0b6-3e40-4922-8fb9-780cf4fe7439",
+  "country_name": "Portugal",
+  "slug": "portugal",
+  "iso2_code": "PT",
+  "iso3_code": "PRT",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "6cbaeee3-4fbf-4f2f-ad0a-1e13ed340b3b",
+  "country_name": "Puerto Rico",
+  "slug": "puerto-rico",
+  "iso2_code": "PR",
+  "iso3_code": "PRI",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "dfe48843-7f46-4ee7-b888-78785ea39e32",
+  "country_name": "Qatar",
+  "slug": "qatar",
+  "iso2_code": "QA",
+  "iso3_code": "QAT",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "d3c8faad-ea51-4fc3-8eaa-13a3b5ad8750",
+  "country_name": "Republic of the Congo",
+  "slug": "republic-of-the-congo",
+  "iso2_code": "CG",
+  "iso3_code": "COG",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "2b3f8753-1edc-48fd-8e1a-66f86383736c",
+  "country_name": "Reunion",
+  "slug": "reunion",
+  "iso2_code": "RE",
+  "iso3_code": "REU",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "2f365901-4aaa-46eb-a2e4-c7e5e1ac0c7a",
+  "country_name": "Romania",
+  "slug": "romania",
+  "iso2_code": "RO",
+  "iso3_code": "ROU",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "54ec6554-9b0f-4241-a01a-0eba1bd3ed28",
+  "country_name": "Russia",
+  "slug": "russia",
+  "iso2_code": "RU",
+  "iso3_code": "RUS",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "e271c996-260c-4750-ad00-90aec9244a42",
+  "country_name": "Rwanda",
+  "slug": "rwanda",
+  "iso2_code": "RW",
+  "iso3_code": "RWA",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "c3196607-bbb4-4c64-9b9b-38652444506c",
+  "country_name": "Saint Kitts and Nevis",
+  "slug": "saint-kitts-and-nevis",
+  "iso2_code": "KN",
+  "iso3_code": "KNA",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "96ffd44f-f7b4-4eb6-9b57-99e5a49d9ec3",
+  "country_name": "Saint Lucia",
+  "slug": "saint-lucia",
+  "iso2_code": "LC",
+  "iso3_code": "LCA",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "8d966009-a390-4aef-a9ea-8adc79a3e31c",
+  "country_name": "Saint Vincent and the Grenadines",
+  "slug": "saint-vincent-and-the-grenadines",
+  "iso2_code": "VC",
+  "iso3_code": "VCT",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "7850f403-dd48-4bed-8622-88dadb021fcc",
+  "country_name": "Samoa",
+  "slug": "samoa",
+  "iso2_code": "WS",
+  "iso3_code": "WSM",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "975b8d33-e927-4b58-8cfd-a12f62fe95c6",
+  "country_name": "San Marino",
+  "slug": "san-marino",
+  "iso2_code": "SM",
+  "iso3_code": "SMR",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "1293ebdb-f0de-469f-a227-3c1a28d65e74",
+  "country_name": "São Tomé and Príncipe",
+  "slug": "sao-tome-and-principe",
+  "iso2_code": "ST",
+  "iso3_code": "STP",
+  "region": "Middle Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "d80072a4-4ba2-4abd-a69b-d66261c4217f",
+  "country_name": "Saudi Arabia",
+  "slug": "saudi-arabia",
+  "iso2_code": "SA",
+  "iso3_code": "SAU",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "14f1e429-dba5-4ba8-a71f-30c63cf48660",
+  "country_name": "Senegal",
+  "slug": "senegal",
+  "iso2_code": "SN",
+  "iso3_code": "SEN",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "cc18a6f3-60bd-4970-9ab2-c53c6ecbbd97",
+  "country_name": "Serbia",
+  "slug": "serbia",
+  "iso2_code": "RS",
+  "iso3_code": "SRB",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "5ae70d46-3bc0-4ac3-82e4-245895c06ea2",
+  "country_name": "Seychelles",
+  "slug": "seychelles",
+  "iso2_code": "SC",
+  "iso3_code": "SYC",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "f26efaec-1c57-47a4-8fea-7eae6f82eca2",
+  "country_name": "Sierra Leone",
+  "slug": "sierra-leone",
+  "iso2_code": "SL",
+  "iso3_code": "SLE",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "7f52f24b-3844-48e6-b7f4-abb0d1aa238f",
+  "country_name": "Singapore",
+  "slug": "singapore",
+  "iso2_code": "SG",
+  "iso3_code": "SGP",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "ae79b53b-0202-4600-9eb6-7695adcaf514",
+  "country_name": "Sint Maarten",
+  "slug": "sint-maarten",
+  "iso2_code": "SX",
+  "iso3_code": "SXM",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "cb594d91-396f-4c54-b252-c40ba550b8e3",
+  "country_name": "Slovakia",
+  "slug": "slovakia",
+  "iso2_code": "SK",
+  "iso3_code": "SVK",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "7abddab4-0745-4495-9706-1e8b5b73e7d4",
+  "country_name": "Slovenia",
+  "slug": "slovenia",
+  "iso2_code": "SI",
+  "iso3_code": "SVN",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "dbaea3d7-e813-4ca5-ad2a-6e5b92953dde",
+  "country_name": "Solomon Islands",
+  "slug": "solomon-islands",
+  "iso2_code": "SB",
+  "iso3_code": "SLB",
+  "region": "Melanesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "a6d1cd55-52ba-4e51-9d40-d79ec4dcc989",
+  "country_name": "Somalia",
+  "slug": "somalia",
+  "iso2_code": "SO",
+  "iso3_code": "SOM",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "93002d6d-40e7-4c64-ac1a-6c5b674f95dd",
+  "country_name": "South Africa",
+  "slug": "south-africa",
+  "iso2_code": "ZA",
+  "iso3_code": "ZAF",
+  "region": "Southern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "ded6d7ff-7041-4e1b-b990-6b9940eab50d",
+  "country_name": "South Korea",
+  "slug": "south-korea",
+  "iso2_code": "KR",
+  "iso3_code": "KOR",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "2183b6db-2e31-410f-88de-29c285efcf65",
+  "country_name": "South Sudan",
+  "slug": "south-sudan",
+  "iso2_code": "SS",
+  "iso3_code": "SSD",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "7ae32a86-7265-491d-a7bf-193b974053d9",
+  "country_name": "Spain",
+  "slug": "spain",
+  "iso2_code": "ES",
+  "iso3_code": "ESP",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "f197a387-13b7-4846-9353-48857a8b2bc8",
+  "country_name": "Sri Lanka",
+  "slug": "sri-lanka",
+  "iso2_code": "LK",
+  "iso3_code": "LKA",
+  "region": "Southern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "afa429bd-c268-4c55-891b-26adf93a0fed",
+  "country_name": "Sudan",
+  "slug": "sudan",
+  "iso2_code": "SD",
+  "iso3_code": "SDN",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "b801667d-1470-43eb-8754-f562d9b04f40",
+  "country_name": "Suriname",
+  "slug": "suriname",
+  "iso2_code": "SR",
+  "iso3_code": "SUR",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "8cfa5143-d750-46fd-b113-6af64f4c733f",
+  "country_name": "Sweden",
+  "slug": "sweden",
+  "iso2_code": "SE",
+  "iso3_code": "SWE",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "30f165dd-3bbb-4194-b8c8-dd6d8f5eedfc",
+  "country_name": "Switzerland",
+  "slug": "switzerland",
+  "iso2_code": "CH",
+  "iso3_code": "CHE",
+  "region": "Western Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "85729aff-26b6-46e7-a17f-ef6d5e5f38fa",
+  "country_name": "Syria",
+  "slug": "syria",
+  "iso2_code": "SY",
+  "iso3_code": "SYR",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "e3337905-3ad3-43a1-a9e2-682ecf1ed94b",
+  "country_name": "Taiwan",
+  "slug": "taiwan",
+  "iso2_code": "TW",
+  "iso3_code": "TWN",
+  "region": "Eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "3fb3bc21-4474-495a-bc01-5db585fd5b63",
+  "country_name": "Tajikistan",
+  "slug": "tajikistan",
+  "iso2_code": "TJ",
+  "iso3_code": "TJK",
+  "region": "Central Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "e4298591-0dfb-451b-b732-e185ca29b71e",
+  "country_name": "Tanzania",
+  "slug": "tanzania",
+  "iso2_code": "TZ",
+  "iso3_code": "TZA",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "1a0a644f-82d2-4b4e-9eb4-3f70e0d4ae85",
+  "country_name": "Thailand",
+  "slug": "thailand",
+  "iso2_code": "TH",
+  "iso3_code": "THA",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "c212b410-2338-428c-a71f-e6211234b9a0",
+  "country_name": "Timor-Leste",
+  "slug": "timor-leste",
+  "iso2_code": "TL",
+  "iso3_code": "TLS",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "f33c820b-39a3-4575-8a99-b58729ffe6f1",
+  "country_name": "Togo",
+  "slug": "togo",
+  "iso2_code": "TG",
+  "iso3_code": "TGO",
+  "region": "Western Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "1a78a984-ae69-42df-b084-d84ef279ddbd",
+  "country_name": "Tonga",
+  "slug": "tonga",
+  "iso2_code": "TO",
+  "iso3_code": "TON",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "4c147e68-9409-4ea3-9daf-b24dc536a937",
+  "country_name": "Trinidad and Tobago",
+  "slug": "trinidad-and-tobago",
+  "iso2_code": "TT",
+  "iso3_code": "TTO",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "e1c77b7d-edfe-401f-945e-98b74f2c299e",
+  "country_name": "Tunisia",
+  "slug": "tunisia",
+  "iso2_code": "TN",
+  "iso3_code": "TUN",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "fcd38e93-dd41-4dae-b46d-135068e3e711",
+  "country_name": "Turkey",
+  "slug": "turkey",
+  "iso2_code": "TR",
+  "iso3_code": "TUR",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "2c1631fd-a89b-4bc8-b9f1-fa65d0459e91",
+  "country_name": "Turkmenistan",
+  "slug": "turkmenistan",
+  "iso2_code": "TM",
+  "iso3_code": "TKM",
+  "region": "Central Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "b049a98f-0d95-46c2-9c11-a6383b835aba",
+  "country_name": "Turks and Caicos Islands",
+  "slug": "turks-and-caicos-islands",
+  "iso2_code": "TC",
+  "iso3_code": "TCA",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "cb6bfbbf-ef41-42ca-9b84-b3054be17a3a",
+  "country_name": "Tuvalu",
+  "slug": "tuvalu",
+  "iso2_code": "TV",
+  "iso3_code": "TUV",
+  "region": "Polynesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "43c92d20-8cbb-4833-a703-81ac6553d585",
+  "country_name": "Uganda",
+  "slug": "uganda",
+  "iso2_code": "UG",
+  "iso3_code": "UGA",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "2c06db35-c884-41dd-b455-79ec7c8033e7",
+  "country_name": "Ukraine",
+  "slug": "ukraine",
+  "iso2_code": "UA",
+  "iso3_code": "UKR",
+  "region": "Eastern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "1a84ad7f-b1fc-4a07-a3f1-defb077d886c",
+  "country_name": "United Arab Emirates",
+  "slug": "united-arab-emirates",
+  "iso2_code": "AE",
+  "iso3_code": "ARE",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "492b20d6-cdda-4a37-9672-ce58072838da",
+  "country_name": "United Kingdom",
+  "slug": "united-kingdom",
+  "iso2_code": "GB",
+  "iso3_code": "GBR",
+  "region": "Northern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "d256d2a3-701e-46fd-880a-0f4f22ae6361",
+  "country_name": "United States",
+  "slug": "united-states",
+  "iso2_code": "US",
+  "iso3_code": "USA",
+  "region": "Northern America",
+  "continent": "America"
+ },
+ {
+  "country_id": "ef9ad9be-3c36-4367-8c55-031061042702",
+  "country_name": "Uruguay",
+  "slug": "uruguay",
+  "iso2_code": "UY",
+  "iso3_code": "URY",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "4ef79b65-dbf9-40e5-b937-a372381269d6",
+  "country_name": "US Virgin Islands",
+  "slug": "us-virgin-islands",
+  "iso2_code": "VI",
+  "iso3_code": "VIR",
+  "region": "Caribbean",
+  "continent": "America"
+ },
+ {
+  "country_id": "fe4c1a0f-ba56-4e8d-818f-9b868c545591",
+  "country_name": "Uzbekistan",
+  "slug": "uzbekistan",
+  "iso2_code": "UZ",
+  "iso3_code": "UZB",
+  "region": "Central Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "b17272ba-e06e-46f3-8c10-552601b7a3ce",
+  "country_name": "Vanuatu",
+  "slug": "vanuatu",
+  "iso2_code": "VU",
+  "iso3_code": "VUT",
+  "region": "Melanesia",
+  "continent": "Oceania"
+ },
+ {
+  "country_id": "d1b90459-e092-4213-b50f-9f71307c3143",
+  "country_name": "Vatican City",
+  "slug": "vatican-city",
+  "iso2_code": "VA",
+  "iso3_code": "VAT",
+  "region": "Southern Europe",
+  "continent": "Europe"
+ },
+ {
+  "country_id": "1b4cb753-32c4-41c4-b66b-e1283870b1ea",
+  "country_name": "Venezuela",
+  "slug": "venezuela",
+  "iso2_code": "VE",
+  "iso3_code": "VEN",
+  "region": "South America",
+  "continent": "America"
+ },
+ {
+  "country_id": "b88169f5-f559-4e39-938b-9fdfd483c2d1",
+  "country_name": "Vietnam",
+  "slug": "vietnam",
+  "iso2_code": "VN",
+  "iso3_code": "VNM",
+  "region": "South-eastern Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "f7e3292e-c4cc-4ab9-ba19-eefe07d99a3f",
+  "country_name": "Western Sahara",
+  "slug": "western-sahara",
+  "iso2_code": "EH",
+  "iso3_code": "ESH",
+  "region": "Northern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "6abf27a3-f317-48b6-8bf0-395203f4c175",
+  "country_name": "Yemen",
+  "slug": "yemen",
+  "iso2_code": "YE",
+  "iso3_code": "YEM",
+  "region": "Western Asia",
+  "continent": "Asia"
+ },
+ {
+  "country_id": "a12a4ae5-46ba-4751-a788-6815f5c010d4",
+  "country_name": "Zambia",
+  "slug": "zambia",
+  "iso2_code": "ZM",
+  "iso3_code": "ZMB",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ },
+ {
+  "country_id": "0dc30cbe-511e-4b1d-8673-470e0d820c9e",
+  "country_name": "Zimbabwe",
+  "slug": "zimbabwe",
+  "iso2_code": "ZW",
+  "iso3_code": "ZWE",
+  "region": "Eastern Africa",
+  "continent": "Africa"
+ }
+]
