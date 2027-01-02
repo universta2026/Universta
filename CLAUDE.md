@@ -37,7 +37,7 @@ Editors -> Directus (8055) --writes--> Postgres (db "abroad") <--reads-- FastAPI
 ## Frontend structure
 
 - All API calls go through `lib/api.ts` (cache 30 s, tag `content`, 8 s timeout, adds the ngrok header). Pages and components never call `fetch` for content themselves.
-- URL families (`app/`): `/subjects`, `/specializations`, `/universities`, `/study-abroad/[country]`, `/courses`, `/visa`, `/international-student`, `/saved`. Most nest as `.../[subject]/[segment]/[level]` and end in `international-students/[home]` (home-country pair pages). `/subjects/...` uses both `international-student` and `international-students`.
+- URL families (`app/`): `/subjects`, `/specializations`, `/universities`, `/study-abroad/[country]`, `/courses`, `/visa`, `/international-student`, `/consultants`, `/exams`, `/scholarships`, `/saved`. Most nest as `.../[subject]/[segment]/[level]` and end in `international-students/[home]` (home-country pair pages). `/subjects/...` uses both `international-student` and `international-students`.
 - When adding a page template, add it to `lib/page-map.ts` (the page map button).
 - Old paths `/studyabroad` and `/student-visa` redirect in `next.config.ts`.
 - Page sections: courses come second, right after the overview (`coursesSecond` in `lib/section-order.ts`, for sections and tabs together).
@@ -68,7 +68,7 @@ Editors -> Directus (8055) --writes--> Postgres (db "abroad") <--reads-- FastAPI
 - Render CMS HTML with `RichText` (or `plainText` from `lib/plain-text.ts` for plain text). Never use `dangerouslySetInnerHTML` on unsanitized CMS content.
 - Pass CMS links through `safeHref` in `lib/url.ts`.
 - Pass only serializable props from server to client components (no functions).
-- Visa data comes from the visa guides (`visa_guides`, `visa_pairs`). Show it with `VisaSummary`. It is unverified until `last_verified` is set, so keep the "Indicative information" note.
+- Visa data comes from the visa guides (`visa_guides`, `visa_pairs`). Show it with `VisaSummary`. Keep the one-line "confirm on the official immigration site before you apply" disclaimer, and never call the data official or verified until `last_verified` is set. Do not bring back the "Indicative information" note.
 - When you add made-up or placeholder data, record it in `frontend/DUMMY_DATA_LOG.md`, and remove the entry once it is real.
 
 ## Don't
@@ -95,6 +95,10 @@ Editors -> Directus (8055) --writes--> Postgres (db "abroad") <--reads-- FastAPI
 - A page scoped to one country shows no cross-country sections (where to study, costs by country, compare countries).
 - Hero form: the first popular country is the page's destination, never the home country. The home country comes first only in the "Pick your home country" grid (visitor location, India as fallback).
 - Home-country pair pages, section order: overview, eligibility, subjects/specializations, courses, universities, exams, scholarships, then the rest.
+- Every page hero has the form on the right and the facts row (`DetailHero` with `facts`), like the rest of the site.
+- No info blocks (`Note`) with internal or empty text ("Layout preview", "Not available: Not available"). Hide a block that has nothing to show.
+- `/exams`: English tests come right after Search, then the other categories.
+- Consultants: `/consultants/<state>/<city>/<area>` (a single-city state such as Delhi has no city step) and `/consultants/<name>-<id>`. Cards show Universta's number, never the consultant's phone or email. Their website opens only after our form. Never call them verified or show ratings: "top" means the most complete listings.
 
 ## When unsure
 

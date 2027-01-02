@@ -1,0 +1,1542 @@
+{
+ "batch": 0,
+ "name": "Scholarships already on the website",
+ "countries": [],
+ "records": [
+  {
+   "key": "chevening",
+   "scholarship_name": "Chevening Scholarships",
+   "provider_name": "UK Foreign, Commonwealth and Development Office and partners",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United Kingdom"
+   ],
+   "study_destination": [
+    "United Kingdom"
+   ],
+   "eligible_countries": [
+    "India"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "You are a citizen of a Chevening-eligible country or territory. You have at least two years (2,800 hours) of work experience after your bachelor's degree. Your bachelor's degree qualifies you for a UK master's, and you finished it at least two years before the deadline. You will return to your home country for at least two years afterwards. You must return to your home country for at least two years. British citizens, most dual British citizens and people living in the UK cannot apply. Not for people who already studied in the UK on a UK government scholarship. Employees of a government department, the British Council or a partner university, and their close relatives, cannot apply.",
+   "benefits_description": "Fully funded one-year master's",
+   "living_allowance": "Living costs, as part of full funding",
+   "other_financial_benefits": "Tuition, as part of full funding",
+   "application_deadline": "2026-10-06",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.chevening.org/scholarships/",
+   "official_source_url": "https://www.chevening.org/scholarships/",
+   "additional_source_urls": [
+    "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "https://www.chevening.org/application-timeline",
+    "https://www.chevening.org/scholarship/india/"
+   ],
+   "application_process": "Choose three courses: Apply to three different eligible master's courses in the UK. Apply online: Use the application system from your country's page on the Chevening website. Go to the interview: Shortlisted applicants are interviewed in March and April. Send your offer: You need an unconditional offer from one of your courses by 8 July 2027.",
+   "required_documents": [
+    "Photo ID",
+    "Bachelor's degree certificate or diploma",
+    "Reference letters",
+    "Unconditional offer from a UK university"
+   ],
+   "selection_criteria": "Applications are checked against the eligibility rules. Independent reading committees assess the eligible ones from October to January. British embassies and high commissions shortlist candidates in mid-February. Panels interview them in March and April. Results come from mid-June.",
+   "scholarship_duration": "One year",
+   "academic_year": "Study in 2027-28",
+   "information_notes": "Opened in August 2026 and closed in October 2026 for study in 2027-28. Results come from mid-June 2027. eligible_countries lists only the countries confirmed so far; the funder's full list is longer",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "commonwealth-masters",
+   "scholarship_name": "Commonwealth Master's Scholarships",
+   "provider_name": "Commonwealth Scholarship Commission in the UK",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United Kingdom"
+   ],
+   "study_destination": [
+    "United Kingdom"
+   ],
+   "eligible_countries": [
+    "Bangladesh",
+    "Belize",
+    "Botswana",
+    "Dominica",
+    "Eswatini",
+    "Fiji",
+    "Gabon",
+    "Gambia",
+    "Ghana",
+    "Grenada",
+    "Guyana",
+    "India",
+    "Jamaica",
+    "Kenya",
+    "Kiribati",
+    "Lesotho",
+    "Malawi",
+    "Malaysia",
+    "Maldives",
+    "Mauritius",
+    "Montserrat",
+    "Mozambique",
+    "Namibia",
+    "Nauru",
+    "Nigeria",
+    "Pakistan",
+    "Papua New Guinea",
+    "Rwanda",
+    "Saint Helena",
+    "Saint Lucia",
+    "Saint Vincent and the Grenadines",
+    "Samoa",
+    "Sierra Leone",
+    "Solomon Islands",
+    "South Africa",
+    "Sri Lanka",
+    "Tanzania",
+    "Togo",
+    "Tonga",
+    "Tuvalu",
+    "Uganda",
+    "Vanuatu",
+    "Zambia"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "You are a citizen of an eligible Commonwealth country (or have refugee status there) and live in one permanently. By September 2027 you hold an upper second-class (2:1) degree, or a lower second-class degree plus a relevant postgraduate qualification. You could not afford to study in the UK without this scholarship. You will return home after the scholarship. You sign an undertaking to return home before your student visa ends. You cannot hold another scholarship that covers the same costs. The Commission makes the final choice of university. It does not ask for an IELTS test, but your university may. Subjects: Taught master's courses under the Commission's six development themes. MBA degrees are not funded.",
+   "benefits_description": "Full tuition, £1,712 a month (£2,000 in London) and flights",
+   "living_allowance": "£1,712 a month, or £2,000 in the London area. Child allowance for single parents, if eligible",
+   "monthly_stipend": 1712,
+   "currency": "GBP",
+   "travel_allowance": "Flights to the UK and back home. A study travel grant",
+   "other_financial_benefits": "Full tuition fees",
+   "application_deadline": "2026-10-20",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "application_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "official_source_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "application_process": "Find your nominator: Apply through your national nominating agency or an approved organisation. Each can set its own rules and an earlier closing date. Fill in the CSC form: You must also apply on the Commission's own system, CSC Central. Wait for the result: Nominators send their candidates by December, and you hear the outcome by July.",
+   "required_documents": [
+    "Passport or national ID card",
+    "Full transcripts of all higher education, with certified translations if not in English",
+    "At least two signed references in PDF"
+   ],
+   "selection_criteria": "Each nominator runs its own selection and sends its candidates to the Commission by December. The Commission looks at your merit, the quality of your proposal and the likely impact on your home country. You hear the outcome by July. A nomination does not guarantee a scholarship.",
+   "scholarship_duration": "One year, full-time",
+   "academic_year": "Study starting in September or October 2027",
+   "information_notes": "Closed on 20 October 2026 for study starting in September or October 2027. Renewal: Not extended for another or higher degree",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "great-scholarships",
+   "scholarship_name": "GREAT Scholarships",
+   "provider_name": "British Council, the GREAT Britain campaign and UK universities",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Partially Funded",
+   "host_country": [
+    "United Kingdom"
+   ],
+   "study_destination": [
+    "United Kingdom"
+   ],
+   "eligible_countries": [
+    "Bangladesh",
+    "China",
+    "Egypt",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "India",
+    "Indonesia",
+    "Italy",
+    "Kenya",
+    "Malaysia",
+    "Mexico",
+    "Nigeria",
+    "Pakistan",
+    "Spain",
+    "Thailand",
+    "Turkey",
+    "United States",
+    "Vietnam"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "You are from one of the 19 countries on the list. You apply for a one-year taught postgraduate course that is part of the scheme. You meet the university's own conditions. Only for one-year taught postgraduate courses. Each university sets its own rules and deadline. Subjects: The courses each university lists for your country.",
+   "benefits_description": "At least £10,000 towards tuition. Not covered: The rest of the tuition fee,Living costs",
+   "other_financial_benefits": "At least £10,000 towards your tuition fees. A welcome event and a networking event",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+   "official_source_url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+   "application_process": "Open your country's page: The British Council lists the universities and courses for each country. Apply for the course: Apply to the university for one of the listed courses. Apply for the scholarship: Follow that university's instructions. Each one runs its own application.",
+   "scholarship_duration": "One year",
+   "academic_year": "Academic year 2027-28",
+   "information_notes": "Each university sets its own deadline",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "gates-cambridge",
+   "scholarship_name": "Gates Cambridge Scholarships",
+   "provider_name": "Gates Cambridge Trust, University of Cambridge",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United Kingdom"
+   ],
+   "study_destination": [
+    "United Kingdom"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are a citizen of any country outside the UK. You apply for a PhD, an MLitt or a full-time one-year postgraduate course at Cambridge. Some courses do not count, such as the MBA, MFin, PGCE, MASt and clinical medicine. Your allowance can be reduced if you also get a salary or another large scholarship. All documents and references must arrive by the deadline. Partners are not funded. Subjects: Any subject at Cambridge.",
+   "benefits_description": "Full cost of studying at Cambridge, with £23,152 a year to live on. Not covered: Bench fees and scientific equipment,Costs of a partner",
+   "living_allowance": "£23,152 for 12 months (2026-27 rate). A child allowance you can apply for",
+   "travel_allowance": "One economy flight at the start and one at the end of the course",
+   "other_financial_benefits": "The University Composition Fee. Visa costs and the Immigration Health Surcharge. Money for conferences and courses that you can apply for",
+   "application_start_date": "2026-09-11",
+   "application_deadline": "2027-01-06",
+   "application_status": "Open",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.gatescambridge.org/programme/the-scholarship/",
+   "official_source_url": "https://www.gatescambridge.org/programme/the-scholarship/",
+   "additional_source_urls": [
+    "https://www.gatescambridge.org/apply/eligibility/",
+    "https://www.gatescambridge.org/apply/timeline/"
+   ],
+   "application_process": "Choose your course: Find it in Cambridge's course directory and note its funding deadline. Apply once: Fill in the funding section of the Cambridge application, and send all documents and references by the deadline. Wait for the shortlist: All applicants hear the outcome by 8 March 2027. Shortlisted ones go on to the selection panels.",
+   "required_documents": [
+    "The Cambridge course application",
+    "Answers to four questions, one for each selection criterion",
+    "Two academic references",
+    "One Gates Cambridge reference",
+    "A research proposal, for PhD applicants"
+   ],
+   "selection_criteria": "Your academic department ranks the applicants from December to February. Gates Cambridge shortlists candidates, and panels choose the scholars. They look at intellectual ability, your reasons for the course, commitment to improving the lives of others, and leadership.",
+   "scholarship_duration": "The length of your course, up to 4 years for a PhD",
+   "academic_year": "Study starting in 2027",
+   "information_notes": "Usually 8 December 2026 or 6 January 2027, depending on your course. US citizens living in the USA had an earlier round that closed on 14 October 2026",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "rhodes",
+   "scholarship_name": "Rhodes Scholarship",
+   "provider_name": "Rhodes Trust, University of Oxford",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United Kingdom"
+   ],
+   "study_destination": [
+    "United Kingdom"
+   ],
+   "eligible_countries": [
+    "American Samoa",
+    "Anguilla",
+    "Antigua and Barbuda",
+    "Australia",
+    "Bahamas",
+    "Barbados",
+    "Belize",
+    "Benin",
+    "Bermuda",
+    "Botswana",
+    "British Virgin Islands",
+    "Burkina Faso",
+    "Burundi",
+    "Cabo Verde",
+    "Canada",
+    "Cayman Islands",
+    "China",
+    "Côte d’Ivoire",
+    "Dominica",
+    "Eswatini",
+    "Gambia",
+    "Germany",
+    "Ghana",
+    "Grenada",
+    "Guam",
+    "Guinea",
+    "Guinea-Bissau",
+    "Guyana",
+    "Hong Kong",
+    "India",
+    "Israel",
+    "Jamaica",
+    "Jordan",
+    "Kenya",
+    "Lebanon",
+    "Lesotho",
+    "Liberia",
+    "Malawi",
+    "Malaysia",
+    "Mali",
+    "Mauritania",
+    "Montserrat",
+    "Namibia",
+    "New Zealand",
+    "Niger",
+    "Nigeria",
+    "Northern Mariana Islands",
+    "Pakistan",
+    "Palestine",
+    "Puerto Rico",
+    "Rwanda",
+    "Saint Helena",
+    "Saint Kitts and Nevis",
+    "Saint Lucia",
+    "Saint Vincent and the Grenadines",
+    "Saudi Arabia",
+    "Senegal",
+    "Sierra Leone",
+    "Singapore",
+    "South Africa",
+    "South Sudan",
+    "Syria",
+    "São Tomé and Príncipe",
+    "Tanzania",
+    "Togo",
+    "Trinidad and Tobago",
+    "Turks and Caicos Islands",
+    "US Virgin Islands",
+    "Uganda",
+    "United Arab Emirates",
+    "United States",
+    "Zambia",
+    "Zimbabwe"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You meet the citizenship and residency rules of the Rhodes region you apply through. You are within its age limit: usually 18 to 24, and up to 27 in special cases. You have finished a bachelor's degree with grades that meet your Oxford course's entry requirements. Rules, dates and documents differ by region. Only for study at the University of Oxford. For India there are five scholarships. The last round ran from 1 June to 23 July 2026. Subjects: The postgraduate courses covered by the Conditions of Tenure on the Rhodes website.",
+   "benefits_description": "Oxford fees, a yearly living stipend and flights",
+   "living_allowance": "A yearly stipend. A settling-in allowance",
+   "travel_allowance": "Two economy flights, to the UK and back",
+   "other_financial_benefits": "Course and college fees. The Oxford application fee. Student visa fee and the Immigration Health Surcharge",
+   "application_status": "Closed",
+   "deadline_type": "Varies",
+   "application_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "official_source_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "additional_source_urls": [
+    "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/india/",
+    "https://www.rhodeshouse.ox.ac.uk/media/p4pl3mzi/rhodes-scholarship-presentation-students.pdf",
+    "https://www.rhodeshouse.ox.ac.uk/scholarships/constituency-information/"
+   ],
+   "application_process": "Find your region: Rules and dates differ by country, so read the page of your own Rhodes region (for example India). Apply to Rhodes: Rounds open around June and close between August and October. Go to the interview: Interviews take place between October and December. Apply to Oxford: Selected scholars then apply for their course.",
+   "selection_criteria": "Selection takes place in each Rhodes region, led by its National Secretary. Shortlisted candidates are interviewed, usually between October and December.",
+   "academic_year": "Next: study from 2028",
+   "information_notes": "The last round is closed. Applications reopen in 2027 for study from 2028. The costs covered and the usual months come from the Rhodes Trust's student presentation for an earlier round",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "clarendon-fund",
+   "scholarship_name": "Clarendon Fund Scholarships",
+   "provider_name": "University of Oxford",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United Kingdom"
+   ],
+   "study_destination": [
+    "United Kingdom"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You apply for a new master's or DPhil (PhD) course at Oxford, full-time or part-time. Any nationality and any subject. You have an excellent record: most scholars hold a first-class degree or equal. You do not hold a deferred offer. You must apply by the December or January deadline of your course. Deferred offers do not count. Not for students who continue the same Oxford degree. Continuation charges are not covered. Subjects: All subjects.",
+   "benefits_description": "Full Oxford course fees and a living grant",
+   "living_allowance": "At least £20,780 a year on full-time courses (2025-26). A smaller study support grant on part-time courses",
+   "other_financial_benefits": "Course fees in full",
+   "application_deadline": "2027-01-31",
+   "application_status": "Open",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+   "official_source_url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+   "additional_source_urls": [
+    "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants"
+   ],
+   "application_process": "Check your course's deadline: It is in December or January. The course page shows which one. Apply for the course: You are considered for Clarendon automatically. Wait for an email: Most offers go out by the end of April. If you hear nothing by mid-June, you were not selected.",
+   "required_documents": [
+    "No extra documents: your course application is enough"
+   ],
+   "selection_criteria": "Academics in your field assess your course application. Departments nominate candidates, and the divisions meet in February or March to rank them. They look at your academic record, your potential and your motivation.",
+   "scholarship_duration": "Normally the period for which you pay course fees",
+   "academic_year": "Courses starting in 2027",
+   "information_notes": "The December or January deadline of your Oxford course",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "fulbright-nehru-masters",
+   "scholarship_name": "Fulbright-Nehru Master's Fellowships",
+   "provider_name": "United States-India Educational Foundation (USIEF)",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "eligible_countries": [
+    "India"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "You are an Indian citizen. You have a four-year bachelor's degree, or a master's or full-time postgraduate diploma if your bachelor's was shorter, with at least 55% marks. You have at least three years of full-time paid work experience in your field. You do not hold, and are not studying for, another US degree. Central and state government employees cannot apply. Only one Fulbright-Nehru category per year. You are expected to return to India. Late or incomplete applications are rejected. Plagiarism leads to disqualification. Subjects: Economics, environmental science, higher education administration, international legal studies, journalism and mass communication, public health, sustainable development, and urban and regional planning (2026-27 call).",
+   "benefits_description": "Tuition, living costs and flights for up to two years. Not covered: Costs of family members,Any part above USIEF's budget, which you may need to pay yourself",
+   "living_allowance": "Living and related costs",
+   "travel_allowance": "Return economy flights from your home city",
+   "health_insurance": "Accident and sickness cover",
+   "other_financial_benefits": "Tuition and fees. J-1 visa support",
+   "application_status": "Not Announced",
+   "deadline_type": "Not Announced",
+   "application_url": "https://www.usief.org.in/fellowships/fulbright-nehru-masters-fellowships/",
+   "official_source_url": "https://www.usief.org.in/fellowships/fulbright-nehru-masters-fellowships/",
+   "additional_source_urls": [
+    "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/faqs-fellowships-for-indian-citizens/"
+   ],
+   "application_process": "Check the fields: Only the fields named in the year's call are accepted, for example economics, public health or urban planning. Apply online: Fill in the form with USIEF's instructions and checklist. Employed applicants add their employer's endorsement. Go to the interview: USIEF interviews the shortlist, and nominees then take tests such as the TOEFL and GRE.",
+   "required_documents": [
+    "Online application form",
+    "Applicant annexure",
+    "Employer's endorsement form, if you are employed"
+   ],
+   "selection_criteria": "USIEF reviews the applications and interviews the shortlist. Nominees take tests such as the TOEFL and GRE. The Fulbright board in the USA approves the finalists. The Institute of International Education then applies to four US universities for you.",
+   "scholarship_duration": "Up to two years",
+   "academic_year": "Next call not published when we checked",
+   "information_notes": "The call usually opens in February. USIEF publishes the closing date each year. The benefits and rules here are from the 2026-27 call. Read the newest call before you apply. Renewal: No visa extension or transfer",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "knight-hennessy",
+   "scholarship_name": "Knight-Hennessy Scholars",
+   "provider_name": "Stanford University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are applying to a full-time Stanford graduate degree, such as an MA, MS, MBA, JD, MD or PhD. You earned your first bachelor's degree in January 2020 or later (for the 2027 group). No limits on age, home university or field. Selected scholars cannot defer their place. The stipend can be taxed. People who live in Iran cannot be processed at the moment, because of US rules. Subjects: All subjects. A few programs do not count, such as the Master of Liberal Arts. Not open to: Iran.",
+   "benefits_description": "Stanford tuition, a living stipend and one trip a year. Not covered: Taxes on the stipend,Years after the third: longer degrees use the department's own funding",
+   "living_allowance": "A stipend for living and study costs. A one-time relocation stipend for new scholars",
+   "travel_allowance": "One economy return trip to Stanford a year",
+   "other_financial_benefits": "Tuition and associated fees. Extra funds for activities such as conferences, in years two and three",
+   "application_status": "Closed",
+   "deadline_type": "Varies",
+   "application_url": "https://knight-hennessy.stanford.edu/admission",
+   "official_source_url": "https://knight-hennessy.stanford.edu/admission",
+   "additional_source_urls": [
+    "https://knight-hennessy.stanford.edu/admission/eligibility",
+    "https://knight-hennessy.stanford.edu/program/funding"
+   ],
+   "application_process": "Apply to Knight-Hennessy: This is its own application, with its own deadline. Apply to your Stanford program: Send a separate application to the department. Both must accept you.",
+   "required_documents": [
+    "Online application",
+    "Resume",
+    "Transcripts and test scores",
+    "Recommendation letters",
+    "Short answers and an essay"
+   ],
+   "selection_criteria": "Knight-Hennessy and your Stanford department each review their own application. Both must accept you. Some applicants are then invited to further steps.",
+   "scholarship_duration": "Up to three years",
+   "academic_year": "Next: start in 2028",
+   "information_notes": "Applications for the 2027 group are closed. Applications for the 2028 group open in June 2027",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "erasmus-mundus",
+   "scholarship_name": "Erasmus Mundus Joint Masters",
+   "provider_name": "European Union (Erasmus+)",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "Students from all over the world can apply. You have a bachelor's degree, or are in your last year and graduate before the master's starts. You meet the entry requirements of the program you choose. You study in more than one country. You must finish your bachelor's degree before the master's starts. Each program sets its own rules, documents and date. Subjects: The programs in the EU's course catalogue.",
+   "benefits_description": "Participation costs, travel, visa and a living allowance",
+   "living_allowance": "A living allowance",
+   "travel_allowance": "A contribution to travel",
+   "other_financial_benefits": "The program's participation costs. A contribution to visa costs",
+   "application_deadline": "2027-01-31",
+   "application_status": "Open",
+   "deadline_type": "Fixed",
+   "application_url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+   "official_source_url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+   "application_process": "Search the catalogue: The EU's course catalogue lists all current programs. Apply to the program: You apply directly to the universities that run it, not to the EU. Ask for the scholarship: Each program's website explains how to apply with a scholarship.",
+   "selection_criteria": "The universities that run the program rank the applicants. The best-ranked students are offered a scholarship.",
+   "scholarship_duration": "One to two academic years",
+   "academic_year": "Courses starting in the next academic year",
+   "information_notes": "Most programs take applications between October and January for the next academic year. Each sets its own date",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "eiffel-excellence",
+   "scholarship_name": "France Excellence Eiffel Scholarship",
+   "provider_name": "French Ministry for Europe and Foreign Affairs",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Partially Funded",
+   "host_country": [
+    "France"
+   ],
+   "study_destination": [
+    "France"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are a foreign student, up to 29 years old for a master's or up to 35 for a PhD. Your subject is in one of the program's fields, for example science and technology, economics and management, or French language and history. A French institution agrees to put you forward. Tuition fees are not covered. Students cannot apply themselves. Costs of a language course are not covered. The 36-month PhD scholarship is only for new students who are not yet studying in France. Subjects: The program's priority fields, for example science and technology, economics and management, or French language and history.",
+   "benefits_description": "€1,200 a month (master's) or €2,000 (PhD). Not covered: Tuition fees",
+   "living_allowance": "€1,200 a month for a master's, €2,000 a month for a PhD. Help with housing and cultural activities",
+   "monthly_stipend": 1200,
+   "currency": "EUR",
+   "travel_allowance": "International and national transport",
+   "health_insurance": "Health insurance",
+   "application_deadline": "2027-01-06",
+   "application_status": "Open",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "official_source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "additional_source_urls": [
+    "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+   ],
+   "application_process": "Contact the French university: Ask the international office if it proposes students for Eiffel, and its internal deadline. Send it your documents: Only the institution can apply. Applications sent by students are not accepted. Wait for the results: Campus France publishes them from 12 April 2027.",
+   "selection_criteria": "The French institution chooses the students it puts forward. A panel of experts selects the scholars. Campus France publishes the results from 12 April 2027.",
+   "scholarship_duration": "Up to 12 months in the second year of a master's, 24 months from the first year, 36 months for an engineering degree or a PhD",
+   "academic_year": "2027 campaign",
+   "information_notes": "Institutions must send applications by 6 January 2027. The university's own deadline for you is earlier. Renewal: You must meet the academic requirements each year to keep it",
+   "read_by_hand": "2026-12-29",
+   "slug": "france-excellence-eiffel-scholarship"
+  },
+  {
+   "key": "eth-excellence",
+   "scholarship_name": "ETH Excellence Scholarship (ESOP)",
+   "provider_name": "ETH Zurich",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Switzerland"
+   ],
+   "study_destination": [
+    "Switzerland"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "You are in the top 10% of your bachelor's program. You are not already in a master's program and do not hold a master's degree. You apply for a master's at ETH Zurich (not a MAS). You must use the first application window. You cannot already be in a master's program or hold a master's degree. Plagiarism or false information leads to exclusion. Subjects: All ETH master's programs, but not a MAS.",
+   "benefits_description": "CHF 13,500 a semester and no tuition fee",
+   "living_allowance": "CHF 13,500 a semester for living and study costs (from autumn 2027)",
+   "other_financial_benefits": "A tuition fee waiver. Mentoring and a network",
+   "application_start_date": "2026-11-01",
+   "application_deadline": "2026-11-30",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "application_url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "official_source_url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "application_process": "Apply for the master's: The scholarship is part of the same online application (eApply). Write a pre-proposal: Add your own idea for a master's thesis, following ETH's guidelines. Name your referees: Two professors may need to send a reference letter.",
+   "required_documents": [
+    "Documents for the master's application",
+    "Your own pre-proposal for a master's thesis",
+    "Letters from two full professors, if your program does not already ask for references"
+   ],
+   "selection_criteria": "The admissions committee of your master's program evaluates the application. There may be a phone or video interview in February. The Rector takes the final decision, and you hear by the end of March.",
+   "scholarship_duration": "The standard length of the master's, three or four semesters",
+   "academic_year": "Start in autumn 2027",
+   "information_notes": "Open from 1 to 30 November 2026 for a start in autumn 2027. Decisions come by the end of March",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "swiss-government-excellence",
+   "scholarship_name": "Swiss Government Excellence Scholarships",
+   "provider_name": "Swiss Confederation (SERI)",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Partially Funded",
+   "host_country": [
+    "Switzerland"
+   ],
+   "study_destination": [
+    "Switzerland"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are not older than 35. For a PhD or research stay: you have a master's degree and a supervisor in Switzerland (open to 183 countries). For the arts: you have a bachelor's degree and admission, or proof that you applied (26 countries only). You are not older than 35. Applying is free. Never send money to anyone who asks for it. The arts scholarship is open to 26 countries only. Subjects: Research and PhD: any subject. Arts: a first master's in an artistic field.",
+   "benefits_description": "CHF 2,450 a month",
+   "living_allowance": "CHF 2,450 a month",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+   "official_source_url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+   "application_process": "Check your country: The website shows which scholarships your country can get, and the deadline. Find a supervisor: A professor in Switzerland must agree to guide your research. Apply through the Swiss embassy: Swiss diplomatic missions receive the applications. Applying is free.",
+   "required_documents": [
+    "Proof of your master's degree (bachelor's for the arts)",
+    "Support from an academic supervisor in Switzerland",
+    "For the arts: admission, or proof that you applied"
+   ],
+   "selection_criteria": "Swiss embassies receive the applications. The Federal Commission looks at the candidate, the quality of the research or artistic work, and the potential for future cooperation. Decisions come by the end of May.",
+   "scholarship_duration": "Research 12 months, PhD 36 months, arts 21 months at most",
+   "academic_year": "Academic year 2027-28",
+   "information_notes": "The round for 2027-28 opened on 20 August 2026, with a different deadline for each country. The next one starts in August 2027. The Swiss government warns about fake scholarship offers in its name. It never asks you to send money. eligible_countries lists only the countries confirmed so far; the funder's full list is longer",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "stipendium-hungaricum",
+   "scholarship_name": "Stipendium Hungaricum",
+   "provider_name": "Hungarian government",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Hungary"
+   ],
+   "study_destination": [
+    "Hungary"
+   ],
+   "eligible_countries": [
+    "Albania",
+    "Algeria",
+    "Angola",
+    "Argentina",
+    "Armenia",
+    "Azerbaijan",
+    "Bahrain",
+    "Bangladesh",
+    "Belarus",
+    "Belize",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Brunei",
+    "Burkina Faso",
+    "Burundi",
+    "Cabo Verde",
+    "Cambodia",
+    "Chad",
+    "Chile",
+    "China",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Democratic Republic of the Congo",
+    "Dominican Republic",
+    "Ecuador",
+    "Egypt",
+    "El Salvador",
+    "Equatorial Guinea",
+    "Eritrea",
+    "Ethiopia",
+    "Gambia",
+    "Georgia",
+    "Guinea-Bissau",
+    "Honduras",
+    "India",
+    "Indonesia",
+    "Iran",
+    "Iraq",
+    "Israel",
+    "Japan",
+    "Jordan",
+    "Kazakhstan",
+    "Kenya",
+    "Kosovo",
+    "Kyrgyzstan",
+    "Laos",
+    "Lebanon",
+    "Liberia",
+    "Libya",
+    "Madagascar",
+    "Malaysia",
+    "Maldives",
+    "Marshall Islands",
+    "Mauritius",
+    "Mexico",
+    "Moldova",
+    "Mongolia",
+    "Montenegro",
+    "Morocco",
+    "Mozambique",
+    "Nigeria",
+    "North Macedonia",
+    "Oman",
+    "Pakistan",
+    "Palestine",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Philippines",
+    "Russia",
+    "Rwanda",
+    "Saint Lucia",
+    "Serbia",
+    "Seychelles",
+    "Sierra Leone",
+    "Singapore",
+    "South Korea",
+    "Sri Lanka",
+    "Sudan",
+    "Syria",
+    "Taiwan",
+    "Tajikistan",
+    "Tanzania",
+    "Thailand",
+    "Turkey",
+    "Turkmenistan",
+    "Uganda",
+    "Ukraine",
+    "United Arab Emirates",
+    "Uruguay",
+    "Uzbekistan",
+    "Venezuela",
+    "Vietnam",
+    "Yemen"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "Your country has an agreement with Hungary. Your country's sending partner nominates you. You meet the entry requirements of your chosen course. You need a nomination as well as the online application. In earlier rounds, nominated students also had to upload a medical certificate.",
+   "benefits_description": "Free tuition, a monthly stipend and help with housing",
+   "living_allowance": "A monthly stipend",
+   "accommodation_benefits": "A dormitory place or a contribution to rent",
+   "health_insurance": "Health insurance",
+   "other_financial_benefits": "Free tuition",
+   "application_deadline": "2027-02-01",
+   "application_status": "Open",
+   "deadline_type": "Fixed",
+   "application_url": "https://apply.stipendiumhungaricum.hu/",
+   "official_source_url": "https://apply.stipendiumhungaricum.hu/",
+   "additional_source_urls": [
+    "https://stipendiumhungaricum.hu/",
+    "https://www.elte.hu/en/dstore/document/364793/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+   ],
+   "application_process": "Check your sending partner: This is the office in your home country that nominates students. It can have its own form and deadline. Apply online: Use the Stipendium Hungaricum application system and choose your courses. Pass the selection: The university checks your level before the final decision.",
+   "selection_criteria": "Your country's sending partner nominates candidates. The university checks your level before the final decision.",
+   "academic_year": "Academic year 2027-28",
+   "information_notes": "Open for 2027-28. The deadline was extended to 1 February 2027, 2 pm Hungarian time. The deadline is from the official application website. The official pages with the benefits did not load when we checked, so those come from other websites. The stipend is small, so expect to add money of your own for living costs",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "swedish-institute-global-professionals",
+   "scholarship_name": "SI Scholarship for Global Professionals",
+   "provider_name": "Swedish Institute",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Sweden"
+   ],
+   "study_destination": [
+    "Sweden"
+   ],
+   "eligible_countries": [
+    "Armenia",
+    "Azerbaijan",
+    "Bangladesh",
+    "Belarus",
+    "Bolivia",
+    "Brazil",
+    "Colombia",
+    "Ecuador",
+    "Egypt",
+    "Ethiopia",
+    "Georgia",
+    "Guatemala",
+    "Indonesia",
+    "Iraq",
+    "Jordan",
+    "Kenya",
+    "Liberia",
+    "Malaysia",
+    "Mexico",
+    "Moldova",
+    "Morocco",
+    "Nigeria",
+    "Peru",
+    "Philippines",
+    "Rwanda",
+    "Senegal",
+    "South Africa",
+    "Tanzania",
+    "Thailand",
+    "Uganda",
+    "Ukraine",
+    "Uzbekistan",
+    "Vietnam",
+    "Zambia"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "other_eligibility_conditions": "You are a citizen of one of the 34 listed countries (India is not on the list for 2027-28). You have work experience and leadership experience. You apply for an eligible master's in governance, public health, entrepreneurship and innovation, or STEM. You have to pay tuition fees in Sweden. Most countries need at least 3,000 hours of work experience before February 2027. You cannot hold a degree from a Swedish university, or have lived in Sweden for two years or more. EU and EEA citizens cannot apply, with an exception for Moldova. You cannot change the study program. Subjects: Eligible master's programs in governance, public health, entrepreneurship and innovation, and STEM.",
+   "benefits_description": "Full tuition, SEK 12,000 a month and a travel grant. Not covered: Insurance,Costs of family members,The University Admissions application fee",
+   "living_allowance": "SEK 12,000 a month",
+   "travel_allowance": "A one-time travel grant of SEK 15,000 (SEK 10,000 for some countries)",
+   "other_financial_benefits": "Full tuition fee, paid to the university. Membership of the SI network",
+   "application_start_date": "2027-02-08",
+   "application_deadline": "2027-02-24",
+   "application_status": "Upcoming",
+   "deadline_type": "Fixed",
+   "application_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "official_source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "application_process": "Apply for the master's: Apply through University Admissions by 15 January 2027 and pay its application fee on time. Apply for the scholarship: The SI portal is open from 8 to 24 February 2027. Use SI's own templates. Get the results: Admission results come on 1 April 2027 and scholarship results on 22 April 2027.",
+   "required_documents": [
+    "Proof of work experience on SI's own form",
+    "Proof of leadership experience",
+    "SI's other application documents, published on its website"
+   ],
+   "selection_criteria": "SI screens the applications from 25 February to 31 March. Only applicants admitted to an eligible master's on 1 April stay in. SI announces the scholars on 22 April 2027.",
+   "scholarship_duration": "One or two years, the length of the master's",
+   "academic_year": "Master's starting in autumn 2027",
+   "information_notes": "Open from 8 to 24 February 2027. Apply for the master's first, by 15 January 2027. Renewal: No extension",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "nl-scholarship",
+   "scholarship_name": "NL Scholarship",
+   "provider_name": "Dutch Ministry of Education and Dutch universities",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Partially Funded",
+   "host_country": [
+    "Netherlands"
+   ],
+   "study_destination": [
+    "Netherlands"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters"
+   ],
+   "other_eligibility_conditions": "Your nationality is from outside the EEA. You apply for a full-time bachelor's or master's at a participating institution. You do not already have a degree from the Netherlands. You meet the institution's own requirements. It does not pay the full tuition fee. You cannot already have a degree from the Netherlands. The list of participating institutions changes every year. Subjects: Set by each participating institution. Not open to: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Iceland, Liechtenstein, Norway.",
+   "benefits_description": "€5,000 in the first year. Not covered: The rest of the tuition fee,Later years",
+   "other_financial_benefits": "€5,000, paid in your first year",
+   "application_deadline": "2027-01-31",
+   "application_status": "Open",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "official_source_url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "application_process": "Pick a participating institution: The list changes every year. The official page has the current one. Apply for the course: Follow the institution's normal application. Apply for the scholarship: Use the institution's own form and deadline.",
+   "selection_criteria": "Each institution selects its own students.",
+   "scholarship_duration": "First year only",
+   "academic_year": "Academic year 2027-28",
+   "information_notes": "The round for 2027-28 is open. Each institution sets its own deadline. Renewal: Not renewable",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "government-of-ireland",
+   "scholarship_name": "Government of Ireland International Education Scholarship",
+   "provider_name": "Higher Education Authority, Ireland",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "host_country": [
+    "Ireland"
+   ],
+   "study_destination": [
+    "Ireland"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are an international student. You want to study at level 9 or 10 in Ireland: a master's, postgraduate diploma or PhD. Very competitive, with a large number of applications each year.",
+   "benefits_description": "To be published with the 2027 call",
+   "application_status": "Not Announced",
+   "deadline_type": "Not Announced",
+   "application_url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "official_source_url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "application_process": "Watch the official page: The 2027 call will be published there, with the amount, rules and dates. Apply for your course: Start your course application in Ireland early, so you are ready when the call opens.",
+   "academic_year": "2027 call not published when we checked",
+   "information_notes": "The 2027 call was not published yet when we checked. eligible_countries lists only the countries confirmed so far; the funder's full list is longer",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "australia-awards",
+   "scholarship_name": "Australia Awards Scholarships",
+   "provider_name": "Australian Department of Foreign Affairs and Trade",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "Algeria",
+    "Angola",
+    "Bangladesh",
+    "Bhutan",
+    "Botswana",
+    "Brunei",
+    "Cambodia",
+    "Côte d’Ivoire",
+    "Democratic Republic of the Congo",
+    "Egypt",
+    "Ethiopia",
+    "Fiji",
+    "French Polynesia",
+    "Gambia",
+    "Ghana",
+    "Guinea",
+    "Indonesia",
+    "Kenya",
+    "Kiribati",
+    "Laos",
+    "Madagascar",
+    "Malawi",
+    "Malaysia",
+    "Maldives",
+    "Marshall Islands",
+    "Mauritius",
+    "Micronesia",
+    "Mongolia",
+    "Morocco",
+    "Mozambique",
+    "Myanmar",
+    "Namibia",
+    "Nauru",
+    "Nepal",
+    "New Caledonia",
+    "Nigeria",
+    "Niue",
+    "Pakistan",
+    "Palau",
+    "Papua New Guinea",
+    "Philippines",
+    "Rwanda",
+    "Samoa",
+    "Sierra Leone",
+    "Singapore",
+    "Solomon Islands",
+    "South Africa",
+    "Sri Lanka",
+    "Tanzania",
+    "Thailand",
+    "Timor-Leste",
+    "Tonga",
+    "Tuvalu",
+    "Uganda",
+    "Vanuatu",
+    "Vietnam",
+    "Wallis and Futuna",
+    "Zambia",
+    "Zimbabwe"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are a citizen of a participating country. You study full-time at a participating Australian institution. You leave Australia for at least two years after the scholarship, or you must pay the money back. You sign a contract with the Australian government. You must leave Australia for at least two years afterwards, or pay the full cost back. Health cover is only for you, not your family. Subjects: Depends on the priorities for your country.",
+   "benefits_description": "Full tuition, living costs, flights and health cover. Not covered: Health cover for family members",
+   "living_allowance": "A contribution to living costs, paid every two weeks. An establishment allowance on arrival",
+   "travel_allowance": "One return economy flight",
+   "health_insurance": "Overseas Student Health Cover",
+   "other_financial_benefits": "Full tuition fees. An introductory academic program. English lessons before the course, if needed",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+   "official_source_url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+   "additional_source_urls": [
+    "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries"
+   ],
+   "application_process": "Find your country's page: It shows the study levels, fields and dates for your country. Choose a course: Pick one at a participating university or TAFE institution. Apply: Follow the instructions for your country.",
+   "scholarship_duration": "The shortest time needed to finish the course, with any preparation",
+   "academic_year": "Dates differ by country",
+   "information_notes": "Opening and closing dates differ by country. See the official list",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "research-training-program",
+   "scholarship_name": "Research Training Program (RTP)",
+   "provider_name": "Australian Government, through universities",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "host_country": [
+    "Australia"
+   ],
+   "study_destination": [
+    "Australia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You do a research master's or a research doctorate at an eligible Australian university. You meet the university's own selection rules. You may get only one or two of the three parts, not always all. The government does not take applications itself. You must name the program in your research publications. Subjects: Any research degree at an eligible university.",
+   "benefits_description": "Fee offset, a stipend (A$35,550 base rate in 2027), or both",
+   "living_allowance": "A stipend of A$35,550 a year in 2027, up to A$55,537",
+   "other_financial_benefits": "Tuition fee offset. Allowances for research costs",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://www.education.gov.au/research-block-grants/research-training-program",
+   "official_source_url": "https://www.education.gov.au/research-block-grants/research-training-program",
+   "application_process": "Find a supervisor: Research places usually start with a supervisor and a topic. Ask the university: Each one has its own application and dates. You can apply at more than one.",
+   "selection_criteria": "Each university has its own selection process.",
+   "scholarship_duration": "PhD: 3 to 4 years full-time. Research master's: up to 2 years full-time",
+   "academic_year": "Each university sets its own rounds",
+   "information_notes": "Each university sets its own rounds",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "manaaki-new-zealand",
+   "scholarship_name": "Manaaki New Zealand Scholarships",
+   "provider_name": "New Zealand Government",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "New Zealand"
+   ],
+   "study_destination": [
+    "New Zealand"
+   ],
+   "eligible_countries": [
+    "Cambodia",
+    "Fiji",
+    "French Polynesia",
+    "Indonesia",
+    "Kiribati",
+    "Laos",
+    "Malaysia",
+    "Marshall Islands",
+    "Micronesia",
+    "Nauru",
+    "Nepal",
+    "New Caledonia",
+    "Niue",
+    "Palau",
+    "Papua New Guinea",
+    "Philippines",
+    "Samoa",
+    "Solomon Islands",
+    "Thailand",
+    "Timor-Leste",
+    "Tonga",
+    "Tuvalu",
+    "Vanuatu",
+    "Vietnam",
+    "Wallis and Futuna"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are a citizen of an eligible country and have lived there for the last two years. You are at least 18. Applicants under 40 are preferred. You have the work experience the scheme asks for. You will contribute to your country for at least two years afterwards. You work for your country's development for at least two years afterwards. You lived in your home country for the two years before you apply. Postgraduates need one year of full-time or two years of part-time work experience. The scholarship is withdrawn if you do not get a student visa. Subjects: Only the subjects listed on your country's page.",
+   "benefits_description": "Full scholarship for a degree in New Zealand",
+   "living_allowance": "Living costs, as part of a full scholarship",
+   "other_financial_benefits": "Tuition, as part of a full scholarship",
+   "application_start_date": "2027-03-01",
+   "application_deadline": "2027-03-31",
+   "application_status": "Upcoming",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.nzscholarships.govt.nz/international-tertiary-students/",
+   "official_source_url": "https://www.nzscholarships.govt.nz/international-tertiary-students/",
+   "additional_source_urls": [
+    "https://www.nzscholarships.govt.nz/check-eligibility-criteria",
+    "https://www.nzscholarships.govt.nz/types-of-manaaki-scholarships/",
+    "https://www.nzscholarships.govt.nz/check-eligible-countries/"
+   ],
+   "application_process": "Check your country and subject: Only some countries and subjects are accepted. The website has an eligibility questionnaire. Research your course: PhD applicants should contact possible supervisors early. Apply online: Shortlisted applicants take an English test later in the process.",
+   "required_documents": [
+    "An English test score (IELTS, TOEFL, PTE or Cambridge), only if you are shortlisted",
+    "For a PhD: proof of a supervisor, or of talks with one, at the interview"
+   ],
+   "selection_criteria": "Applicants are shortlisted and interviewed. Preference goes to people whose course fits their work, and who explain how they will help their country. You apply for a place at the university only after you are a preferred candidate.",
+   "academic_year": "2027 round",
+   "information_notes": "Open from 1 to 31 March 2027",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "lester-b-pearson",
+   "scholarship_name": "Lester B. Pearson International Scholarship",
+   "provider_name": "University of Toronto",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Canada"
+   ],
+   "study_destination": [
+    "Canada"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "other_eligibility_conditions": "You need a study permit for Canada. You are in your last year of school, or finished no earlier than June 2026. Your school nominates you. Each school can nominate one student. You start at the University of Toronto in September 2027, and are not already in higher education. Only at the University of Toronto. Students who are already in higher education cannot apply. The university does not work with agents for this scholarship. Subjects: First-entry bachelor's programs at the University of Toronto.",
+   "benefits_description": "Tuition, books, fees and residence for four years",
+   "accommodation_benefits": "Full residence support",
+   "other_financial_benefits": "Tuition for four years. Incidental fees. Books",
+   "application_deadline": "2026-10-09",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "application_url": "https://future.utoronto.ca/pearson/about/",
+   "official_source_url": "https://future.utoronto.ca/pearson/about/",
+   "application_process": "Ask your school: Your counsellor or principal must nominate you. New schools can apply to join. Apply to the university: Apply to at least one bachelor's program at the University of Toronto. Send the scholarship form: You get a private link after your school has nominated you.",
+   "required_documents": [
+    "Nomination by your school",
+    "University of Toronto application",
+    "Pearson scholarship application and the documents it asks for"
+   ],
+   "selection_criteria": "Schools choose one student each. The university looks for outstanding grades, creativity and leadership. The award is tied to your first-choice program.",
+   "scholarship_duration": "Four years",
+   "academic_year": "Start in September 2027",
+   "information_notes": "For September 2027: school nomination by 9 October, university application by 16 October and scholarship form by 6 November 2026. The university does not work with agents for this scholarship. Only your school can nominate you",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "ubc-international-scholars",
+   "scholarship_name": "UBC International Scholars Program",
+   "provider_name": "University of British Columbia",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "host_country": [
+    "Canada"
+   ],
+   "study_destination": [
+    "Canada"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "other_eligibility_conditions": "You will study in Canada on a study permit. You come directly from secondary school and finished no earlier than June 2026. It is your first bachelor's degree. You have top grades and can prove significant financial need. You are then not considered for UBC's merit awards. The nominator and the teacher must be two different people. You must meet UBC's English requirement by 31 January. Subjects: Most bachelor's degrees. Not nursing, dental hygiene, medical laboratory science, dual or joint degrees, or the Bachelor + Master of Management.",
+   "benefits_description": "Set by your financial need",
+   "other_financial_benefits": "An award based on the financial need you can show. Workshops, retreats and dedicated advisers",
+   "application_deadline": "2026-12-02",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "application_url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+   "official_source_url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+   "application_process": "Choose a program: Some degrees are not eligible, such as nursing and dual degrees. Get nominated: Your school fills in a nomination and a teacher recommends you. Apply to UBC: You need a UBC student number for the award application. Send the award application: Add your essays and your family's financial documents.",
+   "required_documents": [
+    "A nomination from your school",
+    "A reference from a teacher",
+    "Student essays",
+    "Documents of your family's income, expenses and assets",
+    "Documents for your UBC admission"
+   ],
+   "selection_criteria": "UBC reviews your grades, leadership and financial need. Some applicants record a video interview between January and March. Results come out from February to April.",
+   "academic_year": "Start in September 2027",
+   "information_notes": "Closed on 2 December 2026 for September 2027. Results come between February and April",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "mext",
+   "scholarship_name": "MEXT Scholarship",
+   "provider_name": "Japanese Government",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Japan"
+   ],
+   "study_destination": [
+    "Japan"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "Bachelor's: you are under 25 and have finished 12 years of school. Master's and PhD (research students): you are under 35 and can be admitted to a Japanese graduate school. The types on offer differ by country. Only some universities can recommend students. Ask before you apply. The guidelines for your country come first if they differ. Subjects: Depends on the type of scholarship. Not open to: North Korea, Taiwan.",
+   "benefits_description": "No tuition, a monthly allowance and flights",
+   "living_allowance": "About ¥117,000 a month for a bachelor's. ¥143,000 to ¥145,000 a month for graduate students",
+   "travel_allowance": "Return flights",
+   "other_financial_benefits": "No tuition fees. Japanese language training, if your type includes it",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "official_source_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "additional_source_urls": [
+    "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+   ],
+   "application_process": "Choose your route: Apply through the Japanese embassy in your country, or be recommended by a Japanese university. Prepare for the tests: The embassy route has written tests: Japanese and English for research students, plus maths (and science for science courses) for a bachelor's. Go to the interview: The embassy runs the first selection in your country.",
+   "selection_criteria": "Embassy route: the Japanese embassy screens applicants with documents, written tests and an interview. University route: a Japanese university chooses candidates and recommends them to the ministry.",
+   "scholarship_duration": "Bachelor's by the embassy route: 5 years with a language year. Research students: within 2 years, or the standard length of the degree",
+   "academic_year": "Dates set by the embassy or university",
+   "information_notes": "Set by the Japanese embassy in your country, or by the university",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "global-korea-scholarship",
+   "scholarship_name": "Global Korea Scholarship (GKS)",
+   "provider_name": "Korean Government (NIIED)",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "South Korea"
+   ],
+   "study_destination": [
+    "South Korea"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "Bachelor's: you are under 25. You have a grade average of at least 80%, or the equal on another scale. You and your parents are not Korean citizens. Most places are for listed countries. One science and engineering program is open to all. Apply by one route and for one program only. Not for people who already had a Korean government scholarship for a degree. You cannot move to another field after selection. Subjects: The fields listed for each university. You cannot change the field after selection.",
+   "benefits_description": "Tuition, a monthly allowance, flights and a year of Korean",
+   "living_allowance": "KRW 14.4 million a year during a bachelor's or associate degree. A settlement allowance and other grants",
+   "travel_allowance": "Economy flights",
+   "other_financial_benefits": "Up to KRW 5 million a semester from the government, the rest from the university. Korean language course fees",
+   "application_status": "Closed",
+   "deadline_type": "Varies",
+   "application_url": "https://www.studyinkorea.go.kr/",
+   "official_source_url": "https://www.studyinkorea.go.kr/",
+   "application_process": "Choose one route: Apply through the Korean embassy in your country, or directly to a Korean university. Prepare certified documents: Transcripts, certificates, a recommendation letter and a study plan. Pass three rounds: The embassy or university, then NIIED, then the universities select.",
+   "required_documents": [
+    "Application form in English",
+    "Personal statement and study plan",
+    "Recommendation letter",
+    "Proof of citizenship and family relationship",
+    "Graduation certificate and transcript, with apostille or consular confirmation"
+   ],
+   "selection_criteria": "Round 1: the Korean embassy or the university. Round 2: NIIED, the government office. Round 3, embassy route only: the universities you chose.",
+   "scholarship_duration": "One year of Korean, then 4 to 6 years for a bachelor's or 2 to 3 for an associate degree",
+   "academic_year": "Bachelor's and associate degrees 2027",
+   "information_notes": "For bachelor's degrees in 2027, the embassy route closed on 30 September 2026 and universities closed by November. Master's and PhD students have their own round and guidelines. The amounts and age limit here are from the 2027 guidelines for bachelor's and associate degrees",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "chinese-government-scholarship",
+   "scholarship_name": "Chinese Government Scholarship (CSC)",
+   "provider_name": "China Scholarship Council",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "China"
+   ],
+   "study_destination": [
+    "China"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are not a Chinese citizen and are in good health. You are under 25 for a bachelor's, under 35 for a master's or under 40 for a PhD. For a bachelor's you need a CSCA test score. For a master's or PhD taught in Chinese you need HSK level 4. Medical results are valid for six months only. Applicants under 18 need a legal guardian in China. Some routes fund only one academic year. Check before you accept. Subjects: Programs at the designated universities, from engineering and medicine to law and fine arts.",
+   "benefits_description": "Tuition, housing and CNY 2,500 to 3,500 a month",
+   "living_allowance": "CNY 2,500 a month for a bachelor's, 3,000 for a master's, 3,500 for a PhD",
+   "accommodation_benefits": "A free dormitory place or a housing subsidy",
+   "health_insurance": "Medical insurance",
+   "other_financial_benefits": "Tuition fees",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://www.campuschina.org/content/details3_74776.html",
+   "official_source_url": "https://www.campuschina.org/content/details3_74776.html",
+   "additional_source_urls": [
+    "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/"
+   ],
+   "application_process": "Choose a program: Bilateral places go through an office in your home country. University places go through the Chinese university. Contact the university: Ask for its admission documents. Apply online: Use the Study in China website with the agency number of your embassy or university.",
+   "required_documents": [
+    "Online application form",
+    "Passport",
+    "Highest diploma, as a notarised copy",
+    "Transcripts, translated if needed",
+    "Language certificate",
+    "CSCA score, for a bachelor's",
+    "Pre-admission letter from the university",
+    "Study or research plan",
+    "Two recommendation letters, for postgraduates",
+    "Physical examination form",
+    "Certificate of no criminal record"
+   ],
+   "selection_criteria": "The office you apply through, or the university, assesses you and recommends candidates.",
+   "scholarship_duration": "The length of your degree, plus one year if you first learn Chinese",
+   "academic_year": "Academic year 2027-28",
+   "information_notes": "Differs by country and university. As an example, the round for US citizens closes on 15 February 2027",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "hong-kong-phd-fellowship",
+   "scholarship_name": "Hong Kong PhD Fellowship Scheme",
+   "provider_name": "Research Grants Council, Hong Kong",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Partially Funded",
+   "host_country": [
+    "Hong Kong"
+   ],
+   "study_destination": [
+    "Hong Kong"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You want to start a full-time PhD at one of the eight universities. Any nationality. You show strong grades, research ability, communication and leadership. One application only, for up to two programs at one or two universities. You cannot change your choices after the deadline. Turning down your first choice does not move the offer to the second. Subjects: Any PhD program at the eight universities.",
+   "benefits_description": "HK$344,400 a year and a travel allowance",
+   "living_allowance": "HK$344,400 a year (2026-27 rate)",
+   "travel_allowance": "HK$14,400 a year for conferences and research travel",
+   "application_deadline": "2026-12-01",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "application_url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+   "official_source_url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+   "additional_source_urls": [
+    "https://cerg1.ugc.edu.hk/hkpfs/apply.html"
+   ],
+   "application_process": "Make the first application: Apply in the scheme's online system to get a reference number. Apply to the universities: Send your PhD applications with that number before each university's deadline.",
+   "required_documents": [
+    "The scheme's reference number",
+    "The documents each university asks for"
+   ],
+   "selection_criteria": "Selection looks at academic results, research ability, communication skills and leadership.",
+   "scholarship_duration": "Up to three years. The university may support a fourth",
+   "academic_year": "Academic year 2027-28",
+   "information_notes": "Closed on 1 December 2026 for the 2027-28 academic year. The scheme's page does not mention tuition fees. The University of Hong Kong says it waives them for its fellows. Ask the other universities",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "turkiye-scholarships",
+   "scholarship_name": "Türkiye Scholarships (Türkiye Bursları)",
+   "provider_name": "Turkish Government",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Turkey"
+   ],
+   "study_destination": [
+    "Turkey"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "Citizens of all countries except Turkey. You are under 21 for a bachelor's, under 30 for a master's or under 35 for a PhD. You have at least 70% for a bachelor's, 75% for a master's or PhD, or 90% for medicine, dentistry and pharmacy. You cannot already study at the same level at a Turkish university. You must have graduated, or graduate before August. Check first that your home country recognises the degree. Subjects: The programs offered to you in the application system. Master's and PhD places do not include health sciences.",
+   "benefits_description": "Tuition, housing, a stipend and flights",
+   "living_allowance": "A monthly stipend: 6,500 TL (bachelor's), 9,500 TL (master's) or 13,000 TL (PhD)",
+   "travel_allowance": "A flight at the start and one after you graduate",
+   "accommodation_benefits": "Housing",
+   "health_insurance": "Health insurance",
+   "other_financial_benefits": "Tuition fee. One year of Turkish lessons",
+   "application_start_date": "2027-01-10",
+   "application_deadline": "2027-02-20",
+   "application_status": "Upcoming",
+   "deadline_type": "Fixed",
+   "application_url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+   "official_source_url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+   "additional_source_urls": [
+    "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"
+   ],
+   "application_process": "Search for programs: Use the program search on the official website. Apply online: Use the TBBS application system. The website lists the documents.",
+   "scholarship_duration": "The length of your degree, plus one year of Turkish",
+   "academic_year": "2027 round",
+   "information_notes": "Every year from 10 January to 20 February. The dates are the ones the official website gives for every year. It had not announced the 2027 round separately when we checked",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "kaust-fellowship",
+   "scholarship_name": "KAUST Fellowship",
+   "provider_name": "King Abdullah University of Science and Technology",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "Saudi Arabia"
+   ],
+   "study_destination": [
+    "Saudi Arabia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You have a place on a KAUST master's or PhD program. Students with other sponsors may not be eligible. Students with other funding or sponsors may not be eligible. A larger home costs extra. Subjects: KAUST's programs in science, engineering and technology.",
+   "benefits_description": "Full tuition, housing and US$20,000 to 30,000 a year",
+   "living_allowance": "US$20,000 a year for a master's, US$25,000 to 30,000 for a PhD",
+   "travel_allowance": "Travel and relocation for the first move and the return home",
+   "accommodation_benefits": "Basic accommodation on campus",
+   "health_insurance": "Health insurance",
+   "other_financial_benefits": "Full tuition and bench fees. Visa costs",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://admissions.kaust.edu.sa/fees-funding",
+   "official_source_url": "https://admissions.kaust.edu.sa/fees-funding",
+   "additional_source_urls": [
+    "https://www.kaust.edu.sa/study/applying-to-kaust"
+   ],
+   "application_process": "Apply to KAUST: Apply for a master's or PhD through its admissions website. Read your offer: The details of the fellowship come with the offer of a place.",
+   "selection_criteria": "KAUST selects students through its admissions process. The offer explains your fellowship.",
+   "academic_year": "See KAUST's admissions timeline",
+   "information_notes": "Check the admission dates on the official website",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "inlaks",
+   "scholarship_name": "Inlaks Scholarship",
+   "provider_name": "Inlaks Shivdasani Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Fully Funded",
+   "host_country": [
+    "United Kingdom",
+    "United States"
+   ],
+   "study_destination": [
+    "United Kingdom",
+    "United States"
+   ],
+   "eligible_countries": [
+    "India"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You hold an Indian passport and live in India. You were born on or after 1 January 1996 (2026 rule). You have at least 65% in arts, law and social sciences, or 70% in science and maths. You already have an offer from the university. Not for business, computer science, medicine, tourism and most engineering courses. You cannot already hold a postgraduate degree from abroad. You cannot already be studying a postgraduate course abroad. All conditions of your offer must be met before the final interview. Subjects: Most subjects, but not business, computer science, engineering (except at Imperial College London), fashion, hospitality, medicine or management.",
+   "benefits_description": "Up to US$120,000",
+   "living_allowance": "Living expenses",
+   "travel_allowance": "One-way travel",
+   "health_insurance": "A health allowance",
+   "other_financial_benefits": "Tuition fees. Visa costs",
+   "application_status": "Closed",
+   "deadline_type": "Varies",
+   "application_url": "https://www.inlaksfoundation.org/scholarships/",
+   "official_source_url": "https://www.inlaksfoundation.org/scholarships/",
+   "application_process": "Get your offer first: Applications without proof of admission are not considered. Apply online: Use the form on the foundation's website when the round is open. Art students add a portfolio. Go to two interviews: The first is online, the final one is in Mumbai.",
+   "required_documents": [
+    "Offer letter from the university",
+    "Degree results",
+    "English certificate, if your offer requires it",
+    "Portfolio, for art and design"
+   ],
+   "selection_criteria": "A committee reviews the applications in April. Chosen candidates have an online interview in May. The final interview is in person in Mumbai.",
+   "scholarship_duration": "Courses of nine months to four years",
+   "academic_year": "2026 round finished",
+   "information_notes": "The 2026 round is closed. Check the website for the 2027 dates. The rules here are from the 2026 round, so the birth date and other limits can change",
+   "read_by_hand": "2026-12-29"
+  },
+  {
+   "key": "jn-tata-endowment",
+   "scholarship_name": "J N Tata Endowment Loan Scholarship",
+   "provider_name": "J N Tata Endowment",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Other",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "India"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "other_eligibility_conditions": "You are an Indian citizen, not older than 45. You have a degree from a recognised Indian university with at least 60% on average. You are going for full-time postgraduate study, not a bachelor's, exchange or online course. You have a guarantor. No collateral is needed. This is a loan with 2% simple interest a year, not a grant. You need a guarantor, normally a parent, who is equally responsible for the loan. Your bachelor's degree must be from a recognised university in India. Not for exchange programs, online courses or bachelor's degrees. Subjects: All subjects.",
+   "benefits_description": "Up to ₹20 lakh, at 2% interest",
+   "other_financial_benefits": "A loan of up to ₹20 lakh. Not everyone gets the full amount. A possible travel grant or gift award from the Tata Trusts",
+   "application_status": "Closed",
+   "deadline_type": "Varies",
+   "application_url": "https://jntataendowment.org/",
+   "official_source_url": "https://jntataendowment.org/",
+   "additional_source_urls": [
+    "https://jntataendowment.org/eligibility-criteria/",
+    "https://jntataendowment.org/faqs/"
+   ],
+   "application_process": "Apply online: You can apply before you have an offer from a university. Take the aptitude test: Shortlisted applicants take an online test, in April last time. Go to the interview: Subject experts interview applicants in May and June. Results come in July.",
+   "required_documents": [
+    "Photo",
+    "Masked Aadhaar card",
+    "Passport, first and last page",
+    "Marksheets and transcripts",
+    "Work certificates and income proof, if you work",
+    "Later: admission letter, test scores, resume, cost of education and source of funds"
+   ],
+   "selection_criteria": "Applications are screened. Shortlisted candidates take an online aptitude test. Subject experts interview them. The final selection comes in July.",
+   "scholarship_duration": "Repaid in equal parts from the 3rd to the 7th year",
+   "academic_year": "2026 round finished",
+   "information_notes": "The last round opened on 5 January 2026 and closed in March. Check the website for the 2027 dates. Renewal: You can apply again once a past loan is fully repaid",
+   "read_by_hand": "2026-12-29"
+  }
+ ]
+}

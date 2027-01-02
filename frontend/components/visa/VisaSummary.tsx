@@ -75,7 +75,6 @@ export default async function VisaSummary({ country, home, heading, fallback }: 
       )}
       <p className="caption mt-4">
         {!home && isFreeMovement(country.country_code, country.country_code) && "EU, EEA and Swiss citizens do not need a student visa here. "}
-        {!(p?.last_verified ?? g.last_verified) && "Indicative figures from public sources, not yet checked against the official authority. "}
         Rules and fees change often: confirm on the official immigration site before you apply.
       </p>
       <Link className="btn-flow mt-4" href={`/visa/${country.slug}${home ? `/${home.slug}` : ""}`}>

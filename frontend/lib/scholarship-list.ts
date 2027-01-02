@@ -189,7 +189,7 @@ const ALL: Base[] = [
     sources: ["https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters"],
   },
   {
-    slug: "eiffel-excellence", name: "France Excellence Eiffel Scholarship", by: "French Ministry for Europe and Foreign Affairs", type: "Government",
+    slug: "france-excellence-eiffel-scholarship", name: "France Excellence Eiffel Scholarship", by: "French Ministry for Europe and Foreign Affairs", type: "Government",
     where: ["France"], levels: ["Master's", "PhD"], funding: "partial", amount: "€1,200 a month (master's) or €2,000 (PhD)", open: "any",
     about: "Helps French universities attract top foreign students. It gives money to live on and pays for travel, but not the tuition fee.",
     notCovered: ["Tuition fees"],

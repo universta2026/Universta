@@ -1,0 +1,2416 @@
+{
+ "batch": 1,
+ "name": "Afghanistan to Armenia",
+ "start_date": "2027-01-01",
+ "coverage": {
+  "AF": {
+   "status": "In Progress",
+   "note": "Government, foreign-university and international awards for Afghans. Left: AUW (site refuses automated reading), ICCR 2026-27 notice"
+  },
+  "AL": {
+   "status": "In Progress",
+   "note": "State fund and two universities. Left: AADF, public universities, embassy programmes"
+  },
+  "DZ": {
+   "status": "In Progress",
+   "note": "Searched the ministry and embassies: no scholarship open to foreigners found on an official page. Left: government scholarships for Algerians abroad"
+  },
+  "AS": {
+   "status": "In Progress",
+   "note": "Community college and one fund. Left: government (ASDOE) scholarship, its site has a broken certificate"
+  },
+  "AD": {
+   "status": "In Progress",
+   "note": "Law on study grants. Left: yearly calls, PhD grants and Foreign Ministry grant (government site returned errors)"
+  },
+  "AO": {
+   "status": "In Progress",
+   "note": "All three state scholarships and Gulbenkian. Left: universities, Portugal and Brazil cooperation"
+  },
+  "AI": {
+   "status": "In Progress",
+   "note": "Government scholarship. Left: Kimdra Smith-Webster Scholarship"
+  },
+  "AG": {
+   "status": "In Progress",
+   "note": "University campus, OAS, CCRIF, Rotary and Calvin Ayre. Left: Prime Minister's scholarship"
+  },
+  "AR": {
+   "status": "In Progress",
+   "note": "Three government programmes. Left: private universities (Di Tella refuses automated reading), provinces, CONICET"
+  },
+  "AM": {
+   "status": "In Progress",
+   "note": "Ministry, American University of Armenia, AEF, AGBU and Gulbenkian. Left: other universities, UFAR"
+  }
+ },
+ "rejected": [
+  {
+   "name": "EU-UNDP scholarships for Afghan women (phase II)",
+   "reason": "The project page says the status is completed (end date December 2026).",
+   "url": "https://www.undp.org/kazakhstan/projects/european-union-action-empowerment-women-afghanistan-phase-ii"
+  },
+  {
+   "name": "Asian University for Women, Afghan scholarships",
+   "reason": "The official site refuses automated reading, and the announcements found are from 2021 and 2022. Check by hand.",
+   "url": "https://asian-university.org/"
+  },
+  {
+   "name": "Study in Algeria programme",
+   "reason": "The official guide describes study in Algeria but names no scholarship.",
+   "url": "https://embbrasilia.mfa.gov.dz/announcements/study-in-algeria-program"
+  },
+  {
+   "name": "Argentina, postgraduate scholarships for Italian citizens",
+   "reason": "Only the 2025 rules were found (round closed in 2024).",
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_2025_becas_posgrado_ciudadanos_italianos.pdf"
+  },
+  {
+   "name": "American Samoa Government Scholarship (ASDOE)",
+   "reason": "No official page could be read, so amount and rules are unconfirmed."
+  }
+ ],
+ "records": [
+  {
+   "key": "daad-hilde-domin",
+   "scholarship_name": "Hilde Domin Programme",
+   "provider_name": "German Academic Exchange Service (DAAD)",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fully Funded",
+   "official_source_url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/Hilde_Domin_Programmausschreibung_2027_ENG.pdf",
+   "host_country": [
+    "Germany"
+   ],
+   "study_destination": [
+    "Germany"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD"
+   ],
+   "eligible_fields_of_study": [
+    "All except human medicine, dentistry, veterinary medicine, pharmacy and law"
+   ],
+   "language_requirements": "At least B2 (CEFR) in the language of the programme",
+   "other_eligibility_conditions": "You cannot apply directly: an institution or organisation must nominate you. You are at risk of being denied your right to education in your country of origin. You do not already live in Germany or the EU when nominated. Not for citizens of EU, EEA or EFTA countries, Andorra, Monaco, San Marino or the United Kingdom.",
+   "benefits_description": "Monthly payment of €992 (master's) or €1,400 (PhD), insurance and a travel allowance",
+   "living_allowance": "€992 a month for master's students, €1,400 for PhD candidates",
+   "monthly_stipend": 992,
+   "currency": "EUR",
+   "travel_allowance": "Allowance based on your country of origin or residence",
+   "health_insurance": "Health, accident and personal liability insurance",
+   "other_financial_benefits": "A German language course before the studies, if needed",
+   "application_start_date": "2026-09-17",
+   "application_deadline": "2026-10-15",
+   "deadline_type": "Fixed",
+   "application_process": "An institution nominates you online. Nominated candidates who qualify then get access to the DAAD portal.",
+   "scholarship_duration": "Up to 24 months for a master's, up to 48 months for a PhD",
+   "academic_year": "Winter semester 2027/28",
+   "information_notes": "Nominations for this round closed on 15 September 2026. Read in the DAAD call published by the University of Passau: the DAAD's own systems were partly offline after a cyberattack (17 December 2026)",
+   "evidence": [
+    {
+     "url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/Hilde_Domin_Programmausschreibung_2027_ENG.pdf",
+     "quote": "Students, aiming for a master’s degree, and doctoral candidates worldwide1 who are at risk of being formally or de facto denied educational rights in their country of origin",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/Hilde_Domin_Programmausschreibung_2027_ENG.pdf",
+     "quote": "a monthly scholarship payment of currently 992 EUR for master stu- dents or 1,400 EUR for doctoral candidates • health, accident, and personal liability insurance • a travel allowance",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/Hilde_Domin_Programmausschreibung_2027_ENG.pdf",
+     "quote": "Planned start of studies in winter semester 2027/28 • Nominations until 15th September 2026 • Application period: 17th September until 15th October 2026",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/Hilde_Domin_Programmausschreibung_2027_ENG.pdf",
+     "quote": "may not be already residing in Germany or the European Union at the time of nomination",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/Hilde_Domin_Programmausschreibung_2027_ENG.pdf",
+     "quote": "The scholarship is sufficient to cover the necessary costs in- curred during their study or research stay",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lazzati-niada-afghan-women",
+   "scholarship_name": "Maria Rosario Lazzati Niada Scholarship for Afghan Women",
+   "provider_name": "Geneva Graduate Institute",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.graduateinstitute.ch/sites/internet/files/2026-09/2026.09.08_MRNL-Scholarship-AfghanWomen-WEB_0.pdf",
+   "host_country": [
+    "Switzerland"
+   ],
+   "study_destination": [
+    "Switzerland"
+   ],
+   "eligible_countries": [
+    "Afghanistan"
+   ],
+   "eligible_nationalities": [
+    "Afghanistan"
+   ],
+   "eligible_universities": [
+    "Geneva Graduate Institute"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "gender_eligibility": "Women",
+   "minimum_academic_requirements": "A university degree",
+   "language_requirements": "English proficiency certificate, when you apply to the Institute",
+   "financial_need_requirement": "You explain your financial needs in the motivation letter",
+   "benefits_description": "CHF 25,000 a year for a two-year master's",
+   "currency": "CHF",
+   "living_allowance": "CHF 25,000 a year",
+   "application_url": "https://forms.gle/FuLjwTAFBn66j5H59",
+   "application_deadline": "2026-10-26",
+   "deadline_type": "Fixed",
+   "application_process": "First apply for the scholarship. The selected candidate then applies to the Institute by 15 January.",
+   "required_documents": [
+    "Motivation letter",
+    "Curriculum vitae",
+    "Copies of diplomas",
+    "Official academic transcripts"
+   ],
+   "scholarship_duration": "Two years",
+   "renewable": "Conditional",
+   "academic_year": "Round closing in October 2026",
+   "information_notes": "Renewed after the first year on proof of success",
+   "evidence": [
+    {
+     "url": "https://www.graduateinstitute.ch/sites/internet/files/2026-09/2026.09.08_MRNL-Scholarship-AfghanWomen-WEB_0.pdf",
+     "quote": "has been established to help talented Afghan women with a university degree to improve their knowledge in international relations and development",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.graduateinstitute.ch/sites/internet/files/2026-09/2026.09.08_MRNL-Scholarship-AfghanWomen-WEB_0.pdf",
+     "quote": "The annual amount of the scholarship is 25,000 Swiss francs",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.graduateinstitute.ch/sites/internet/files/2026-09/2026.09.08_MRNL-Scholarship-AfghanWomen-WEB_0.pdf",
+     "quote": "The deadline for submission is 11:59 PM on October 26, 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "auaf-scholarships",
+   "scholarship_name": "AUAF Funded and Externally Funded Scholarships",
+   "provider_name": "American University of Afghanistan",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://www.auaf.edu.af/admissions",
+   "host_country": [
+    "Afghanistan"
+   ],
+   "study_destination": [
+    "Afghanistan"
+   ],
+   "eligible_universities": [
+    "American University of Afghanistan"
+   ],
+   "benefits_description": "Part or all of the tuition. The share is stated in the admission letter",
+   "application_process": "No separate application: everyone who applies to the university is considered.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "other_eligibility_conditions": "Never guaranteed. Depends on the university's decision and the funds available.",
+   "doubts": [
+    "The page does not say which levels or nationalities are included"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.auaf.edu.af/admissions",
+     "quote": "Students who apply to study at AUAF will automatically be considered for scholarships",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.auaf.edu.af/admissions",
+     "quote": "your Offer of Admission letter will indicate whether you received a scholarship, and how much of your tuition it will cover",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iccr-afghan-e-scholarship",
+   "scholarship_name": "e-Scholarships for Afghan Nationals",
+   "provider_name": "Indian Council for Cultural Relations (ICCR)",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://iccr.gov.in/sites/default/files/2025-08/Public%20Notice%20%20Flash%20news%201.docx",
+   "host_country": [
+    "India"
+   ],
+   "study_destination": [
+    "India"
+   ],
+   "eligible_countries": [
+    "Afghanistan"
+   ],
+   "eligible_nationalities": [
+    "Afghanistan"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "benefits_description": "Tuition and compulsory fees of an online course at an Indian university. No stipend",
+   "number_of_awards": 1000,
+   "application_url": "https://afghan.ilearn.gov.in/",
+   "application_process": "Enrol on the iLearn portal.",
+   "academic_year": "2025-26",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "other_eligibility_conditions": "Online courses only.",
+   "doubts": [
+    "A 2026-27 round (said to close on 24 July 2026) was reported by news sites, but we found no official notice for it"
+   ],
+   "evidence": [
+    {
+     "url": "https://iccr.gov.in/sites/default/files/2025-08/Public%20Notice%20%20Flash%20news%201.docx",
+     "quote": "1000 e-Scholarships from the Afghan Nationals for pursing Undergraduate (UG) and Postgraduate (PG) level online courses at select Indian Universities",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://iccr.gov.in/sites/default/files/2025-08/Public%20Notice%20%20Flash%20news%201.docx",
+     "quote": "The scholarships will consist of Tuition/OCF fee payable to the University/Institute. No stipend or any other dues will be payable",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://iccr.gov.in/sites/default/files/2025-08/Public%20Notice%20%20Flash%20news%201.docx",
+     "quote": "from 01 September, 2025",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "epoka-bachelor-scholarships",
+   "scholarship_name": "EPOKA Bachelor and Integrated Programme Scholarships",
+   "provider_name": "EPOKA University",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://epoka.edu.al/content/NTM4/Scholarships",
+   "host_country": [
+    "Albania"
+   ],
+   "study_destination": [
+    "Albania"
+   ],
+   "eligible_universities": [
+    "EPOKA University"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "minimum_gpa": 9.0,
+   "minimum_academic_requirements": "High school average of at least 9.0 (Albanian scale of 10). Then by State Matura points (6200 or more) or SAT score (1290 or more)",
+   "benefits_description": "50%, 75% or 100% off the tuition fee, for the normal length of the degree",
+   "tuition_coverage_percentage": 100,
+   "scholarship_duration": "The normal duration of the programme",
+   "renewable": "Conditional",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "selection_criteria": "State Matura or SAT points, in order of application",
+   "other_eligibility_conditions": "10 to 15 scholarships per programme. There are also social scholarships, for example for orphans from low-income families and members of the Roma and Egyptian communities. Later applicants get 25% less.",
+   "information_notes": "The page gives no closing date and no nationality rule",
+   "evidence": [
+    {
+     "url": "https://epoka.edu.al/content/NTM4/Scholarships",
+     "quote": "Epoka University grants merit-based scholarships for the best ones for the entire normal duration of their studies. The number of scholarships is limited (10 - 15 scholarships for each study program)",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://epoka.edu.al/content/NTM4/Scholarships",
+     "quote": "Are eligible to apply for scholarship the candidates that have high school average at least 9.0",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://epoka.edu.al/content/NTM4/Scholarships",
+     "quote": "Scholarships based on SAT Exam results Point Range Scholarship 1400 or more 100% 1350 - 1399 75% 1290 - 1349 50%",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://cms.epoka.edu.al/api/CMS_Archive/assets/Directive-on-scholarships-pdf-363",
+     "quote": "Discount for Studies provided by EPOKA University consists of a full or partial discount from the payment of the regular tuition fee",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "umt-excellence-scholarship",
+   "scholarship_name": "UMT Excellence Scholarship",
+   "provider_name": "Metropolitan University of Tirana",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://umt.edu.al/en/study-scholarships/",
+   "host_country": [
+    "Albania"
+   ],
+   "study_destination": [
+    "Albania"
+   ],
+   "eligible_universities": [
+    "Metropolitan University of Tirana"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "minimum_gpa": 8.8,
+   "minimum_academic_requirements": "Weighted average above 8.8: State Matura 60%, high school average 40% (Albanian scale of 10)",
+   "benefits_description": "Full or partial tuition. The administration fee is not covered",
+   "tuition_coverage_percentage": 100,
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "application_url": "https://umt.edu.al/en/study-scholarships/",
+   "required_documents": [
+    "Identity card",
+    "High school diploma and transcript",
+    "Documents for the scholarship category"
+   ],
+   "selection_criteria": "Weighted average, or the university's own scholarship test",
+   "other_eligibility_conditions": "Other categories on the same page: social, talent, children of teachers, and best student of the programme.",
+   "information_notes": "The page gives no closing date and no nationality rule",
+   "evidence": [
+    {
+     "url": "https://umt.edu.al/en/study-scholarships/",
+     "quote": "For high-achieving high school graduates, UMT offers both full and partial scholarships for Bachelor’s degree studies",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://umt.edu.al/en/study-scholarships/",
+     "quote": "Scholarships are applied only to tuition fees. The administration fee is excluded",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://umt.edu.al/en/study-scholarships/",
+     "quote": "Grade Average: The grade average must be above 8.8",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://umt.edu.al/en/study-scholarships/",
+     "quote": "The top-performing candidates may receive a scholarship of up to 100%",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "albania-excellence-fund",
+   "scholarship_name": "Excellence Fund",
+   "provider_name": "Government of Albania",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://unitir.edu.al/en/bursat/",
+   "host_country": [
+    "Albania"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Albania"
+   ],
+   "eligible_nationalities": [
+    "Albania"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "minimum_academic_requirements": "High school average above 9. For a master's, a bachelor's average above 9 (natural and technical sciences) or 9.5 (social and economic sciences)",
+   "benefits_description": "€8,000 a year",
+   "living_allowance": "€8,000 a year",
+   "currency": "EUR",
+   "application_status": "Unknown",
+   "deadline_type": "Not Announced",
+   "other_eligibility_conditions": "You must return to Albania and work there for 3 years. Not with another Albanian state scholarship or a full scholarship from elsewhere.",
+   "doubts": [
+    "Read on the University of Tirana's page, which describes the draft law: other sources give different terms (for example 7 years of work), so check the current decision of the Council of Ministers"
+   ],
+   "evidence": [
+    {
+     "url": "https://unitir.edu.al/en/bursat/",
+     "quote": "Students, who attend abroad the first cycle and/or the second cycle of university studies, benefit from scholarships when they have been admitted to one of the 15 best universities in the world",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://unitir.edu.al/en/bursat/",
+     "quote": "8 thousand euros per year will be the financial support from the excellence fund",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://unitir.edu.al/en/bursat/",
+     "quote": "students must be Albanian citizens",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ascc-institutional-scholarships",
+   "scholarship_name": "ASCC In-House Scholarships (Presidential Merit and Saili Le Atamai)",
+   "provider_name": "American Samoa Community College",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://financialaid.amsamoa.edu/ascc-financial-aid",
+   "host_country": [
+    "American Samoa"
+   ],
+   "study_destination": [
+    "American Samoa"
+   ],
+   "eligible_universities": [
+    "American Samoa Community College"
+   ],
+   "education_level": [
+    "Diploma",
+    "Undergraduate"
+   ],
+   "application_deadline": "2026-03-20",
+   "deadline_type": "Fixed",
+   "academic_year": "Spring 2026",
+   "application_process": "Get the form from the Dean of Student Services Office.",
+   "information_notes": "The amount and the full rules are in a picture on the official page that our reader cannot read",
+   "evidence": [
+    {
+     "url": "https://financialaid.amsamoa.edu/ascc-financial-aid",
+     "quote": "Applications for ASCC Institutional Scholarships (Presidential Merit and SGA Saili Le Atamai Non-Pell Scholarship) can be obtained by visiting the Dean of Student Services Office",
+     "about": [
+      "application"
+     ]
+    },
+    {
+     "url": "https://www.amsamoa.edu/",
+     "quote": "ASCC In-House Scholarship Spring 2026 Deadline: March 20, 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bill-emmsley-jr-scholarship",
+   "scholarship_name": "Bill Emmsley Jr. Scholarship",
+   "provider_name": "Bill Emmsley Jr. Scholarship Fund",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Grant",
+   "official_source_url": "https://www.amsamoa.edu/images/Events/2026/09.September/BEmmsley%20Scholarship%202026_Distribution.pdf",
+   "host_country": [
+    "American Samoa"
+   ],
+   "study_destination": [
+    "American Samoa"
+   ],
+   "eligible_countries": [
+    "American Samoa"
+   ],
+   "eligible_universities": [
+    "American Samoa Community College"
+   ],
+   "eligible_fields_of_study": [
+    "Trades and technology",
+    "Vocational",
+    "STEM"
+   ],
+   "education_level": [
+    "Diploma",
+    "Undergraduate"
+   ],
+   "academic_year": "2026",
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "doubts": [
+    "The flyer is a picture with unclear text: it may say that awards are $1,000 each. Confirm the amount and the closing date"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.amsamoa.edu/images/Events/2026/09.September/BEmmsley%20Scholarship%202026_Distribution.pdf",
+     "quote": "The Bill Emmsley Jr. Scholarship Fund was created to empower students who build with their hands and those who shape the world with their ideas",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.amsamoa.edu/images/Events/2026/09.September/BEmmsley%20Scholarship%202026_Distribution.pdf",
+     "quote": "Resident of American Samoa",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "andorra-ajuts-estudi",
+   "scholarship_name": "Ajuts a l'estudi (State study grants)",
+   "provider_name": "Government of Andorra",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Grant",
+   "official_source_url": "https://www.consellgeneral.ad/fitxers/documents/lleis-2021/llei-10-2021-del-3-de-maig-de-text-consolidat-d2019ajuts-a-l2019estudi",
+   "host_country": [
+    "Andorra"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Andorra"
+   ],
+   "education_level": [
+    "High School",
+    "Undergraduate",
+    "Masters"
+   ],
+   "financial_need_requirement": "Income and wealth limits set by law",
+   "benefits_description": "Separate grants, for example for materials, transport and travel to the place of study",
+   "travel_allowance": "Travel grant based on the distance between home and the place of study",
+   "other_eligibility_conditions": "Andorran or foreign, but you must live in Andorra permanently. Not with another study grant, except where the law allows it.",
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "doubts": [
+    "Read in the 2021 law. The yearly call with amounts and dates could not be opened (the government website returned an error)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.consellgeneral.ad/fitxers/documents/lleis-2021/llei-10-2021-del-3-de-maig-de-text-consolidat-d2019ajuts-a-l2019estudi",
+     "quote": "per obtenir una beca, els alumnes, de nacionalitat andorrana o estrangera, han de residir al Principat d’Andorra de manera permanent i efectiva",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.consellgeneral.ad/fitxers/documents/lleis-2021/llei-10-2021-del-3-de-maig-de-text-consolidat-d2019ajuts-a-l2019estudi",
+     "quote": "La beca de desplaçament, adreçada als estudiants d’ensenyaments obligatoris, de nivell de batxillerat i de formació professional no superior que no es poden cursar al país i als estudiants d’ensenyaments superiors, consisteix en un ajut econòmic",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "inagbe-bolsa-interna",
+   "scholarship_name": "Bolsa de Estudo Interna (Domestic scholarship)",
+   "provider_name": "INAGBE – National Institute for Scholarship Management",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://inagbe.gov.ao/regulamento-bolsa-interna",
+   "host_country": [
+    "Angola"
+   ],
+   "study_destination": [
+    "Angola"
+   ],
+   "eligible_countries": [
+    "Angola"
+   ],
+   "eligible_nationalities": [
+    "Angola"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "minimum_academic_requirements": "Master's: at least 14 out of 20 in the bachelor's degree. PhD: at least 16 in the master's",
+   "other_eligibility_conditions": "Highest age: 25 for a bachelor's (35 with a disability), 35 for a master's, 45 for a PhD. Bachelor's applicants are in year 1 or 2. You are not repeating the year.",
+   "benefits_description": "A monthly payment towards the cost of study in Angola",
+   "living_allowance": "Monthly payment. The amount is not on the page",
+   "selection_criteria": "Bachelor's: academic merit 40%, priority course 25%, family income 20%, age 15%. Master's and PhD: academic merit 60%, priority course 25%, age 15%",
+   "application_url": "https://inagbe.gov.ao/",
+   "application_status": "Unknown",
+   "deadline_type": "Annual",
+   "information_notes": "News sites reported a 2026/27 round from 23 October to 6 November 2026 with 10,500 places. We did not find this on the official site",
+   "evidence": [
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-interna",
+     "quote": "através de um subsídio pecuniário concedido ao cidadão que preencha os requisitos estabelecidos no presente Diploma para frequência de cursos de graduação e pós-graduação em Instituições de Ensino Superior no país",
+     "about": [
+      "funding",
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-interna",
+     "quote": "Ter idade não superior a 25 anos para candidatos normais",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-interna",
+     "quote": "Ter média não inferior a 14 valores na licenciatura",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-interna",
+     "quote": "Ter nacionalidade angolana",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-interna",
+     "quote": "Receber mensalmente o valor da bolsa de estudo",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "inagbe-bolsa-externa",
+   "scholarship_name": "Bolsa de Estudo Externa (Scholarship for study abroad)",
+   "provider_name": "INAGBE – National Institute for Scholarship Management",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://inagbe.gov.ao/regulamento-bolsa-externa",
+   "host_country": [
+    "Angola"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Angola"
+   ],
+   "eligible_nationalities": [
+    "Angola"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters",
+    "PhD"
+   ],
+   "minimum_academic_requirements": "Bachelor's: excellent results and finished secondary school. Master's and PhD: at least 14 out of 20 in the bachelor's degree",
+   "other_eligibility_conditions": "Highest age: 22 for a bachelor's, 35 for a master's, 45 for a PhD. You live in Angola. No break of more than 3 years after secondary school. Partner countries can add their own rules.",
+   "benefits_description": "A monthly payment and flights there and back",
+   "living_allowance": "Monthly payment. The amount is not on the page",
+   "travel_allowance": "Ticket at the start and back to Angola at the end",
+   "selection_criteria": "Bachelor's: academic merit 40%, priority course 25%, family income 20%, age 15%. Master's and PhD: academic merit 60%, priority course 25%, age 15%",
+   "application_url": "https://inagbe.gov.ao/",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "evidence": [
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-externa",
+     "quote": "As Bolsas de Estudo Externas (BEE) são destinadas a estudantes angolanos que desejam prosseguir os seus estudos em instituições de ensino superior no exterior",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-externa",
+     "quote": "Usufruir do subsídio mensal que lhe foi concedido",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-externa",
+     "quote": "Beneficiar de bilhete de passagem para ida, no início da sua formação, e de regresso ao país",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-externa",
+     "quote": "Ter idade não superior a 22 anos",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "inagbe-bolsa-merito",
+   "scholarship_name": "Bolsa de Estudo Externa de Mérito (Merit scholarship abroad)",
+   "provider_name": "INAGBE – National Institute for Scholarship Management",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://inagbe.gov.ao/regulamento-bolsa-merito",
+   "host_country": [
+    "Angola"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Angola"
+   ],
+   "eligible_nationalities": [
+    "Angola"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters"
+   ],
+   "minimum_academic_requirements": "Master's: 14 out of 20 in the bachelor's degree",
+   "other_eligibility_conditions": "Highest age: 22 for a bachelor's, 35 for a master's.",
+   "benefits_description": "Money towards the cost of study",
+   "application_url": "https://inagbe.gov.ao/",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "doubts": [
+    "The official page is called a scholarship abroad, but its text says studies \"in the country\": confirm where it can be used"
+   ],
+   "evidence": [
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-merito",
+     "quote": "BOLSA DE ESTUDO EXTERNA DE MÉRITO É a comparticipação do estado angolano nos encargos inerentes à formação académica através de um subsídio pecuniário",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-merito",
+     "quote": "Ter nacionalidade angolana",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://inagbe.gov.ao/regulamento-bolsa-merito",
+     "quote": "Ter média de 14 valores na licenciatura",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gulbenkian-palop-masters",
+   "scholarship_name": "Master's Scholarships for Students from PALOP",
+   "provider_name": "Calouste Gulbenkian Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Fully Funded",
+   "official_source_url": "https://gulbenkian.pt/en/bolsas-lista/masters-scholarships-for-students-from-palop/",
+   "host_country": [
+    "Portugal"
+   ],
+   "study_destination": [
+    "Portugal"
+   ],
+   "eligible_countries": [
+    "Angola",
+    "Cabo Verde",
+    "Guinea-Bissau",
+    "Mozambique",
+    "São Tomé and Príncipe"
+   ],
+   "eligible_nationalities": [
+    "Angola",
+    "Cabo Verde",
+    "Guinea-Bissau",
+    "Mozambique",
+    "São Tomé and Príncipe"
+   ],
+   "eligible_fields_of_study": [
+    "Mathematics",
+    "Physics",
+    "Chemistry",
+    "Biology"
+   ],
+   "education_level": [
+    "Masters"
+   ],
+   "minimum_gpa": 14,
+   "minimum_academic_requirements": "Bachelor's degree from your home country with at least 14 out of 20",
+   "age_limit": 30,
+   "other_eligibility_conditions": "You live permanently in your country of origin. Integrated master's programmes do not count.",
+   "benefits_description": "€1,150 a month, up to €4,000 for tuition, €1,150 for moving and a travel allowance",
+   "tuition_coverage_amount": 4000,
+   "monthly_stipend": 1150,
+   "living_allowance": "€1,150 a month",
+   "currency": "EUR",
+   "travel_allowance": "Once: €800 (Cape Verde, Guinea-Bissau) or €1,250 (Angola, Mozambique, São Tomé and Príncipe)",
+   "health_insurance": "Accident insurance during travel",
+   "other_financial_benefits": "€1,150 once for moving costs",
+   "application_start_date": "2026-02-04",
+   "application_deadline": "2026-06-08",
+   "deadline_type": "Fixed",
+   "application_url": "https://gulbenkian.pt/en/bolsas-lista/masters-scholarships-for-students-from-palop/",
+   "application_process": "Online form in Portuguese, after you register on the website.",
+   "scholarship_duration": "Up to 24 months",
+   "renewable": "Conditional",
+   "academic_year": "2026 call",
+   "selection_criteria": "Independent jury",
+   "evidence": [
+    {
+     "url": "https://gulbenkian.pt/en/bolsas-lista/masters-scholarships-for-students-from-palop/",
+     "quote": "These scholarships support master's studies at Portuguese higher education institutions for nationals of the African Countries of Portuguese Official Language (PALOP) – Angola, Cape Verde, Guinea-Bissau, Mozambique, and São Tomé and Príncipe – in the fields of mathematics, physics, chemistry, and biology",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://gulbenkian.pt/en/bolsas-lista/masters-scholarships-for-students-from-palop/",
+     "quote": "Monthly stipend of €1,150. A one-time €1,150 allowance for relocation expenses in the first year of the master’s program. Tuition fee support of up to €4,000",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://gulbenkian.pt/en/bolsas-lista/masters-scholarships-for-students-from-palop/",
+     "quote": "Start date 04 Feb 2026 / 10:00 End date 08 Jun 2026 / 15:00 Lisbon time",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://gulbenkian.pt/en/bolsas-lista/masters-scholarships-for-students-from-palop/",
+     "quote": "with a minimum grade average of 14 (on a scale of 0 to 20). The maximum age for application is 30 years",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "anguilla-government-scholarships",
+   "scholarship_name": "Government of Anguilla Scholarships",
+   "provider_name": "Government of Anguilla",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Other",
+   "official_source_url": "https://www.gov.ai/show/2026-scholarships-open",
+   "host_country": [
+    "Anguilla"
+   ],
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "Anguilla"
+   ],
+   "other_eligibility_conditions": "You are a Belonger of Anguilla and have a letter of acceptance from an accredited university. Community service helps. The form asks about a bond, so you may have to work for the government afterwards.",
+   "application_start_date": "2026-05-14",
+   "application_deadline": "2026-06-17",
+   "deadline_type": "Annual",
+   "application_url": "https://www.gov.ai/Scholarship_Form.pdf",
+   "application_process": "Send the form and documents to Public Administration.",
+   "academic_year": "2026",
+   "required_documents": [
+    "Application form",
+    "Passport-size photograph",
+    "Birth certificate",
+    "Proof of Belonger status, if it applies",
+    "Certified copies of qualifications",
+    "Acceptance letter",
+    "Statement of contribution to national development"
+   ],
+   "information_notes": "Funding type is Other because the notice does not say how much is paid",
+   "evidence": [
+    {
+     "url": "https://www.gov.ai/show/2026-scholarships-open",
+     "quote": "Open to Belongers of Anguilla Letter of Acceptance from accredited university",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.gov.ai/show/2026-scholarships-open",
+     "quote": "Opens May 14, 2026 Closes June 17, 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uwi-rotary-antigua",
+   "scholarship_name": "UWI Five Islands Rotary Club of Antigua Scholarship",
+   "provider_name": "Rotary Club of Antigua",
+   "provider_type": "NGO",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://fiveislands.uwi.edu/sites/default/files/files/docs/The%20UWI%20FIC%20Rotary%20Club%20of%20Antigua%20Scholarship%20Terms%20of%20Awards.pdf",
+   "host_country": [
+    "Antigua and Barbuda"
+   ],
+   "study_destination": [
+    "Antigua and Barbuda"
+   ],
+   "eligible_countries": [
+    "Antigua and Barbuda"
+   ],
+   "eligible_nationalities": [
+    "Antigua and Barbuda"
+   ],
+   "eligible_universities": [
+    "University of the West Indies, Five Islands Campus"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "minimum_gpa": 3.0,
+   "minimum_academic_requirements": "GPA of at least 3.0",
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "Full-time students entering their final year. Two community service references and an interview.",
+   "benefits_description": "EC$5,000 for the final year of a bachelor's degree",
+   "total_funding_value": 5000,
+   "currency": "XCD",
+   "number_of_awards": 2,
+   "application_deadline": "2024-01-05",
+   "deadline_type": "Fixed",
+   "application_process": "UWI FIC Financial Awards Application Form.",
+   "selection_criteria": "Shortlist, then interview",
+   "scholarship_duration": "Final year",
+   "academic_year": "2023-24",
+   "doubts": [
+    "The last terms we found are from December 2023: confirm that it still runs"
+   ],
+   "evidence": [
+    {
+     "url": "https://fiveislands.uwi.edu/sites/default/files/files/docs/The%20UWI%20FIC%20Rotary%20Club%20of%20Antigua%20Scholarship%20Terms%20of%20Awards.pdf",
+     "quote": "is awarded to a citizen of Antiguan and Barbuda with demonstrable leadership potential and strong academic performance",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://fiveislands.uwi.edu/sites/default/files/files/docs/The%20UWI%20FIC%20Rotary%20Club%20of%20Antigua%20Scholarship%20Terms%20of%20Awards.pdf",
+     "quote": "Value EC$5000.00 (each)",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://fiveislands.uwi.edu/sites/default/files/files/docs/The%20UWI%20FIC%20Rotary%20Club%20of%20Antigua%20Scholarship%20Terms%20of%20Awards.pdf",
+     "quote": "Number of Awards TWO",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://fiveislands.uwi.edu/sites/default/files/files/docs/The%20UWI%20FIC%20Rotary%20Club%20of%20Antigua%20Scholarship%20Terms%20of%20Awards.pdf",
+     "quote": "a minimum GPA of 3.0",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://fiveislands.uwi.edu/sites/default/files/files/docs/The%20UWI%20FIC%20Rotary%20Club%20of%20Antigua%20Scholarship%20Terms%20of%20Awards.pdf",
+     "quote": "Application Deadline January 5, 2024",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "oas-uwi-scholarship",
+   "scholarship_name": "OAS-UWI Scholarship Programme",
+   "provider_name": "Organization of American States (OAS)",
+   "provider_type": "International Organisation",
+   "scholarship_category": "International Programme",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.uwi.edu/gsr/sites/gsr/files/2026%20OAS%20-%20UWI%20Scholarship%20Programme%20Announcement.pdf",
+   "host_country": [
+    "Antigua and Barbuda",
+    "Barbados",
+    "Jamaica",
+    "Trinidad and Tobago"
+   ],
+   "study_destination": [
+    "Antigua and Barbuda",
+    "Barbados",
+    "Jamaica",
+    "Trinidad and Tobago"
+   ],
+   "eligible_universities": [
+    "The University of the West Indies"
+   ],
+   "education_level": [
+    "Diploma",
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.0,
+   "minimum_academic_requirements": "GPA of 3.00 or higher",
+   "other_eligibility_conditions": "You are a citizen or permanent resident of an OAS member state (35 countries of the Americas). Not for study in your own country, except online at the Global Campus. Not for current OAS scholarship holders.",
+   "benefits_description": "One-time tuition allowance of US$3,000 (US$3,500 at the Global Campus), plus a one-time tuition waiver from the university",
+   "tuition_coverage_amount": 3500,
+   "currency": "USD",
+   "other_financial_benefits": "Tuition waiver of US$1,000 for the top-ranked winners, or US$378 at the Global Campus",
+   "required_documents": [
+    "Admission or status letter",
+    "Official transcript",
+    "National ID",
+    "Two recommendation letters",
+    "Two essays"
+   ],
+   "scholarship_duration": "12 to 36 months",
+   "academic_year": "2026",
+   "application_status": "Closed",
+   "deadline_type": "Fixed",
+   "language_requirements": "Programmes are in English",
+   "information_notes": "1 July 2026 is the closing date for admission to the university, so it is not entered as the scholarship's own closing date",
+   "evidence": [
+    {
+     "url": "https://www.uwi.edu/gsr/sites/gsr/files/2026%20OAS%20-%20UWI%20Scholarship%20Programme%20Announcement.pdf",
+     "quote": "Be a citizen and/or permanent legal resident of any OAS member state",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.uwi.edu/gsr/sites/gsr/files/2026%20OAS%20-%20UWI%20Scholarship%20Programme%20Announcement.pdf",
+     "quote": "The GS/OAS shall provide a one-time tuition allowance of USD $3,000 for OAS-UWI Scholarship Recipients",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.uwi.edu/gsr/sites/gsr/files/2026%20OAS%20-%20UWI%20Scholarship%20Programme%20Announcement.pdf",
+     "quote": "The GS/OAS will provide a one-time tuition allowance of USD $3,500 for Scholarship recipients",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.uwi.edu/gsr/sites/gsr/files/2026%20OAS%20-%20UWI%20Scholarship%20Programme%20Announcement.pdf",
+     "quote": "An official transcript indicating a GPA of 3.00 or higher",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.uwi.edu/gsr/sites/gsr/files/2026%20OAS%20-%20UWI%20Scholarship%20Programme%20Announcement.pdf",
+     "quote": "Application for Admission deadline: July 1, 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ccrif-uwi-scholarships",
+   "scholarship_name": "CCRIF-UWI Scholarships",
+   "provider_name": "CCRIF SPC",
+   "provider_type": "Other",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://fiveislands.uwi.edu/news/us112000-scholarships-caribbean-students-studying-climate-resilience-uwi",
+   "host_country": [
+    "Barbados",
+    "Jamaica",
+    "Trinidad and Tobago"
+   ],
+   "study_destination": [
+    "Barbados",
+    "Jamaica",
+    "Trinidad and Tobago"
+   ],
+   "eligible_universities": [
+    "The University of the West Indies"
+   ],
+   "eligible_fields_of_study": [
+    "Climate science",
+    "Meteorology",
+    "Natural resource management",
+    "Geoinformatics",
+    "Geology",
+    "Engineering"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters"
+   ],
+   "benefits_description": "Up to US$11,000 for a master's, or US$8,000 over two years for a bachelor's",
+   "total_funding_value": 11000,
+   "currency": "USD",
+   "number_of_awards": 9,
+   "academic_year": "2026/2027",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "doubts": [
+    "Read in the university's news about the 2026/27 winners: the full rules and the next dates were not found"
+   ],
+   "evidence": [
+    {
+     "url": "https://fiveislands.uwi.edu/news/us112000-scholarships-caribbean-students-studying-climate-resilience-uwi",
+     "quote": "five postgraduate scholarships, each valued at up to US$11,000, supporting Master's-level studies",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://fiveislands.uwi.edu/news/us112000-scholarships-caribbean-students-studying-climate-resilience-uwi",
+     "quote": "supporting nine Caribbean students pursuing climate resilience and related studies at The University of the West Indies",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "calvin-ayre-75-financial-care",
+   "scholarship_name": "UWI Five Islands Campus / Calvin Ayre Foundation 75 Financial Care Programme",
+   "provider_name": "Calvin Ayre Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Bursary",
+   "official_source_url": "https://fiveislands.uwi.edu/node/5207",
+   "host_country": [
+    "Antigua and Barbuda"
+   ],
+   "study_destination": [
+    "Antigua and Barbuda"
+   ],
+   "eligible_countries": [
+    "Antigua and Barbuda"
+   ],
+   "eligible_nationalities": [
+    "Antigua and Barbuda"
+   ],
+   "eligible_universities": [
+    "University of the West Indies, Five Islands Campus"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Other"
+   ],
+   "benefits_description": "Scholarships and bursaries from a US$200,000 fund",
+   "application_status": "Unknown",
+   "deadline_type": "Not Announced",
+   "academic_year": "Launched March 2023",
+   "doubts": [
+    "Only the 2023 launch is documented: confirm that it still runs"
+   ],
+   "evidence": [
+    {
+     "url": "https://fiveislands.uwi.edu/node/5207",
+     "quote": "over 200 scholarships/bursaries for both senate-approved degree programmes and professional development courses to nationals of Antigua and Barbuda who pursue studies at the Five Islands Campus",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "becas-manuel-belgrano",
+   "scholarship_name": "Becas Estratégicas Manuel Belgrano",
+   "provider_name": "Ministry of Human Capital of Argentina, Secretariat of Education",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+   "host_country": [
+    "Argentina"
+   ],
+   "study_destination": [
+    "Argentina"
+   ],
+   "eligible_countries": [
+    "Argentina"
+   ],
+   "eligible_nationalities": [
+    "Argentina"
+   ],
+   "eligible_fields_of_study": [
+    "Energy and hydrocarbons",
+    "Mining and geosciences",
+    "Logistics and infrastructure",
+    "Agroindustry and biotechnology",
+    "Information technology and control systems",
+    "Teacher training in strategic areas",
+    "Exact and natural sciences"
+   ],
+   "education_level": [
+    "Diploma",
+    "Undergraduate"
+   ],
+   "age_limit": 30,
+   "financial_need_requirement": "Family income of no more than 6 minimum wages a month",
+   "other_eligibility_conditions": "Regular student at a national or provincial public university, in a career on the official list. Not with a Fundación YPF scholarship.",
+   "benefits_description": "ARS 81,685 a month",
+   "living_allowance": "ARS 81,685 a month",
+   "monthly_stipend": 81685,
+   "currency": "ARS",
+   "number_of_awards": 36000,
+   "application_start_date": "2026-03-16",
+   "application_deadline": "2026-04-03",
+   "deadline_type": "Annual",
+   "application_url": "https://becasmanuelbelgrano.educacion.gob.ar/ingreso_postulantes.php",
+   "additional_source_urls": [
+    "https://www.argentina.gob.ar/becas-manuel-belgrano"
+   ],
+   "application_process": "Online form on the programme's website.",
+   "scholarship_duration": "12 months",
+   "renewable": "Conditional",
+   "academic_year": "2026",
+   "information_notes": "Renewable each year, up to 3 years (short degrees) or 5 years (full degrees). The closing date could be extended to 13 April 2026",
+   "evidence": [
+    {
+     "url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+     "quote": "argentinos, nativos o naturalizados, de hasta 30 años de edad; que cumplan con la condición de estudiante regular en instituciones universitarias estatales nacionales o provinciales",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+     "quote": "el estipendio mensual asciende a PESOS OCHENTA Y UN MIL SEISCIENTOS OCHENTA Y CINCO ($81.685)",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+     "quote": "desde el día 16 de marzo hasta el 3 de abril para las Nuevas Inscripciones",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+     "quote": "Convocatoria 2026",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+     "quote": "el PROGRAMA otorgará hasta TREINTA Y SEIS MIL (36.000) becas en todo el país",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://becasmanuelbelgrano.educacion.gob.ar/resosyreglamentos/BasesyCondiciones2026.pdf",
+     "quote": "La beca tendrá una duración de DOCE (12) meses",
+     "about": [
+      "duration"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "becas-progresar-superior",
+   "scholarship_name": "Becas Progresar: Educación Superior",
+   "provider_name": "Ministry of Human Capital of Argentina, Secretariat of Education",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Stipend",
+   "official_source_url": "https://www.argentina.gob.ar/normativa/nacional/norma-424256/texto",
+   "host_country": [
+    "Argentina"
+   ],
+   "study_destination": [
+    "Argentina"
+   ],
+   "eligible_countries": [
+    "Argentina"
+   ],
+   "education_level": [
+    "Diploma",
+    "Undergraduate"
+   ],
+   "age_limit": 25,
+   "financial_need_requirement": "Family income of no more than 3 minimum wages",
+   "other_eligibility_conditions": "Argentinian, or a foreigner with 5 years of legal residence and a DNI. Aged 17 to 25 (up to 30 for advanced students, up to 35 for single parents, no limit for some groups). Secondary school finished. Public institutions only.",
+   "benefits_description": "ARS 35,000 a month",
+   "living_allowance": "ARS 35,000 a month",
+   "monthly_stipend": 35000,
+   "currency": "ARS",
+   "application_start_date": "2026-04-06",
+   "application_deadline": "2026-04-30",
+   "deadline_type": "Annual",
+   "application_url": "https://www.argentina.gob.ar/educacion/progresar",
+   "additional_source_urls": [
+    "https://www.argentina.gob.ar/educacion/progresar/preguntas-frecuentes-progresar/educacion-superior-faq"
+   ],
+   "application_process": "Form on the Progresar platform, through Mi Argentina.",
+   "renewable": "Conditional",
+   "academic_year": "2026",
+   "information_notes": "These are the dates of the first call of 2026. A second call closed on 11 September 2026. Nursing (Progresar Enfermería) has the same amount and its own rules",
+   "evidence": [
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-424256/texto",
+     "quote": "Ser argentinos nativos o naturalizados, o extranjeros con residencia legal de al menos cinco (5) años en el país",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-424256/texto",
+     "quote": "entre diecisiete (17) y veinticinco (25) años de edad",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-424256/texto",
+     "quote": "Fijar el monto mensual de las líneas “Finalización de la educación obligatoria”, “Fomento de la educación superior”, “Progresar Enfermería” y “Progresar Formación Profesional” en PESOS TREINTA Y CINCO MIL ($35.000)",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-424256/texto",
+     "quote": "desde el 6 al 30 de abril de 2026 para su Línea “Fomento de la educación superior”",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "argentina-fulbright-research",
+   "scholarship_name": "Fulbright – Ministry Research Stays in the United States",
+   "provider_name": "Fulbright Commission Argentina and Secretariat of Education of Argentina",
+   "provider_type": "Government",
+   "scholarship_category": "International Programme",
+   "funding_type": "Fellowship",
+   "official_source_url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_de_beca_investigacion_se-flb_2026-2027_final.docx",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "eligible_countries": [
+    "Argentina"
+   ],
+   "eligible_nationalities": [
+    "Argentina"
+   ],
+   "education_level": [
+    "PhD",
+    "Postdoctoral",
+    "Research"
+   ],
+   "minimum_academic_requirements": "A degree of at least four years from Argentina, with an outstanding average",
+   "language_requirements": "TOEFL 80, IELTS 6.0 or Duolingo 105",
+   "other_eligibility_conditions": "You work as a researcher at an Argentinian institution and have an invitation from a US university. PhD stays need 5 years of research experience and all courses finished. Not for dual US citizens or US permanent residents.",
+   "benefits_description": "Return flight, monthly payment and emergency health cover for three months",
+   "living_allowance": "Monthly payment. The amount is not stated",
+   "travel_allowance": "Return flight",
+   "health_insurance": "Emergency health cover",
+   "number_of_awards": 4,
+   "application_deadline": "2025-10-09",
+   "deadline_type": "Fixed",
+   "scholarship_duration": "3 months",
+   "renewable": "No",
+   "academic_year": "2026-2027",
+   "application_process": "Online form of the Fulbright Commission, and scanned documents by email.",
+   "information_notes": "Renewable is set to No because it is a single three-month stay",
+   "evidence": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_de_beca_investigacion_se-flb_2026-2027_final.docx",
+     "quote": "Destinatarios: investigadores de universidades u otras instituciones académicas y/o científicas argentinas",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_de_beca_investigacion_se-flb_2026-2027_final.docx",
+     "quote": "Las becas cubren pasaje de ida y vuelta desde el lugar de origen hasta el lugar de destino, estipendio mensual y una cobertura de salud de emergencias",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_de_beca_investigacion_se-flb_2026-2027_final.docx",
+     "quote": "se otorgarán hasta 4 becas en el marco de la presente convocatoria",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_de_beca_investigacion_se-flb_2026-2027_final.docx",
+     "quote": "Hasta el 9 de octubre de 2025 inclusive",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/reglamento_de_beca_investigacion_se-flb_2026-2027_final.docx",
+     "quote": "Ser de nacionalidad argentina y tener domicilio permanente en el país",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aua-international-scholarship",
+   "scholarship_name": "AUA International Scholarship",
+   "provider_name": "American University of Armenia",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://finaid.aua.am/international-scholarships/",
+   "host_country": [
+    "Armenia"
+   ],
+   "study_destination": [
+    "Armenia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_universities": [
+    "American University of Armenia"
+   ],
+   "benefits_description": "Up to 50% of the international tuition fee",
+   "tuition_coverage_percentage": 50,
+   "application_url": "https://finaid.aua.am/forms/",
+   "application_process": "Send the Application for International Scholarship to the Office of Financial Aid.",
+   "selection_criteria": "Test scores, the application for admission and the scholarship essay",
+   "other_eligibility_conditions": "For international students, so not for Armenian citizens.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "information_notes": "The page gives no closing date",
+   "evidence": [
+    {
+     "url": "https://finaid.aua.am/international-scholarships/",
+     "quote": "International students at AUA can apply for an International Scholarship, which may cover up to 50% of the total cost of the published international tuition",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://finaid.aua.am/international-scholarships/",
+     "quote": "Interested students should submit the Application for International Scholarship to the Office of Financial Aid",
+     "about": [
+      "application"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aua-tuition-assistance",
+   "scholarship_name": "AUA Tuition Assistance",
+   "provider_name": "American University of Armenia",
+   "provider_type": "University",
+   "scholarship_category": "University",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://finaid.aua.am/financial-aid-definition/",
+   "host_country": [
+    "Armenia"
+   ],
+   "study_destination": [
+    "Armenia"
+   ],
+   "eligible_countries": [
+    "Armenia"
+   ],
+   "eligible_nationalities": [
+    "Armenia"
+   ],
+   "eligible_universities": [
+    "American University of Armenia"
+   ],
+   "financial_need_requirement": "You must show financial need",
+   "benefits_description": "Tuition assistance of up to 90%, depending on need",
+   "tuition_coverage_percentage": 90,
+   "application_process": "Tuition assistance application to the Financial Aid Office.",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "information_notes": "The page gives no closing date",
+   "evidence": [
+    {
+     "url": "https://finaid.aua.am/financial-aid-definition/",
+     "quote": "no Armenian citizen admitted to AUA will be denied study because of demonstrated financial need",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://finaid.aua.am/financial-aid-definition/",
+     "quote": "tuition assistance is restricted to Armenian citizens only",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://finaid.aua.am/financial-aid-definition/",
+     "quote": "the University offers need-based tuition assistance to citizens of Armenia with demonstrated financial need that may discount the cost of education further by up to 90%",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "armenia-tuition-free-bachelor",
+   "scholarship_name": "Tuition-free Bachelor's Places for Diaspora Armenians",
+   "provider_name": "Ministry of Education, Science, Culture and Sport of Armenia",
+   "provider_type": "Government",
+   "scholarship_category": "Government",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://escs.gov.am/en/articles/announcements/call-for-applications-and-submission-of-documents-of-foreign-applicants-including-diaspora-armenians-for-admission-to-educational-institutions-offering-higher-educational-programs-in-the-republic-of-armenia-2026-2027-academic-year",
+   "host_country": [
+    "Armenia"
+   ],
+   "study_destination": [
+    "Armenia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_fields_of_study": [
+    "Armenian studies",
+    "Pedagogy",
+    "Art"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "other_eligibility_conditions": "For foreign citizens, particularly diaspora Armenians. Full-time study.",
+   "benefits_description": "No tuition fee",
+   "application_start_date": "2026-06-22",
+   "application_deadline": "2026-08-24",
+   "deadline_type": "Annual",
+   "application_process": "Send the documents to the Ministry.",
+   "academic_year": "2026-2027",
+   "evidence": [
+    {
+     "url": "https://escs.gov.am/en/articles/announcements/call-for-applications-and-submission-of-documents-of-foreign-applicants-including-diaspora-armenians-for-admission-to-educational-institutions-offering-higher-educational-programs-in-the-republic-of-armenia-2026-2027-academic-year",
+     "quote": "For admission of foreign citizens, particularly Diaspora Armenians, to full-time tuition-free Bachelor’s program (specialties in the field of Armenian studies, pedagogy and art) - from June 22 to August 24, 2026",
+     "about": [
+      "eligibility",
+      "funding",
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aef-armenia-university",
+   "scholarship_name": "AEF Armenia University Scholarships",
+   "provider_name": "Armenian Educational Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.aef.org/scholarships/armenia-university-scholarships",
+   "host_country": [
+    "Armenia"
+   ],
+   "study_destination": [
+    "Armenia"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_fields_of_study": [
+    "Focus on science, technology, engineering and mathematics"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "minimum_academic_requirements": "At least 75%, and a place at a state university in Armenia",
+   "other_eligibility_conditions": "You are of Armenian descent. Community service before you apply, and 120 volunteer hours to keep the scholarship.",
+   "benefits_description": "90% of the tuition, up to AMD 720,000 a year",
+   "tuition_coverage_percentage": 90,
+   "tuition_coverage_amount": 720000,
+   "currency": "AMD",
+   "application_deadline": "2026-04-30",
+   "deadline_type": "Annual",
+   "scholarship_duration": "Four years",
+   "renewable": "Conditional",
+   "academic_year": "2026",
+   "information_notes": "The 2027 dates were not published yet",
+   "evidence": [
+    {
+     "url": "https://www.aef.org/scholarships/armenia-university-scholarships",
+     "quote": "provides four year scholarships to students of Armenian descent (native to Armenia and the Diaspora) pursuing undergraduate and graduate studies in Armenia",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/armenia-university-scholarships",
+     "quote": "will cover 90% of the tuition, capped at 720,000 AMD",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/armenia-university-scholarships",
+     "quote": "APLICATION THROUGH APRIL 30, 2026",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/armenia-university-scholarships",
+     "quote": "have a minimum of 75% and proof of acceptance at a state university in Armenia",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aef-tufenkian",
+   "scholarship_name": "Richard R. Tufenkian Scholarship",
+   "provider_name": "Armenian Educational Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.aef.org/scholarships/us-scholarships",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "education_level": [
+    "Undergraduate"
+   ],
+   "minimum_gpa": 3.0,
+   "minimum_academic_requirements": "GPA of at least 3.0",
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent, live in the United States and are a citizen or green card holder. Active in the Armenian community.",
+   "benefits_description": "US$3,000",
+   "total_funding_value": 3000,
+   "currency": "USD",
+   "number_of_awards": 3,
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "information_notes": "Open every year from 15 March to 30 April. The dates on the page have no year, so the date columns are empty",
+   "evidence": [
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "Richard R. Tufenkian Scholarship 3 AWARDS · $3,000 EACH · UNDERGRADUATE Awarded to Armenian undergraduate students at an accredited college or university in the United States",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "March 15 – April 30 APPLICATION WINDOW",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "Minimum 3.0 GPA Demonstrated financial need Active involvement in the Armenian community",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aef-makarian-arakelians",
+   "scholarship_name": "Makarian-Arakelians Scholarship",
+   "provider_name": "Armenian Educational Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.aef.org/scholarships/us-scholarships",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "education_level": [
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.0,
+   "minimum_academic_requirements": "GPA of at least 3.0",
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent. Open to US citizens, green card holders and visa holders. Active in the Armenian community.",
+   "benefits_description": "US$3,000",
+   "total_funding_value": 3000,
+   "currency": "USD",
+   "number_of_awards": 2,
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "information_notes": "Open every year from 15 March to 30 April. The dates on the page have no year, so the date columns are empty",
+   "eligible_fields_of_study": [
+    "Music",
+    "Performing arts"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "Makarian-Arakelians Scholarship 2 AWARDS · $3,000 EACH · GRADUATE Awarded to Armenian graduate students majoring in Music or Performing Arts",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "March 15 – April 30 APPLICATION WINDOW",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "Minimum 3.0 GPA Demonstrated financial need Active involvement in the Armenian community",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aef-sponsored",
+   "scholarship_name": "AEF Sponsored Scholarship",
+   "provider_name": "Armenian Educational Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://www.aef.org/scholarships/us-scholarships",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.0,
+   "minimum_academic_requirements": "GPA of at least 3.0",
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent and a US citizen or green card holder. Active in the Armenian community.",
+   "benefits_description": "US$3,000",
+   "total_funding_value": 3000,
+   "currency": "USD",
+   "number_of_awards": 7,
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "information_notes": "Open every year from 15 March to 30 April. The dates on the page have no year, so the date columns are empty",
+   "evidence": [
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "AEF Sponsored Scholarship 7 AWARDS · $3,000 EACH · UNDERGRADUATE & Graduate Awarded to Armenian undergraduate and graduate students at an accredited college or university in the United States",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "March 15 – April 30 APPLICATION WINDOW",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.aef.org/scholarships/us-scholarships",
+     "quote": "Minimum 3.0 GPA Demonstrated financial need Active involvement in the Armenian community",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agbu-us-graduate",
+   "scholarship_name": "AGBU US Scholarship (Graduate)",
+   "provider_name": "Armenian General Benevolent Union (AGBU)",
+   "provider_type": "NGO",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://agbu.org/scholarships",
+   "host_country": [
+    "United States"
+   ],
+   "study_destination": [
+    "United States"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD",
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.7,
+   "minimum_academic_requirements": "GPA of 3.7 or more on the US scale",
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent and study at a highly selective US university. Full-time degree programmes only. You need a large part of the tuition from other sources. Not for Armenian citizens who study in Armenia.",
+   "benefits_description": "US$3,000 to US$10,000",
+   "total_funding_value": 10000,
+   "currency": "USD",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "scholarship_duration": "One academic year, for up to three years in total",
+   "information_notes": "Last round: 5 January to 1 May 2026. The website says it reopens in January 2027. A few grants of up to US$20,000 exist",
+   "evidence": [
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applicants must be enrolled in graduate degree programs (Master’s, Doctoral, Professional) at highly selective colleges and universities in the United States. Students must have a GPA of 3.7 and above, as measured by the American grading system. Applicants must submit proof of their financial need in the form of an official school financial aid package . Award Range: $3,000- $10,000",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applications are currently closed and will reopen in January",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "AGBU offers scholarships to students of Armenian descent* who clearly demonstrate academic excellence and financial need",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agbu-international",
+   "scholarship_name": "AGBU International Scholarship",
+   "provider_name": "Armenian General Benevolent Union (AGBU)",
+   "provider_type": "NGO",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://agbu.org/scholarships",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.5,
+   "minimum_academic_requirements": "GPA of 3.5 or more on the US scale",
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent and study at a highly selective university outside the United States. Full-time degree programmes only. You need a large part of the tuition from other sources. Not for Armenian citizens who study in Armenia.",
+   "benefits_description": "Up to US$10,000",
+   "total_funding_value": 10000,
+   "currency": "USD",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "scholarship_duration": "One academic year, for up to three years in total",
+   "information_notes": "Last round: 5 January to 1 June 2026. The website says it reopens in January 2027. A few grants of up to US$20,000 exist",
+   "evidence": [
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applicants must be enrolled in undergraduate or graduate degree programs at highly selective colleges and universities outside the United States. Students must have a GPA of 3.5 and above, as measured by the American grading system. Award Range: up to $10,000",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applications are currently closed and will reopen in January",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "AGBU offers scholarships to students of Armenian descent* who clearly demonstrate academic excellence and financial need",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agbu-helen-evans",
+   "scholarship_name": "AGBU Helen C. Evans Scholarship",
+   "provider_name": "Armenian General Benevolent Union (AGBU)",
+   "provider_type": "NGO",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://agbu.org/scholarships",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Postgraduate"
+   ],
+   "eligible_fields_of_study": [
+    "Armenian art",
+    "Art history",
+    "Architecture",
+    "Early Christianity"
+   ],
+   "other_eligibility_conditions": "Open to everyone, also without Armenian descent. You complete a pre-screening form first. Full-time degree programmes only. You need a large part of the tuition from other sources. Not for Armenian citizens who study in Armenia.",
+   "benefits_description": "US$5,000",
+   "total_funding_value": 5000,
+   "currency": "USD",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "scholarship_duration": "One academic year, for up to three years in total",
+   "information_notes": "Last round: 5 January to 1 May 2026. The website says it reopens in January 2027. A few grants of up to US$20,000 exist",
+   "evidence": [
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "This scholarship is open to students of both Armenian and non-Armenian descent",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applications are currently closed and will reopen in January",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applicants must complete and submit a pre-screening form before being invited to apply. Award: $5,000",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agbu-performing-arts",
+   "scholarship_name": "AGBU Performing Arts Scholarship",
+   "provider_name": "Armenian General Benevolent Union (AGBU)",
+   "provider_type": "NGO",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://agbu.org/scholarships",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.5,
+   "minimum_academic_requirements": "GPA of 3.5 or more on the US scale",
+   "eligible_fields_of_study": [
+    "Performing arts"
+   ],
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent and send recordings of your work. Full-time degree programmes only. You need a large part of the tuition from other sources. Not for Armenian citizens who study in Armenia.",
+   "benefits_description": "US$3,000 to US$10,000",
+   "total_funding_value": 10000,
+   "currency": "USD",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "scholarship_duration": "One academic year, for up to three years in total",
+   "information_notes": "Last round: 5 January to 1 June 2026. The website says it reopens in January 2027. A few grants of up to US$20,000 exist",
+   "evidence": [
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applicants must submit examples of their artistic experience in the form of audio/visual recordings for evaluation. Award Range: $3,000- $10,000",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applications are currently closed and will reopen in January",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "AGBU offers scholarships to students of Armenian descent* who clearly demonstrate academic excellence and financial need",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Students must have a GPA of 3.5 and above, as measured by the American grading system",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agbu-religious-studies",
+   "scholarship_name": "AGBU Religious Studies Scholarship",
+   "provider_name": "Armenian General Benevolent Union (AGBU)",
+   "provider_type": "NGO",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://agbu.org/scholarships",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "education_level": [
+    "Postgraduate"
+   ],
+   "minimum_gpa": 3.5,
+   "minimum_academic_requirements": "GPA of 3.5 or more on the US scale",
+   "eligible_fields_of_study": [
+    "Religious studies"
+   ],
+   "financial_need_requirement": "You must show financial need",
+   "other_eligibility_conditions": "You are of Armenian descent. Full-time degree programmes only. You need a large part of the tuition from other sources. Not for Armenian citizens who study in Armenia.",
+   "benefits_description": "US$3,000 to US$10,000",
+   "total_funding_value": 10000,
+   "currency": "USD",
+   "application_status": "Closed",
+   "deadline_type": "Annual",
+   "renewable": "Conditional",
+   "scholarship_duration": "One academic year, for up to three years in total",
+   "information_notes": "Last round: 5 January to 1 June 2026. The website says it reopens in January 2027. A few grants of up to US$20,000 exist",
+   "evidence": [
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applicants must be enrolled in graduate degree programs (Master’s, Doctoral, Professional) at highly selective colleges and universities. Students must have a GPA of 3.5 and above, as measured by the American grading system. Award Range: $3,000- $10,000",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "Applications are currently closed and will reopen in January",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://agbu.org/scholarships",
+     "quote": "AGBU offers scholarships to students of Armenian descent* who clearly demonstrate academic excellence and financial need",
+     "about": [
+      "eligibility"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gulbenkian-armenian-studies",
+   "scholarship_name": "Calouste Gulbenkian Armenian Studies Scholarships",
+   "provider_name": "Calouste Gulbenkian Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Armenian-Studies-Scholarship-Call-Conditions-26-1.pdf",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_fields_of_study": [
+    "Armenian studies (mainly social sciences)"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD",
+    "Postdoctoral"
+   ],
+   "benefits_description": "Per year: €7,000 (Europe) or €10,000 (USA and Canada) for a master's, €17,000 or €25,000 for a PhD or postdoc",
+   "total_funding_value": 25000,
+   "currency": "EUR",
+   "application_start_date": "2026-03-02",
+   "application_deadline": "2026-05-15",
+   "deadline_type": "Fixed",
+   "additional_source_urls": [
+    "https://gulbenkian.pt/en/bolsas-lista/calouste-gulbenkian-armenian-studies-scholarship/"
+   ],
+   "academic_year": "2026-2027",
+   "other_eligibility_conditions": "You have a supervisor or a committee. Fixed amounts: you find the rest elsewhere.",
+   "information_notes": "Seven to ten scholarships were planned for 2026. total_funding_value is the highest yearly amount",
+   "evidence": [
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Armenian-Studies-Scholarship-Call-Conditions-26-1.pdf",
+     "quote": "Be admitted to or already pursuing a Master or PhD degree or a Post Doc focusing on (contemporary) Armenian subjects from social science perspectives in an internationally recognized institution of higher education",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Armenian-Studies-Scholarship-Call-Conditions-26-1.pdf",
+     "quote": "Master degree 7.000€ 10.000€ Please contact us PhD degree 17.000€ 25.000€",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Armenian-Studies-Scholarship-Call-Conditions-26-1.pdf",
+     "quote": "will open on the 2 March 2026 and the deadline for applications is 15 May 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gulbenkian-armenian-higher-education",
+   "scholarship_name": "Higher Education Scholarships for Armenian Students in Developing Countries",
+   "provider_name": "Calouste Gulbenkian Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Partially Funded",
+   "official_source_url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/updated-Call-conditions-HES-26-r.pdf",
+   "eligible_countries": [
+    "Lebanon"
+   ],
+   "education_level": [
+    "Undergraduate",
+    "Masters"
+   ],
+   "age_limit": 25,
+   "minimum_academic_requirements": "Outstanding examination or school results",
+   "financial_need_requirement": "You are in financial hardship",
+   "other_eligibility_conditions": "You are of Armenian origin and live in Lebanon or another developing country in the Middle East.",
+   "benefits_description": "One payment per academic year, used for tuition",
+   "application_start_date": "2026-05-01",
+   "application_deadline": "2026-06-30",
+   "deadline_type": "Fixed",
+   "additional_source_urls": [
+    "https://gulbenkian.pt/en/bolsas-lista/higher-education-scholarships-for-armenian-students-in-from-developing-countries/"
+   ],
+   "academic_year": "2026-2027",
+   "scholarship_duration": "One academic year, up to three in total",
+   "renewable": "Conditional",
+   "required_documents": [
+    "Passport",
+    "Birth or baptism certificate that shows Armenian heritage",
+    "Academic certificates and transcripts",
+    "Motivation letter",
+    "Curriculum vitae",
+    "Statement of commitment to the Armenian community"
+   ],
+   "selection_criteria": "Merit and financial need",
+   "information_notes": "Other eligible countries are not named. The amount is not stated in the call",
+   "evidence": [
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/updated-Call-conditions-HES-26-r.pdf",
+     "quote": "Be of Armenian origin. 2. Be a resident of Lebanon or another developing country in the Middle East. 3. Be no more than 25 years old at the time of the application",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/updated-Call-conditions-HES-26-r.pdf",
+     "quote": "This scholarship is awarded for one academic year paid in a single instalment",
+     "about": [
+      "funding"
+     ]
+    },
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/updated-Call-conditions-HES-26-r.pdf",
+     "quote": "will open on 1 May 2026 and the deadline for applications is 30 June 2026",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gulbenkian-short-term-armenian",
+   "scholarship_name": "Short Term Grant for Armenian Studies",
+   "provider_name": "Calouste Gulbenkian Foundation",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Grant",
+   "official_source_url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Call-Conditions-document-STGAS-26.pdf",
+   "study_destination": [
+    "ALL"
+   ],
+   "eligible_countries": [
+    "ALL"
+   ],
+   "eligible_fields_of_study": [
+    "Armenian studies"
+   ],
+   "education_level": [
+    "Masters",
+    "PhD",
+    "Research"
+   ],
+   "benefits_description": "Up to €5,000 for research, a conference or a summer school",
+   "total_funding_value": 5000,
+   "currency": "EUR",
+   "scholarship_duration": "Up to three months",
+   "additional_source_urls": [
+    "https://gulbenkian.pt/en/bolsas-lista/short-term-grant-for-armenian-studies/"
+   ],
+   "academic_year": "2026",
+   "application_status": "Unknown",
+   "deadline_type": "Varies",
+   "other_eligibility_conditions": "No age limit, but younger scholars are preferred.",
+   "selection_criteria": "Merit, quality of the proposal and reference letters",
+   "evidence": [
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Call-Conditions-document-STGAS-26.pdf",
+     "quote": "Be (i) a Master or PhD degree student or (ii) a researcher in the field of Armenian Studies, wishing to conduct field research or pursue small research projects",
+     "about": [
+      "eligibility"
+     ]
+    },
+    {
+     "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/Updated-Call-Conditions-document-STGAS-26.pdf",
+     "quote": "The maximum amount is 5.000 Euros in this category",
+     "about": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kakosian-family-scholarship",
+   "scholarship_name": "Kenn Kakosian Family Scholarship",
+   "provider_name": "Kenn Kakosian Family Scholarship Fund",
+   "provider_type": "Foundation",
+   "scholarship_category": "Organisation",
+   "funding_type": "Tuition Waiver",
+   "official_source_url": "https://www.ysu.am/en/announcement/68787",
+   "host_country": [
+    "Armenia"
+   ],
+   "study_destination": [
+    "Armenia"
+   ],
+   "eligible_countries": [
+    "Armenia"
+   ],
+   "eligible_universities": [
+    "Yerevan State University",
+    "American University of Armenia",
+    "Armenian National Agrarian University"
+   ],
+   "benefits_description": "Tuition for the whole degree",
+   "application_start_date": "2024-10-22",
+   "application_deadline": "2024-10-31",
+   "deadline_type": "Fixed",
+   "other_eligibility_conditions": "You live in a province of Armenia, and your project helps your community.",
+   "required_documents": [
+    "Motivation letter",
+    "Reference from a faculty member",
+    "Copy of the passport registration page"
+   ],
+   "scholarship_duration": "Duration of studies",
+   "academic_year": "2024",
+   "doubts": [
+    "The last call we found is from 2024: confirm that it still runs"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.ysu.am/en/announcement/68787",
+     "quote": "offers scholarships to students from Yerevan State University, the American University of Armenia, and the National Agrarian University of Armenia, residing in provinces. The scholarship will cover tuition fees for the duration of their studies",
+     "about": [
+      "eligibility",
+      "funding"
+     ]
+    },
+    {
+     "url": "https://www.ysu.am/en/announcement/68787",
+     "quote": "Application Deadline: October 31, 2024",
+     "about": [
+      "dates"
+     ]
+    },
+    {
+     "url": "https://www.ysu.am/en/announcement/68787",
+     "quote": "22.10.2024 - 31.10.2024",
+     "about": [
+      "dates"
+     ]
+    }
+   ]
+  }
+ ]
+}

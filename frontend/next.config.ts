@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
       { source: "/student-visa/:path*", destination: "/visa/:path*", permanent: true },
       { source: "/studyabroad", destination: "/study-abroad", permanent: true },
       { source: "/studyabroad/:slug*", destination: "/study-abroad/:slug*", permanent: true },
+      { source: "/scholarships/eiffel-excellence", destination: "/scholarships/france-excellence-eiffel-scholarship", permanent: true },
     ];
   },
 };

@@ -1,0 +1,67 @@
+provider_id,provider_name,provider_type,country,website_url,official_contact_url,description,verification_status
+PRV-00001,"UK Foreign, Commonwealth and Development Office and partners",Government,United Kingdom,https://www.chevening.org,,,Partially Verified
+PRV-00002,Commonwealth Scholarship Commission in the UK,Government,United Kingdom,https://cscuk.fcdo.gov.uk,,,Partially Verified
+PRV-00003,"British Council, the GREAT Britain campaign and UK universities",Government,United Kingdom,https://study-uk.britishcouncil.org,,,Partially Verified
+PRV-00004,"Gates Cambridge Trust, University of Cambridge",University,United Kingdom,https://www.gatescambridge.org,,,Partially Verified
+PRV-00005,"Rhodes Trust, University of Oxford",Foundation,United Kingdom,https://www.rhodeshouse.ox.ac.uk,,,Partially Verified
+PRV-00006,University of Oxford,University,United Kingdom,https://www.ox.ac.uk,,,Partially Verified
+PRV-00007,United States-India Educational Foundation (USIEF),Government,United States,https://www.usief.org.in,,,Partially Verified
+PRV-00008,Stanford University,University,United States,https://knight-hennessy.stanford.edu,,,Partially Verified
+PRV-00009,European Union (Erasmus+),Government,,https://erasmus-plus.ec.europa.eu,,,Partially Verified
+PRV-00010,French Ministry for Europe and Foreign Affairs,Government,France,https://www.campusfrance.org,,,Partially Verified
+PRV-00011,ETH Zurich,University,Switzerland,https://ethz.ch,,,Partially Verified
+PRV-00012,Swiss Confederation (SERI),Government,Switzerland,https://www.sbfi.admin.ch,,,Partially Verified
+PRV-00013,Hungarian government,Government,Hungary,https://apply.stipendiumhungaricum.hu,,,Partially Verified
+PRV-00014,Swedish Institute,Government,Sweden,https://si.se,,,Partially Verified
+PRV-00015,Dutch Ministry of Education and Dutch universities,Government,Netherlands,https://www.studyinnl.org,,,Partially Verified
+PRV-00016,"Higher Education Authority, Ireland",Government,Ireland,https://hea.ie,,,Partially Verified
+PRV-00017,Australian Department of Foreign Affairs and Trade,Government,Australia,https://www.dfat.gov.au,,,Partially Verified
+PRV-00018,"Australian Government, through universities",Government,Australia,https://www.education.gov.au,,,Partially Verified
+PRV-00019,New Zealand Government,Government,New Zealand,https://www.nzscholarships.govt.nz,,,Partially Verified
+PRV-00020,University of Toronto,University,Canada,https://future.utoronto.ca,,,Partially Verified
+PRV-00021,University of British Columbia,University,Canada,https://you.ubc.ca,,,Partially Verified
+PRV-00022,Japanese Government,Government,Japan,https://www.studyinjapan.go.jp,,,Partially Verified
+PRV-00023,Korean Government (NIIED),Government,South Korea,https://www.studyinkorea.go.kr,,,Partially Verified
+PRV-00024,China Scholarship Council,Government,China,https://www.campuschina.org,,,Partially Verified
+PRV-00025,"Research Grants Council, Hong Kong",Government,Hong Kong,https://cerg1.ugc.edu.hk,,,Partially Verified
+PRV-00026,Turkish Government,Government,Turkey,https://www.turkiyeburslari.gov.tr,,,Partially Verified
+PRV-00027,King Abdullah University of Science and Technology,University,Saudi Arabia,https://admissions.kaust.edu.sa,,,Partially Verified
+PRV-00028,Inlaks Shivdasani Foundation,Foundation,,https://www.inlaksfoundation.org,,,Partially Verified
+PRV-00029,J N Tata Endowment,Foundation,,https://jntataendowment.org,,,Partially Verified
+PRV-00030,German Academic Exchange Service (DAAD),Government,Germany,https://www.uni-passau.de,,,Partially Verified
+PRV-00031,Geneva Graduate Institute,University,Switzerland,https://www.graduateinstitute.ch,,,Partially Verified
+PRV-00032,American University of Afghanistan,University,Afghanistan,https://www.auaf.edu.af,,,Partially Verified
+PRV-00033,Indian Council for Cultural Relations (ICCR),Government,India,https://iccr.gov.in,,,Partially Verified
+PRV-00034,EPOKA University,University,Albania,https://epoka.edu.al,,,Partially Verified
+PRV-00035,Metropolitan University of Tirana,University,Albania,https://umt.edu.al,,,Partially Verified
+PRV-00036,Government of Albania,Government,Albania,https://unitir.edu.al,,,Partially Verified
+PRV-00037,American Samoa Community College,University,American Samoa,https://financialaid.amsamoa.edu,,,Partially Verified
+PRV-00038,Bill Emmsley Jr. Scholarship Fund,Foundation,American Samoa,https://www.amsamoa.edu,,,Partially Verified
+PRV-00039,Government of Andorra,Government,Andorra,https://www.consellgeneral.ad,,,Partially Verified
+PRV-00040,INAGBE – National Institute for Scholarship Management,Government,Angola,https://inagbe.gov.ao,,,Partially Verified
+PRV-00041,Calouste Gulbenkian Foundation,Foundation,Portugal,https://gulbenkian.pt,,,Partially Verified
+PRV-00042,Government of Anguilla,Government,Anguilla,https://www.gov.ai,,,Partially Verified
+PRV-00043,Rotary Club of Antigua,NGO,Antigua and Barbuda,https://fiveislands.uwi.edu,,,Partially Verified
+PRV-00044,Organization of American States (OAS),International Organisation,,https://www.uwi.edu,,,Partially Verified
+PRV-00045,CCRIF SPC,Other,,https://fiveislands.uwi.edu,,,Partially Verified
+PRV-00046,Calvin Ayre Foundation,Foundation,Antigua and Barbuda,https://fiveislands.uwi.edu,,,Partially Verified
+PRV-00047,"Ministry of Human Capital of Argentina, Secretariat of Education",Government,Argentina,https://becasmanuelbelgrano.educacion.gob.ar,,,Partially Verified
+PRV-00048,Fulbright Commission Argentina and Secretariat of Education of Argentina,Government,United States,https://www.argentina.gob.ar,,,Partially Verified
+PRV-00049,American University of Armenia,University,Armenia,https://finaid.aua.am,,,Partially Verified
+PRV-00050,"Ministry of Education, Science, Culture and Sport of Armenia",Government,Armenia,https://escs.gov.am,,,Partially Verified
+PRV-00051,Armenian Educational Foundation,Foundation,Armenia,https://www.aef.org,,,Partially Verified
+PRV-00052,Armenian General Benevolent Union (AGBU),NGO,United States,https://agbu.org,,,Partially Verified
+PRV-00053,Kenn Kakosian Family Scholarship Fund,Foundation,Armenia,https://www.ysu.am,,,Partially Verified
+PRV-00054,Department of Education of Aruba (DEA),Government,Aruba,https://ea.aw,,,Partially Verified
+PRV-00055,Australian National University,University,Australia,https://www.anu.edu.au,,,Partially Verified
+PRV-00056,Adelaide University,University,Australia,https://adelaide.edu.au,,,Partially Verified
+PRV-00057,OeAD – Austria's Agency for Education and Internationalisation,Government,Austria,https://oead.at,,,Partially Verified
+PRV-00058,Government of Azerbaijan,Government,Azerbaijan,https://studyinazerbaijan.edu.az,,,Partially Verified
+PRV-00059,Government of The Bahamas,Government,Bahamas,https://www.ub.edu.bs,,,Partially Verified
+PRV-00060,Ministry of Health of The Bahamas,Government,Bahamas,https://www.ub.edu.bs,,,Partially Verified
+PRV-00061,Crown Prince's International Scholarship Program,Foundation,Bahrain,https://www.cpisp.bh,,,Partially Verified
+PRV-00062,Ministry of Energy and Business of Barbados,Government,Barbados,https://energy.gov.bb,,,Partially Verified
+PRV-00063,Government of Belarus,Government,Belarus,https://netherlands.mfa.gov.by,,,Partially Verified
+PRV-00064,VLIRUOS,Government,Belgium,https://www.vliruos.be,,,Partially Verified
+PRV-00065,Flemish Ministry of Education and Training,Government,Belgium,https://www.studyinflanders.be,,,Partially Verified
+PRV-00066,"KU Leuven, Faculty of Science",University,Belgium,https://wet.kuleuven.be,,,Partially Verified
